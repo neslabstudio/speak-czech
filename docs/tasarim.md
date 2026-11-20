@@ -118,6 +118,9 @@ Renkler `stil.css` başında değişken olarak tanımlı; başka yerde renk kodu
 
 - **Anlatım:** başlık, kısa açıklama, örnek tablosu, dille karşılaştırma notu, "Akılda tut" maddeleri, sık yapılan hata,
   örnek cümleler, ek bölümler.
+- **Örnek tablosu:** üç sütun, başlıkları **Çekçe · Not · Türkçe** (İngilizce arayüzde Czech · Note · English). Not
+  sütununda müfredattaki not durur (ör. "mít + -i hâli", "kalıp"); not boşsa okunuş yazılır (Plex Mono).
+  `09-konu.jpg`'de bu sütunun eski başlığı ("Okunuş") görünür.
 - **Sorular (`mcQuiz`, `12-yardimci.js`):** "Kendini dene" başlığı ve sayaç (ör. 1/2). Çoktan seçmeli; seçenekler
   alt alta yuvarlak kenarlı kutular. Seçenek sırası karışık, ama her açılışta aynı.
   - Seçim önce yalnızca işaretlenir.

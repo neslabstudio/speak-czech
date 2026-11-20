@@ -865,7 +865,7 @@ en:{
 "Okunmadı":"Not read",
 "Yakında":"Coming up",
 "Çekçe":"Czech",
-"Okunuş":"Sounds like",
+"Not":"Note",
 "Türkçe":"English",
 "Türkçeyle: ":"Compared with English: ",
 "Derinlemesine":"In depth",
@@ -14451,7 +14451,8 @@ function kDet(title,right){
 function fillKonu(body,k){
   body.appendChild(el('p','kwhat',k.what));
   const info=el('span','winfo');info.hidden=true;
-  const tb=el('div','ktable');[T('Çekçe'),T('Okunuş'),T('Türkçe')].forEach(h=>tb.appendChild(el('div','kh',h)));
+  /* tablo: Çekçe · Not (müfredattaki not, ör. "mít + -i hâli"; boşsa okunuş) · çeviri */
+  const tb=el('div','ktable');[T('Çekçe'),T('Not'),T('Türkçe')].forEach(h=>tb.appendChild(el('div','kh',h)));
   k.rows.forEach(([cz,ok,tr])=>{const c=el('div','kcz');fillWords(c,cz,info);tb.append(c,el('div','kok',ok||okunus(cz)),el('div',null,tr))});
   body.append(tb,info);
   const cmp=el('p','kcmp');cmp.append(el('b',null,T('Türkçeyle: ')),document.createTextNode(k.cmp));body.appendChild(cmp);

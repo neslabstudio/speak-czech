@@ -61,6 +61,9 @@ Okunuş müfredatta yok: `p[i][1]` boş kalır, `13-telaffuz.js` okunuşu her di
 
 `grammar.tr` alanları bugünkü biçimle **aynı adlarda**: `t, what, rows, cmp, tips, err, ex, more, q`.
 
+- `rows[i] = [Çekçe, not, çeviri]`: ekranda orta sütunun başlığı "Not" (İngilizcesi "Note"); not boşsa okunuş
+  (`okunus()`) yazılır.
+
 - `KONU[i] = {d: no, ...grammar.tr}`
 - İngilizce (`05-en-konu.js`): `CEVIRI.en.K[i] = {d: no, ...grammar.en}`. İngilizce anlatım çeviri değil, ayrı yazıldı.
 - `q[i] = [soru, [seçenekler]]`: **ilk seçenek doğru cevap** (uygulama karıştırarak gösterir).

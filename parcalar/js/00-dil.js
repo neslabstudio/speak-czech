@@ -159,7 +159,7 @@ en:{
 "Okunmadı":"Not read",
 "Yakında":"Coming up",
 "Çekçe":"Czech",
-"Okunuş":"Sounds like",
+"Not":"Note",
 "Türkçe":"English",
 "Türkçeyle: ":"Compared with English: ",
 "Derinlemesine":"In depth",
