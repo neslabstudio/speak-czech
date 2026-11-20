@@ -1,0 +1,499 @@
+/* Görünüm (ayrıntısı docs/tasarim.md). Krem kâğıt, Fraunces başlık, IBM Plex Sans gövde,
+   IBM Plex Mono okunuş. İlerleme háček (ˇ) işaretleriyle. Kırmızı yalnızca üç yerde: şu anki háček işareti, háček'li harf, ana düğme.
+   Her ekran tek iş: üst satır (bölüm · Çekçesi, sayaç), háček işaretleri, ortada içerik, altta üç yuvarlak düğme. */
+:root{
+  --paper:#F4ECD8; --card:#FBF6E9; --ink:#151515; --ink-2:#3E3A34; --muted:#5A554D;
+  --line:#D8CBAE; --line-2:#E2D6BC; --mark-off:#D3C6A8; --dots:#A8977A;
+  --accent:#C8361E; --on-accent:#FFFFFF; --scrim:rgba(21,21,21,.28); --shade:rgba(60,45,20,.18); --ok:#2F6B3A; --ok-bg:#E2EAD2; --ok-glow:#CFE0B8;
+  --tex1:rgba(120,95,50,.07); --tex2:rgba(120,95,50,.05); --vig-in:rgba(255,252,240,.6); --vig-out:rgba(214,196,158,.25);
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+  --top:env(safe-area-inset-top,0px); --bot:env(safe-area-inset-bottom,0px);
+  --gut-l:max(28px,env(safe-area-inset-left,0px)); --gut-r:max(28px,env(safe-area-inset-right,0px));
+}
+/* görünüm (Ayarlar › Görünüm): krem kâğıt varsayılandır ve telefon ya da Claude karanlık modda olsa da kâğıt kalır.
+   "gece" her zaman koyu; "sistem" telefonun ya da Claude'un temasına uyar (html üzerindeki data-tema). */
+@media (prefers-color-scheme: dark){
+  :root[data-tema="sistem"]:not([data-theme="light"]){
+    --paper:#17150F; --card:#221F18; --ink:#F1E9D8; --ink-2:#D3C9B5; --muted:#A39985;
+    --line:#3E382D; --line-2:#2F2B23; --mark-off:#4B4538; --dots:#8C7F68;
+    --accent:#E0502F; --on-accent:#FFFFFF; --scrim:rgba(0,0,0,.55); --shade:rgba(0,0,0,.4); --ok:#7FB069; --ok-bg:#25311F; --ok-glow:#33462A;
+    --tex1:rgba(255,240,210,.05); --tex2:rgba(255,240,210,.035); --vig-in:rgba(40,36,28,.35); --vig-out:rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+:root[data-tema="gece"],:root[data-tema="sistem"][data-theme="dark"]{
+  --paper:#17150F; --card:#221F18; --ink:#F1E9D8; --ink-2:#D3C9B5; --muted:#A39985;
+  --line:#3E382D; --line-2:#2F2B23; --mark-off:#4B4538; --dots:#8C7F68;
+  --accent:#E0502F; --on-accent:#FFFFFF; --scrim:rgba(0,0,0,.55); --shade:rgba(0,0,0,.4); --ok:#7FB069; --ok-bg:#25311F; --ok-glow:#33462A;
+  --tex1:rgba(255,240,210,.05); --tex2:rgba(255,240,210,.035); --vig-in:rgba(40,36,28,.35); --vig-out:rgba(0,0,0,.35);
+  color-scheme:dark;
+}
+[hidden]{display:none!important}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* kâğıt dokusu: iki ince nokta deseni ve kenarlara doğru hafif koyulaşma */
+body{color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+/* sabit şeritler de aynı dokuyu ekrana göre taşır: kaydırırken kâğıt kesilmiş görünmez */
+body,.top,.lbar,.controls,.onb{background-color:var(--paper);
+  background-image:radial-gradient(var(--tex1) 1px,transparent 1.2px),radial-gradient(var(--tex2) 1px,transparent 1.2px),radial-gradient(ellipse at center,var(--vig-in) 0%,var(--vig-out) 100%);
+  background-size:7px 7px,11px 11px,100% 100%;background-position:0 0,3px 5px,0 0;background-attachment:fixed}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:default;opacity:.35}
+a{color:var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+[tabindex="-1"]:focus{outline:none}
+svg.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+svg.f{width:22px;height:22px;flex:none;fill:currentColor}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- iskelet ---------- */
+.app{max-width:460px;margin:0 auto}
+/* ortak üst bölüm (ders adı, sayaç, ayarlar, beş bölümlük şerit) 112 px; ekranlar kalan yüksekliği doldurur */
+.lbar{position:sticky;top:0;z-index:7;margin:calc(-1 * var(--top)) 0 0;padding:calc(var(--top) + 14px) var(--gut-r) 0 var(--gut-l)}
+.lrow1{display:flex;align-items:center;gap:6px;height:44px}
+.lrow1 .eyebrow{flex:1}
+.lbt{border:0;background:none;padding:0;text-align:left;font-family:inherit;height:44px;cursor:pointer}
+.strip{display:flex;justify-content:space-between;height:54px;border-bottom:1px solid var(--line-2)}
+.sx{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;min-width:44px;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;padding:0 2px 8px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sx .hk{font-family:var(--serif);font-size:30px;line-height:.6;height:14px;overflow:hidden;color:var(--mark-off)}
+.sx.done{color:var(--ink)}
+.sx.done .hk{color:var(--ink)}
+.sx[aria-current="page"]{color:var(--ink);border-bottom-color:var(--ink)}
+.sx[aria-current="page"] .hk{color:var(--accent)}
+/* bölüm bitince sıradaki açılır; üstte kısa not */
+.flownote{position:absolute;left:var(--gut-l);right:var(--gut-r);top:100%;margin:8px 0 0;background:var(--card);border:1px solid var(--line-2);border-radius:12px;padding:10px 14px;font-size:13px;color:var(--ink-2)}
+/* Söyle: üst bölüm sayfayla kayar; klavye açılınca cümle ekranın en üstüne gelir, dikte kutusuyla birlikte görünür */
+body[data-view="telaffuz"] .lbar{position:relative}
+.vsub{display:flex;align-items:center;gap:10px;min-height:36px;margin-top:6px}
+.vsub .more{margin-left:auto}
+.tabcount{margin-left:auto}
+.tabs{align-items:center}
+#spSegs,#rdSegs,#wSegs,#dMarks{display:none!important}
+.next{width:100%;margin:30px 0 24px}
+.view{min-height:calc(100vh - var(--top) - var(--bot) - 112px);min-height:calc(100dvh - var(--top) - var(--bot) - 112px);display:flex;flex-direction:column;padding-left:var(--gut-l);padding-right:var(--gut-r)}
+.top{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:6px;min-height:44px;margin:calc(-1 * var(--top)) calc(-1 * var(--gut-r)) 0 calc(-1 * var(--gut-l));padding:calc(var(--top) + 26px) var(--gut-r) 6px var(--gut-l)}
+.eyebrow{margin:0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .eyebrow{flex:1}
+.count{margin:0;white-space:nowrap;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+button.count{border:0;background:none;min-height:44px;padding:0 2px;text-decoration:underline dotted var(--dots);text-decoration-thickness:1.5px;text-underline-offset:4px}
+.back,.more{flex:none;width:44px;height:44px;margin-left:-10px;border:0;background:none;display:grid;place-items:center;color:var(--ink);padding:0}
+.more{margin:0 -10px 0 0}
+.score{display:none}
+.fill{flex:1}
+.hint{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.tlink{align-self:flex-start;border:0;background:none;padding:10px 0;min-height:44px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+
+/* háček işaretleri: ilerleme */
+.marks{margin-top:14px;display:flex;justify-content:space-between;gap:2px}
+.marks span{font-family:var(--serif);font-size:34px;line-height:.6;height:18px;overflow:hidden;color:var(--mark-off)}
+.marks span.done{color:var(--ink)}
+.marks span.now{color:var(--accent)}
+
+/* dokunulabilir Çekçe kelime */
+.wd{border:0;background:none;padding:0;margin:0;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;
+  text-decoration:underline dotted var(--dots);text-decoration-thickness:1.5px;text-underline-offset:4px}
+.wd.on,.wd.sel{text-decoration-style:solid;text-decoration-color:var(--ink)}
+.wg{white-space:nowrap}
+.winfo{display:none!important}
+
+/* ortadaki içerik: dikeyde ortalı */
+.center{margin:auto 0;padding:28px 0;display:flex;flex-direction:column}
+.sentence{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(44px,15vw,68px);line-height:1.08;letter-spacing:-.02em;overflow-wrap:break-word}
+.sentence.mid{font-size:clamp(38px,12vw,54px)}
+.sentence .wd{text-decoration-thickness:3px;text-underline-offset:10px}
+.hi{color:var(--accent)}
+.say{margin:22px 0 0;font-family:var(--mono);font-size:18px;color:var(--ink-2);white-space:pre-wrap;overflow-wrap:anywhere}
+.meaning{margin:10px 0 0;font-size:18px;color:var(--ink-2)}
+.meaning .en{color:var(--muted)}
+.sentence+.meaning{margin-top:18px}
+.tip{margin:28px 0 0;display:flex;align-items:baseline;gap:10px;font-size:14px;color:var(--muted)}
+.tip b{font-family:var(--serif);font-weight:400;font-size:26px;color:var(--accent);line-height:1}
+.cnote{margin:0 0 10px;font-size:14px;color:var(--muted)}
+/* Söyle: yazı boyu en uzun kelimeye göre (--fs, JS) */
+#spPhrase{font-size:var(--fs,68px)}
+.field{position:relative}
+.fclear{position:absolute;right:-8px;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;background:none;color:var(--muted);font-size:24px;line-height:1;padding:0}
+/* Söyle: üstte hoparlör ve sayaç; cümle; altında küçük Türkçesi. Dikte kutusu görünmez (klavyenin mikrofonu buraya yazar, uygulama ses kaydetmez). */
+.sphead{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+.sayb{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:none;display:grid;place-items:center;color:var(--ink);padding:0}
+.sayb svg.i{width:22px;height:22px}
+.spcard{position:relative;padding-top:14px}
+#telaffuz .sentence{line-height:1.15}
+.spmean{margin:12px 0 0;font-size:15px;color:var(--muted)}
+#heard{position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;border:0;padding:0;font-size:16px}
+/* söylerken: doğru kelime yeşil, atlanan ya da yanlış kırmızı; yakın söylenende yalnızca yanlış harfler kırmızı. Noktalama kelimesiyle birlikte renklenir. */
+#spPhrase .wg{transition:color .25s}
+#spPhrase .wg.ok{color:var(--ok)}
+#spPhrase .wg.no{color:var(--accent)}
+#spPhrase .spch.x{color:var(--accent)}
+/* önceki · söyle · sonraki: ekranın ortasında sabit (yeri JS ile bir kez belirlenir; klavye açılınca değişmez) */
+.spctl{position:fixed;left:50%;transform:translateX(-50%);width:min(460px,100%);z-index:5;display:flex;justify-content:center;gap:30px;align-items:flex-start}
+/* boyutlar Yaz ile aynı: yan düğmeler 54, kırmızı 74 */
+.spctl .ctl{width:64px;gap:6px}
+.spctl .ctl.main{width:92px}
+.spctl .ctl .cl{font-size:11px}
+.spctl .round{width:54px;height:54px;margin-top:10px}
+.spctl .ctl.main .round{width:74px;height:74px;margin-top:0}
+.spctl .ctl.hl .round{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.spctl .ctl.hl .cl{color:var(--ink);font-weight:600}
+/* en altta: cümledeki her özel harfin telaffuz ipucu (klavye açılınca altında kalır) */
+.sptips{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(460px,100%);z-index:4;display:flex;flex-direction:column;gap:12px;padding:0 var(--gut-r) calc(26px + var(--bot)) var(--gut-l)}
+.sptips .tip{margin:0;gap:14px;font-size:15px;color:var(--ink-2)}
+.sptips .tip b{font-weight:600;font-size:30px;min-width:22px}
+
+/* alt düğmeler: üç yuvarlak */
+.controls{position:sticky;bottom:0;z-index:5;display:flex;align-items:flex-start;justify-content:space-between;margin:0 calc(-1 * var(--gut-r)) 0 calc(-1 * var(--gut-l));padding:14px var(--gut-r) calc(26px + var(--bot)) var(--gut-l)}
+.ctl{display:flex;flex-direction:column;align-items:center;gap:8px;width:88px;border:0;background:none;padding:0}
+.ctl.main{width:120px}
+.ctl .cl{font-size:12px;color:var(--muted);text-align:center;line-height:1.3}
+.ctl.main .cl{font-weight:600;color:var(--ink)}
+.round{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.ctl.main .round{width:84px;height:84px;border:0;background:var(--accent);color:var(--on-accent)}
+.ctl.main .round svg.i{width:32px;height:32px;stroke-width:2}
+.ctl.main .round svg.f{width:30px;height:30px}
+.ctl[aria-pressed="true"] .round{background:var(--ink);color:var(--paper)}
+.ctl:focus-visible{outline:none}
+.ctl:focus-visible .round{outline:2px solid var(--ink);outline-offset:3px}
+.round.initial{font-family:var(--serif);font-weight:600;font-size:24px}
+.aa{font-family:var(--serif);font-weight:600;font-size:20px}
+
+/* ---------- ana ekran ---------- */
+.flow{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--line-2)}
+.frow{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;border:0;border-bottom:1px solid var(--line-2);background:none;padding:6px 0;text-align:left;color:var(--ink)}
+.fm{flex:none;width:22px;font-family:var(--serif);font-size:34px;line-height:.6;height:18px;overflow:hidden;color:var(--mark-off);text-align:center}
+.fm.done{color:var(--ink)}
+.fm.now{color:var(--accent)}
+.fn{font-size:18px;font-weight:600}
+.frow.off .fn{font-weight:500;color:var(--ink-2)}
+.fcz{flex:1;min-width:0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fc{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink-2);white-space:nowrap}
+
+/* ---------- okuma metni ve diyalog satırları ---------- */
+.tabs{display:flex;gap:22px;margin-top:10px}
+.tabs button{border:0;background:none;padding:10px 0;min-height:44px;font-size:15px;font-weight:600;color:var(--muted);border-bottom:2px solid transparent}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.lines{list-style:none;margin:6px 0 0;padding:0}
+.lrow{position:relative;display:flex;align-items:flex-start;gap:4px;padding:14px 0;border-bottom:1px solid var(--line-2)}
+.lrow.playing::before{content:"ˇ";position:absolute;left:-20px;top:16px;font-family:var(--serif);font-size:34px;line-height:.6;height:18px;overflow:hidden;color:var(--accent)}
+.lmain{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.spk,.dspk{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.spk.me,.drow.me .dspk{color:var(--ink)}
+.lmain .cz{margin:0;font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.3;overflow-wrap:break-word}
+.lmain .tr{display:flex;flex-direction:column;gap:2px;margin-top:4px}
+.okn{font-family:var(--mono);font-size:15px;color:var(--ink-2);overflow-wrap:anywhere}
+.trt{font-size:15px;color:var(--muted)}
+.lbtns{flex:none;display:flex;margin-right:-10px}
+.lplay{width:44px;height:44px;border:0;background:none;color:var(--ink-2);display:grid;place-items:center;border-radius:50%;padding:0;font-size:11px;font-weight:600;letter-spacing:.08em}
+.lplay svg{width:15px;height:15px;fill:currentColor}
+.lplay[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- alıştırma kartları (okuma soruları, yazma) ---------- */
+.deck{display:flex;flex-direction:column}
+/* okuma soruları alt alta */
+.qlist{display:flex;flex-direction:column}
+.qlist .fcard{padding:22px 0;border-bottom:1px solid var(--line-2)}
+.qlist .fcard:last-child{border-bottom:0}
+.qlist .exq{font-size:clamp(24px,7vw,30px)}
+.qlist .exq b{display:inline;font-family:var(--sans);font-size:15px;font-weight:600;color:var(--muted);margin-right:6px;vertical-align:4px}
+.qlist .wact .chk{display:inline-flex;background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.fcard{display:flex;flex-direction:column;gap:14px;padding:30px 0 20px;min-width:0}
+.kind{margin:0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.khint{margin:-6px 0 0;font-size:13px;color:var(--muted)}
+.lbl{margin:0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.exq,.wtr{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(28px,8.5vw,36px);line-height:1.15;letter-spacing:-.01em;overflow-wrap:break-word}
+.exq b,.wtr b{display:none}
+.extr{font-size:15px;color:var(--muted);margin-top:-6px}
+.blank{font-family:var(--mono);letter-spacing:.08em;color:var(--ink-2)}
+.blank.filled{font-family:var(--serif);letter-spacing:0;text-decoration:underline;text-underline-offset:6px}
+.winput{width:100%;font-family:var(--serif);font-size:26px;color:var(--ink);background:transparent;border:0;border-bottom:1.5px solid var(--ink);border-radius:0;padding:10px 0 8px;min-height:52px}
+.winput::placeholder{color:var(--mark-off)}
+.winput:focus{outline:none;border-bottom-width:2.5px;padding-bottom:7px}
+.charbar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
+/* "Çekçe harfler" düğmesi: harf tuşlarını açar/kapatır */
+.chtog{align-self:flex-start;display:inline-flex;align-items:center;gap:4px;min-height:36px;margin:4px 0;padding:0 14px;border:1px solid var(--line);border-radius:18px;background:transparent;font-size:13px;font-weight:500;line-height:1;color:var(--ink-2)}
+.chtog b{font-family:var(--serif);font-size:16px;font-weight:600;line-height:1;color:var(--accent);transform:translateY(3px)}
+.chtog[aria-pressed="true"]{border-color:var(--ink);color:var(--ink);background:var(--card)}
+.ch{min-height:44px;border:1px solid var(--line-2);background:var(--card);border-radius:10px;font-family:var(--serif);font-size:20px;padding:0;color:var(--ink)}
+.wact{display:flex;gap:8px;flex-wrap:wrap}
+.wact .chk{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:22px;padding:0 18px;border:1.5px solid var(--ink);background:transparent;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.hints{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hints .lbl{display:none}
+.witem .hints{display:none}
+.hbtn{border:1px solid var(--line);background:transparent;border-radius:18px;padding:0 14px;font-size:13px;font-weight:500;min-height:36px;color:var(--ink-2)}
+.hbtn[aria-pressed="true"]{border-color:var(--ink);color:var(--ink);background:var(--card)}
+.hintbox{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line-2);border-radius:12px;padding:12px 14px}
+.hintbox .hl{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.letters{font-family:var(--mono);font-size:18px;letter-spacing:.14em;overflow-wrap:anywhere}
+.bank{display:flex;flex-wrap:wrap;gap:6px}
+.bank button{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:4px 12px;font-family:var(--serif);font-size:20px;min-height:44px}
+.bank button.used{opacity:.35}
+.mine-note{font-size:14px;color:var(--muted);line-height:1.45}
+.wres{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line-2);padding-top:14px}
+.wres .v{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-weight:600;font-size:16px}
+.wres .pct{font-family:var(--mono);font-weight:400;color:var(--muted)}
+.ai,.aiev{background:var(--card);border:1px solid var(--line-2);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.5}
+.ai{white-space:pre-wrap;overflow-wrap:anywhere}
+.aiev{border-top:1px solid var(--line-2)}
+/* cevap işaretleri: doğru kelimenin altı düz çizgili; eksik aksanı öğretmen kırmızıyla ekler (háček, čárka, kroužek) */
+.chips{display:flex;flex-wrap:wrap;gap:4px 10px}
+.w{font-family:var(--serif);font-size:22px;font-weight:600;padding:0 1px;border-bottom:2px solid transparent;line-height:1.35}
+.w.ok{border-bottom-color:var(--ink)}
+.w.part{border-bottom:2px dotted var(--muted)}
+.w.miss{color:var(--muted);text-decoration:line-through;font-weight:400}
+.w .lt.acc{color:var(--accent)}
+.w .lt.bad{background:var(--line-2);border-radius:3px;padding:0 1px}
+.w .lt.gap{display:inline-block;width:.5em;height:1em;vertical-align:-.15em;border-bottom:2px solid var(--muted);margin:0 1px}
+.model{font-size:15px;color:var(--ink-2)}
+.model b{font-family:var(--serif);font-weight:600;font-size:18px;color:var(--ink)}
+.badge{font-size:13px;color:var(--muted)}
+.tfrow{display:flex;gap:10px}
+.tfrow .opt{flex:1;text-align:center}
+.q{display:flex;flex-direction:column;gap:10px}
+.q+.q{margin-top:22px}
+.q p{margin:0;font-size:17px;font-weight:500}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;min-height:52px;border-radius:26px;border:1.5px solid var(--line);background:transparent;padding:0 20px;font-size:16px;color:var(--ink)}
+
+/* ---------- konu anlatımı ---------- */
+.konu{display:flex;flex-direction:column;gap:16px;padding:18px 0 40px}
+.konu-h{margin:0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ktitle{margin:-8px 0 0;font-family:var(--serif);font-weight:600;font-size:clamp(30px,9vw,38px);line-height:1.1;letter-spacing:-.015em}
+.kwhat{margin:0;font-size:17px;line-height:1.55;color:var(--ink-2)}
+.ktable{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.2fr);gap:1px;background:var(--line-2);border:1px solid var(--line-2);border-radius:12px;overflow:hidden;font-size:15px}
+.ktable>div{background:var(--card);padding:10px 12px;overflow-wrap:anywhere}
+.ktable>.kh{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ktable .kcz{font-family:var(--serif);font-weight:600;font-size:18px}
+.ktable .kok{font-family:var(--mono);font-size:14px;color:var(--ink-2)}
+.kcmp{margin:0;font-size:15px;line-height:1.5;background:var(--card);border:1px solid var(--line-2);border-radius:12px;padding:12px 14px;color:var(--ink-2)}
+.kcmp b{font-weight:600;color:var(--ink)}
+.kdets{border-top:1px solid var(--line-2)}
+.kdet{border-bottom:1px solid var(--line-2)}
+.kdet summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:56px;font-size:17px;font-weight:500}
+.kdet summary::-webkit-details-marker{display:none}
+.kdet summary .rs{margin-left:auto;font-size:13px;color:var(--muted)}
+.kdet .hm{font-family:var(--serif);font-size:34px;line-height:.6;height:18px;overflow:hidden;color:var(--ink-2);transition:transform .2s}
+.kdet[open] .hm{transform:rotate(180deg)}
+.kdet .kin{padding:0 0 18px;display:flex;flex-direction:column;gap:14px}
+.ktips{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:16px;line-height:1.5}
+.kerr{margin:0;font-size:16px;line-height:1.5;background:var(--card);border:1px solid var(--line-2);border-radius:12px;padding:12px 14px}
+.kerr b{color:var(--ink)}
+.kmore{display:flex;flex-direction:column;gap:8px}
+.kmore+.kmore{padding-top:14px;border-top:1px solid var(--line-2)}
+.kmh{margin:0;font-weight:600;font-size:16px}
+.kmp{margin:0;font-size:16px;line-height:1.5;color:var(--ink-2)}
+.kex{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.kex li{display:flex;flex-direction:column}
+.kex .cz{font-family:var(--serif);font-weight:600;font-size:21px}
+.kex .tr{font-size:14px;color:var(--muted)}
+.ksec{margin:12px 0 0;font-family:var(--serif);font-weight:600;font-size:24px;display:flex;align-items:baseline;gap:10px}
+.kstat{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* ---------- dinleme ---------- */
+.dhead{padding-top:26px}
+.dhead p{margin:0}
+.dscene{margin-top:12px!important;font-size:16px;line-height:1.5;color:var(--muted)}
+.dchars{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.dchar{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:transparent;border-radius:24px;padding:4px 16px 4px 4px;min-height:48px;text-align:left}
+.dchar[aria-pressed="true"]{border-color:var(--ink)}
+.dchar:disabled{opacity:1;cursor:default}
+.dchar .dn{display:block;font-size:15px;font-weight:600;line-height:1.2}
+.dchar .dr{display:block;font-size:12px;color:var(--muted);line-height:1.2}
+.dav{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line-2);font-family:var(--serif);font-weight:600;font-size:18px;color:var(--ink)}
+.dav.big{width:52px;height:52px;font-size:24px}
+.dprof{background:var(--card);border:1px solid var(--line-2);border-radius:14px;padding:16px;margin-top:12px;display:flex;flex-direction:column;gap:10px}
+.dptop{display:flex;align-items:center;gap:12px}
+.dpname{display:flex;flex-direction:column;min-width:0}
+.dpname b{font-family:var(--serif);font-weight:600;font-size:20px}
+.dpname span{font-size:13px;color:var(--muted)}
+.dabout{margin:0;font-size:15px;line-height:1.5}
+.dfacts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0;font-size:14px}
+.dfacts dt{color:var(--muted)}
+.dfacts dd{margin:0}
+.dnow{margin:18px 0 0;min-height:22px;font-size:14px;color:var(--muted)}
+#dTx{margin-top:6px}
+.blk{margin-top:30px}
+.blk>.eyebrow{margin-bottom:10px;display:flex;gap:10px}
+.words{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;margin:0;font-size:15px;align-items:baseline}
+.words dt .wd{font-family:var(--serif);font-weight:600;font-size:19px;text-align:left}
+.words dt small{display:block;font-family:var(--mono);font-size:13px;color:var(--muted)}
+.words dd{margin:0;color:var(--ink-2)}
+
+/* ---------- alttan açılan sayfalar: kelime kartı, günler, ayarlar ---------- */
+.sheet{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;justify-content:flex-end;background:var(--scrim)}
+.sheet-in{width:100%;max-width:460px;margin:0 auto;max-height:88vh;max-height:88dvh;overflow-y:auto;overscroll-behavior:contain;background:var(--card);border-radius:22px 22px 0 0;padding:14px var(--gut-r) calc(34px + var(--bot)) var(--gut-l);box-shadow:0 -8px 30px var(--shade);display:flex;flex-direction:column}
+/* uzun sayfada öğeler sıkışmasın (küçük başlıklar sıfır yüksekliğe inmesin); sayfa kendi içinde kayar */
+.sheet-in>*{flex-shrink:0}
+.grab{flex:none;align-self:center;width:40px;height:4px;border-radius:2px;background:var(--line)}
+.sheet-t{margin-top:18px}
+.sheet-head{margin-top:18px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.card-word{margin:8px 0 0;font-family:var(--serif);font-weight:600;font-size:44px;line-height:1;overflow-wrap:anywhere}
+.card-say{margin:10px 0 0;font-family:var(--mono);font-size:17px;color:var(--ink-2)}
+.card-tr{margin:14px 0 0;font-size:18px}
+.card-en{margin:4px 0 0;font-size:15px;color:var(--muted)}
+.facts{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-2);border:1px solid var(--line-2);border-radius:12px;overflow:hidden}
+.facts>div{background:var(--card);padding:12px 14px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.facts small{font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.facts strong{font-size:15px;font-weight:600}
+.facts .lemma{font-family:var(--serif);font-weight:600;font-size:19px;text-align:left;align-self:flex-start;min-height:28px}
+.card-note{margin:14px 0 0;font-size:14px;line-height:1.45;color:var(--muted)}
+.close{flex:none;margin-top:20px;height:52px;border-radius:26px;border:1.5px solid var(--ink);background:transparent;font-size:15px;font-weight:600;color:var(--ink)}
+.listen{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center}
+.listen svg.i{stroke-width:1.8;width:22px;height:22px}
+.dlist{list-style:none;margin:10px 0 0;padding:0}
+/* konu haritasında açık konunun dersleri */
+/* Dersler sayfası: anlamlı başlık ve altında dilbilgisi */
+.drow2 .dn2{display:block;font-size:16px;font-weight:600}
+.drow2 .ds2{display:block;font-size:13px;font-weight:400;color:var(--muted);line-height:1.35}
+.drow2 .dd{width:28px;font-variant-numeric:tabular-nums}
+#mixRow{margin-top:14px}
+.drow2{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;border:0;border-bottom:1px solid var(--line-2);background:none;padding:8px 0;text-align:left;color:var(--ink)}
+.drow2 .dd{flex:none;width:52px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.drow2 .dt{flex:1;min-width:0;font-size:16px}
+.drow2.cur .dt{font-weight:600}
+.drow2 .tag{flex:none;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.prow{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:56px;margin-top:16px;border:1.5px solid var(--ink);border-radius:28px;background:transparent;padding:0 20px;font-size:15px;font-weight:600;color:var(--ink);text-align:left}
+.prow .pv{font-weight:400;color:var(--muted);white-space:nowrap}
+.sub-t{margin-top:24px;margin-bottom:10px}
+.speed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.speed.tema{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sp{min-height:44px;border:1px solid var(--line);border-radius:22px;background:transparent;font-size:14px;font-weight:500;color:var(--ink);padding:0 4px}
+.sp[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper);font-weight:600}
+.vname{grid-column:1/-1;font-size:13px;color:var(--muted);padding-top:4px}
+.trow{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:56px;border:0;border-bottom:1px solid var(--line-2);background:none;padding:8px 0;text-align:left;color:var(--ink);cursor:pointer}
+.tn{display:block;font-size:16px}
+.td{display:block;font-size:13px;color:var(--muted)}
+.tog,.sw{flex:none;appearance:none;-webkit-appearance:none;width:46px;height:28px;border-radius:14px;border:1.5px solid var(--ink);background:transparent;position:relative;margin:0;cursor:pointer}
+.tog::after,.sw::after{content:"";position:absolute;top:3px;left:3px;width:19px;height:19px;border-radius:50%;background:var(--ink);transition:transform .2s}
+.trow[aria-pressed="true"] .tog,.sw:checked{background:var(--ink)}
+.trow[aria-pressed="true"] .tog::after,.sw:checked::after{background:var(--paper);transform:translateX(18px)}
+.syncl{margin:20px 0 0;font-size:13px;color:var(--muted)}
+.syncl i{display:inline-block;width:7px;height:7px;border-radius:50%;border:1.5px solid var(--muted);margin-right:8px;vertical-align:0}
+.syncl.on i{background:var(--ink);border-color:var(--ink)}
+.foot{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px;margin-top:14px;line-height:1.45}
+.vnote{margin-top:16px;background:var(--card);border:1px solid var(--line-2);border-radius:14px;padding:14px;font-size:15px;line-height:1.5;color:var(--ink-2)}
+.vnote b{color:var(--ink)}
+.vnote .vrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.vnote .vlink{font-size:12px;color:var(--muted);overflow-wrap:anywhere;user-select:all}
+.vnote.flash{animation:vflash .9s ease}
+@keyframes vflash{0%,100%{box-shadow:none}30%{box-shadow:0 0 0 4px var(--line)}}
+.tips{margin-top:8px}
+.tips summary{cursor:pointer;font-size:15px;font-weight:600;min-height:48px;display:flex;align-items:center}
+.tips p,.tips li{font-size:14px;line-height:1.5;margin:4px 0;color:var(--ink-2)}
+.tips ol{padding-left:20px;margin:6px 0 12px}
+
+/* ---------- ilk açılış: dil ve karakter ---------- */
+.onb{position:fixed;inset:0;z-index:40;overflow-y:auto}
+.onb-in{max-width:460px;min-height:100%;margin:0 auto;display:flex;flex-direction:column;padding:calc(34px + var(--top)) var(--gut-r) calc(22px + var(--bot)) var(--gut-l)}
+.onb .big{margin:10px 0 0;font-family:var(--serif);font-weight:600;font-size:clamp(40px,12vw,56px);line-height:1.05;letter-spacing:-.02em}
+.onb .lead{margin:10px 0 0;font-size:16px;line-height:1.5;color:var(--ink-2)}
+.onb .sub-t{margin-top:22px}
+.ochoice{display:flex;flex-direction:column;gap:10px}
+.opill{display:flex;align-items:center;gap:12px;width:100%;min-height:54px;border-radius:29px;border:1.5px solid var(--line);background:transparent;padding:6px 22px;text-align:left;color:var(--ink)}
+.opill[aria-pressed="true"]{border:2px solid var(--ink)}
+.opill .om{flex:none;width:18px;font-family:var(--serif);font-size:34px;line-height:.6;height:18px;overflow:hidden;color:transparent}
+.opill[aria-pressed="true"] .om{color:var(--accent)}
+.opill .on{display:block;font-size:17px;font-weight:600}
+.opill .os{display:block;font-size:13px;color:var(--muted)}
+.onb .note{margin:14px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+.onb .acts{display:flex;justify-content:center;gap:28px;margin-top:auto;padding-top:22px}
+.onb-note{margin:14px 0 0;font-size:14px;color:var(--muted);text-align:center}
+
+@media (prefers-reduced-motion:no-preference){
+  .sheet:not([hidden]){animation:fade .2s ease}
+  .sheet:not([hidden]) .sheet-in{animation:up .24s ease}
+  .in-r{animation:inr .22s ease-out}.in-l{animation:inl .22s ease-out}
+}
+@keyframes fade{from{background:transparent}}
+@keyframes up{from{transform:translateY(24px)}to{transform:none}}
+@keyframes inr{from{transform:translateX(16px);opacity:.3}to{transform:none;opacity:1}}
+@keyframes inl{from{transform:translateX(-16px);opacity:.3}to{transform:none;opacity:1}}
+/* Oku soruları: doğru cevapta yalnızca yazı kutusu yeşil zeminli olur (cevap ve alt çizgi yeşil); yanlışta alt çizgi kırmızı.
+   Yazmaya başlayınca renk kalkar. */
+.fcard.good .winput{background:var(--ok-bg);color:var(--ok);border-bottom:2.5px solid var(--ok);border-radius:10px 10px 0 0;padding:10px 48px 7px 12px}
+.fcard.bad .winput{border-bottom:2.5px solid var(--accent);padding-bottom:7px}
+@media (prefers-reduced-motion:no-preference){.fcard.good .winput{animation:okglow .5s ease-out}}
+@keyframes okglow{from{background:var(--ok-glow)}}
+/* ders sonu değerlendirmesi (ders ekranında, ders bitince) */
+.an{display:flex;flex-direction:column;gap:18px;margin-top:22px}
+.anbig{display:flex;align-items:baseline;gap:14px}
+.anpct{font-family:var(--serif);font-weight:600;font-size:60px;line-height:1;font-variant-numeric:tabular-nums}
+.anmsg{margin:0;font-size:15px;color:var(--ink-2)}
+.anpair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.anpair div{background:var(--card);border:1px solid var(--line-2);border-radius:12px;padding:12px 14px;min-width:0}
+.anpair b{display:block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.anpair span{display:block;margin-top:4px;font-family:var(--serif);font-weight:600;font-size:21px}
+.anpair .g span{color:var(--ok)}
+.anpair .r span{color:var(--accent)}
+.anh{margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.anwords{display:flex;flex-wrap:wrap;gap:8px}
+.anw{border:1px solid var(--line-2);background:var(--card);border-radius:999px;min-height:40px;padding:0 14px;font-family:var(--serif);font-weight:600;font-size:18px;color:var(--accent)}
+.anw small{font-family:var(--sans);font-weight:400;font-size:12px;color:var(--muted);margin-left:6px}
+.an .btn{align-self:flex-start}
+.frow{flex-wrap:wrap}
+.fbar{flex-basis:100%;height:5px;margin-top:6px;border-radius:3px;background:var(--line-2);overflow:hidden}
+.fbar i{display:block;height:100%;background:var(--ink)}
+.fbar.best i{background:var(--ok)}
+.fbar.worst i{background:var(--accent)}
+/* Oku: cevap kutusunun ucunda yuvarlak işaret: doğruysa yeşil ✓, yanlışsa kırmızı ✗ */
+.okf{position:relative}
+.okf .winput{padding-right:48px}
+.okmark{position:absolute;right:4px;top:26px;transform:translateY(-50%);width:34px;height:34px;border:0;padding:0;border-radius:50%;display:grid;place-items:center;color:var(--on-accent);pointer-events:none}
+/* yanlışta ✗ dokunulabilir: yanlış yazıyı siler (okClear) */
+.fcard.bad .okmark{pointer-events:auto;cursor:pointer}
+.fcard.bad .okmark::after{content:"";position:absolute;inset:-6px;border-radius:50%}
+.okmark svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fcard.good .okmark{background:var(--ok)}
+.fcard.bad .okmark{background:var(--accent)}
+@media (prefers-reduced-motion:no-preference){.fcard.good .okmark,.fcard.bad .okmark{animation:okpop .3s cubic-bezier(.2,1.6,.4,1)}}
+@keyframes okpop{from{transform:translateY(-50%) scale(.4);opacity:0}to{transform:translateY(-50%) scale(1);opacity:1}}
+/* Dinle: düğmeler metnin üstünde; sayfa kayınca üst bölümün (lbar) hemen altında sabit kalır, metin altından akar */
+#panelDinle .dctl{position:sticky;top:var(--lbarh,112px);z-index:6;margin:18px calc(-1 * var(--gut-r)) 0 calc(-1 * var(--gut-l));padding:10px var(--gut-r) 10px var(--gut-l)}
+/* karakter kartı: dokununca Çekçe ↔ Türkçe */
+.dprof{cursor:pointer}
+.dptr{margin:0;font-size:12px;color:var(--muted)}
+/* Söyle: en alttaki mikrofon açıklaması, ipucu metinleriyle aynı hizada (harf sütununun sağında) */
+.sptips .sphint{margin:0;padding-left:36px;font-size:13px;line-height:1.45;color:var(--muted)}
+/* Yaz: soru, (açıksa) tek ipucu, yazı kutusu, altında "ˇ Çekçe harfler" ve İpucu yan yana; harf tuşları tek satır (yana kayar);
+   Önceki · kırmızı Kontrol et · Sonraki açık kartın içinde (Söyle ile aynı boy); sonuç ve Claude'un değerlendirmesi altta */
+.wctl{position:static;left:auto;transform:none;width:auto;margin:-4px 0 4px}
+/* Söyle ile aynı hiza: kart başlığı yok (kutudaki "Çekçesini yaz" yeter), kartın üst boşluğu dar */
+#panelWrite .wtop{display:none}
+/* soru alanı hep iki satır yüksekliğinde: düğmeler her soruda aynı yerde (şeridin 221 px altı, Söyle ile aynı) */
+#panelWrite .fcard{padding-top:0}
+#panelWrite .vsub{margin-top:3px}
+#panelWrite .wtr{font-size:24px;line-height:1.15;min-height:2.3em}
+.wtools{display:flex;flex-wrap:wrap;gap:8px;margin-top:-8px}
+.wtools .chtog{margin:0}
+.whint{display:inline-flex;align-items:center;gap:6px}
+.whint svg.i{width:16px;height:16px}
+#panelWrite .hintbox{margin-top:-4px}
+#panelWrite .charbar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-top:-4px}
+#panelWrite .charbar::-webkit-scrollbar{display:none}
+#panelWrite .charbar .ch{flex:0 0 40px;min-height:40px}
+/* sonuç: yeşil doğru kelime; eksik aksan ve eksik harf kırmızı altı çizili; yanlış ya da fazla harf ve yanlış kelime kırmızı üstü çizili */
+#panelWrite .w.ok{color:var(--ok);border-bottom-color:transparent}
+#panelWrite .w.near,#panelWrite .w.part{color:var(--ok);border-bottom-color:transparent}
+#panelWrite .w .lt.acc{color:var(--accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+#panelWrite .w .lt.bad{background:none;color:var(--accent);text-decoration:line-through;text-decoration-thickness:2px}
+#panelWrite .w .lt.gap{border-bottom-color:var(--accent)}
+#panelWrite .w.miss{color:var(--accent);font-weight:600}
+#panelWrite .fcard.good .wres .v{color:var(--ok)}
+#panelWrite .fcard.bad .wres .v{color:var(--accent)}
+/* Söyle: cümle doğru söylenince son kelimenin yanında yeşil yuvarlak ✓ (mutlak konumlu: düzen kaymaz) */
+#spPhrase .wg{position:relative}
+#spPhrase .spokm{left:100%;right:auto;top:50%;margin-left:10px;width:32px;height:32px;background:var(--ok);color:var(--on-accent)}
+#spPhrase .spokm svg{width:62%;height:62%}
+#spPhrase .spokm.below{left:50%;top:100%;margin-left:0;transform:translate(-50%,2px)}
+@media (prefers-reduced-motion:no-preference){#spPhrase .spokm{animation:okpop .3s cubic-bezier(.2,1.6,.4,1)}#spPhrase .spokm.below{animation:none}}
+/* Konu ve Dinle soruları: seçilen koyu çerçeve; Kontrol et sonrası doğru yeşil, yanlış kırmızı kutu */
+.opt[aria-pressed="true"]{border:2px solid var(--ink);font-weight:600}
+.opt.good{border:2px solid var(--ok);background:var(--ok-bg);color:var(--ok)}
+.opt.bad{border:2px solid var(--accent);color:var(--accent)}
+.opt.good::after{content:" ✓"}
+.opt.bad::after{content:" ✗"}
+.qchk{display:block;width:100%;margin-top:18px;border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
+.qchk:disabled{opacity:.4}

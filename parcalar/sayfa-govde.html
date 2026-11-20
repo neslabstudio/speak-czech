@@ -1,0 +1,198 @@
+<main class="app">
+  <header class="lbar" id="lbar">
+    <div class="lrow1">
+      <button class="eyebrow lbt" id="lbTitle" type="button"></button>
+      <button class="count" id="dayBtn" type="button" aria-haspopup="dialog"><span id="dayTxt"></span></button>
+      <button class="more" type="button" data-settings aria-haspopup="dialog" aria-label="Ayarlar"><svg class="f" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg></button>
+    </div>
+    <nav class="strip" id="strip" aria-label="Bölümler"></nav>
+    <p class="flownote" id="flowNote" role="status" hidden></p>
+  </header>
+  <div class="vnote" id="voiceNote" role="status" hidden></div>
+  <section class="view" id="vHome" aria-labelledby="homeH">
+    <div class="center">
+      <h1 class="sentence mid" id="homeH" lang="cs"></h1>
+      <p class="meaning" id="sub"></p>
+      <ul class="flow" id="flow"></ul>
+      <!-- ders bitince: değerlendirme (toplam puan, bölümler, en iyi / zorlanılan, Söyle'de kaçırılan kelimeler); sıradaki derse kullanıcı geçer -->
+      <div class="an" id="homeAn" hidden>
+        <div class="anbig"><span class="anpct" id="anP"></span><p class="anmsg" id="anM"></p></div>
+        <div class="anpair"><div class="g"><b>En iyi</b><span id="anBest"></span></div><div class="r"><b>Zorlandığın</b><span id="anWorst"></span></div></div>
+        <div id="anWordsBox"><p class="anh">Zorlandığın kelimeler</p><div class="anwords" id="anWords"></div></div>
+        <button class="btn" id="anRetry" type="button"></button>
+      </div>
+    </div>
+    <div class="controls">
+      <button class="ctl" id="dersCtl" type="button" aria-haspopup="dialog"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5h10M9 12h10M9 17.5h10"/><path d="M5 6.5h.01M5 12h.01M5 17.5h.01" stroke-width="2.6"/></svg></span><span class="cl">Dersler</span></button>
+      <button class="ctl main" id="goBtn" type="button"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13"/><path d="M13 6.5l5.5 5.5-5.5 5.5"/></svg></span><span class="cl" id="goLbl">Devam et</span></button>
+      <button class="ctl" id="prefBtn" type="button" aria-haspopup="dialog"><span class="round initial" data-init></span><span class="cl">Ayarlar</span></button>
+    </div>
+  </section>
+
+  <section class="view" id="telaffuz" aria-labelledby="hSpeak" hidden>
+    <h2 class="sr" id="hSpeak">Söyle</h2>
+    <!-- Söyle: üstte hoparlör ve sayaç, cümle, altında küçük Türkçesi; ortada önceki · söyle · sonraki; en altta harf ipuçları.
+         Klavye açılınca hiçbir şey yer değiştirmez. Dikte kutusu görünmez: söylenen yazı görünmez, cümlenin kelimeleri renklenir. -->
+    <div class="sphead"><button class="sayb" id="spPlay" type="button" aria-label="Cümleyi dinle"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6"/><path d="M18 6.5a8 8 0 0 1 0 11"/></svg></button><span class="count" id="spPos"></span><span class="score" id="speakScore"></span></div>
+    <div class="marks" id="spSegs" role="img"></div>
+    <div class="spcard" id="spCard">
+      <p class="sentence" id="spPhrase" lang="cs"></p>
+      <div class="winfo" id="spInfo" hidden></div>
+      <p class="say" id="spOkLine" hidden><span id="spOk"></span></p>
+      <p class="spmean" id="spMeaning"></p>
+      <input id="heard" type="text" lang="cs" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Söylediğin">
+    </div>
+    <div class="spctl" id="spCtl">
+      <button class="ctl" id="spPrev" type="button" aria-label="Önceki cümle"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5"/></svg></span><span class="cl">Önceki</span></button>
+      <button class="ctl main" id="spSaid" type="button" aria-label="Söyle"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0"/><path d="M12 18v2.5"/></svg></span><span class="cl" id="spGoL">Söyle</span></button>
+      <button class="ctl" id="spSkip" type="button" aria-label="Sonraki cümle"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></span><span class="cl">Sonraki</span></button>
+    </div>
+    <div class="sptips" id="spTips"></div>
+  </section>
+
+  <section class="view" id="panelRead" aria-labelledby="hRead" hidden>
+    <h2 class="sr" id="hRead">Oku</h2>
+    <div class="tabs" role="tablist" aria-label="Oku">
+      <button type="button" role="tab" id="rdSegT" aria-selected="true">Metin</button>
+      <button type="button" role="tab" id="rdSegQ" aria-selected="false">Sorular<span class="score" id="readScore"></span></button>
+      <span class="count tabcount" id="rdPos"></span>
+    </div>
+    <div class="fill" id="rdText">
+      <p class="hint">Bir kelimeye dokun: okunur ve okunuşu altında görünür. Sağdaki ▶ o cümleyi okur, TR okunuşunu ve Türkçesini açar.</p>
+      <ol class="lines" id="lines"></ol>
+    </div>
+    <div class="fill" id="rdQ" hidden>
+      <div class="marks" id="rdSegs" aria-hidden="true"></div>
+      <div class="qlist" id="rdDeck"></div>
+    </div>
+    <div class="controls" id="rdBarT">
+      <button class="ctl" id="listen" type="button"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6"/><path d="M18 6.5a8 8 0 0 1 0 11"/></svg></span><span class="cl">Dinle</span></button>
+      <button class="ctl main" id="rdGoQ" type="button"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13"/><path d="M13 6.5l5.5 5.5-5.5 5.5"/></svg></span><span class="cl">Sorulara geç</span></button>
+      <button class="ctl" id="toggleTr" type="button" aria-pressed="false"><span class="round"><span class="aa" aria-hidden="true">Aa</span></span><span class="cl">Çeviri</span></button>
+    </div>
+    <div class="controls" id="rdBarQ" hidden>
+      <button class="ctl" id="rdBack" type="button"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5h14M5 11h14M5 15.5h9"/></svg></span><span class="cl">Metin</span></button>
+      <button class="ctl main" id="rdDone" type="button"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="cl">Bitir</span></button>
+      <button class="ctl" id="resetRead" type="button"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5v5h5"/><path d="M5.2 15a7.5 7.5 0 1 0 1.6-7.6L4.5 10"/></svg></span><span class="cl">Baştan</span></button>
+    </div>
+  </section>
+
+  <section class="view" id="panelKonu" aria-labelledby="hKonu" hidden>
+    <h2 class="sr" id="hKonu">Konu</h2>
+    <span id="kPos" hidden></span>
+    <div id="konuList" class="konu"></div>
+    <button class="close next" type="button" data-next></button>
+  </section>
+
+  <section class="view" id="panelWrite" aria-labelledby="hWrite" hidden>
+    <h2 class="sr" id="hWrite">Yaz</h2>
+    <div class="vsub"><span class="count" id="wPos"></span><span class="score" id="writeScore"></span><button class="more" type="button" id="resetWrite" aria-label="Baştan başla"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5v5h5"/><path d="M5.2 15a7.5 7.5 0 1 0 1.6-7.6L4.5 10"/></svg></button></div>
+    <div class="marks" id="wSegs" aria-hidden="true"></div>
+    <div class="deck fill" id="witems"></div>
+    <div class="charbar" id="charbar" role="group" aria-label="Harf ekle:" hidden></div>
+    <!-- önceki · kontrol et · sonraki: açık kartın içine, sonucun üstüne taşınır (deckShow); Söyle ile aynı boy -->
+    <div class="spctl wctl" id="wCtl">
+      <button class="ctl" id="wPrev" type="button" aria-label="Önceki soru"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5"/></svg></span><span class="cl">Önceki</span></button>
+      <button class="ctl main" id="wMain" type="button"><span class="round"></span><span class="cl"></span></button>
+      <button class="ctl" id="wNext" type="button"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></span><span class="cl">Sonraki</span></button>
+    </div>
+  </section>
+
+  <section class="view" id="panelDinle" aria-labelledby="hDinle" hidden>
+    <h2 class="sr" id="hDinle">Dinle</h2>
+    <div class="vsub"><span class="count" id="dTime">0:00 / 0:00</span></div>
+    <div class="marks" id="dMarks" aria-hidden="true"></div>
+    <div class="fill">
+      <div class="dhead">
+        <h3 class="sentence mid" id="dTitle" lang="cs"></h3>
+        <p class="meaning" id="dDay"></p>
+        <p class="dscene" id="dScene"></p>
+      </div>
+      <div class="dchars" id="dChars" role="group" aria-label="Konuşanlar"></div>
+      <div class="dprof" id="dProf" hidden></div>
+      <p class="dnow" id="dNow" role="status"></p>
+      <!-- dinleme düğmeleri: metnin üstünde; sayfa kayınca üst bölümün altında sabit kalır -->
+      <div class="controls dctl">
+        <button class="ctl" id="dRestart" type="button"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5v5h5"/><path d="M5.2 15a7.5 7.5 0 1 0 1.6-7.6L4.5 10"/></svg></span><span class="cl">Baştan</span></button>
+        <button class="ctl main" id="dPlay" type="button" aria-label="Dinle"><span class="round" id="dIcon"></span><span class="cl" id="dPlayLbl">Dinle</span></button>
+        <button class="ctl" id="dTxBtn" type="button" aria-pressed="false"><span class="round"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5h14M5 11h14M5 15.5h9"/></svg></span><span class="cl">Metni göster</span></button>
+      </div>
+      <div id="dTx" hidden>
+        <p class="hint">Kelimeye dokun: okunur ve okunuşu görünür. Sağdaki ▶ o satırdan dinletir.</p>
+        <div class="winfo" id="dInfo" hidden></div>
+        <ol class="lines" id="dLines"></ol>
+      </div>
+      <section class="blk">
+        <h4 class="eyebrow">Önemli kelimeler</h4>
+        <dl class="words" id="dWords"></dl>
+      </section>
+      <section class="blk">
+        <h4 class="eyebrow">Anladın mı?<span class="score" id="dinleScore"></span></h4>
+        <div id="dQs"></div>
+      </section>
+      <button class="close next" type="button" data-next></button>
+    </div>
+  </section>
+</main>
+
+<div class="sheet" id="shDers" role="dialog" aria-modal="true" aria-labelledby="shDersH" hidden>
+  <div class="sheet-in">
+    <div class="grab" aria-hidden="true"></div>
+    <p class="eyebrow sheet-t" id="shDersH"><span>Dersler</span> · <button class="wd" type="button" lang="cs" data-cz="lekce">lekce</button></p>
+    <button class="prow" id="mixRow" type="button"><span>Karışık tekrar</span><span class="pv">En zayıf kartlar</span></button>
+    <ul class="dlist" id="dersList"></ul>
+    <button class="close" type="button" data-close>Kapat</button>
+  </div>
+</div>
+
+<div class="sheet" id="shWord" role="dialog" aria-modal="true" aria-labelledby="cardWord" hidden>
+  <div class="sheet-in">
+    <div class="grab" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <div>
+        <p class="eyebrow">Kelime kartı</p>
+        <p class="card-word" id="cardWord" lang="cs"></p>
+        <p class="card-say" id="cardSay"></p>
+      </div>
+      <button class="listen" type="button" id="cardListen" aria-label="Okunuşu dinle"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6"/><path d="M18 6.5a8 8 0 0 1 0 11"/></svg></button>
+    </div>
+    <p class="card-tr" id="cardTr"></p>
+    <p class="card-en" id="cardEn"></p>
+    <div class="facts" id="cardFacts">
+      <div><small>Tür</small><strong id="cardKind"></strong></div>
+      <div><small id="cardLemmaL">Sözlük hali</small><button class="lemma wd" type="button" id="cardLemma" lang="cs"></button></div>
+    </div>
+    <p class="card-note" id="cardNote"></p>
+    <button class="close" type="button" data-close>Kapat</button>
+  </div>
+</div>
+
+<div class="sheet" id="shSet" role="dialog" aria-modal="true" aria-labelledby="shSetH" hidden>
+  <div class="sheet-in">
+    <div class="grab" aria-hidden="true"></div>
+    <p class="eyebrow sheet-t" id="shSetH"><span>Ayarlar</span> · <button class="wd" type="button" lang="cs" data-cz="nastavení">nastavení</button></p>
+    <button class="prow" id="prefRow" type="button"><span>Dil ve karakter</span><span class="pv" id="prefVal"></span></button>
+    <p class="eyebrow sub-t">Okuma hızı</p>
+    <div class="speed" id="speed" role="group" aria-label="Okuma hızı"></div>
+    <p class="eyebrow sub-t">Görünüm</p>
+    <div class="speed tema" id="tema" role="group" aria-label="Görünüm"></div>
+    <p class="eyebrow sub-t">Söyle</p>
+    <button class="trow" id="mixBtn" type="button" aria-pressed="false"><span><span class="tn">Karışık deste</span><span class="td">En zayıf 12 kart, başladığın derslerden</span></span><span class="tog" aria-hidden="true"></span></button>
+    <label class="trow" for="hideOk"><span><span class="tn">Okunuşu gizle (kendini sına)</span></span><input class="sw" type="checkbox" id="hideOk"></label>
+    <details class="tips">
+      <summary>Söyleme kısmı nasıl çalışır?</summary>
+      <p>Telefonun söylediğini Çekçe yazıya çevirebilmesi için klavyende Çekçe dili olmalı.</p>
+      <p><b>Android (Gboard):</b></p>
+      <ol><li>Gboard ayarlarında Diller bölümüne gir ve Čeština (Çekçe) ekle.</li><li>Kutuya dokun, dünya tuşuyla Çekçe'ye geç.</li><li>Mikrofon tuşuna bas ve cümleyi söyle.</li></ol>
+      <p><b>iPhone:</b></p>
+      <ol><li>Ayarlar &gt; Genel &gt; Klavye &gt; Klavyeler &gt; Yeni Klavye Ekle bölümünden Çekçe ekle; Dikte açık olsun.</li><li>Kutuya dokun, dünya tuşuyla Çekçe klavyeye geç, mikrofona bas ve söyle.</li></ol>
+      <p>Puan, telefonun senden duyduğu metinle cümlenin karşılaştırılmasıyla çıkar. Ses gelmiyorsa sessiz modu kapat ya da telefonunun metin okuma ayarlarından Çekçe sesi indir.</p>
+    </details>
+    <p class="syncl" id="sync"><i></i><span id="syncText">Bu cihazda saklanıyor</span></p>
+    <div class="foot">
+      <span id="aiNote">"Claude'a sor" düğmesi cevabını Claude'a düzelttirir; ilk kullanımda izin istenir.</span>
+    </div>
+    <button class="close" type="button" data-close>Kapat</button>
+  </div>
+</div>
+<div class="onb" id="onb" role="dialog" aria-modal="true" aria-labelledby="onbH" hidden></div>
