@@ -55,7 +55,8 @@ function renderSpeak(fresh){
     const t=el('p','tip');const b=el('b',null,m[0].toLowerCase());b.lang='cs';t.append(b,document.createTextNode(T(text)));tips.appendChild(t)}
   /* en altta, ipuçlarıyla aynı hizada: mikrofonun nasıl kullanılacağı */
   tips.appendChild(el('p','sphint',T('Kırmızı düğmeye bas, klavyedeki mikrofona dokun ve cümleyi Çekçe söyle. Söyledikçe kelimeler yeşil (doğru) ya da kırmızı (tekrar dene) olur.')));
-  $('spOk').textContent=hece(DIL==='tr'?c.ok:okunus(c.cz)).replace(/ /g,'  ');
+  /* okunuş müfredatta yok (PSETS'te boş): her dilde okunus() kurallarıyla üretilir (09-ses.js) */
+  $('spOk').textContent=hece(c.ok||okunus(c.cz)).replace(/ /g,'  ');
   $('spMeaning').textContent=c.tr;
   $('spPos').textContent=(sp.pos+1)+' / '+sp.deck.length;
   spMarks();

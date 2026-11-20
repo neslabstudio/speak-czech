@@ -31,7 +31,14 @@ function renderReading(){
   setToggleLabel();
   renderReadEx(l,p);
 }
-const NONAME=new Set([...HERO_FORMS,'klára','kláro','jakub','jakube','petr','tomáš','tomáši','věra','nováková','novák','paní','pan','pane','dvořák','dvořáku','micka','bobík','bobíku','bobíka','špilberku','istanbulu','londýna','londýně','anglie','anglii','ostravy','ostravě']);
+/* boşluk doldurmada sorulmayan adlar: ana karakter, kadro (çekimli hâlleriyle), hayvanlar, metinlerdeki diğer kişiler */
+const NONAME=new Set([...HERO_FORMS,'klára','kláro','kláry','kláře','kláru','klárou','jakub','jakube','jakuba','jakubovi','jakubem',
+  'petr','petra','petrovi','petrem','petře','tomáš','tomáši','tomáše','tomášovi','tomášem','věra','věry','věře','věru','věro','věrou',
+  'nováková','novákové','novákovou','novák','paní','pan','pane','pana','panu','panem','dvořák','dvořáku','dvořáka','dvořákovi','dvořákem',
+  'číšník','číšníka','číšníkovi','číšníku','číšníkem','doktorka','doktorky','doktorce','doktorku','doktorko','doktorkou',
+  'klientka','klientky','klientce','klientku','klientko','klientkou','micka','micky','micce','micku','micko','mickou',
+  'bobík','bobíku','bobíka','bobíkovi','bobíkem','lukáš','david','kupka','kupky',
+  'špilberku','istanbulu','londýna','londýně','anglie','anglii','ostravy','ostravě']);
 function clozeItems(l){
   const c=[];
   l.lines.forEach(([cz],li)=>{const t=ttsText(cz);const ws=t.match(/\p{L}+/gu)||[];if(ws.length<3)return;

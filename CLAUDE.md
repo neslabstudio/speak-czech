@@ -12,8 +12,9 @@ Söyle, Oku, Konu, Yaz, Dinle. Arayüz Türkçe ya da İngilizce.
 
 ## Kaynaklar
 
-- **İçerik:** `icerik/mufredat.json`, tek kaynak. Uygulamanın veri dosyaları (`parcalar/js/02`–`05`, `10`) ondan üretilir,
-  elle yazılmaz.
+- **İçerik:** `icerik/mufredat.json`, tek kaynak. Uygulamanın veri dosyaları (`parcalar/js/02`–`05`, `10`) ondan
+  `scripts/donustur.rb` ile üretilir, elle yazılmaz; sonra `scripts/denetim.rb`. Kelime kartı sözlüğünün müfredatta
+  olmayan kısmı elle yazılır: `icerik/sozluk-ek.json`.
 - **Uygulama:** `parcalar/`. `index.html` elle düzenlenmez; `scripts/birlestir.sh` ile parçalardan üretilir.
   JS dosyalarının ilk satırları `scripts/bol.sh`'in işaretleridir, değiştirme.
 - **Bağlantılar:** yayındaki uygulamanın ve deneme sayfasının bağlantıları ve son sürüm `artifact.json`'da (ilk yayında

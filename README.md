@@ -9,15 +9,16 @@ Arayüz Türkçe ya da İngilizce; ana karakter Tereza ya da Martin.
 |---|---|
 | `icerik/mufredat.json` | bütün ders içeriği (Çekçe, Türkçe, İngilizce) |
 | `parcalar/` | uygulamanın kodu: sayfa iskeleti, görünüm (`stil.css`), davranış (`js/`) |
-| `scripts/` | `birlestir.sh` (parçalardan `index.html`), `bol.sh` (tersi), `sync-check.sh` (yayınla aynı mı) |
+| `scripts/` | `donustur.rb` (müfredattan veri dosyaları), `denetim.rb` (müfredat ve veri denetimi), `birlestir.sh` (parçalardan `index.html`), `bol.sh` (tersi), `sync-check.sh` (yayınla aynı mı) |
 | `docs/` | tasarım, çalışma şekli, müfredat eşlemesi, ekran görüntüleri |
 | `CLAUDE.md` | bu projede çalışan Claude oturumlarının kuralları |
 
 ## Durum
 
-- **Hazır:** müfredat, uygulamanın görünüm ve davranış kodu, belgeler.
-- **Eksik:** müfredatı uygulamanın veri dosyalarına çeviren dönüştürücü (`parcalar/js/02`–`05` ve `10` dosyaları yok).
-  Bu yüzden uygulama şu an birleştirilip açılamaz.
+- **Hazır:** müfredat, uygulamanın görünüm ve davranış kodu, belgeler; dönüştürücü (`scripts/donustur.rb`), denetim
+  (`scripts/denetim.rb`) ve üretilen veri dosyaları (`parcalar/js/02`–`05`, `10`).
+- **Eksik:** kelime kartı sözlüğünün elle yazılan eki (`icerik/sozluk-ek.json`). Bitene kadar denetim, karşılığı olmayan
+  kelimeler için hata verir; asıl uygulamaya yayından önce denetim temiz geçmeli.
 
 ## İlk adımlar
 

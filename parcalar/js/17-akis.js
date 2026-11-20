@@ -22,10 +22,10 @@ const KURS={
     [/c/i,'Her zaman ts diye okunur.'],
     [/j/i,'Türkçedeki y gibi okunur.']
   ],
-  /* ders başlıkları: dersin geçtiği durum (L'deki t'nin dilbilgisi kısmı altında küçük yazılır). Anahtar = ders numarası (L'deki day);
-     yeni ders eklenince buraya da başlık yazılır, İngilizcesi UI_DIL.en'de. Takvim ve konu grubu yok: sıra dersin numarası. */
-  /* ders başlıkları: icerik/mufredat.json → lessons[].title.tr (İngilizcesi title.en). Dönüştürücü doldurur. */
-  dersAd:{},
+  /* ders başlıkları: dersin geçtiği durum (L'deki t'nin dilbilgisi kısmı altında küçük yazılır). Anahtar = ders numarası
+     (L'deki day). Takvim ve konu grubu yok: sıra dersin numarası. Başlıklar icerik/mufredat.json'dan gelir
+     (lessons[].title.tr → DERS_AD, 02-dersler-veri.js; İngilizcesi title.en → UI_DIL.en, 05-en-dersler.js). */
+  dersAd:DERS_AD,
   /* ekranlardaki Çekçe adlar: sözlükte yoksa kelime kartı buradan okur [TR, EN] */
   sozluk:{dnes:['bugün','today'],lekce:['ders','lesson'],mluvení:['konuşma, söyleme','speaking'],čtení:['okuma','reading'],mluvnice:['dilbilgisi','grammar'],psaní:['yazma','writing'],poslech:['dinleme','listening'],dny:['günler','days'],nastavení:['ayarlar','settings']}
 };

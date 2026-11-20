@@ -40,12 +40,12 @@ sayfa-bas.html  +  <style> stil.css </style>  +  sayfa-govde.html  +  <script> j
 |---|---|
 | `js/00-dil.js` | arayüz dili (`DIL`) ve cinsiyet (`CINS`) seçimi, `T()` çeviri, `UI_DIL.en` arayüz çevirileri |
 | `js/01-karakter.js` | ana karakter (`HEROES` → `HERO`): Tereza / Martin, Çekçe hâlleri, memleket; yer tutucuları dolduran `heroText` |
-| `js/02`–`05` (**yok, üretilecek**) | ders içeriği: `L`, `PSETS`, `KONU`, `KADRO`, `DINLE`, `HERO_V`, İngilizce çeviriler `CEVIRI.en` |
+| `js/02`–`05` (üretilir: `scripts/donustur.rb`) | ders içeriği: `L`, `PSETS`, `KONU`, `KADRO`, `DINLE`, `HERO_V`, İngilizce çeviriler `CEVIRI.en` |
 | `js/06-veri-hazirla.js` | çevirileri uygular (`applyCeviri`), yer tutucuları doldurur, `DBY` |
 | `js/07-dinle.js` | Dinle ekranı ve oynatıcı |
 | `js/08-ilerleme.js` | cevap karşılaştırma, ilerleme (`P`), senkron, Claude kontrolü (`sampleFn`) |
 | `js/09-ses.js` | Çekçe ses seçimi, karakter sesleri, sesli okuma, okunuş kuralları (`okunus`) |
-| `js/10-sozluk.js` (**yok, üretilecek**) | `GLOSS`, `GLOSS_EN`, `LEMMA`, `INF`: kelime kartının sözlüğü |
+| `js/10-sozluk.js` (üretilir: `scripts/donustur.rb`) | `GLOSS`, `GLOSS_EN`, `LEMMA`, `INF`: kelime kartının sözlüğü |
 | `js/11`–`16` | kelime kutusu, yardımcılar (`mcQuiz`), Söyle, Oku, Yaz, Konu ekranları |
 | `js/17-akis.js` | `KURS` (ders adları, harfler, telaffuz ipuçları), `STEPS` (beş bölüm), şerit, ders sonucu, kelime kartı, ekran geçişleri |
 | `js/17-baslat.js` | açılış, olaylar, ilk açılış / ayarlar ekranı |

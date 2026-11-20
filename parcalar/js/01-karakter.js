@@ -7,11 +7,11 @@
    ev = memleket: zeme2 (z …), zeme6 (v …), mesto2 (z …), mesto6 (v …), narod [kadın, erkek], jazyk (mluvím …).
    İçerikte ad yerine yer tutucu kullanılır:
    {A} ad, {a} küçük harfli ad (okunuş), {A2}…{A7} Çekçe hâli (Co se {A3} líbí? → Tereze / Martinovi),
-   {A'in} {A'im} {A'i} {A'e} {A'le} {A'de} Türkçe ekli hali (ünlü uyumu kendiliğinden: Tereza'nın / Martin'in),
+   {A'in} {A'im} {A'i} {A'e} {A'le} {A'de} {A'den} {A'lerin} Türkçe ekli hali (ünlü uyumu kendiliğinden:
+   Tereza'nın / Martin'in, Tereza'dan / Martin'den, Tereza'ların / Martin'lerin),
    {g:kadın|erkek} cinsiyete göre biçim ({g:architektka|architekt}, {g:ráda|rád}),
    {H:anahtar} memleket (z {H:zeme2} → z Kanady; {H:narod} → Kanaďanka / Kanaďan).
-   Not: icerik/mufredat.json cinsiyet biçimini {kadın|erkek} diye yazar ("g:" yok) ve {A'den} {A'lerin} eklerini de
-   kullanır; dönüştürürken buna dikkat (docs/mufredat-esleme.md). */
+   Not: icerik/mufredat.json cinsiyet biçimini {kadın|erkek} diye yazar ("g:" yok); scripts/donustur.rb "g:" ekler. */
 const HERO_EV={zeme2:'Kanady',zeme6:'Kanadě',mesto2:'Toronta',mesto6:'Torontu',narod:['Kanaďanka','Kanaďan'],jazyk:'anglicky'};
 const HERO_KISI={
   f:{name:'Tereza',say:'Tereza',c:{2:'Terezy',3:'Tereze',4:'Terezu',5:'Terezo',6:'Tereze',7:'Terezou'}},
@@ -29,10 +29,10 @@ function trEk(n,k){
   const low=n.toLocaleLowerCase('tr'),V='aeıioöuü',v=[...low].filter(c=>V.includes(c)).pop()||'e',endV=V.includes(low.slice(-1));
   const back='aıou'.includes(v),i4=back?('ou'.includes(v)?'u':'ı'):('öü'.includes(v)?'ü':'i'),e2=back?'a':'e',y=endV?'y':'';
   const d='çfhkpsşt'.includes(low.slice(-1))?'t':'d';
-  return n+"'"+({in:(endV?'n':'')+i4+'n',im:y+i4+'m',i:y+i4,e:y+e2,le:y+'l'+e2,de:d+e2})[k];
+  return n+"'"+({in:(endV?'n':'')+i4+'n',im:y+i4+'m',i:y+i4,e:y+e2,le:y+'l'+e2,de:d+e2,den:d+e2+'n',lerin:'l'+e2+'r'+(back?'ı':'i')+'n'})[k];
 }
 function heroText(t){
-  return t.replace(/\{A(?:'(in|im|i|e|le|de))?\}|\{A([2-7])\}|\{a\}|\{g:([^|{}]*)\|([^{}]*)\}|\{H:(\w+)\}/g,(m,k,n,gf,gm,h)=>{
+  return t.replace(/\{A(?:'(in|im|i|e|lerin|le|den|de))?\}|\{A([2-7])\}|\{a\}|\{g:([^|{}]*)\|([^{}]*)\}|\{H:(\w+)\}/g,(m,k,n,gf,gm,h)=>{
     if(m==='{a}')return HERO.name.toLocaleLowerCase('tr');
     if(k)return trEk(HERO.name,k);
     if(n)return heroCase(n);
