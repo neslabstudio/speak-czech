@@ -9,7 +9,7 @@
 #   2. yer tutucular tanınıyor; konuşan kodları "speakers"ta, KADRO'da ve okuma etiketlerinde var
 #   3. dokunulabilen her Çekçe kelimenin (Söyle, Oku, sorular ve cevaplar, Yaz, Dinle, Konu örnekleri; kadın ve erkek
 #      biçimleriyle) GLOSS ve GLOSS_EN karşılığı var; sozluk-ek.json'daki her giriş sözlük hâlini bildiriyor
-#      (lemma: null ya da "lemmalar"daki bir sözlük hâli) ve LEMMA'sı üretiliyor
+#      (lemma: null ya da "lemmalar"da ya da kelime listesinde olan bir sözlük hâli) ve LEMMA'sı üretiliyor
 #   4. dinleme süresi 1–65 sn
 #   5. seçmeli soruların doğru cevabı seçenekler arasında ve başta; seçenekler birbirinden farklı
 #   ayrıca: veri dosyaları müfredatla güncel; ders adları tek ve UI_DIL.en ile çakışmıyor; birleşik aksan işareti yok
@@ -160,7 +160,6 @@ DURUM = %w[taslak onayli].freeze
   hata("#{yer}: anahtar küçük harf ve tek kelime olmalı") unless w == w.downcase && w =~ /\A\p{L}+\z/
   hata("#{yer}: tr ya da en boş") if bos?(x['tr']) || bos?(x['en'])
   hata("#{yer}: lemma bildirilmemiş (sözlük hâliyse null)") unless x.key?('lemma')
-  hata("#{yer}: lemma '#{x['lemma']}' lemmalar'da yok") if x['lemma'] && !lemmalar[x['lemma']]
   hata("#{yer}: durum taslak ya da onayli olmalı") unless DURUM.include?(x['durum'])
 end
 lemmalar.each do |l, x|
@@ -169,6 +168,7 @@ lemmalar.each do |l, x|
   hata("#{yer}: tr ya da en boş") if bos?(x['tr']) || bos?(x['en'])
   hata("#{yer}: durum taslak ya da onayli olmalı") unless DURUM.include?(x['durum'])
 end
+sz[:cozulmeyen].each { |s| hata("sozluk-ek.json: sözlük hâli bulunamadı (lemmalar'a ya da kelime listesine ekle): #{s}") }
 taslak = (ek['kelimeler'] || {}).values.count { |x| x['durum'] == 'taslak' } + lemmalar.values.count { |x| x['durum'] == 'taslak' }
 
 # ---------------------------------------------------------------- 4. dinleme süresi

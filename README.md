@@ -17,8 +17,9 @@ Arayüz Türkçe ya da İngilizce; ana karakter Tereza ya da Martin.
 
 - **Hazır:** müfredat, uygulamanın görünüm ve davranış kodu, belgeler; dönüştürücü (`scripts/donustur.rb`), denetim
   (`scripts/denetim.rb`) ve üretilen veri dosyaları (`parcalar/js/02`–`05`, `10`).
-- **Eksik:** kelime kartı sözlüğünün elle yazılan eki (`icerik/sozluk-ek.json`). Bitene kadar denetim, karşılığı olmayan
-  kelimeler için hata verir; asıl uygulamaya yayından önce denetim temiz geçmeli.
+- **Gözden geçirilecek:** kelime kartı sözlüğünün elle yazılan eki (`icerik/sozluk-ek.json`, bütün girişler
+  `"durum": "taslak"`). Denetim temiz geçiyor; proje sahibi onayladığı girişleri `onayli` yapar.
+- **Sıradaki:** deneme artifact'ında yayın, telefonda deneme.
 
 ## İlk adımlar
 

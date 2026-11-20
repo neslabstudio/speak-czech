@@ -235,15 +235,41 @@ def mastar_gibi?(w)
   w =~ /(t|ct|ci)\z/
 end
 
-AYIR = %r{\s*(?:/|,|·|;)\s*}.freeze
+# "a / b", "a, b", "a · b", "a; b": parantez içindeki ayırıcılar bölmez ("(kadın, geçmiş zaman)").
+# Çekçe parça hangi ayırıcıyla bölündüyse çevirisi de yalnızca onunla bölünür ("líbí se mi / nelíbí se mi" ↔
+# "seviyorum, hoşuma gidiyor / sevmiyorum").
+AYIRICILAR = '·;/,'.freeze
 
-def bol(s)
-  s.to_s.split(AYIR).map(&:strip).reject(&:empty?)
+def ayirici(s)
+  derin = 0
+  bulunan = []
+  s.to_s.each_char do |ch|
+    derin += 1 if ch == '('
+    derin -= 1 if ch == ')' && derin > 0
+    bulunan << ch if derin.zero? && AYIRICILAR.include?(ch)
+  end
+  AYIRICILAR.each_char.find { |c| bulunan.include?(c) }
+end
+
+def bol(s, ayir = AYIRICILAR)
+  return [s.to_s.strip].reject(&:empty?) if ayir.nil?
+  parcalar, cur, derin = [], +'', 0
+  s.to_s.each_char do |ch|
+    derin += 1 if ch == '('
+    derin -= 1 if ch == ')' && derin > 0
+    if derin.zero? && ayir.include?(ch)
+      parcalar << cur
+      cur = +''
+    else
+      cur << ch
+    end
+  end
+  (parcalar << cur).map(&:strip).reject(&:empty?)
 end
 
 def temiz(s)
   s.to_s.gsub(/\{g:([^{}|]*)\|([^{}]*)\}/) { "#{$1} / #{$2}" }.gsub(/\{[^{}]*\}/, ' ')
-   .gsub(/…|\.\.\./, ' ').gsub(/\s+/, ' ').strip
+   .gsub(/…|\.\.\./, ' ').gsub(/\s+/, ' ').gsub(/\s+([,;.:?!)])/, '\1').gsub(/\(\s+/, '(').strip
 end
 
 def parantezsiz(s)
@@ -284,8 +310,9 @@ class Sozluk
       parca(bas, b_tr, b_en)
       bas_k = kelimeler(bas)
       fiil = b_en.start_with?('to ')
-      parcalar = bol(kalan)
-      trs, ens = bol(k_tr), bol(k_en)
+      ay = ayirici(kalan)
+      parcalar = bol(kalan, ay)
+      trs, ens = bol(k_tr, ay), bol(k_en, ay)
       parcalar.each_with_index do |seg, i|
         s_tr = trs.size == parcalar.size ? trs[i] : (k_tr || b_tr)
         s_en = ens.size == parcalar.size ? ens[i] : (k_en || b_en)
@@ -321,7 +348,8 @@ class Sozluk
 
   # "a / b", "a, b", "a · b": Türkçe ve İngilizce de aynı sayıda parçaysa sırayla eşlenir
   def parca(s, tr, en)
-    segs, trs, ens = bol(s), bol(tr), bol(en)
+    ay = ayirici(s)
+    segs, trs, ens = bol(s, ay), bol(tr, ay), bol(en, ay)
     segs.each_with_index do |seg, i|
       s_tr = segs.size > 1 && trs.size == segs.size ? trs[i] : tr
       s_en = segs.size > 1 && ens.size == segs.size ? ens[i] : en
@@ -350,16 +378,28 @@ def veri_sozluk
   ek = sozluk_ek
   lemmalar = ek['lemmalar'] || {}
   elle = ek['kelimeler'] || {}
-  e_gloss, e_en, e_lemma = {}, {}, {}
+  e_gloss, e_en, e_lemma, cozulmeyen = {}, {}, {}, []
+  # sözlük hâlinin anlamı ve türü: önce eki "lemmalar"ı, yoksa kelime listesinden tek kelime olarak gelen karşılık
+  coz = lambda do |l|
+    return lemmalar[l].values_at('tur', 'tr', 'en') if lemmalar[l]
+    k = l.downcase
+    g = s.gloss[k]
+    return nil unless g && g[0] <= CEKIM
+    [s.inf.include?(k.split.first) ? 'v' : 'n', g[1], g[2]]
+  end
   elle.each do |w, x|
     e_gloss[w] = x['tr']
     e_en[w] = x['en']
     next unless x['lemma']
-    lm = lemmalar[x['lemma']] or raise "sozluk-ek.json: #{w} → lemma '#{x['lemma']}' lemmalar'da yok"
-    e_lemma[w] = [x['lemma'], lm['tur'], lm['tr'], lm['en']]
+    tur, tr, en = coz.call(x['lemma'])
+    if tur
+      e_lemma[w] = [x['lemma'], tur, tr, en]
+    else
+      cozulmeyen << "#{w} → #{x['lemma']}"
+    end
   end
   e_inf = lemmalar.select { |_, x| x['tur'] == 'v' }.keys.map { |k| k.split.first }.select { |w| mastar_gibi?(w) }
-  e_inf += elle.keys.select { |w| lemmalar[w] && lemmalar[w]['tur'] == 'v' }
+  e_inf += e_lemma.select { |w, x| x[1] == 'v' && x[0].split.first == w }.keys
   o_gloss = s.gloss.reject { |w, _| elle.key?(w) }
   {
     otomatik: {
@@ -369,7 +409,8 @@ def veri_sozluk
       inf: (s.inf.to_a - e_inf).sort
     },
     elle: { gloss: e_gloss.sort.to_h, gloss_en: e_en.sort.to_h, lemma: e_lemma.sort.to_h, inf: e_inf.uniq.sort },
-    oncelik: s.gloss.transform_values(&:first).merge(elle.keys.map { |w| [w, 1] }.to_h)
+    oncelik: s.gloss.transform_values(&:first).merge(elle.keys.map { |w| [w, 1] }.to_h),
+    cozulmeyen: cozulmeyen
   }
 end
 

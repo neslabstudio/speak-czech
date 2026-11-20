@@ -146,7 +146,8 @@ Kelime kartı metindeki **her** kelimenin karşılığını ister. Biçimler:
 - Metinlerdeki çekimli biçimler (ör. *Bobíkem, Torontu, jedeme*) ve listelerde olmayan kelimeler **elle** yazılır:
   `icerik/sozluk-ek.json`. Aynı biçim için ek kazanır. Her girişte `tr`, `en`, `lemma` (sözlük hâli; biçimin kendisi
   sözlük hâliyse `null`) ve `durum` (`taslak` = Claude yazdı, gözden geçirilmedi; `onayli` = proje sahibi onayladı).
-  Sözlük hâllerinin anlamı ve türü (`v` fiil, `n` isim/sıfat/zamir) `lemmalar` altında. `10-sozluk.js`'de elle
+  Sözlük hâllerinin anlamı ve türü (`v` fiil, `n` isim/sıfat/zamir) `lemmalar` altında; orada olmayan sözlük hâli
+  müfredatın kelime listesinden alınır (ör. `běhat`). `10-sozluk.js`'de elle
   yazılanlar ayrı bir blokta (`Object.assign(GLOSS, …)`) durur.
 - Kaba sayımla metinlerde, hiçbir kelime listesinde olmayan 100'den fazla kelime var (ör. *ahoj, super, všechno, život,
   chce, pije, muž, čte*). Bir kısmı bilerek "önce duyulur, sonra öğretilir". Bunlar sözlüğe "duyulan kelime" olarak
@@ -194,7 +195,7 @@ Denetlenenler:
 3. Okuma, dinleme, Söyle, Yaz ve soru metinlerindeki (cevaplar ve Konu örnekleri dahil, kadın ve erkek biçimleriyle) her
    kelimenin `GLOSS` ve `GLOSS_EN` karşılığı var. Bir biçimin çekimli olduğu kendiliğinden anlaşılamadığı için `LEMMA`
    şöyle denetlenir: `sozluk-ek.json`'daki her giriş sözlük hâlini bildirir (`lemma`), bildirilen hâl `lemmalar`'da
-   vardır. Karşılığı yalnızca bir kalıptan gelen kelimeler uyarı olarak sayılır.
+   ya da kelime listesinde vardır. Karşılığı yalnızca bir kalıptan gelen kelimeler uyarı olarak sayılır.
 4. Dinleme süresi ≤ 65 sn (`seconds`).
 5. Seçmeli soruların doğru cevabı seçenekler arasında ve üretilen veride başta; seçenekler birbirinden farklı.
 
