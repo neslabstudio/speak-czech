@@ -120,7 +120,6 @@ Renkler `stil.css` başında değişken olarak tanımlı; başka yerde renk kodu
   örnek cümleler, ek bölümler.
 - **Örnek tablosu:** üç sütun, başlıkları **Çekçe · Not · Türkçe** (İngilizce arayüzde Czech · Note · English). Not
   sütununda müfredattaki not durur (ör. "mít + -i hâli", "kalıp"); not boşsa okunuş yazılır (Plex Mono).
-  `09-konu.jpg`'de bu sütunun eski başlığı ("Okunuş") görünür.
 - **Sorular (`mcQuiz`, `12-yardimci.js`):** "Kendini dene" başlığı ve sayaç (ör. 1/2). Çoktan seçmeli; seçenekler
   alt alta yuvarlak kenarlı kutular. Seçenek sırası karışık, ama her açılışta aynı.
   - Seçim önce yalnızca işaretlenir.
@@ -231,7 +230,7 @@ Yeni bir alıştırma türü eklenirse bu tablodaki davranışa uymalı.
 | `06-oku-sorular-dogru.jpg` | Oku, Çekçe soru doğru: yeşil kutu, ✓, sonuç kutusu |
 | `07-oku-sorular-yanlis.jpg` | Oku, yanlış: kırmızı alt çizgi, ✗, Tekrar dene |
 | `08-oku-pravda-nepravda.jpg` | Pravda / Nepravda: doğru seçim yeşil ✓, yanlış kırmızı ✗ |
-| `09-konu.jpg` | Konu anlatımı ve tablo |
+| `09-konu.jpg` | Konu anlatımı ve tablo (Çekçe · Not · Türkçe; yeni müfredat, 1. ders) |
 | `10-konu-sorular.jpg` | Konu soruları kontrol edilmiş: yeşil ✓, kırmızı ✗, Tekrar dene, Sıradaki bölüm |
 | `11-yaz.jpg` | Yaz, boş kart |
 | `12-yaz-ipucu.jpg` | Yaz, ipucu (karışık kelimeler) |

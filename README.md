@@ -19,7 +19,7 @@ Arayüz Türkçe ya da İngilizce; ana karakter Tereza ya da Martin.
   (`scripts/denetim.rb`) ve üretilen veri dosyaları (`parcalar/js/02`–`05`, `10`).
 - **Gözden geçirilecek:** kelime kartı sözlüğünün elle yazılan eki (`icerik/sozluk-ek.json`, bütün girişler
   `"durum": "taslak"`). Denetim temiz geçiyor; proje sahibi onayladığı girişleri `onayli` yapar.
-- **Sıradaki:** deneme artifact'ında yayın, telefonda deneme.
+- **Yayında:** asıl uygulama ve deneme sayfası (bağlantılar ve sürüm `artifact.json`'da).
 
 ## İlk adımlar
 

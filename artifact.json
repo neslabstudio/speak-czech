@@ -1,15 +1,15 @@
 {
-  "aciklama": "Yayındaki sürümler. scripts/sync-check.sh ilk sha256'yı (önce uygulama, o yoksa deneme) index.html ile karşılaştırır. Yetenekler (db, user, sample) yalnızca ilk yayında verildi.",
+  "aciklama": "Yayındaki sürümler. scripts/sync-check.sh ilk sha256'yı (önce uygulama, o yoksa deneme) index.html ile karşılaştırır. Yetenekler (db, user, sample) her artifact'ın yalnızca ilk yayınında verildi.",
   "uygulama": {
-    "url": null,
-    "version": null,
-    "sha256": null,
-    "tarih": null
+    "url": "https://claude.ai/artifact/6yxM79ud3WUvu5NCpDCQqr",
+    "version": "1795198867-fe3d",
+    "sha256": "1835d7b00f018825d51b049b17ea347b27ce29b7e209c6453ae5652de8e5b76c",
+    "tarih": "2026-11-20"
   },
   "deneme": {
     "url": "https://claude.ai/artifact/TCnghEqfKEM56qAYYPpZXx",
-    "version": "1795198076-8e6d",
-    "sha256": "723e9946236e1d645388b33c17a4becafd934aeba50414770efcba889a8bb99b",
+    "version": "1795198868-6078",
+    "sha256": "1835d7b00f018825d51b049b17ea347b27ce29b7e209c6453ae5652de8e5b76c",
     "tarih": "2026-11-20"
   }
 }

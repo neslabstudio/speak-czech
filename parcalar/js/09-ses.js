@@ -1,8 +1,8 @@
 /* ---------------- ses ---------------- */
 const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
 /* Çekçe ses seçimi: önce Edge'in doğal sesleri, sonra Google, sonra herhangi bir Çekçe ses */
-/* yeni uygulamanın claude.ai bağlantısı: ilk yayından sonra buraya yazılır (Windows ses uyarısındaki "Edge'de aç" düğmesi) */
-const ART_URL='';
+/* asıl uygulamanın claude.ai bağlantısı (artifact.json: uygulama.url); Windows ses uyarısındaki "Edge'de aç" düğmesi */
+const ART_URL='https://claude.ai/artifact/6yxM79ud3WUvu5NCpDCQqr';
 function allVoices(){try{return synth?synth.getVoices()||[]:[]}catch(e){return []}}
 /* iPhone/Mac: aynı ses (Zuzana) basit, Gelişmiş (enhanced) ve Premium sürümlerle gelebilir; en kalitelisini seç */
 function vQual(v){const s=(v.voiceURI||'')+' '+(v.name||'');if(/premium/i.test(s))return 3;if(/enhanced|geli[şs]mi[şs]|vylep[šs]en|siri/i.test(s))return 2;return 0}
