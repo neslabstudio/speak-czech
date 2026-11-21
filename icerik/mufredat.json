@@ -536,24 +536,24 @@
      "en": "sorry"
     },
     {
-     "cs": "Těší mě. Dobrý den, Bobíku!",
-     "tr": "Memnun oldum. İyi günler Bobík!",
-     "en": "Nice to meet you. Hello, Bobík!"
+     "cs": "Dobrý den!",
+     "tr": "İyi günler!",
+     "en": "Hello!"
     },
     {
-     "cs": "Ano, každé ráno. V Riegrových sadech.",
-     "tr": "Evet, her sabah. Riegrovy sady'de.",
-     "en": "Yes, every morning. In Riegrovy sady."
+     "cs": "Každé ráno běhám.",
+     "tr": "Her sabah koşuyorum.",
+     "en": "I run every morning."
     },
     {
-     "cs": "Trochu. Promiňte, nerozumím všechno.",
-     "tr": "Biraz. Affedersiniz, her şeyi anlamıyorum.",
-     "en": "A little. Sorry, I don't understand everything."
+     "cs": "Promiňte, nerozumím.",
+     "tr": "Affedersiniz, anlamıyorum.",
+     "en": "Sorry, I don't understand."
     },
     {
-     "cs": "Učitelka? To je dobře. Děkuji!",
-     "tr": "Öğretmen mi? Bu iyi. Teşekkürler!",
-     "en": "A teacher? That's good. Thank you!"
+     "cs": "To je dobře.",
+     "tr": "Bu iyi.",
+     "en": "That's good."
     }
    ],
    "readingQuestions": [
@@ -1314,9 +1314,9 @@
      "en": "bill"
     },
     {
-     "cs": "A co je to? Tady.",
-     "tr": "Peki bu ne? Şurada.",
-     "en": "And what's this? Here."
+     "cs": "Co je to?",
+     "tr": "Bu ne?",
+     "en": "What is it?"
     },
     {
      "cs": "Med! Medovník, prosím.",
@@ -1324,14 +1324,14 @@
      "en": "Honey! Medovník, please."
     },
     {
-     "cs": "S mlékem, bez cukru. A čaj?",
-     "tr": "Sütlü, şekersiz. Çay da ister misiniz?",
-     "en": "With milk, no sugar. And tea?"
+     "cs": "S mlékem, prosím.",
+     "tr": "Sütlü, lütfen.",
+     "en": "With milk, please."
     },
     {
-     "cs": "Voda je zdarma. Ještě něco?",
-     "tr": "Su ücretsiz. Başka bir şey?",
-     "en": "Water is free. Anything else?"
+     "cs": "Voda je zdarma.",
+     "tr": "Su ücretsiz.",
+     "en": "Water is free."
     }
    ],
    "readingQuestions": [
@@ -2107,19 +2107,19 @@
      "en": "forty"
     },
     {
-     "cs": "šedesát, sedmdesát, osmdesát, devadesát",
-     "tr": "altmış, yetmiş, seksen, doksan",
-     "en": "sixty, seventy, eighty, ninety"
+     "cs": "šedesát, sedmdesát, osmdesát",
+     "tr": "altmış, yetmiş, seksen",
+     "en": "sixty, seventy, eighty"
     },
     {
-     "cs": "Pivo, pivo, pivo? To je Jakub!",
-     "tr": "Bira, bira, bira mı? Bu Jakub!",
-     "en": "Beer, beer, beer? That's Jakub!"
+     "cs": "Kolik piv?",
+     "tr": "Kaç bira?",
+     "en": "How many beers?"
     },
     {
-     "cs": "A sýr? Kolik stojí sýr?",
-     "tr": "Ya peynir? Peynir ne kadar?",
-     "en": "And cheese? How much is the cheese?"
+     "cs": "Kolik stojí sýr?",
+     "tr": "Peynir ne kadar?",
+     "en": "How much is the cheese?"
     },
     {
      "cs": "Dobře. Máte jablka?",
@@ -2127,9 +2127,9 @@
      "en": "Good. Do you have apples?"
     },
     {
-     "cs": "Výborně! Kilo jablek, prosím.",
-     "tr": "Harika! Bir kilo elma, lütfen.",
-     "en": "Great! A kilo of apples, please."
+     "cs": "Kilo jablek, prosím.",
+     "tr": "Bir kilo elma, lütfen.",
+     "en": "A kilo of apples, please."
     }
    ],
    "readingQuestions": [
@@ -2905,24 +2905,24 @@
      "en": "bedroom"
     },
     {
-     "cs": "Gauč je… v kuchyni?!",
-     "tr": "Kanepe… mutfakta mı?!",
-     "en": "The sofa is… in the kitchen?!"
+     "cs": "Gauč v kuchyni?!",
+     "tr": "Kanepe mutfakta mı?!",
+     "en": "The sofa in the kitchen?!"
     },
     {
-     "cs": "A co je to? Obraz?",
-     "tr": "Peki bu ne? Tablo mu?",
-     "en": "And what's that? A picture?"
+     "cs": "To je obraz?",
+     "tr": "Bu tablo mu?",
+     "en": "Is that a picture?"
     },
     {
-     "cs": "Ty máš gauč. V kuchyni!",
-     "tr": "Senin kanepen var. Mutfakta!",
-     "en": "You have the sofa. In the kitchen!"
+     "cs": "Ty máš gauč.",
+     "tr": "Senin kanepen var.",
+     "en": "You have a sofa."
     },
     {
-     "cs": "V lednici?! A kde je mléko?",
-     "tr": "Buzdolabında mı?! Peki süt nerede?",
-     "en": "In the fridge?! And where's the milk?"
+     "cs": "Kde je mléko?",
+     "tr": "Süt nerede?",
+     "en": "Where is the milk?"
     }
    ],
    "readingQuestions": [
@@ -3689,24 +3689,24 @@
      "en": "he"
     },
     {
-     "cs": "Ano, já jsem {A}. Dobré ráno!",
-     "tr": "Evet, ben {A}. Günaydın!",
-     "en": "Yes, I'm {A}. Good morning!"
+     "cs": "Dobré ráno!",
+     "tr": "Günaydın!",
+     "en": "Good morning!"
     },
     {
-     "cs": "Děkuji! Vy jste z Prahy?",
-     "tr": "Teşekkürler! Siz Prag'lı mısınız?",
-     "en": "Thank you! Are you from Prague?"
+     "cs": "Odkud jste?",
+     "tr": "Nerelisiniz?",
+     "en": "Where are you from?"
     },
     {
-     "cs": "Jsem z Kanady, z Toronta.",
-     "tr": "Kanada'lıyım, Toronto'dan.",
-     "en": "I'm from Canada, from Toronto."
+     "cs": "Jsem {architektka|architekt}.",
+     "tr": "Mimarım.",
+     "en": "I'm an architect."
     },
     {
-     "cs": "A kdo je to? Tam.",
-     "tr": "Peki bu kim? Şurada.",
-     "en": "And who's that? Over there."
+     "cs": "Kdo je to?",
+     "tr": "Bu kim?",
+     "en": "Who is that?"
     }
    ],
    "readingQuestions": [
@@ -4474,19 +4474,19 @@
      "en": "How much is a ticket?"
     },
     {
-     "cs": "A tohle? Sto dvacet korun?",
-     "tr": "Ya bu? Yüz yirmi kron mu?",
-     "en": "And this one? A hundred and twenty crowns?"
+     "cs": "Sto dvacet korun?",
+     "tr": "Yüz yirmi kron mu?",
+     "en": "A hundred and twenty crowns?"
     },
     {
-     "cs": "A jízdenka na měsíc?",
-     "tr": "Peki aylık bilet?",
-     "en": "And a monthly ticket?"
+     "cs": "Jízdenka na měsíc?",
+     "tr": "Aylık bilet mi?",
+     "en": "A monthly ticket?"
     },
     {
-     "cs": "Tři tisíce! Dnes devadesát minut, prosím.",
-     "tr": "Üç bin! Bugün doksan dakikalık, lütfen.",
-     "en": "Three thousand! Ninety minutes today, please."
+     "cs": "Devadesát minut, prosím.",
+     "tr": "Doksan dakikalık, lütfen.",
+     "en": "Ninety minutes, please."
     }
    ],
    "readingQuestions": [
@@ -5270,19 +5270,19 @@
      "en": "Slowly, please! I don't understand."
     },
     {
-     "cs": "Micka je krásná!",
-     "tr": "Micka çok güzel!",
-     "en": "Micka is beautiful!"
+     "cs": "Kočka je krásná!",
+     "tr": "Kedi çok güzel!",
+     "en": "The cat is beautiful!"
     },
     {
-     "cs": "Jakub je doma. Nevím proč.",
-     "tr": "Jakub evde. Neden bilmiyorum.",
-     "en": "Jakub is at home. I don't know why."
+     "cs": "Nevím proč.",
+     "tr": "Neden bilmiyorum.",
+     "en": "I don't know why."
     },
     {
-     "cs": "Pivo, sýr a klobása.",
-     "tr": "Bira, peynir ve sucuk.",
-     "en": "Beer, cheese and sausage."
+     "cs": "Pivo a klobása.",
+     "tr": "Bira ve sucuk.",
+     "en": "Beer and sausage."
     }
    ],
    "readingQuestions": [
@@ -6052,24 +6052,24 @@
      "en": "Czech"
     },
     {
-     "cs": "Krásné! A řeka… Vltava!",
-     "tr": "Ne güzel! Ve nehir… Vltava!",
-     "en": "Lovely! And the river… the Vltava!"
+     "cs": "Krásná řeka!",
+     "tr": "Ne güzel bir nehir!",
+     "en": "What a beautiful river!"
     },
     {
-     "cs": "Dvě stě? To je drahé!",
-     "tr": "İki yüz mü? Bu pahalı!",
-     "en": "Two hundred? That's expensive!"
+     "cs": "To je drahé!",
+     "tr": "Bu pahalı!",
+     "en": "That's expensive!"
     },
     {
-     "cs": "Ty máš vždycky hlad!",
-     "tr": "Sen hep açsın!",
+     "cs": "Máš vždycky hlad!",
+     "tr": "Hep açsın!",
      "en": "You're always hungry!"
     },
     {
-     "cs": "A co dělá Petr?",
-     "tr": "Peki Petr ne iş yapıyor?",
-     "en": "And what does Petr do?"
+     "cs": "Kdo učí češtinu?",
+     "tr": "Çekçeyi kim öğretiyor?",
+     "en": "Who teaches Czech?"
     }
    ],
    "readingQuestions": [
@@ -6790,14 +6790,14 @@
      "en": "stomach"
     },
     {
-     "cs": "Krásné! Kolik stojí vstup?",
-     "tr": "Çok güzel! Giriş ne kadar?",
-     "en": "Lovely! How much is the entry?"
+     "cs": "Kolik stojí vstup?",
+     "tr": "Giriş ne kadar?",
+     "en": "How much is entry?"
     },
     {
-     "cs": "A vy chodíte často?",
-     "tr": "Siz sık gelir misiniz?",
-     "en": "And do you come often?"
+     "cs": "Chodíte často?",
+     "tr": "Sık gelir misiniz?",
+     "en": "Do you go often?"
     },
     {
      "cs": "Kafe? V posilovně?",
@@ -6805,9 +6805,9 @@
      "en": "Coffee? In the weights room?"
     },
     {
-     "cs": "Dnes v sedm. Nahoře.",
-     "tr": "Bugün yedide. Yukarıda.",
-     "en": "Today at seven. Upstairs."
+     "cs": "Dnes v sedm.",
+     "tr": "Bugün yedide.",
+     "en": "Today at seven."
     }
    ],
    "readingQuestions": [
@@ -7564,19 +7564,19 @@
      "en": "A ball… and then?"
     },
     {
-     "cs": "Modrá. Jako Vltava.",
-     "tr": "Mavi. Vltava gibi.",
-     "en": "Blue. Like the Vltava."
+     "cs": "Modrá jako řeka.",
+     "tr": "Nehir gibi mavi.",
+     "en": "Blue like the river."
     },
     {
-     "cs": "Za dva týdny? Tak dlouho!",
-     "tr": "İki hafta mı? O kadar uzun!",
-     "en": "In two weeks? That's so long!"
+     "cs": "Za dva týdny?",
+     "tr": "İki hafta sonra mı?",
+     "en": "In two weeks?"
     },
     {
-     "cs": "Potom hrnek, nebo miska. Pomalu!",
-     "tr": "Sonra kupa ya da kâse. Yavaş!",
-     "en": "Then a mug or a bowl. Slowly!"
+     "cs": "Hrnek, nebo miska?",
+     "tr": "Kupa mı, kâse mi?",
+     "en": "A mug or a bowl?"
     }
    ],
    "readingQuestions": [
@@ -8296,9 +8296,9 @@
      "en": "what's the weather like?"
     },
     {
-     "cs": "pondělí, úterý, středa, čtvrtek",
-     "tr": "pazartesi, salı, çarşamba, perşembe",
-     "en": "Monday, Tuesday, Wednesday, Thursday"
+     "cs": "pondělí, úterý, středa",
+     "tr": "pazartesi, salı, çarşamba",
+     "en": "Monday, Tuesday, Wednesday"
     },
     {
      "cs": "pátek, sobota, neděle",
@@ -8326,24 +8326,24 @@
      "en": "next"
     },
     {
-     "cs": "Moment… V pondělí prší.",
-     "tr": "Bir saniye… Pazartesi yağmur yağıyor.",
-     "en": "Just a moment… On Monday it's raining."
+     "cs": "V pondělí prší.",
+     "tr": "Pazartesi yağmur yağıyor.",
+     "en": "It's raining on Monday."
     },
     {
-     "cs": "A v Torontu je minus deset!",
-     "tr": "Toronto'da da eksi on!",
-     "en": "And in Toronto it's minus ten!"
+     "cs": "Je minus deset!",
+     "tr": "Eksi on derece!",
+     "en": "It's minus ten!"
     },
     {
-     "cs": "Kdy je tady jaro?",
-     "tr": "Burada ilkbahar ne zaman?",
-     "en": "When is spring here?"
+     "cs": "Kdy je jaro?",
+     "tr": "İlkbahar ne zaman?",
+     "en": "When is spring?"
     },
     {
-     "cs": "Tak, nový týden. Jaké je počasí?",
-     "tr": "Evet, yeni hafta. Hava nasıl?",
-     "en": "So, a new week. What's the weather like?"
+     "cs": "Nový týden.",
+     "tr": "Yeni bir hafta.",
+     "en": "A new week."
     }
    ],
    "readingQuestions": [
@@ -9073,14 +9073,14 @@
      "en": "when"
     },
     {
-     "cs": "Dobrý večer, pane učiteli!",
-     "tr": "İyi akşamlar öğretmenim!",
-     "en": "Good evening, teacher!"
+     "cs": "Dobrý večer!",
+     "tr": "İyi akşamlar!",
+     "en": "Good evening!"
     },
     {
-     "cs": "Na kytaru? A zpíváte?",
-     "tr": "Gitar mı? Şarkı da söyler misiniz?",
-     "en": "The guitar? And do you sing?"
+     "cs": "A zpíváte?",
+     "tr": "Şarkı da söyler misiniz?",
+     "en": "And do you sing?"
     },
     {
      "cs": "Kultura každý den?",
@@ -9088,9 +9088,9 @@
      "en": "Culture every day?"
     },
     {
-     "cs": "Dobře. Galerie, koncert, divadlo… Jdu!",
-     "tr": "Tamam. Galeri, konser, tiyatro… Gidiyorum!",
-     "en": "OK. Gallery, concert, theatre… I'm going!"
+     "cs": "Dobře, jdu!",
+     "tr": "Tamam, gidiyorum!",
+     "en": "OK, I'm going!"
     }
    ],
    "readingQuestions": [
@@ -9830,24 +9830,24 @@
      "en": "gallery"
     },
     {
-     "cs": "Ta budova je velká! Je stará?",
-     "tr": "Bina çok büyük! Eski mi?",
-     "en": "The building is big! Is it old?"
+     "cs": "Budova je stará?",
+     "tr": "Bina eski mi?",
+     "en": "Is the building old?"
     },
     {
-     "cs": "{Ráda|Rád}! Já jsem {A}.",
-     "tr": "Seve seve! Ben {A}.",
-     "en": "Gladly! I'm {A}."
+     "cs": "Ano, {ráda|rád}!",
+     "tr": "Evet, seve seve!",
+     "en": "Yes, gladly!"
     },
     {
-     "cs": "Ta kočka je tlustá… jako Micka!",
-     "tr": "Bu kedi şişman… Micka gibi!",
-     "en": "The cat is fat… like Micka!"
+     "cs": "Kočka je tlustá.",
+     "tr": "Kedi şişman.",
+     "en": "The cat is fat."
     },
     {
-     "cs": "To je hudba! Barvy jako hudba.",
-     "tr": "Bu müzik! Müzik gibi renkler.",
-     "en": "It's music! Colours like music."
+     "cs": "Barvy jako hudba.",
+     "tr": "Müzik gibi renkler.",
+     "en": "Colours like music."
     }
    ],
    "readingQuestions": [
@@ -10625,24 +10625,24 @@
      "en": "family"
     },
     {
-     "cs": "Jasně! Já jsem {A}. Ahoj, Tomáši!",
-     "tr": "Tabii! Ben {A}. Selam Tomáš!",
-     "en": "Sure! I'm {A}. Hi, Tomáš!"
+     "cs": "Ahoj, kolego!",
+     "tr": "Selam meslektaşım!",
+     "en": "Hi, colleague!"
     },
     {
-     "cs": "Ano, můj bratr Lukáš. Hraje hokej.",
-     "tr": "Evet, kardeşim Lukáš. Hokey oynuyor.",
-     "en": "Yes, my brother Lukáš. He plays hockey."
+     "cs": "Bratr hraje hokej.",
+     "tr": "Erkek kardeşim hokey oynuyor.",
+     "en": "My brother plays hockey."
     },
     {
-     "cs": "Ano. Moje jméno je od babičky.",
-     "tr": "Evet. İsmim büyükannemden.",
-     "en": "Yes. My name is from my grandmother."
+     "cs": "Mám české jméno.",
+     "tr": "Çek bir ismim var.",
+     "en": "I have a Czech name."
     },
     {
-     "cs": "A pan Dvořák? Má rodinu?",
-     "tr": "Peki Bay Dvořák? Ailesi var mı?",
-     "en": "And pan Dvořák? Does he have a family?"
+     "cs": "Má rodinu?",
+     "tr": "Ailesi var mı?",
+     "en": "Does he have a family?"
     }
    ],
    "readingQuestions": [
@@ -11384,14 +11384,14 @@
      "en": "jackets, dresses"
     },
     {
-     "cs": "Tomáši, pozor: ty tleskáš mezi větami!",
-     "tr": "Tomáš, dikkat: sen bölümler arasında alkışlıyorsun!",
-     "en": "Tomáš, careful: you clap between the movements!"
+     "cs": "Tleskáš mezi větami!",
+     "tr": "Bölümler arasında alkışlıyorsun!",
+     "en": "You're clapping between movements!"
     },
     {
-     "cs": "Chlebíčky jsou krásné. Šunka, vajíčka, okurky…",
-     "tr": "Chlebíčekler çok güzel. Jambon, yumurta, salatalık turşusu…",
-     "en": "The chlebíčky are lovely. Ham, eggs, gherkins…"
+     "cs": "Chlebíčky jsou krásné.",
+     "tr": "Chlebíčekler çok güzel.",
+     "en": "The open sandwiches look lovely."
     },
     {
      "cs": "A druhá polovina?",
@@ -11399,9 +11399,9 @@
      "en": "And the second half?"
     },
     {
-     "cs": "Tak, přestávka! Dvacet minut.",
-     "tr": "Evet, ara! Yirmi dakika.",
-     "en": "So, the interval! Twenty minutes."
+     "cs": "Tak, přestávka!",
+     "tr": "Evet, ara!",
+     "en": "Right, the interval!"
     }
    ],
    "readingQuestions": [
@@ -12149,24 +12149,24 @@
      "en": "exactly, on time"
     },
     {
-     "cs": "V kolik je schůzka?",
-     "tr": "Toplantı saat kaçta?",
-     "en": "What time is the meeting?"
+     "cs": "Kdy je schůzka?",
+     "tr": "Toplantı ne zaman?",
+     "en": "When is the meeting?"
     },
     {
-     "cs": "Rozumím. Přesně v deset.",
-     "tr": "Anladım. Tam onda.",
-     "en": "The client is important. Do you have a presentation?"
+     "cs": "Přesně v deset.",
+     "tr": "Tam onda.",
+     "en": "At ten sharp."
     },
     {
-     "cs": "Dobře, pane Dvořáku.",
-     "tr": "Tamam, Bay Dvořák.",
-     "en": "All right, Mr Dvořák."
+     "cs": "Dobře, rozumím.",
+     "tr": "Tamam, anladım.",
+     "en": "OK, I understand."
     },
     {
-     "cs": "Protože ráno běhám. V šest!",
-     "tr": "Çünkü sabahları koşuyorum. Altıda!",
-     "en": "Because I run in the morning. At six!"
+     "cs": "Ráno běhám.",
+     "tr": "Sabahları koşuyorum.",
+     "en": "I run in the mornings."
     }
    ],
    "readingQuestions": [
@@ -12914,24 +12914,24 @@
      "en": "to dance"
     },
     {
-     "cs": "Tramvaj dvacet dva… zase pozdě!",
-     "tr": "Yirmi iki numaralı tramvay… yine gecikti!",
-     "en": "Tram twenty-two… late again!"
+     "cs": "Zase pozdě!",
+     "tr": "Yine geç!",
+     "en": "Late again!"
     },
     {
-     "cs": "A program? Program stojí padesát korun.",
-     "tr": "Ya program? Program elli kron.",
-     "en": "And a programme? A programme is fifty crowns."
+     "cs": "Kolik stojí program?",
+     "tr": "Program ne kadar?",
+     "en": "How much is the programme?"
     },
     {
-     "cs": "O přestávce jsou chlebíčky. Vím to!",
-     "tr": "Arada chlebíček var. Biliyorum!",
-     "en": "There are chlebíčky in the interval. I know that!"
+     "cs": "Vím to!",
+     "tr": "Biliyorum!",
+     "en": "I know!"
     },
     {
-     "cs": "Jeden. Je to Národní divadlo, Jakube!",
-     "tr": "Tanesi. Burası Ulusal Tiyatro, Jakub!",
-     "en": "For one. It's the National Theatre, Jakub!"
+     "cs": "To je divadlo!",
+     "tr": "Burası tiyatro!",
+     "en": "This is the theatre!"
     }
    ],
    "readingQuestions": [
@@ -13639,9 +13639,9 @@
    ],
    "speak": [
     {
-     "cs": "pondělí, úterý, středa, čtvrtek",
-     "tr": "pazartesi, salı, çarşamba, perşembe",
-     "en": "Monday, Tuesday, Wednesday, Thursday"
+     "cs": "pondělí, úterý, středa",
+     "tr": "pazartesi, salı, çarşamba",
+     "en": "Monday, Tuesday, Wednesday"
     },
     {
      "cs": "pátek, sobota, neděle",
@@ -13679,14 +13679,14 @@
      "en": "passage, arcade"
     },
     {
-     "cs": "A kde je pokladna?",
-     "tr": "Peki gişe nerede?",
-     "en": "And where's the ticket office?"
+     "cs": "Kde je pokladna?",
+     "tr": "Gişe nerede?",
+     "en": "Where is the ticket office?"
     },
     {
-     "cs": "Pojď, reklamy už běží!",
-     "tr": "Gel, reklamlar başladı bile!",
-     "en": "Come on, the adverts are already on!"
+     "cs": "Reklamy už běží!",
+     "tr": "Reklamlar başladı bile!",
+     "en": "The ads are already on!"
     },
     {
      "cs": "A v neděli?",
@@ -13694,9 +13694,9 @@
      "en": "And on Sunday?"
     },
     {
-     "cs": "Lístky mám v telefonu.",
-     "tr": "Biletler telefonumda.",
-     "en": "I have the tickets on my phone."
+     "cs": "Lístky mám.",
+     "tr": "Biletler bende.",
+     "en": "I have the tickets."
     }
    ],
    "readingQuestions": [
@@ -14450,14 +14450,14 @@
      "en": "when are you free?"
     },
     {
-     "cs": "Snídaně? Co je k snídani?",
-     "tr": "Kahvaltı mı? Kahvaltıda ne var?",
-     "en": "Breakfast? What's for breakfast?"
+     "cs": "Kdy je snídaně?",
+     "tr": "Kahvaltı ne zaman?",
+     "en": "When is breakfast?"
     },
     {
-     "cs": "Promiň! Nádobí umyju večer.",
-     "tr": "Pardon! Bulaşığı akşam yıkarım.",
-     "en": "Sorry! I'll wash the dishes this evening."
+     "cs": "Nádobí umyju večer.",
+     "tr": "Bulaşığı akşam yıkarım.",
+     "en": "I'll wash the dishes tonight."
     },
     {
      "cs": "Dohoda! Co vaříš?",
@@ -14465,9 +14465,9 @@
      "en": "Deal! What are you cooking?"
     },
     {
-     "cs": "Tak napiš nákupní seznam. Odpoledne nakoupím.",
-     "tr": "O zaman alışveriş listesi yaz. Öğleden sonra alışveriş yaparım.",
-     "en": "Then write a shopping list. I'll do the shopping in the afternoon."
+     "cs": "Napiš nákupní seznam.",
+     "tr": "Alışveriş listesi yaz.",
+     "en": "Write a shopping list."
     }
    ],
    "readingQuestions": [
@@ -15205,19 +15205,19 @@
      "en": "senior citizen"
     },
     {
-     "cs": "Krásná a velká! Kolik stojí vstupenka?",
-     "tr": "Güzel ve büyük! Bilet ne kadar?",
-     "en": "Beautiful and big! How much is a ticket?"
+     "cs": "Kolik stojí vstupenka?",
+     "tr": "Bilet ne kadar?",
+     "en": "How much is the ticket?"
     },
     {
-     "cs": "Co je tady? To je… velryba?",
-     "tr": "Burada ne var? Bu… balina mı?",
-     "en": "What's here? Is that… a whale?"
+     "cs": "To je velryba?",
+     "tr": "Bu balina mı?",
+     "en": "Is that a whale?"
     },
     {
-     "cs": "Fantastické! A tam nahoře?",
-     "tr": "Harika! Peki yukarıda ne var?",
-     "en": "Fantastic! And up there?"
+     "cs": "A tam nahoře?",
+     "tr": "Peki yukarıda?",
+     "en": "And up there?"
     },
     {
      "cs": "Je tady výtah?",
@@ -16005,9 +16005,9 @@
      "en": "Thank you. Where are we going?"
     },
     {
-     "cs": "Dvanáct kilometrů! Je to daleko?",
-     "tr": "On iki kilometre! Uzak mı?",
-     "en": "Twelve kilometres! Is it far?"
+     "cs": "Je to daleko?",
+     "tr": "Uzak mı?",
+     "en": "Is it far?"
     },
     {
      "cs": "Rovně… a potom?",
@@ -16015,9 +16015,9 @@
      "en": "Straight on… and then?"
     },
     {
-     "cs": "Doleva, most, doprava. Dobře. A kopec?",
-     "tr": "Sol, köprü, sağ. Tamam. Peki yokuş var mı?",
-     "en": "Left, bridge, right. OK. And a hill?"
+     "cs": "Doleva, potom doprava.",
+     "tr": "Sola, sonra sağa.",
+     "en": "Left, then right."
     }
    ],
    "readingQuestions": [
@@ -16779,24 +16779,24 @@
      "en": "to drink a lot"
     },
     {
-     "cs": "Třicet osm a půl.",
-     "tr": "Otuz sekiz buçuk.",
-     "en": "Thirty-eight and a half."
+     "cs": "Mám horečku.",
+     "tr": "Ateşim var.",
+     "en": "I have a temperature."
     },
     {
-     "cs": "Nádech… výdech. Jako v józe!",
-     "tr": "Nefes al… nefes ver. Yogadaki gibi!",
-     "en": "In… out. Like in yoga!"
+     "cs": "Nádech, výdech.",
+     "tr": "Nefes al, nefes ver.",
+     "en": "Breathe in, breathe out."
     },
     {
-     "cs": "V sobotu – kolo, Troja, déšť…",
-     "tr": "Cumartesi bisiklet, Troja, yağmur…",
-     "en": "On Saturday – the bike, Troja, the rain…"
+     "cs": "Kolo a déšť…",
+     "tr": "Bisiklet ve yağmur…",
+     "en": "A bike and rain…"
     },
     {
-     "cs": "A co mám dělat?",
-     "tr": "Peki ne yapmalıyım?",
-     "en": "So what should I do?"
+     "cs": "Co mám dělat?",
+     "tr": "Ne yapmalıyım?",
+     "en": "What should I do?"
     }
    ],
    "readingQuestions": [
@@ -17524,14 +17524,14 @@
      "en": "wait, please"
     },
     {
-     "cs": "Adresu mám. Vinohrady.",
-     "tr": "Adresim var. Vinohrady.",
-     "en": "I have an address. Vinohrady."
+     "cs": "Adresu mám.",
+     "tr": "Adresim var.",
+     "en": "I have the address."
     },
     {
-     "cs": "Ano, kanadský pas. A tady? „Zaměstnavatel“?",
-     "tr": "Evet, Kanada pasaportu. Peki burası? \"İşveren\" mi?",
-     "en": "Yes, a Canadian passport. And here? \"Employer\"?"
+     "cs": "Kanadský pas.",
+     "tr": "Kanada pasaportu.",
+     "en": "A Canadian passport."
     },
     {
      "cs": "Razítko? Od vás?",
@@ -17539,9 +17539,9 @@
      "en": "A stamp? From you?"
     },
     {
-     "cs": "Děkuju! A tady musím podepsat já?",
-     "tr": "Teşekkürler! Burayı da ben mi imzalamalıyım?",
-     "en": "Thank you! And do I have to sign here?"
+     "cs": "Musím podepsat?",
+     "tr": "İmzalamam gerekiyor mu?",
+     "en": "Do I have to sign?"
     }
    ],
    "readingQuestions": [
@@ -18296,24 +18296,24 @@
      "en": "do you have a moment?"
     },
     {
-     "cs": "Ahoj Kláro! Jasně. Jak se máš?",
-     "tr": "Selam Klára! Tabii. Nasılsın?",
-     "en": "Hi Klára! Sure. How are you?"
+     "cs": "Jak se máš?",
+     "tr": "Nasılsın?",
+     "en": "How are you?"
     },
     {
-     "cs": "Šedesát! To bude velká oslava.",
-     "tr": "Altmış! Büyük bir kutlama olacak.",
-     "en": "Sixty! That'll be a big party."
+     "cs": "To bude oslava!",
+     "tr": "Bu bir kutlama olacak!",
+     "en": "That'll be a party!"
     },
     {
-     "cs": "Pšt! A kde bude oslava?",
-     "tr": "Şşşt! Peki parti nerede olacak?",
-     "en": "Shh! And where will the party be?"
+     "cs": "Kde bude oslava?",
+     "tr": "Parti nerede olacak?",
+     "en": "Where will the party be?"
     },
     {
-     "cs": "Ano, pojedeme vlakem. V kolik?",
-     "tr": "Evet, trenle geleceğiz. Saat kaçta?",
-     "en": "Yes, we'll come by train. What time?"
+     "cs": "Pojedeme vlakem.",
+     "tr": "Trenle gideceğiz.",
+     "en": "We'll go by train."
     }
    ],
    "readingQuestions": [
@@ -19045,14 +19045,14 @@
      "en": "stop"
     },
     {
-     "cs": "Šest zastávek. A kde vystupujeme?",
-     "tr": "Altı durak. Peki nerede iniyoruz?",
-     "en": "Six stops. And where do we get off?"
+     "cs": "Kde vystupujeme?",
+     "tr": "Nerede iniyoruz?",
+     "en": "Where do we get off?"
     },
     {
-     "cs": "Ty jezdíš do práce autobusem?",
-     "tr": "Sen işe otobüsle mi gidiyorsun?",
-     "en": "Do you go to work by bus?"
+     "cs": "Jezdíš autobusem?",
+     "tr": "Otobüsle mi gidiyorsun?",
+     "en": "Do you go by bus?"
     },
     {
      "cs": "Ano. Dobrý trénink!",
@@ -19060,9 +19060,9 @@
      "en": "Yes. Good exercise!"
     },
     {
-     "cs": "Rychle, {A5}, nastupuj! Tramvaj jede!",
-     "tr": "Çabuk {A}, bin! Tramvay kalkıyor!",
-     "en": "Quick, {A}, get on! The tram is leaving!"
+     "cs": "Rychle, nastupuj!",
+     "tr": "Çabuk, bin!",
+     "en": "Quick, get on!"
     }
    ],
    "readingQuestions": [
@@ -19860,24 +19860,24 @@
      "en": "by post"
     },
     {
-     "cs": "A potom pršelo, že?",
-     "tr": "Sonra da yağmur yağdı, değil mi?",
-     "en": "And then it rained, right?"
+     "cs": "Potom pršelo.",
+     "tr": "Sonra yağmur yağdı.",
+     "en": "Then it rained."
     },
     {
-     "cs": "Jako vždycky! A viděl jste hrad?",
-     "tr": "Her zamanki gibi! Kaleyi gördünüz mü?",
-     "en": "As always! And did you see the castle?"
+     "cs": "Viděl jste hrad?",
+     "tr": "Kaleyi gördünüz mü?",
+     "en": "Did you see the castle?"
     },
     {
-     "cs": "Pět minut… Už se trochu bojím!",
-     "tr": "Beş dakika… Şimdiden biraz korkuyorum!",
-     "en": "Five minutes… I'm a bit scared already!"
+     "cs": "Trochu se bojím!",
+     "tr": "Biraz korkuyorum!",
+     "en": "I'm a bit scared!"
     },
     {
-     "cs": "Šedesát! A jak jste {jela|jel}? Vlakem?",
-     "tr": "Altmış! Nasıl gittiniz? Trenle mi?",
-     "en": "Sixty! And how did you go? By train?"
+     "cs": "Jeli jsme vlakem.",
+     "tr": "Trenle gittik.",
+     "en": "We went by train."
     }
    ],
    "readingQuestions": [
@@ -20645,24 +20645,24 @@
      "en": "separately or together?"
     },
     {
-     "cs": "Tomáši, kolik stojí pivo?",
-     "tr": "Tomáš, bira ne kadar?",
-     "en": "Tomáš, how much is a beer?"
+     "cs": "Kolik stojí pivo?",
+     "tr": "Bira ne kadar?",
+     "en": "How much is a beer?"
     },
     {
-     "cs": "Utopenec? Co to je?",
-     "tr": "Utopenec mi? O ne?",
-     "en": "Utopenec? What's that?"
+     "cs": "Co to je?",
+     "tr": "O ne?",
+     "en": "What is it?"
     },
     {
-     "cs": "Tomáši, to je třetí pivo!",
-     "tr": "Tomáš, bu üçüncü bira!",
-     "en": "Tomáš, that's your third beer!"
+     "cs": "Třetí pivo!",
+     "tr": "Üçüncü bira!",
+     "en": "The third beer!"
     },
     {
-     "cs": "Jako u pana Dvořáka! Tak zaplatíme?",
-     "tr": "Bay Dvořák'taki gibi! Ödeyelim mi?",
-     "en": "Like at Mr Dvořák's! So, shall we pay?"
+     "cs": "Tak zaplatíme?",
+     "tr": "Ödeyelim mi?",
+     "en": "Shall we pay?"
     }
    ],
    "readingQuestions": [
@@ -21420,24 +21420,24 @@
      "en": "to stay"
     },
     {
-     "cs": "Jenom měsíc. Učím se každý den.",
-     "tr": "Sadece bir aydır. Her gün çalışıyorum.",
-     "en": "Only a month. I study every day."
+     "cs": "Jenom měsíc.",
+     "tr": "Sadece bir ay.",
+     "en": "Only a month."
     },
     {
-     "cs": "Děkuji. Těším se na spolupráci.",
-     "tr": "Teşekkür ederim. İş birliğimizi dört gözle bekliyorum.",
-     "en": "Thank you. I look forward to working together."
+     "cs": "Děkuji, těším se.",
+     "tr": "Teşekkür ederim, sabırsızlanıyorum.",
+     "en": "Thank you, I'm looking forward to it."
     },
     {
-     "cs": "Kolik bytů tam bude?",
-     "tr": "Kaç daire olacak?",
-     "en": "How many flats will there be?"
+     "cs": "Kolik bytů?",
+     "tr": "Kaç daire?",
+     "en": "How many flats?"
     },
     {
-     "cs": "Rozumím. A kdy bude dům hotový?",
-     "tr": "Anlıyorum. Bina ne zaman hazır olacak?",
-     "en": "I see. And when will the building be ready?"
+     "cs": "Kdy bude hotový?",
+     "tr": "Ne zaman hazır olacak?",
+     "en": "When will it be ready?"
     }
    ],
    "readingQuestions": [
@@ -22158,24 +22158,24 @@
      "en": "most"
     },
     {
-     "cs": "Opravdu? {Byla|Byl} jsem nervózní…",
-     "tr": "Gerçekten mi? Çok heyecanlıydım…",
-     "en": "Really? I was nervous…"
+     "cs": "{Byla|Byl} jsem nervózní.",
+     "tr": "Çok heyecanlıydım.",
+     "en": "I was nervous."
     },
     {
-     "cs": "Bez papíru… ale s velkou trémou!",
-     "tr": "Kâğıtsız… ama büyük bir sahne heyecanıyla!",
-     "en": "With no notes… but with big stage fright!"
+     "cs": "Bez papíru!",
+     "tr": "Kâğıtsız!",
+     "en": "Without notes!"
     },
     {
-     "cs": "Dvě chyby. Jenom dvě!",
-     "tr": "İki hata. Sadece iki!",
-     "en": "Two mistakes. Only two!"
+     "cs": "Jenom dvě chyby!",
+     "tr": "Sadece iki hata!",
+     "en": "Only two mistakes!"
     },
     {
-     "cs": "Slovník! Ten potřebuju. Děkuju!",
-     "tr": "Sözlük! Buna ihtiyacım var. Teşekkürler!",
-     "en": "A dictionary! I need that. Thank you!"
+     "cs": "Slovník potřebuju!",
+     "tr": "Sözlüğe ihtiyacım var!",
+     "en": "I need a dictionary!"
     }
    ],
    "readingQuestions": [

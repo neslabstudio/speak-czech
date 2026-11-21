@@ -171,6 +171,34 @@ end
 sz[:cozulmeyen].each { |s| hata("sozluk-ek.json: sözlük hâli bulunamadı (lemmalar'a ya da kelime listesine ekle): #{s}") }
 taslak = (ek['kelimeler'] || {}).values.count { |x| x['durum'] == 'taslak' } + lemmalar.values.count { |x| x['durum'] == 'taslak' }
 
+# ---------------------------------------------------------------- Söyle kartları
+# proje sahibinin kararı (2026-11-21): dikte özel isimleri iyi algılamıyor, uzun cümle sesli okunmuyor.
+# Söyle'de özel isim yok; kalıp olmayan kart en çok 3 kelime. 3 kelimeden uzun kalıplar burada sayılır.
+SOYLE_KALIPLAR = ['v roce šedesát osm', 'za pět minut sedm', 'bolí mě v krku', 'co se vám líbí?'].freeze
+# özel isim: metinlerde cümle ortasında büyük harfle geçen kelimeler (Češi gibi halk adları hariç)
+ozel = Set.new
+ls.each do |l|
+  (l['reading'] + l['listening']['lines'] + l['readingQuestions'] + l['trueFalse']).each do |x|
+    t = x['cs'].sub(/\A[^:„]{2,20}:\s*/, '').gsub(/\{[^{}]*\}/, ' ')
+    t.scan(/(?<=[^.!?…„“"–:\s] )(\p{Lu}\p{L}+)/) { ozel << $1.downcase }
+  end
+end
+ozel.delete('češi')
+# küçük harfle de geçen kelimeler özel isim değildir (Na Knížecí, Náměstí Míru → na, náměstí)
+kucuk = Set.new
+ls.each { |l| (l['reading'] + l['listening']['lines']).each { |x| x['cs'].scan(/(?<!\p{L})\p{Ll}\p{L}*/) { |w| kucuk << w } } }
+ozel -= kucuk
+ls.each do |l|
+  l['speak'].each_with_index do |s, i|
+    yer = "ders #{l['no']} speak[#{i}] \"#{s['cs']}\""
+    hata("#{yer}: ana karakterin adı (dikte için özel isim yok)") if s['cs'] =~ /\{A/
+    isim = kelimeler(s['cs'].gsub(/\{[^{}]*\}/, ' ')) & ozel.to_a
+    hata("#{yer}: özel isim: #{isim.join(', ')}") if isim.any?
+    k = s['cs'].gsub(/\{[^{}]*\}/, 'X').scan(/\p{L}+/).size
+    hata("#{yer}: #{k} kelime (kalıp değilse en çok 3)") if k > 3 && !SOYLE_KALIPLAR.include?(s['cs'])
+  end
+end
+
 # ---------------------------------------------------------------- 4. dinleme süresi
 ls.each do |l|
   s = l['listening']['seconds']
