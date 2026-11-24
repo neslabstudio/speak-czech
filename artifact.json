@@ -1,15 +1,18 @@
 {
-  "aciklama": "Yayındaki sürümler. scripts/sync-check.sh ilk sha256'yı (önce uygulama, o yoksa deneme) index.html ile karşılaştırır. Yetenekler (db, user, sample) her artifact'ın yalnızca ilk yayınında verildi.",
+  "aciklama": "Yayındaki sürümler. scripts/sync-check.sh ilk sha256yı (önce uygulama, o yoksa deneme) index.html ile karşılaştırır. Deneme sayfası, başlığı farklı deneme.html (scripts/deneme.sh). Yetenekler (db, user, sample) her artifactın yalnızca ilk yayınında verildi.",
   "uygulama": {
     "url": "https://claude.ai/artifact/6yxM79ud3WUvu5NCpDCQqr",
-    "version": "1795511345-7e1a",
-    "sha256": "08493f8a65bd6f419d90d85b24d03261280dce1918b5e9c7445e433da35f64d5",
-    "tarih": "2026-11-24"
+    "version": "1795511928-6f47",
+    "sha256": "8ac5ac01e0ef0682f3966b959669374f284c56de03cca5732e1f0a7d78d60ee9",
+    "tarih": "2026-11-24",
+    "ad": "Speak Czech"
   },
   "deneme": {
     "url": "https://claude.ai/artifact/TCnghEqfKEM56qAYYPpZXx",
-    "version": "1795510186-3cfe",
-    "sha256": "08493f8a65bd6f419d90d85b24d03261280dce1918b5e9c7445e433da35f64d5",
-    "tarih": "2026-11-24"
+    "version": "1795511929-c7ee",
+    "sha256": "7b54df393e9e831a6cf5109f5bd85013e429e7b8c227aa27107a2201394a9292",
+    "tarih": "2026-11-24",
+    "ad": "Speak Czech · Deneme",
+    "dosya": "deneme.html"
   }
 }

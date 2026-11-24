@@ -109,7 +109,7 @@ document.addEventListener('keydown',e=>{
   if(VIEW==='telaffuz')spGo(dir);else if(VIEW==='panelWrite')deckGo('yaz',dir);else return;
   e.preventDefault();
 });
-translatePage(document.body);document.title=T('Çekçe Pratik');
+translatePage(document.body);
 /* sayfa dili: büyük harfli başlıklarda Türkçe İ doğru çıksın (ÇEKÇESİNİ YAZ) */
 document.documentElement.lang=DIL;
 renderPrefBtn();

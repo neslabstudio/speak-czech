@@ -180,7 +180,6 @@ en:{
 "Vazgeç":"Cancel",
 "Başla":"Start",
 "Kaydet":"Save",
-"Çekçe Pratik":"Czech Practice",
 "Ders seç":"Choose a lesson",
 "Bölümler":"Sections",
 "Telaffuz":"Speaking",
