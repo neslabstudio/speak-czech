@@ -9,11 +9,11 @@
   },
   "deneme": {
     "url": "https://claude.ai/artifact/TCnghEqfKEM56qAYYPpZXx",
-    "version": "1795517871-8aac",
-    "sha256": "36eea15e1e5a7de494a736d148bb68d95d8533c3b8abb603d9dee12974034a81",
-    "tarih": "2026-11-24",
+    "version": "1795561757-2fa4",
+    "sha256": "0d243bc265d19c34ef9aee061af16d855194352124ca31aeb78b17cd367fd115",
+    "tarih": "2026-11-25",
     "ad": "Speak Czech · Deneme",
     "dosya": "deneme.html",
-    "dal": "yeni-mufredat (yeni müfredat pilotu: 1–5. dersler)"
+    "dal": "yeni-mufredat (yeni ders haritası: 1–5. dersler)"
   }
 }
