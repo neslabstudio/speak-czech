@@ -12,7 +12,9 @@ yazılıp deneme sayfasında denenir.
   bir kalıpsa (*co se vám líbí?*, *bolí mě v krku*); bunun dışında uzun satır yok. Zıt kelimeler tek kartta (*nahoře ↔ dole*): akılda daha kalıcı. Tek kelimelik bir
   kart, aynı destedeki bir kalıbın içinde tekrar etmez (*promiňte* + *Promiňte, nerozumím* olmaz); iki kalıp aynı soru
   kelimesini paylaşabilir (*kolik je hodin?*, *v kolik?*). Söyle'de hiçbir özel isim yok: kişi, kedi, köpek, sokak, durak,
-  semt, kurum, ülke (Konu'da olabilir).
+  semt, kurum, ülke (Konu'da olabilir). Kartta "/" ya da "↔" yok (ses bu işaretleri okur): eril / dişil çift kullanıcının
+  seçtiği biçimle gelir (*{architektka|architekt}*), zıt çift ve sayı biçimleri virgülle yazılır (*nahoře, dole*;
+  *dva, dvě*). Kelime listesinde iki biçim de görünür.
 - **Selamlaşma:** yalnızca gerektiği yerde (ilk karşılaşma, bir mekâna girip çıkma, Çek âdeti olan yerler); her konuşma
   selamla başlayıp vedalaşmayla bitmek zorunda değil. Bir derste en çok iki selamlaşma kartı.
 - **Oku:** en çok 17 satır, toplam en çok 30 cümle. Bir satırda en çok 2 kısa cümle; ilk derslerde her satır tek bilgi.
@@ -42,17 +44,17 @@ kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
 ### 3. Kafede: sipariş · garson (vy)
 - Sahne: kahve ve çay siparişi.
 - Konu: -i hâli: kávu, vodu · dám si, chci
-- Kelimeler (18): dobrý den · kavárna · káva · čaj · voda · mléko · cukr · med · javorový sirup · dát si · chtít · nebo · číšník · máte…? / máme / nemáme · jenom · dobře · šálek (yeni) · sklenice (yeni)
+- Kelimeler (20): dobrý den · kavárna · káva · čaj · voda · mléko · cukr · med · javorový sirup · co si dáte? · chtít · nebo · číšník · máte…? · máme ↔ nemáme · jenom · dobře · a · hned
 
 ### 4. Kafede: tatlı ve hesap · garson (vy)
 - Sahne: pasta, beğendiniz mi, hesap ve ödeme.
 - Konu: s ve bez: s mlékem, bez cukru
-- Kelimeler (18): s · bez · dort · medovník · kousek · dobrý · výborný · lepší · dnes · zítra · ještě něco? · chutná vám? · zdarma · účet · platit · kartou · hotově · zpátky
+- Kelimeler (18): s ↔ bez · dort · medovník · kousek · dobrý · výborný · lepší · dnes · zítra · ještě něco? · chutná vám? · zdarma · účet · platit · kartou · hotově · zpátky
 
 ### 5. Bakkalda: 1–10 · Věra (vy)
 - Sahne: ekmek, peynir, yumurta alışverişi.
 - Konu: Sayılar 1–10 · Kolik stojí?
-- Kelimeler (18): jeden / jedna / jedno · dva / dvě · tři · čtyři · pět · šest · sedm · osm · devět · deset · kolik? · stát (stojí) · koruna · chleba · sýr · máslo · vejce · jablko
+- Kelimeler (17): jeden / jedna / jedno · dva / dvě · tři · čtyři · pět · šest · sedm · osm · devět · deset · kolik stojí? · koruna · chleba · sýr · máslo · vejce · jablko
 
 ### 6. Bakkalda: onlar ve yüzler · Věra (vy)
 - Sahne: alışveriş listesi, kilo, bira, poşet, toplam.
@@ -72,7 +74,7 @@ kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
 ### 9. Ofiste ilk gün · Tomáš, pan Dvořák (vy)
 - Sahne: mimarlık ofisinde tanışma; "Pracuji v ateliéru." burada kendi satırında.
 - Konu: být ve şahıs zamirleri · ty ve vy farkı
-- Kelimeler (19): já · ty · on · ona · my · vy · oni · být · kdo? · co? · ateliér · pracuji v… · kolega / kolegyně · šéf · vítejte · a · ale · taky · práce
+- Kelimeler (18): já · ty · on · ona · my · vy · oni · být · kdo? · co? · ateliér · pracuji v… · kolega / kolegyně · šéf · vítejte · ale · taky · práce
 
 ### 10. Ofiste: maket · Tomáš (vy)
 - Sahne: maketin başında kahve; şef nasıl biri.
@@ -187,7 +189,7 @@ kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
 ### 32. Reçete ve dinlenme · doktor (vy), sonra Jakub (ty)
 - Sahne: reçete ve rapor; evde Jakub çay yapıyor, yağmurda ıslanmanın hikâyesi.
 - Konu: Emir kipi: posaďte se, pijte, otevřete · žádný
-- Kelimeler (17): viróza · antibiotika · lék · recept · neschopenka · hodně pít · tři dny doma · žádný · ani · uzdravte se! · nemocný · deštník · pláštěnka · zmoknout · domů · hned · zdravý
+- Kelimeler (17): viróza · antibiotika · lék · recept · neschopenka · hodně pít · tři dny doma · žádný · ani · uzdravte se! · nemocný · deštník · pláštěnka · zmoknout · domů · teploměr (yeni) · zdravý
 
 ### 33. Resmî form · pan Dvořák (vy)
 - Sahne: yabancılar dairesi formu; adres, pasaport, imza.
