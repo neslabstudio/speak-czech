@@ -1,6 +1,6 @@
 # Ders haritası (taslak, onay bekliyor)
 
-Yeni müfredatın iskeleti: 29 ders → **39 ders**. Henüz içerik yazılmadı; bu harita onaylanınca önce ilk 4–5 ders
+Yeni müfredatın iskeleti: 29 ders → **40 ders**. Henüz içerik yazılmadı; bu harita onaylanınca önce ilk 4–5 ders
 yazılıp deneme sayfasında denenir.
 
 ## Kurallar (proje sahibinin kararları, 2026-11-24)
@@ -214,12 +214,19 @@ kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
 - Konu: Sayı ve isim: koruna – koruny – korun
 - Kelimeler (21): hospoda · točené pivo · dražší · levný · podívejte! · čárka · tácek · spočítat · zaplatit · papír · tužka · chytrý · na zdraví! · utopenec · nakládaný hermelín · ocet · ještě jedno · zvlášť, nebo dohromady? · spropitné · procento · lhát
 
-### 38. Müşteriye sunum · müşteri (vy)
-- Sahne: eski fabrika arsasında yeni apartman projesi.
-- Konu: Üç zaman bir arada · resmî dil
-- Kelimeler (21): prezentovat · stavět · bytový dům · pro jednoho · zeleň · střecha · parkování · garáž · pod · vchod · pozemek · továrna · minulý měsíc · zůstat · historický · cihlový · začít · na jaře · za dva roky · spokojený · usmát se
+### 38. Sunuma hazırlık · Tomáš (vy)
+- Sahne: ofiste yalnızca Tomáš ile; yeni apartman projesinin sunumu bilgisayarda hazırlanıyor. Müşteri yok, ikram sorusu
+  yok, kısa ve sade.
+- Konu: Üç zaman bir arada: stavíme, budeme stavět, začali jsme
+- Kelimeler (17): prezentovat · počítač (yeni) · kancelář (yeni) · obrázek (yeni) · stavět · bytový dům · patro (yeni) · pokoj (yeni) · pro jednoho · zeleň · střecha · světlo (yeni) · začít · na jaře · za dva roky · spokojený · usmát se
 
-### 39. Benim Prag'ım · Petr (vy)
+### 39. Klára'ya ev bakıyoruz · Klára (ty)
+- Sahne: Klára Prag'a taşınmak istiyor; Karlín'de eski bir tuğla fabrikadan yapılmış binada kiralık daire. Ofis dersindeki
+  ayrıntılar (garaj, giriş, eski fabrika) burada, kendi sahnesinde.
+- Konu: Geçmiş ve gelecek tekrarı: byla jsem tu, budu bydlet · pod, vedle, u
+- Kelimeler (17): stěhovat se (yeni) · nájem (yeni) · měsíčně (yeni) · majitel (yeni) · smlouva (yeni) · centrum (yeni) · výhled (yeni) · sklep (yeni) · továrna · cihlový · historický · zůstat · minulý měsíc · vchod · pod · garáž · parkování
+
+### 40. Benim Prag'ım · Petr (vy)
 - Sahne: kursun son günü; beş dakikalık Çekçe konuşma, diploma.
 - Konu: líbí se mi · ilk ayın tekrarı
 - Kelimeler (20): líbí se mi · co se vám líbí? · nejvíc · nervózní · tréma · bábovka · opravit · nějaký · chyba · úspěch · to nic · před měsícem · gratulovat · diplom · slovník · hrdý · dál · přesně tak · nikdy · domov
@@ -235,7 +242,7 @@ kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
   (*podepsat* var), rovný (*rovně* var), označovač (*označit* var), svíčka (*sfouknout svíčky* var), teplý (*je teplo* var),
   farmářský trh (*trh* var), mě nebolí nic
   (*bolí mě* var), bude (*bude jí šedesát* var), jak? (*jak se máš?* var), počasí (*jaké je počasí?* var).
-- **Az kullanılan:** tajfun, zázrak, typický, finále.
+- **Az kullanılan:** tajfun, zázrak, typický, finále, pozemek (arsa).
 - **Biçimi değişenler:** říká → říkat, podívej! → podívejte! (Tomáš ile *vy*), jdeme → jdete? / jdu, rozumím →
   1. dersteki nerozumím ile öğretilir.
 - **Birden fazla derste geçenler** (učitel, můj, kniha, obraz, okno, barva, renkler, günler, kino, dárek, každý den,
@@ -243,7 +250,7 @@ kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
 
 ## Uygulamaya etkisi
 
-- Ders sayısı `KONU`'nun uzunluğundan geliyor; kod değişmeden 39 dersle çalışır.
+- Ders sayısı `KONU`'nun uzunluğundan geliyor; kod değişmeden 40 dersle çalışır.
 - Ders numaraları değiştiği için ilerleme yeni ilerleme sürümüyle (v3) sıfırdan başlar (proje sahibi onayladı).
 
 ## Selamlaşmalar
