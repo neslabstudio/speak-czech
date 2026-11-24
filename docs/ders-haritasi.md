@@ -24,7 +24,7 @@ Yeni müfredatın iskeleti: 29 ders → **38 ders**. Pilot (ilk 5 ders) bu harit
   sohbetin içinde sorulur, tam cümleyle cevaplanır ve *A vy? / A ty?* ile geri sorulur. Kimse sormadan bilgi verilmez
   ("Jsem architektka." ancak soru gelince). Kısa, eksiltili replik ve cevap yok: *Ano, trochu.* değil, *Mluvím trochu
   česky.* Cevap, dersin kalıbını tekrar eder.
-- **Oku:** en çok 17 satır, toplam en çok 30 cümle; bir satırda en çok 2 cümle, cümle 4–8 kelime. Gereksiz replik yok
+- **Oku:** en çok 17 satır, toplam en çok 30 cümle; bir satırda en çok 2 cümle, cümle 3–8 kelime (çoğu 4–8; daha kısası yalnızca kalıplarda: *Dobrý den!*, *Děkuji!*, *Těší mě.*, *A vy?*). Gereksiz replik yok
   ("Prosím, Bobíku!", "Ha ha", konu dışı şakalar, "Proto máte české jméno" gibi yorumlar). Bir konuşmaya çok ayrıntı ya da
   ileri seviye bilgi yığılmaz.
 - **Söyle:** dersin bütün yeni kelimeleri ve 2–3 kelimelik kalıpları (*kolik je hodin?*, *jaké je počasí?*). Kalıp ezberlemek
@@ -72,11 +72,11 @@ Kelime listelerinde **(yeni)** yazan kelimeler ana uygulamada yok. **↔** zıt 
 - Sohbet: Co děláte ráno? → Ráno běhám v parku. A vy, pane učiteli? → Já ráno čtu. · Co děláte večer?
 - Kelimeler (19): dobré ráno · učitel / učitelka · student / studentka · kurz · čeština · promiňte · nerozumím · dělat · běhat · cvičit · číst · poslouchat · hudba · kreslit · ráno ↔ večer · každý den · v parku · doma
 
-### 5. Bakkalda: 0–10 · Věra (vy)
+### 5. Bakkalda: 1–10 · Věra (vy)
 - Sahne: köşedeki bakkal (potraviny); kasada Věra.
 - Konu: Sayılar 1–10 · *mít*: máte, máme · Kolik stojí?
-- Sohbet: Máte chleba? → Ano, máme. / Ne, nemáme. · Kolik stojí rohlík? → Rohlík stojí tři koruny.
-- Kelimeler (21): jeden / jedna / jedno · dva / dvě · tři · čtyři · pět · šest · sedm · osm · devět · deset · kolik stojí? · koruna · máte…? · máme ↔ nemáme · chleba · rohlík · sýr · vejce · jablko · prosím
+- Sohbet: Máte chleba? → Ano, chleba máme. · Máte sýr? → Ne, sýr nemáme. · Kolik stojí rohlík? → Rohlík stojí tři koruny.
+- Kelimeler (20): jeden / jedna / jedno · dva / dvě · tři · čtyři · pět · šest · sedm · osm · devět · deset · kolik stojí? · koruna · máte…? · máme / nemáme · chleba · rohlík · sýr · vejce · jablko · prosím
 
 ### 6. Kafede · garson (vy)
 - Sahne: Vinohrady'de küçük bir kafe.

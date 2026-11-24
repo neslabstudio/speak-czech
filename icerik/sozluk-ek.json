@@ -108,7 +108,10 @@
     "stát": {"tur":"v","tr":"durmak; (fiyatı) tutmak","en":"to stand; to cost","durum":"taslak"},
     "já": {"tur":"n","tr":"ben","en":"I","durum":"taslak"},
     "vy": {"tur":"n","tr":"siz","en":"you (formal or plural)","durum":"taslak"},
-    "Kanada": {"tur":"n","tr":"Kanada","en":"Canada","durum":"taslak"}
+    "Kanada": {"tur":"n","tr":"Kanada","en":"Canada","durum":"taslak"},
+    "pracovat": {"tur":"v","tr":"çalışmak","en":"to work","durum":"taslak"},
+    "park": {"tur":"n","tr":"park","en":"park","durum":"taslak"},
+    "dobrý": {"tur":"n","tr":"iyi","en":"good","durum":"taslak"}
   },
   "kelimeler": {
     "tereza": {"tr":"Tereza (ana karakter)","en":"Tereza (the main character)","lemma":null,"durum":"taslak"},
@@ -748,6 +751,29 @@
     "platíte": {"tr":"ödüyorsunuz; ödüyor musunuz?","en":"you pay; are you paying?","lemma":"platit","durum":"taslak"},
     "stojí": {"tr":"(fiyatı) …; duruyor (kolik stojí?: ne kadar?)","en":"costs; stands (kolik stojí?: how much is it?)","lemma":"stát","durum":"taslak"},
     "koruny": {"tr":"kron (2–4 ile: tři koruny)","en":"crowns (after 2–4: tři koruny)","lemma":"koruna","durum":"taslak"},
-    "korun": {"tr":"kron (5 ve üstü ile: pět korun)","en":"crowns (after 5 and more: pět korun)","lemma":"koruna","durum":"taslak"}
+    "korun": {"tr":"kron (5 ve üstü ile: pět korun)","en":"crowns (after 5 and more: pět korun)","lemma":"koruna","durum":"taslak"},
+    "bydlím": {"tr":"oturuyorum","en":"I live","lemma":"bydlet","durum":"taslak"},
+    "mluvím": {"tr":"konuşuyorum","en":"I speak","lemma":"mluvit","durum":"taslak"},
+    "dělám": {"tr":"yapıyorum","en":"I do, I make","lemma":"dělat","durum":"taslak"},
+    "dělají": {"tr":"yapıyorlar","en":"they do, they make","lemma":"dělat","durum":"taslak"},
+    "hezká": {"tr":"güzel (dişil)","en":"nice (feminine)","lemma":"hezký","durum":"taslak"},
+    "malá": {"tr":"küçük (dişil)","en":"small (feminine)","lemma":"malý","durum":"taslak"},
+    "velká": {"tr":"büyük (dişil)","en":"big (feminine)","lemma":"velký","durum":"taslak"},
+    "velké": {"tr":"büyük (nötr)","en":"big (neuter)","lemma":"velký","durum":"taslak"},
+    "cvičí": {"tr":"spor yapıyor","en":"exercises (he/she)","lemma":"cvičit","durum":"taslak"},
+    "cvičím": {"tr":"spor yapıyorum","en":"I exercise","lemma":"cvičit","durum":"taslak"},
+    "cvičíte": {"tr":"spor yapıyorsunuz; spor yapıyor musunuz?","en":"you exercise; do you exercise?","lemma":"cvičit","durum":"taslak"},
+    "kreslím": {"tr":"resim çiziyorum","en":"I draw","lemma":"kreslit","durum":"taslak"},
+    "poslouchám": {"tr":"dinliyorum","en":"I listen","lemma":"poslouchat","durum":"taslak"},
+    "učitelko": {"tr":"öğretmenim! (seslenme: paní učitelko)","en":"teacher! (vocative: paní učitelko)","lemma":"učitelka","durum":"taslak"},
+    "dvě": {"tr":"iki (dişil ve nötr: dvě vejce)","en":"two (feminine and neuter: dvě vejce)","lemma":"dva","durum":"taslak"},
+    "máme": {"tr":"var (bizde)","en":"we have","lemma":"mít","durum":"taslak"},
+    "nemáme": {"tr":"yok (bizde)","en":"we don't have","lemma":"mít","durum":"taslak"},
+    "máte": {"tr":"var (sizde); var mı?","en":"you have; do you have?","lemma":"mít","durum":"taslak"},
+    "a": {"tr":"ve; peki (a vy?: ya siz?)","en":"and (a vy?: and you?)","lemma":null,"durum":"taslak"},
+    "dobrý": {"tr":"iyi (dobrý den: iyi günler)","en":"good (dobrý den: hello)","lemma":null,"durum":"taslak"},
+    "kde": {"tr":"nerede","en":"where","lemma":null,"durum":"taslak"},
+    "kdo": {"tr":"kim","en":"who","lemma":null,"durum":"taslak"},
+    "v": {"tr":"-de, -da; içinde (v parku: parkta)","en":"in, at (v parku: in the park)","lemma":null,"durum":"taslak"}
   }
 }

@@ -3,197 +3,188 @@ CEVIRI.en=CEVIRI.en||{};
 CEVIRI.en.K=[
 {
  d:1,
- t:"How to read Czech · Greetings",
- what:"Czech is read as it is written: each letter always has the same sound. In this lesson you learn your first greetings and how to say your name.",
+ t:"Czech sounds · jsem, jste",
+ what:"Czech is read as it is written: each letter always has the same sound. To introduce yourself, say Jsem…, Jmenuji se…, Bydlím…; to ask the question back, A vy? is enough.",
  rows:[
   ["c","ts","co (tso) = what"],
   ["j","y","jmenuji (ymenuyi) = my name is"],
   ["ě","ye","děkuji (dyekuyi) = thank you"],
   ["š","sh","těší (tyeshee) = pleases"],
-  ["ň","ny","promiňte (promin'te) = sorry"],
-  ["á, é, í, ú, ů","long vowel","prosím (proseem) = please"]
+  ["jsem","I am","Jsem z Kanady. = I'm from Canada."],
+  ["jste","you are (formal)","Odkud jste? = Where are you from?"]
  ],
- cmp:"Unlike English, there are no silent letters, and a letter never changes its sound.",
+ cmp:"Like English \"I am\" and \"you are\", but in Czech \"I\" and \"you\" are usually left out: Jsem z Kanady.",
  tips:[
-  "The stress is always on the first syllable: DĚ-ku-ji, PRO-sím.",
-  "A vowel with a stroke is twice as long: prosím = proseem.",
-  "Address people you don't know as \"paní\" (Mrs) or \"pan\" (Mr)."
+  "The stress is always on the first syllable: DĚ-ku-ji, NA-ho-ře.",
+  "A vowel with a stroke is twice as long: paní = panee.",
+  "To ask the same question back, just say A vy? (And you?)."
  ],
- err:"Reading c as in \"cat\". In Czech, c is always \"ts\": co = \"tso\".",
+ err:"Reading c as in \"cat\". In Czech, c is always \"ts\".",
  ex:[
-  ["Dobré ráno!","Good morning!"],
-  ["Jak se jmenujete? – Jmenuji se {A}.","What's your name? – My name is {A}."],
-  ["Promiňte, nerozumím.","Sorry, I don't understand."]
+  ["Jak se jmenujete? – Jmenuji se {A}. A vy?","What's your name? – My name is {A}. And you?"],
+  ["Kde bydlíte? – Bydlím nahoře.","Where do you live? – I live upstairs."],
+  ["Odkud jste? – Jsem z Kanady.","Where are you from? – I'm from Canada."]
  ],
  more:[
   {
-   h:"paní and pan",
-   p:"Call a woman you don't know \"paní\" and a man \"pan\": paní Nováková, pan Dvořák. When you speak to a man directly, the form changes: Na shledanou, pane Dvořáku! For a woman it stays the same: Na shledanou, paní Nováková!",
+   h:"paní",
+   p:"Put paní before the surname of a woman you don't know well: paní Nováková. It stays the same when you speak to her: Na shledanou, paní Nováková!",
    ex:[
     ["Těší mě, paní Nováková.","Nice to meet you, Mrs Nováková."],
-    ["Na shledanou, {g:paní|pane} {A5}!","Goodbye, {A}!"]
+    ["Dobrý den, paní Nováková!","Hello, Mrs Nováková!"]
    ]
   }
  ],
  q:[
-  ["Which one is \"What's your name?\"",["Jak se jmenujete?","Mluvíte česky?","Těší mě."]],
-  ["How do you read \"děkuji\"?",["dyekuyi","dekuchi","dekuji"]]
+  ["Which one is \"And you?\"",["A vy?","Odkud jste?","Těší mě."]],
+  ["Which one is \"Where do you live?\"",["Kde bydlíte?","Jak se jmenujete?","Mluvíte česky?"]]
  ]
 },
 {
  d:2,
- t:"Introductions: Odkud jste? Co děláte?",
- what:"Three questions come up when you meet someone: where are you from, what do you do, where do you live. The answers are short set phrases: Jsem z…, Jsem…, Bydlím…",
+ t:"být: jsem, jsi, je… · Kdo je to?",
+ what:"být (to be) is the most important Czech verb; its form changes with each person. The pronoun (já, vy…) is usually left out: Jsem architekt = I am an architect.",
  rows:[
-  ["Odkud jste?","","Where are you from?"],
-  ["Jsem z Kanady.","z + place","I'm from Canada."],
-  ["Co děláte?","","What do you do?"],
-  ["Jsem architektka.","a woman says","I'm an architect."],
-  ["Jsem architekt.","a man says","I'm an architect."],
-  ["Bydlím nahoře.","","I live upstairs."]
+  ["já jsem","I am","Já jsem architekt."],
+  ["ty jsi","you are (informal)","Ty jsi Jakub?"],
+  ["on / ona je","he / she is","On je šéf."],
+  ["my jsme","we are","My jsme kolegové."],
+  ["vy jste","you are (formal; plural)","Vy jste nová kolegyně?"],
+  ["oni jsou","they are","Oni jsou architekti."]
  ],
- cmp:"There is no \"a\" or \"an\": Jsem učitelka = I am a teacher.",
+ cmp:"Like am / is / are, but Czech has a different form for each person: jsem, jsi, je, jsme, jste, jsou.",
  tips:[
-  "The female form of a job often ends in -ka: architekt → architektka, učitel → učitelka.",
-  "Jsem = I am. Jsem z Kanady = I am from Canada.",
-  "A short answer to Jak se máte?: Mám se dobře, děkuji."
+  "ty: for friends and family. vy: for people you don't know, at work, and for more than one person.",
+  "For people ask Kdo je to? (Who is it?), for things Co je to? (What is it?).",
+  "There is no \"a\" or \"an\": Jsem architektka = I am an architect."
  ],
- err:"Saying Jsem z Kanada. After z the place name changes: z Kanady, z Prahy.",
+ err:"Saying \"Já je architekt\". With já comes jsem: Já jsem architekt.",
  ex:[
-  ["Odkud jste? – Jsem z Kanady.","Where are you from? – I'm from Canada."],
-  ["Co děláte? – Jsem {g:architektka|architekt}.","What do you do? – I'm an architect."],
-  ["Bydlím tady, nahoře.","I live here, upstairs."]
+  ["Kdo je to? – To je pan Dvořák. On je šéf.","Who is that? – That's Mr Dvořák. He's the boss."],
+  ["Jsem {g:architektka|architekt}, ale dělám makety.","I'm an architect, but I make models."],
+  ["Oni jsou taky kolegové.","They are colleagues too."]
  ],
  more:[
   {
-   h:"Female and male forms",
-   p:"Some words change depending on whether a person is a woman or a man: soused / sousedka (neighbour), nový / nová (new), učitel / učitelka (teacher). The exercises use the form you chose.",
-   ex:[
-    ["{g:Nová sousedka|Nový soused}!","A new neighbour!"],
-    ["Jsem učitelka. / Jsem učitel.","I'm a teacher (woman / man)."]
-   ]
+   h:"pan and pane",
+   p:"Use pan with a man's surname: pan Dvořák. When you speak to him directly, it changes: Dobrý den, pane Dvořáku!",
+   ex:[["To je pan Dvořák.","That's Mr Dvořák."],["Dobrý den, pane Dvořáku!","Hello, Mr Dvořák!"]]
   }
  ],
  q:[
-  ["Which one is \"Where are you from?\"",["Odkud jste?","Co děláte?","Jak se máte?"]],
-  ["How does a woman say \"I'm an architect\"?",["Jsem architektka.","Jsem architekt.","Jsem architekta."]]
+  ["Which one is \"they are\"?",["oni jsou","on je","my jsme"]],
+  ["Which one is \"We are colleagues.\"?",["My jsme kolegové.","My jsou kolegové.","My jste kolegové."]]
  ]
 },
 {
  d:3,
- t:"Asking for things: kávu, vodu · Co si dáte?",
- what:"When you ask for something, the end of the noun changes: káva → kávu, voda → vodu. Feminine nouns ending in -a change -a to -u. Mléko, čaj, med and cukr stay the same.",
+ t:"ten, ta, to · velký, velká, velké",
+ what:"Every Czech noun has a gender: masculine, feminine or neuter. \"This\" (ten, ta, to) and adjectives follow it: ten pokoj, ta kuchyně, to okno.",
  rows:[
-  ["káva → kávu","-a → -u","Kávu, prosím. = A coffee, please."],
-  ["voda → vodu","-a → -u","Chcete vodu? = Would you like water?"],
-  ["čaj","no change","Chci čaj. = I want tea."],
-  ["mléko","no change","Mléko, prosím. = Milk, please."],
-  ["co si dáte?","set phrase","What will you have?"],
-  ["chci / chcete","chtít","I want / do you want"]
+  ["ten pokoj","masculine: ends in a consonant","this room"],
+  ["ta kuchyně","feminine: -a, -e","this kitchen"],
+  ["to okno","neuter: -o","this window"],
+  ["velký pokoj","-ý","a big room"],
+  ["velká kuchyně","-á","a big kitchen"],
+  ["velké okno","-é","a big window"]
  ],
- cmp:"English doesn't change the noun here; Czech does, but only feminine nouns ending in -a.",
+ cmp:"English has no gender for things; in Czech the noun, the adjective and \"this\" change together.",
  tips:[
-  "The easiest way to order: noun + prosím. Kávu, prosím.",
-  "Co si dáte? is the waiter's question; answer: Kávu, prosím.",
-  "Saying no politely: Ne, děkuji."
+  "A noun ending in a consonant is usually masculine: pokoj, stůl, byt. (postel is an exception: feminine.)",
+  "A noun ending in -a is usually feminine (koupelna), one ending in -o is neuter (okno).",
+  "dveře is always plural: Dveře jsou tam."
  ],
- err:"Saying \"Káva, prosím\" when ordering. It should be: Kávu, prosím.",
+ err:"Saying \"velký kuchyně\". kuchyně is feminine: velká kuchyně.",
  ex:[
-  ["Kávu, prosím.","A coffee, please."],
-  ["Chcete vodu? – Ano, vodu, prosím.","Would you like water? – Yes, water, please."],
-  ["Máte javorový sirup? – Ne, nemáme.","Do you have maple syrup? – No, we don't."]
+  ["Ta kuchyně je malá, ale hezká.","The kitchen is small, but nice."],
+  ["Ten pokoj je velký!","The room is big!"],
+  ["Co je to? – To je gauč.","What's that? – That's the sofa."]
  ],
  more:[
   {
-   h:"máte, máme, nemáme",
-   p:"mít (to have) mostly appears in these three forms at a café: Máte…? (Do you have…?), Máme. (We have.), Nemáme. (We don't have.). The negative is made with ne-: máme → nemáme.",
-   ex:[
-    ["Máte med? – Máme.","Do you have honey? – We do."],
-    ["Máte javorový sirup? – Nemáme.","Do you have maple syrup? – We don't."]
-   ]
+   h:"tady and tam",
+   p:"tady = here, tam = there. You use them a lot when you show someone a flat: Tady je kuchyně a tam je koupelna.",
+   ex:[["Tady je lednice.","Here's the fridge."],["Koupelna je tam.","The bathroom is there."]]
   }
  ],
  q:[
-  ["Which one is \"A coffee, please.\"?",["Kávu, prosím.","Káva, prosím.","Kávy, prosím."]],
-  ["How does the waiter say \"We don't have it.\"?",["Nemáme.","Máme.","Máte?"]]
+  ["Which noun goes with \"ta\"?",["kuchyně","pokoj","okno"]],
+  ["Which one is \"a big window\"?",["velké okno","velký okno","velká okno"]]
  ]
 },
 {
  d:4,
- t:"With and without: s medem, bez cukru",
- what:"s = with, bez = without. The noun after them changes; learn them as set phrases for now: s medem (with honey), s mlékem (with milk), bez cukru (without sugar).",
+ t:"Present tense: -ám, -ím",
+ what:"In Czech the end of the verb changes with the person. Verbs ending in -at take -ám, verbs ending in -it take -ím: běhat → běhám, cvičit → cvičím.",
  rows:[
-  ["s medem","med → medem","with honey"],
-  ["s mlékem","mléko → mlékem","with milk"],
-  ["s kávou","káva → kávou","with coffee"],
-  ["bez cukru","cukr → cukru","without sugar"],
-  ["bez mléka","mléko → mléka","without milk"],
-  ["chutná vám?","set phrase","do you like it? (food)"]
+  ["dělat","dělám · děláte","to do"],
+  ["běhat","běhám · běháte","to run"],
+  ["poslouchat","poslouchám · posloucháte","to listen"],
+  ["cvičit","cvičím · cvičíte","to exercise"],
+  ["kreslit","kreslím · kreslíte","to draw"],
+  ["číst","čtu · čtete","to read (irregular)"]
  ],
- cmp:"Like English \"with\" and \"without\", but in Czech the noun after them also changes its ending.",
+ cmp:"In English only \"he / she\" adds -s; in Czech every person has its own ending: běhám (I run), běháte (you run).",
  tips:[
-  "s + noun: -em (masculine, neuter), -ou (feminine -a): s medem, s kávou.",
-  "bez + noun: -u or -a: bez cukru, bez mléka.",
-  "Asking for the bill: Účet, prosím."
+  "I: -ám / -ím; you (formal): -áte / -íte.",
+  "Time words (ráno, večer, každý den) can go at the start or at the end.",
+  "When you don't understand: Promiňte, nerozumím."
  ],
- err:"Saying \"s med\". After s the noun changes: s medem.",
+ err:"Saying \"Já běhat\". The verb changes: Já běhám.",
  ex:[
-  ["Káva s mlékem, prosím.","Coffee with milk, please."],
-  ["Čaj bez cukru.","Tea without sugar."],
-  ["Platím kartou. / Platím hotově.","I'm paying by card. / I'm paying in cash."]
+  ["Co děláte ráno? – Ráno běhám v parku.","What do you do in the morning? – I run in the park."],
+  ["Večer cvičím doma.","In the evening I exercise at home."],
+  ["Poslouchám hudbu a kreslím.","I listen to music and I draw."]
  ],
  more:[
   {
-   h:"dobrý, výborný, lepší",
-   p:"dobrý = good; výborný = excellent; lepší = better. With a feminine noun the ending is -á: káva je dobrá. With a masculine noun it stays -ý: medovník je výborný.",
-   ex:[
-    ["Káva je dobrá.","The coffee is good."],
-    ["Medovník je výborný. Lepší s kávou!","The medovník is excellent. Better with coffee!"]
-   ]
+   h:"pane učiteli!",
+   p:"To call a teacher: pane učiteli! (a man), paní učitelko! (a woman).",
+   ex:[["Dobré ráno, pane učiteli!","Good morning, sir!"],["Promiňte, paní učitelko.","Excuse me, miss."]]
   }
  ],
  q:[
-  ["Which one is \"without sugar\"?",["bez cukru","s cukrem","bez cukr"]],
-  ["Which one is \"coffee with honey\"?",["káva s medem","káva s med","káva bez medu"]]
+  ["Which one is \"I run\"?",["běhám","běhat","běháte"]],
+  [
+   "Which one is \"In the evening I exercise at home.\"?",
+   ["Večer cvičím doma.","Večer cvičit doma.","Ráno cvičím doma."]
+  ]
  ]
 },
 {
  d:5,
- t:"Numbers 1–10 · Kolik stojí?",
- what:"Numbers from 1 to 10. To ask the price: Kolik stojí…? (How much is…?). The word for crown changes with the number: 1 koruna, 2–4 koruny, 5 and more korun.",
+ t:"Numbers 1–10 · Máte…? · Kolik stojí?",
+ what:"Numbers from 1 to 10. To ask if they have something: Máte…?; the answer is Máme. / Nemáme. To ask the price: Kolik stojí…?",
  rows:[
-  ["jeden / jedna / jedno","1","one (masculine / feminine / neuter)"],
-  ["dva / dvě","2","two (masculine / feminine and neuter)"],
-  ["tři, čtyři","3, 4","three, four"],
-  ["pět, šest, sedm","5, 6, 7","five, six, seven"],
-  ["osm, devět, deset","8, 9, 10","eight, nine, ten"],
-  ["jedna koruna, dvě koruny, pět korun","1 · 2–4 · 5+","crown: form depends on the number"]
+  ["jeden / jedna / jedno","1","jeden rohlík, jedna koruna, jedno vejce"],
+  ["dva / dvě","2","dva rohlíky, dvě vejce"],
+  ["tři, čtyři","3, 4","tři koruny"],
+  ["pět, šest, sedm","5, 6, 7","pět korun"],
+  ["osm, devět, deset","8, 9, 10","deset korun"],
+  ["máte? · máme · nemáme","mít","do you have? · we have · we don't"]
  ],
- cmp:"In English the plural is the same after any number (five crowns). In Czech, 2–4 take one plural and 5+ another: dvě koruny, pět korun.",
+ cmp:"In English the plural is the same after any number (five crowns). In Czech, 2–4 take one form and 5+ another: tři koruny, pět korun.",
  tips:[
-  "Kolik stojí…? = How much is…?",
+  "1 and 2 follow the gender of the noun: jeden rohlík, jedna koruna, jedno vejce; dva rohlíky, dvě vejce.",
   "sedm and osm sound like \"sedum\", \"osum\".",
-  "Number + noun + prosím: Čtyři vejce, prosím."
+  "In a shop, Prosím? = Can I help you?"
  ],
  err:"Saying \"pět koruny\". After 5: pět korun.",
  ex:[
-  ["Kolik stojí rohlík? – Tři koruny.","How much is a rohlík? – Three crowns."],
-  ["Dvě jablka, prosím.","Two apples, please."],
-  ["Vejce stojí šest korun.","An egg costs six crowns."]
+  ["Kolik stojí rohlík? – Rohlík stojí tři koruny.","How much is a rohlík? – A rohlík costs three crowns."],
+  ["Máte sýr? – Ne, sýr nemáme.","Do you have cheese? – No, we don't."],
+  ["Dvě jablka stojí deset korun.","Two apples cost ten crowns."]
  ],
  more:[
   {
-   h:"jeden, jedna, jedno; dva, dvě",
-   p:"1 and 2 agree with the gender of the noun: jeden chleba (masculine), jedna koruna (feminine), jedno jablko (neuter); dva rohlíky but dvě jablka, dvě koruny.",
-   ex:[
-    ["jeden chleba, jedna koruna, jedno vejce","one bread, one crown, one egg"],
-    ["dva rohlíky, dvě jablka","two rohlíky, two apples"]
-   ]
+   h:"koruna, koruny, korun",
+   p:"1 koruna, 2–4 koruny, 5 and more korun. Prices always use these three forms.",
+   ex:[["jedna koruna","one crown"],["tři koruny, šest korun","three crowns, six crowns"]]
   }
  ],
  q:[
-  ["Which one is \"How much is it?\"",["Kolik stojí?","Co si dáte?","Máte…?"]],
-  ["How do you say 5 crowns?",["pět korun","pět koruny","pět koruna"]]
+  ["Which one is \"How much is it?\"",["Kolik stojí?","Máte…?","Prosím?"]],
+  ["Which one is \"six crowns\"?",["šest korun","šest koruny","šest koruna"]]
  ]
 }
 ];

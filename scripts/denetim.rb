@@ -180,8 +180,11 @@ taslak = (ek['kelimeler'] || {}).values.count { |x| x['durum'] == 'taslak' } + l
 # - kart en çok 3 kelime; sayı içeren kalıplar ve SOYLE_UZUN'daki sık kalıplar daha uzun olabilir;
 # - bir derste en çok iki selamlaşma kartı;
 # - tek kelimelik bir kart aynı destedeki başka bir kartın içinde tekrar etmez (iki kalıp kelime paylaşabilir);
-# - ders başına 17–21 yeni kelime: kart sayısı, zıt çift kartları ("nahoře, dole") iki sayılır.
-SOYLE_UZUN = ['co se vám líbí?', 'bolí mě v krku'].freeze
+# - ders başına 17–21 yeni kelime: kart sayısı, zıt çift kartları ("nahoře, dole") iki sayılır; aynı kelimenin iki
+#   biçimi ("dva, dvě", "máme, nemáme") tek sayılır.
+SOYLE_UZUN = ['co se vám líbí?', 'bolí mě v krku', 'kolik je ti let?'].freeze
+soz_lemma = sz[:otomatik][:lemma].merge(sz[:elle][:lemma])
+lem = ->(w) { (soz_lemma[w] ? soz_lemma[w][0] : w).downcase.split.first }
 SAYILAR = %w[jeden jedna jedno dva dvě tři čtyři pět šest sedm osm devět deset jedenáct dvanáct třináct čtrnáct patnáct
              šestnáct sedmnáct osmnáct devatenáct dvacet třicet čtyřicet padesát šedesát sedmdesát osmdesát devadesát
              sto sta stě set tisíc půl čtvrt jedné osmi pěti deseti šesti šedesát].freeze
@@ -211,15 +214,13 @@ ls.each do |l|
   end
   selam = l['speak'].count { |s| SELAMLASMA.include?(s['cs'].downcase.sub(/[!?.]+\z/, '')) }
   hata("ders #{l['no']} Söyle: #{selam} selamlaşma kartı (en çok 2)") if selam > 2
-  cift = l['speak'].count { |s| s['cs'] =~ /\A[^\s,?!]+, [^\s,?!]+\z/ }
+  cift = l['speak'].count { |s| s['cs'] =~ /\A([^\s,?!]+), ([^\s,?!]+)\z/ && lem.($1.downcase) != lem.($2.downcase) }
   sayi = l['speak'].size + cift
   hata("ders #{l['no']}: #{sayi} yeni kelime (17–21 olmalı)") unless (17..21).cover?(sayi)
 end
 # tek kelimelik kart aynı destede başka bir kartın içinde tekrar etmez: sözlük hâline göre (učit / učí aynı kelime);
 # cümlelerde kaçınılmaz olan yardımcı kelimeler sayılmaz
 SOYLE_SERBEST = %w[být bude mít v ve na a to se si já ty co kdy kde jak tak ano ne].freeze
-soz_lemma = sz[:otomatik][:lemma].merge(sz[:elle][:lemma])
-lem = ->(w) { (soz_lemma[w] ? soz_lemma[w][0] : w).downcase.split.first }
 ls.each do |l|
   yerler = Hash.new { |h, k| h[k] = [] }
   tek = {}
@@ -236,6 +237,17 @@ end
 
 # ---------------------------------------------------------------- Oku sınırları ve öğretilmemiş kelime
 # Oku en çok 17 satır ve 30 cümle; satırda en çok 2 cümle, cümlede en çok 8 kelime.
+# Kısa replik yok (2026-11-25; harita: cümle 4–8 kelime): Oku ve Dinle'de cümle en az 3 kelime. Daha kısası yalnızca
+# kalıplaşmış ifadelerde ("Dobrý den!", "Děkuji!", "Těší mě.", "A vy?"); seslenilen ad (Jakube, Terezo) kalıba eklenebilir.
+KISA_SERBEST = ['děkuji', 'prosím', 'ahoj', 'promiňte', 'vítejte', 'pozor', 'pšt', 'pojď', 'moment', 'ano',
+                'dobrý den', 'dobré ráno', 'dobrý večer', 'dobrou noc', 'na shledanou', 'těší mě', 'a vy', 'a ty',
+                'děkuji moc', 'moc děkuji', 'promiňte nerozumím'].freeze
+kisa_mi = lambda do |cu|
+  ws = cu.scan(/\p{L}+/)
+  next false if ws.size >= 3
+  oz = ws.each_with_index.reject { |w, j| w == 'X' || (j > 0 && w =~ /\A\p{Lu}/) }.map(&:first)
+  !KISA_SERBEST.include?(oz.join(' ').downcase)
+end
 cumleler = ->(s) { s.gsub(/\{[^{}]*\}/, 'X').split(/(?<=[.!?…])\s+/).map(&:strip).reject(&:empty?) }
 etiketsiz = ->(s) { s.sub(/\A[^:„]{2,20}:\s*/, '') }
 ls.each do |l|
@@ -247,6 +259,10 @@ ls.each do |l|
     cc = cumleler.(x['cs'])
     hata("ders #{l['no']} Oku satır #{i + 1}: #{cc.size} cümle (en çok 2)") if cc.size > 2
     cc.each { |cu| k = cu.scan(/\p{L}+/).size; hata("ders #{l['no']} Oku satır #{i + 1}: #{k} kelimelik cümle (en çok 8)") if k > 8 }
+    cc.each { |cu| hata("ders #{l['no']} Oku satır #{i + 1}: kısa cümle \"#{cu}\" (en az 3 kelime ya da kalıp)") if kisa_mi.(cu) }
+  end
+  l['listening']['lines'].each_with_index do |x, i|
+    cumleler.(x['cs']).each { |cu| hata("ders #{l['no']} Dinle satır #{i + 1}: kısa cümle \"#{cu}\" (en az 3 kelime ya da kalıp)") if kisa_mi.(cu) }
   end
 end
 # Oku, Dinle, sorular ve cevaplardaki her kelime ya bu dersin ya önceki derslerin kelime listesinde (sözlük hâline göre ya da

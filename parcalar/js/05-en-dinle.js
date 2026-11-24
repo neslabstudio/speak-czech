@@ -3,92 +3,92 @@ CEVIRI.en=CEVIRI.en||{};
 CEVIRI.en.D={
 g1:{
  ttr:"Mrs Nováková",
- scene:"Mrs Nováková talks about herself as she goes out with Bobík in the morning.",
+ scene:"Mrs Nováková talks about herself and her new neighbour.",
  lines:[
-  "Good morning! My name is Nováková.",
-  "This is Bobík. Bobík is a dog.",
-  "This is {A}.",
-  "{A} speaks Czech. A little.",
-  "Nice to meet you, {A}!",
-  "Goodbye!"
+  "My name is Nováková. I'm from Prague.",
+  "I live downstairs.",
+  "My dog's name is Bobík.",
+  "A new neighbour lives upstairs.",
+  "The name is {A}. From Canada.",
+  "{A} speaks a little Czech."
  ],
- words:["good morning","my name is …","this is …","dog","a little","goodbye"],
+ words:["my name is …","I'm from …","upstairs, downstairs","neighbour","dog","a little"],
  q:[
+  ["Where does Mrs Nováková live?",["Dole.","Nahoře.","Z Kanady."]],
   ["What's the dog's name?",["Bobík","Nováková","{A}"]],
-  ["How does {A} speak Czech?",["Trochu.","Ne.","Prosím."]],
-  ["What does Mrs Nováková say at the end?",["Na shledanou!","Dobré ráno!","Děkuji."]]
+  ["Where is the new neighbour from?",["Z Kanady.","Z Prahy.","Dole."]]
  ]
 },
 g2:{
- ttr:"The new neighbour",
- scene:"In the evening Mrs Nováková talks about her new neighbour.",
+ ttr:"Tomáš",
+ scene:"Tomáš talks about himself and the studio.",
  lines:[
-  "My name is Nováková. I'm a teacher.",
-  "I live here, downstairs.",
-  "A new neighbour lives upstairs.",
-  "{A} is the name. From Canada.",
-  "{A}'s an architect.",
-  "Runs every morning."
+  "My name is Tomáš and I'm an architect.",
+  "I work at the studio and I make models.",
+  "Mr Dvořák is the boss.",
+  "{A} is our new colleague.",
+  "{g:She|He} is an architect too.",
+  "We are colleagues."
  ],
- words:["I live","upstairs, downstairs","neighbour","architect","teacher","every morning"],
+ words:["architect","I work in …","model","boss","colleague","too"],
  q:[
-  ["What does Mrs Nováková do?",["Je učitelka.","Je {g:architektka|architekt}.","Běhá."]],
-  ["Where does the new neighbour live?",["Nahoře.","Dole.","Z Kanady."]],
-  ["What does the new neighbour do every morning?",["Běhá.","Bydlí.","Je učitelka."]]
+  ["What does Tomáš do?",["Dělá makety.","Je šéf.","Bydlí nahoře."]],
+  ["Who is the boss?",["Pan Dvořák.","Tomáš.","{A}."]],
+  ["Tomáš and {A} are…",["kolegové.","sousedé.","šéf."]]
  ]
 },
 g3:{
- ttr:"I'm a waiter",
- scene:"The waiter talks about his café and today's customer.",
+ ttr:"Jakub",
+ scene:"Jakub talks about the flat.",
  lines:[
-  "Hello! I'm a waiter.",
-  "The café is here.",
-  "We have coffee, tea and water.",
-  "{A} wants coffee and honey.",
-  "Maple syrup? We don't have it.",
-  "Honey and coffee? OK!"
+  "My name is Jakub and I live here.",
+  "The flat is big and nice.",
+  "The kitchen is small.",
+  "The bedroom is there. The bed is new.",
+  "This room is big.",
+  "{A} lives here too."
  ],
- words:["café","waiter","coffee","tea","water","honey"],
+ words:["flat","kitchen","bedroom","bed","big, small","here, there"],
  q:[
-  ["What does {A} want?",["Kávu a med.","Čaj.","Vodu."]],
-  ["What does the café not have?",["Javorový sirup.","Kávu.","Čaj."]],
-  ["Who is speaking?",["Číšník.","{A}.","Paní Nováková."]]
+  ["What is the kitchen like?",["Malá.","Velká.","Nová."]],
+  ["What is new?",["Postel.","Kuchyně.","Byt."]],
+  ["Who lives here?",["Jakub a {A}.","Jakub a paní Nováková.","Tomáš."]]
  ]
 },
 g4:{
- ttr:"Medovník",
- scene:"Leaving the café, {A} talks about today's coffee and cake.",
+ ttr:"Petr",
+ scene:"Petr, the teacher, talks about the course and a new student.",
  lines:[
-  "Coffee with honey is good.",
-  "Without sugar.",
-  "The medovník is excellent.",
-  "Better with coffee!",
-  "The water is free. I'm paying in cash.",
-  "Medovník today, cake tomorrow!"
+  "My name is Petr and I'm a teacher.",
+  "The course is every morning.",
+  "{A} is a student.",
+  "In the morning, {A} runs in the park.",
+  "In the evening, {A} exercises at home.",
+  "I read in the morning and listen to music in the evening."
  ],
- words:["with honey","without sugar","medovník","excellent","free","in cash"],
+ words:["teacher","course","student","in the park","at home","music"],
  q:[
-  ["How is the coffee?",["S medem.","S cukrem.","S mlékem."]],
-  ["How does {A} pay?",["Hotově.","Kartou.","Zdarma."]],
-  ["What's for tomorrow?",["Dort.","Medovník.","Káva."]]
+  ["What does {A} do in the morning?",["Běhá v parku.","Čte.","Cvičí doma."]],
+  ["What does Petr do in the evening?",["Poslouchá hudbu.","Běhá.","Kreslí."]],
+  ["When is the course?",["Každý den ráno.","Večer.","Doma."]]
  ]
 },
 g5:{
  ttr:"My name is Věra",
- scene:"Věra, the cashier, talks about the shop and today's prices.",
+ scene:"Věra, the cashier, talks about the shop and the prices.",
  lines:[
   "Hello. My name is Věra.",
+  "We have bread, rohlíky and eggs.",
+  "But we don't have cheese.",
   "A rohlík costs three crowns.",
   "An apple costs five crowns.",
-  "An egg costs six crowns.",
-  "{A} has bread, butter and cheese.",
-  "And four eggs."
+  "One egg costs six crowns."
  ],
- words:["crown","bread","cheese","butter","egg","apple"],
+ words:["crown","bread","bread roll","cheese","egg","apple"],
  q:[
   ["How much is a rohlík?",["Tři koruny.","Pět korun.","Šest korun."]],
-  ["How much is an apple?",["Pět korun.","Tři koruny.","Deset korun."]],
-  ["How many eggs does {A} get?",["Čtyři.","Dvě.","Deset."]]
+  ["What don't they have?",["Sýr.","Chleba.","Vejce."]],
+  ["How much is one egg?",["Šest korun.","Tři koruny.","Deset korun."]]
  ]
 }
 };
