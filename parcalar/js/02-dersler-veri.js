@@ -144,6 +144,7 @@ const L = [
   ["{A}: Dort? Ano, prosím.","{A}: Pasta mı? Evet, lütfen."],
   ["Číšník: Medovník. Je výborný.","Garson: Medovník. Harika."],
   ["{A}: Kousek, prosím.","{A}: Bir dilim, lütfen."],
+  ["Číšník: Prosím.","Garson: Buyurun."],
   ["{A}: Je výborný! Lepší s kávou.","{A}: Harika! Kahveyle daha güzel."],
   ["Číšník: Ještě kousek?","Garson: Bir dilim daha?"],
   ["{A}: Ne, děkuji. Účet, prosím.","{A}: Hayır, teşekkürler. Hesap, lütfen."],

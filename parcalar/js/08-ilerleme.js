@@ -35,8 +35,8 @@ function compare(target,heard){
 function bestCompare(answers,input){let best=null;for(const a of answers){const r=compare(a,input);if(!best||r.score>best.score)best=Object.assign(r,{answer:a})}return best}
 
 /* ---------------- ilerleme: db (senkron) ya da bu cihaz ---------------- */
-/* v2: yeni müfredatla ilerleme sıfırdan başlar. Eski kayıtlar (cz-okuma-yazma-v1, progress) silinmez, yalnızca okunmaz. */
-const LKEY='cz-okuma-yazma-v2';
+/* v3: yeni müfredatla (2026-11) ilerleme sıfırdan başlar. Eski kayıtlar (cz-okuma-yazma-v1, -v2, progress, progress-v2) silinmez, yalnızca okunmaz. */
+const LKEY='cz-okuma-yazma-v3';
 let P={};
 try{const raw=localStorage.getItem(LKEY);if(raw)P=JSON.parse(raw)||{}}catch(e){}
 let dbRef=null,dirty=false,writeTimer=null,writing=Promise.resolve();
@@ -92,7 +92,7 @@ async function initSync(){
     const [user,db]=await Promise.all([claude.use('user'),claude.use('db')]);
     if(!user||!db)return;
     const uid=await user.id();if(!uid)return;
-    const ref=db.doc('data/users/'+uid+'/progress-v2');
+    const ref=db.doc('data/users/'+uid+'/progress-v3');
     let first=true;
     ref.onSnapshot(snap=>{
       const d=snap.exists?snap.data():null;

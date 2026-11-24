@@ -56,7 +56,7 @@ sayfa-bas.html  +  <style> stil.css </style>  +  sayfa-govde.html  +  <script> j
 
 | Kayıt | Nerede | Ne tutar |
 |---|---|---|
-| `P` | `localStorage` `cz-okuma-yazma-v2` | kalıcı ilerleme, yalnızca en iyi sonuç |
+| `P` | `localStorage` `cz-okuma-yazma-v3` | kalıcı ilerleme, yalnızca en iyi sonuç |
 | `S` | bellek | o oturumun cevapları; sayfa her açılışta boş başlar |
 | tercihler | `localStorage` `cz-prefs` | dil, cinsiyet, zaman damgası |
 | cihaz ayarları | `cz-ders` (açık ders), `cz-tema`, `cz-okuma-yazma-rate`, `cz-hideOk` | yalnızca bu cihazda |
@@ -71,7 +71,7 @@ sayfa-bas.html  +  <style> stil.css </style>  +  sayfa-govde.html  +  <script> j
 - `P['k1']` … Konu soruları.
 - `P['dg1']` … Dinle soruları.
 
-**Senkron (`initSync`):** artifact'ın `user` ve `db` yetenekleriyle ilerleme `data/users/<kullanıcı>/progress-v2`
+**Senkron (`initSync`):** artifact'ın `user` ve `db` yetenekleriyle ilerleme `data/users/<kullanıcı>/progress-v3`
 belgesine yazılır. Telefon ve bilgisayar aynı claude.ai hesabıyla açılınca ilerleme birleşir: `mergeLocal` en iyi
 sonucu tutar. Tercihlerde en yeni seçim kazanır.
 

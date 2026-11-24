@@ -123,6 +123,7 @@ CEVIRI.en.L={
   "{A}: Cake? Yes, please.",
   "Waiter: Medovník. It's excellent.",
   "{A}: A piece, please.",
+  "Waiter: Here you are.",
   "{A}: It's excellent! Better with coffee.",
   "Waiter: Another piece?",
   "{A}: No, thank you. The bill, please.",
