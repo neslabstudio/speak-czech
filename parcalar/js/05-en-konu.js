@@ -10,8 +10,8 @@ CEVIRI.en.K=[
   ["j","y","jmenuji (ymenuyi) = my name is"],
   ["ě","ye","děkuji (dyekuyi) = thank you"],
   ["š","sh","těší (tyeshee) = pleases"],
-  ["jsem","I am","Jsem z Kanady. = I'm from Canada."],
-  ["jste","you are (formal)","Odkud jste? = Where are you from?"]
+  ["jsem","já jsem","I am"],
+  ["jste","vy jste","you are (formal)"]
  ],
  cmp:"Like English \"I am\" and \"you are\", but in Czech \"I\" and \"you\" are usually left out: Jsem z Kanady.",
  tips:[
@@ -45,12 +45,12 @@ CEVIRI.en.K=[
  t:"být: jsem, jsi, je… · Kdo je to?",
  what:"být (to be) is the most important Czech verb; its form changes with each person. The pronoun (já, vy…) is usually left out: Jsem architekt = I am an architect.",
  rows:[
-  ["já jsem","I am","Já jsem architekt."],
-  ["ty jsi","you are (informal)","Ty jsi Jakub?"],
-  ["on / ona je","he / she is","On je šéf."],
-  ["my jsme","we are","My jsme kolegové."],
-  ["vy jste","you are (formal; plural)","Vy jste nová kolegyně?"],
-  ["oni jsou","they are","Oni jsou architekti."]
+  ["já jsem","","I am"],
+  ["ty jsi","informal","you are"],
+  ["on / ona je","he / she","he / she is"],
+  ["my jsme","","we are"],
+  ["vy jste","formal; plural","you are"],
+  ["oni jsou","","they are"]
  ],
  cmp:"Like am / is / are, but Czech has a different form for each person: jsem, jsi, je, jsme, jste, jsou.",
  tips:[
@@ -156,11 +156,11 @@ CEVIRI.en.K=[
  t:"Numbers 1–10 · Máte…? · Kolik stojí?",
  what:"Numbers from 1 to 10. To ask if they have something: Máte…?; the answer is Máme. / Nemáme. To ask the price: Kolik stojí…?",
  rows:[
-  ["jeden / jedna / jedno","1","jeden rohlík, jedna koruna, jedno vejce"],
-  ["dva / dvě","2","dva rohlíky, dvě vejce"],
-  ["tři, čtyři","3, 4","tři koruny"],
-  ["pět, šest, sedm","5, 6, 7","pět korun"],
-  ["osm, devět, deset","8, 9, 10","deset korun"],
+  ["jeden / jedna / jedno","masc. / fem. / neut.","one"],
+  ["dva / dvě","masc. / fem.-neut.","two"],
+  ["tři, čtyři","+ koruny","three, four"],
+  ["pět, šest, sedm","+ korun","five, six, seven"],
+  ["osm, devět, deset","+ korun","eight, nine, ten"],
   ["máte? · máme · nemáme","mít","do you have? · we have · we don't"]
  ],
  cmp:"In English the plural is the same after any number (five crowns). In Czech, 2–4 take one form and 5+ another: tři koruny, pět korun.",

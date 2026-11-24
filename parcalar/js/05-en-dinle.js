@@ -20,7 +20,7 @@ g1:{
  ]
 },
 g2:{
- ttr:"Tomáš",
+ ttr:"My name is Tomáš",
  scene:"Tomáš talks about himself and the studio.",
  lines:[
   "My name is Tomáš and I'm an architect.",
@@ -38,7 +38,7 @@ g2:{
  ]
 },
 g3:{
- ttr:"Jakub",
+ ttr:"My name is Jakub",
  scene:"Jakub talks about the flat.",
  lines:[
   "My name is Jakub and I live here.",
@@ -56,7 +56,7 @@ g3:{
  ]
 },
 g4:{
- ttr:"Petr",
+ ttr:"My name is Petr",
  scene:"Petr, the teacher, talks about the course and a new student.",
  lines:[
   "My name is Petr and I'm a teacher.",

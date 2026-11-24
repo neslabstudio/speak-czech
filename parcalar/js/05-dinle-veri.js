@@ -212,8 +212,8 @@ const DINLE=[
  id:"g2",
  day:2,
  sec:30,
- title:"Tomáš",
- ttr:"Tomáš",
+ title:"Jmenuji se Tomáš",
+ ttr:"Benim adım Tomáš",
  scene:"Tomáš kendini ve ofisi anlatıyor.",
  lines:[
   ["tomas","Jmenuji se Tomáš a jsem architekt.","Benim adım Tomáš, mimarım."],
@@ -241,8 +241,8 @@ const DINLE=[
  id:"g3",
  day:3,
  sec:25,
- title:"Jakub",
- ttr:"Jakub",
+ title:"Jmenuji se Jakub",
+ ttr:"Benim adım Jakub",
  scene:"Jakub daireyi anlatıyor.",
  lines:[
   ["jakub","Jmenuji se Jakub a bydlím tady.","Benim adım Jakub, burada oturuyorum."],
@@ -270,8 +270,8 @@ const DINLE=[
  id:"g4",
  day:4,
  sec:30,
- title:"Petr",
- ttr:"Petr",
+ title:"Jmenuji se Petr",
+ ttr:"Benim adım Petr",
  scene:"Öğretmen Petr kursu ve yeni öğrenciyi anlatıyor.",
  lines:[
   ["petr","Jmenuji se Petr a jsem učitel.","Benim adım Petr, öğretmenim."],

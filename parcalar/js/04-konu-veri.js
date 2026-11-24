@@ -9,8 +9,8 @@ const KONU=[
   ["j","y","jmenuji (ymenuyi) = adım"],
   ["ě","ye","děkuji (dyekuyi) = teşekkürler"],
   ["š","ş","těší (tyeşii) = memnun eder"],
-  ["jsem","ben … -im","Jsem z Kanady. = Kanadalıyım."],
-  ["jste","siz … -siniz","Odkud jste? = Nerelisiniz?"]
+  ["jsem","já jsem","ben … -im"],
+  ["jste","vy jste","siz … -siniz"]
  ],
  cmp:"Türkçedeki -im, -siniz ekleri Çekçede ayrı bir kelime: jsem (-im), jste (-siniz).",
  tips:[
@@ -44,12 +44,12 @@ const KONU=[
  t:"být: jsem, jsi, je… · Kdo je to?",
  what:"být (olmak) Çekçenin en önemli fiili; her şahısta biçimi değişir. Zamir (já, vy…) çoğu zaman söylenmez: Jsem architekt = (Ben) mimarım.",
  rows:[
-  ["já jsem","ben","Já jsem architekt."],
-  ["ty jsi","sen (samimi)","Ty jsi Jakub?"],
-  ["on / ona je","o","On je šéf."],
-  ["my jsme","biz","My jsme kolegové."],
-  ["vy jste","siz (resmî; çoğul)","Vy jste nová kolegyně?"],
-  ["oni jsou","onlar","Oni jsou architekti."]
+  ["já jsem","","ben … -im"],
+  ["ty jsi","samimi","sen … -sin"],
+  ["on / ona je","erkek / kadın","o … -dir"],
+  ["my jsme","","biz … -iz"],
+  ["vy jste","resmî; çoğul","siz … -siniz"],
+  ["oni jsou","","onlar … -dir"]
  ],
  cmp:"Türkçedeki -im, -sin, -dir ekleri Çekçede fiilin kendisi: jsem, jsi, je. \"O\" için iki kelime var: on (erkek), ona (kadın).",
  tips:[
@@ -152,11 +152,11 @@ const KONU=[
  t:"Sayılar 1–10 · Máte…? · Kolik stojí?",
  what:"1'den 10'a sayılar. Bir şey var mı diye sorarken Máte…?, cevap Máme. / Nemáme. Fiyat sorarken Kolik stojí…?",
  rows:[
-  ["jeden / jedna / jedno","1","jeden rohlík, jedna koruna, jedno vejce"],
-  ["dva / dvě","2","dva rohlíky, dvě vejce"],
-  ["tři, čtyři","3, 4","tři koruny"],
-  ["pět, šest, sedm","5, 6, 7","pět korun"],
-  ["osm, devět, deset","8, 9, 10","deset korun"],
+  ["jeden / jedna / jedno","eril / dişil / nötr","bir"],
+  ["dva / dvě","eril / dişil-nötr","iki"],
+  ["tři, čtyři","+ koruny","üç, dört"],
+  ["pět, šest, sedm","+ korun","beş, altı, yedi"],
+  ["osm, devět, deset","+ korun","sekiz, dokuz, on"],
   ["máte? · máme · nemáme","mít","var mı? · var · yok"]
  ],
  cmp:"Türkçede sayıdan sonra isim tekil kalır (beş kron). Çekçede 2–4'ten sonra bir biçim, 5'ten sonra başka bir biçim gelir: tři koruny, pět korun.",

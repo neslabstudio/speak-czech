@@ -431,13 +431,13 @@
       ],
       [
        "jsem",
-       "ben … -im",
-       "Jsem z Kanady. = Kanadalıyım."
+       "já jsem",
+       "ben … -im"
       ],
       [
        "jste",
-       "siz … -siniz",
-       "Odkud jste? = Nerelisiniz?"
+       "vy jste",
+       "siz … -siniz"
       ]
      ],
      "cmp": "Türkçedeki -im, -siniz ekleri Çekçede ayrı bir kelime: jsem (-im), jste (-siniz).",
@@ -522,13 +522,13 @@
       ],
       [
        "jsem",
-       "I am",
-       "Jsem z Kanady. = I'm from Canada."
+       "já jsem",
+       "I am"
       ],
       [
        "jste",
-       "you are (formal)",
-       "Odkud jste? = Where are you from?"
+       "vy jste",
+       "you are (formal)"
       ]
      ],
      "cmp": "Like English \"I am\" and \"you are\", but in Czech \"I\" and \"you\" are usually left out: Jsem z Kanady.",
@@ -1157,33 +1157,33 @@
      "rows": [
       [
        "já jsem",
-       "ben",
-       "Já jsem architekt."
+       "",
+       "ben … -im"
       ],
       [
        "ty jsi",
-       "sen (samimi)",
-       "Ty jsi Jakub?"
+       "samimi",
+       "sen … -sin"
       ],
       [
        "on / ona je",
-       "o",
-       "On je šéf."
+       "erkek / kadın",
+       "o … -dir"
       ],
       [
        "my jsme",
-       "biz",
-       "My jsme kolegové."
+       "",
+       "biz … -iz"
       ],
       [
        "vy jste",
-       "siz (resmî; çoğul)",
-       "Vy jste nová kolegyně?"
+       "resmî; çoğul",
+       "siz … -siniz"
       ],
       [
        "oni jsou",
-       "onlar",
-       "Oni jsou architekti."
+       "",
+       "onlar … -dir"
       ]
      ],
      "cmp": "Türkçedeki -im, -sin, -dir ekleri Çekçede fiilin kendisi: jsem, jsi, je. \"O\" için iki kelime var: on (erkek), ona (kadın).",
@@ -1248,33 +1248,33 @@
      "rows": [
       [
        "já jsem",
-       "I am",
-       "Já jsem architekt."
+       "",
+       "I am"
       ],
       [
        "ty jsi",
-       "you are (informal)",
-       "Ty jsi Jakub?"
+       "informal",
+       "you are"
       ],
       [
        "on / ona je",
-       "he / she is",
-       "On je šéf."
+       "he / she",
+       "he / she is"
       ],
       [
        "my jsme",
-       "we are",
-       "My jsme kolegové."
+       "",
+       "we are"
       ],
       [
        "vy jste",
-       "you are (formal; plural)",
-       "Vy jste nová kolegyně?"
+       "formal; plural",
+       "you are"
       ],
       [
        "oni jsou",
-       "they are",
-       "Oni jsou architekti."
+       "",
+       "they are"
       ]
      ],
      "cmp": "Like am / is / are, but Czech has a different form for each person: jsem, jsi, je, jsme, jste, jsou.",
@@ -1396,9 +1396,9 @@
    ],
    "listening": {
     "title": {
-     "cs": "Tomáš",
-     "tr": "Tomáš",
-     "en": "Tomáš"
+     "cs": "Jmenuji se Tomáš",
+     "tr": "Benim adım Tomáš",
+     "en": "My name is Tomáš"
     },
     "scene": {
      "tr": "Tomáš kendini ve ofisi anlatıyor.",
@@ -2122,9 +2122,9 @@
    ],
    "listening": {
     "title": {
-     "cs": "Jakub",
-     "tr": "Jakub",
-     "en": "Jakub"
+     "cs": "Jmenuji se Jakub",
+     "tr": "Benim adım Jakub",
+     "en": "My name is Jakub"
     },
     "scene": {
      "tr": "Jakub daireyi anlatıyor.",
@@ -2841,9 +2841,9 @@
    ],
    "listening": {
     "title": {
-     "cs": "Petr",
-     "tr": "Petr",
-     "en": "Petr"
+     "cs": "Jmenuji se Petr",
+     "tr": "Benim adım Petr",
+     "en": "My name is Petr"
     },
     "scene": {
      "tr": "Öğretmen Petr kursu ve yeni öğrenciyi anlatıyor.",
@@ -3344,28 +3344,28 @@
      "rows": [
       [
        "jeden / jedna / jedno",
-       "1",
-       "jeden rohlík, jedna koruna, jedno vejce"
+       "eril / dişil / nötr",
+       "bir"
       ],
       [
        "dva / dvě",
-       "2",
-       "dva rohlíky, dvě vejce"
+       "eril / dişil-nötr",
+       "iki"
       ],
       [
        "tři, čtyři",
-       "3, 4",
-       "tři koruny"
+       "+ koruny",
+       "üç, dört"
       ],
       [
        "pět, šest, sedm",
-       "5, 6, 7",
-       "pět korun"
+       "+ korun",
+       "beş, altı, yedi"
       ],
       [
        "osm, devět, deset",
-       "8, 9, 10",
-       "deset korun"
+       "+ korun",
+       "sekiz, dokuz, on"
       ],
       [
        "máte? · máme · nemáme",
@@ -3435,28 +3435,28 @@
      "rows": [
       [
        "jeden / jedna / jedno",
-       "1",
-       "jeden rohlík, jedna koruna, jedno vejce"
+       "masc. / fem. / neut.",
+       "one"
       ],
       [
        "dva / dvě",
-       "2",
-       "dva rohlíky, dvě vejce"
+       "masc. / fem.-neut.",
+       "two"
       ],
       [
        "tři, čtyři",
-       "3, 4",
-       "tři koruny"
+       "+ koruny",
+       "three, four"
       ],
       [
        "pět, šest, sedm",
-       "5, 6, 7",
-       "pět korun"
+       "+ korun",
+       "five, six, seven"
       ],
       [
        "osm, devět, deset",
-       "8, 9, 10",
-       "deset korun"
+       "+ korun",
+       "eight, nine, ten"
       ],
       [
        "máte? · máme · nemáme",
