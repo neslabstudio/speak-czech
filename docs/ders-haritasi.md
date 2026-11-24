@@ -8,11 +8,13 @@ yazılıp deneme sayfasında denenir.
 - **Kelime:** ders başına 17–21 yeni kelime. Bir kelime = bir sözlük hâli ya da 2–3 kelimelik bir kalıp; *nový / nová*
   gibi eril / dişil çiftleri tek sayılır. Kelime çıkarmak yerine ders eklendi.
 - **Söyle:** dersin bütün yeni kelimeleri ve 2–3 kelimelik kalıpları (*kolik je hodin?*, *jaké je počasí?*). Kalıp ezberlemek
-  önemli; 3 kelimeden uzun satır yok. Zıt kelimeler tek kartta (*nahoře ↔ dole*): akılda daha kalıcı. Tek kelimelik bir
+  önemli. 3 kelimeden uzun kalıp yalnızca sayı içeriyorsa (*za pět minut sedm*, *v roce šedesát osm*) ya da çok kullanılan
+  bir kalıpsa (*co se vám líbí?*, *bolí mě v krku*); bunun dışında uzun satır yok. Zıt kelimeler tek kartta (*nahoře ↔ dole*): akılda daha kalıcı. Tek kelimelik bir
   kart, aynı destedeki bir kalıbın içinde tekrar etmez (*promiňte* + *Promiňte, nerozumím* olmaz); iki kalıp aynı soru
   kelimesini paylaşabilir (*kolik je hodin?*, *v kolik?*). Söyle'de hiçbir özel isim yok: kişi, kedi, köpek, sokak, durak,
   semt, kurum, ülke (Konu'da olabilir).
-- **Selamlaşma:** konuşma selamla başlar ve vedalaşmayla biter (Çek âdeti), ama bir derste en çok iki selamlaşma kartı.
+- **Selamlaşma:** yalnızca gerektiği yerde (ilk karşılaşma, bir mekâna girip çıkma, Çek âdeti olan yerler); her konuşma
+  selamla başlayıp vedalaşmayla bitmek zorunda değil. Bir derste en çok iki selamlaşma kartı.
 - **Oku:** en çok 17 satır, toplam en çok 30 cümle. Bir satırda en çok 2 kısa cümle; ilk derslerde her satır tek bilgi.
   Gereksiz replik yok ("Prosím, Bobíku!", "Ha ha", konu dışı şakalar, "Proto máte české jméno" gibi yorumlar).
 - **Öğretilmemiş kelime yok:** Oku ve Dinle'deki her kelime ya o dersin listesinde ya önceki derslerde; istisna kişi ve
@@ -135,7 +137,7 @@ kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
 ### 22. Aile fotoğrafları · Tomáš (vy)
 - Sahne: ofiste fotoğraflara bakılıyor; Tomáš'ın ailesi ("Můžeme si tykat?" yok).
 - Konu: İyelik: jeho, její, náš
-- Kelimeler (18): rodina · fotka · máma · táta · bratr · sestra · babička · děda · kluk · dítě · vnučka · jméno · jeho · její · náš / naše · proto · nejlepší · uvidíme
+- Kelimeler (19): v roce šedesát osm · rodina · fotka · máma · táta · bratr · sestra · babička · děda · kluk · dítě · vnučka · jméno · jeho · její · náš / naše · proto · nejlepší · uvidíme
 
 ### 23. Konsere gidiyoruz · Tomáš (vy)
 - Sahne: filarmoni bileti; ne giyilecek.
@@ -180,7 +182,7 @@ kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
 ### 31. Doktorda · doktor (vy)
 - Sahne: muayene; şikâyet, ateş, öksürük.
 - Konu: Co vás trápí? · bolí mě · od kdy?
-- Kelimeler (19): doktor / doktorka · ordinace · posaďte se · co vás trápí? · je mi špatně · bolí mě hlava · krk · horečka · teplota (yeni) · kašel (yeni) · rýma (yeni) · tableta (yeni) · od kdy? · od neděle · v noci · kašlat · pusa · dýchejte zhluboka · venku
+- Kelimeler (19): doktor / doktorka · ordinace · posaďte se · co vás trápí? · je mi špatně · bolí mě hlava · bolí mě v krku · horečka · teplota (yeni) · kašel (yeni) · rýma (yeni) · tableta (yeni) · od kdy? · od neděle · v noci · kašlat · pusa · dýchejte zhluboka · venku
 
 ### 32. Reçete ve dinlenme · doktor (vy), sonra Jakub (ty)
 - Sahne: reçete ve rapor; evde Jakub çay yapıyor, yağmurda ıslanmanın hikâyesi.
@@ -220,15 +222,15 @@ kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
 ### 39. Benim Prag'ım · Petr (vy)
 - Sahne: kursun son günü; beş dakikalık Çekçe konuşma, diploma.
 - Konu: líbí se mi · ilk ayın tekrarı
-- Kelimeler (19): líbit se · nejvíc · nervózní · tréma · bábovka · opravit · nějaký · chyba · úspěch · to nic · před měsícem · gratulovat · diplom · slovník · hrdý · dál · přesně tak · nikdy · domov
+- Kelimeler (20): líbí se mi · co se vám líbí? · nejvíc · nervózní · tréma · bábovka · opravit · nějaký · chyba · úspěch · to nic · před měsícem · gratulovat · diplom · slovník · hrdý · dál · přesně tak · nikdy · domov
 
 ## Listeden çıkanlar (onayına)
 
 - **Söyle'den çıkan özel isimler** (Konu'da ve metinde kalabilir): Kanada, kanadský, Češi, Labutí jezero, Pražský hrad'ın
   "Pražský"ı, Česká filharmonie'nin "Česká"sı.
 - **Kural gereği:** můžeme si tykat? (iki derste).
-- **3 kelimeden uzun kalıplar:** v roce šedesát osm, co se vám líbí?, je tam dobře vidět, bolí mě v krku. *rok*,
-  *líbit se* ve *krk* derslerde kalıyor.
+- **3 kelimeden uzun kalıplar:** je tam dobře vidět. (*v roce šedesát osm*, *co se vám líbí?* ve *bolí mě v krku* geri
+  geldi.)
 - **Aynı derste tekrar edenler:** to je pravda (*to není pravda* var), mít volno (*kdy máš volno?* var), podpis
   (*podepsat* var), rovný (*rovně* var), označovač (*označit* var), svíčka (*sfouknout svíčky* var), teplý (*je teplo* var),
   farmářský trh (*trh* var), mě nebolí nic
@@ -247,4 +249,4 @@ kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
 ## Selamlaşmalar
 
 Bir derste en çok iki selamlaşma kartı: *dobré ráno* ve *na shledanou* (1), *dobrý den* (3), *ahoj* (7), *dobrou noc* (13),
-*dobrý večer* (15). Metinlerde her konuşma selamla başlar, vedalaşmayla biter.
+*dobrý večer* (15). Metinlerde selamlaşma yalnızca gerektiği yerde kullanılır.
