@@ -14,7 +14,7 @@ const PSETS = [
   ["promiňte","","affedersiniz"],
   ["Dobrý den!","","İyi günler!"],
   ["Každé ráno běhám.","","Her sabah koşuyorum."],
-  ["Promiňte, nerozumím.","","Affedersiniz, anlamıyorum."],
+  ["Bydlím nahoře.","","Yukarıda oturuyorum."],
   ["To je dobře.","","Bu iyi."]
  ]
 },
@@ -32,7 +32,7 @@ const PSETS = [
   ["účet","","hesap"],
   ["Co je to?","","Bu ne?"],
   ["Med! Medovník, prosím.","","Bal! Medovník, lütfen."],
-  ["S mlékem, prosím.","","Sütlü, lütfen."],
+  ["Bez cukru.","","Şekersiz."],
   ["Voda je zdarma.","","Su ücretsiz."]
  ]
 },
@@ -49,9 +49,9 @@ const PSETS = [
   ["čtyřicet","","kırk"],
   ["šedesát, sedmdesát, osmdesát","","altmış, yetmiş, seksen"],
   ["Kolik piv?","","Kaç bira?"],
-  ["Kolik stojí sýr?","","Peynir ne kadar?"],
+  ["Sýr a máslo.","","Peynir ve tereyağı."],
   ["Dobře. Máte jablka?","","Tamam. Elmanız var mı?"],
-  ["Kilo jablek, prosím.","","Bir kilo elma, lütfen."]
+  ["Deset vajec.","","On yumurta."]
  ]
 },
 {
@@ -66,9 +66,9 @@ const PSETS = [
   ["klíče","","anahtarlar"],
   ["kuchyně","","mutfak"],
   ["ložnice","","yatak odası"],
-  ["Gauč v kuchyni?!","","Kanepe mutfakta mı?!"],
+  ["Krabice s knihami.","","Kitaplarla dolu kutu."],
   ["To je obraz?","","Bu tablo mu?"],
-  ["Ty máš gauč.","","Senin kanepen var."],
+  ["Hrnek pro tebe.","","Senin için bir kupa."],
   ["Kde je mléko?","","Süt nerede?"]
  ]
 },
@@ -104,7 +104,7 @@ const PSETS = [
   ["dvanáct","","on iki"],
   ["Kolik stojí jízdenka?","","Bilet ne kadar?"],
   ["Sto dvacet korun?","","Yüz yirmi kron mu?"],
-  ["Jízdenka na měsíc?","","Aylık bilet mi?"],
+  ["Tři stanice.","","Üç istasyon."],
   ["Devadesát minut, prosím.","","Doksan dakikalık, lütfen."]
  ]
 },
@@ -121,8 +121,8 @@ const PSETS = [
   ["kočka","","kedi"],
   ["vždycky","","her zaman, hep"],
   ["Pomalu, prosím! Nerozumím.","","Yavaş, lütfen! Anlamıyorum."],
-  ["Kočka je krásná!","","Kedi çok güzel!"],
-  ["Nevím proč.","","Neden bilmiyorum."],
+  ["Tlustá a líná.","","Şişman ve tembel."],
+  ["Je doma.","","Evde."],
   ["Pivo a klobása.","","Bira ve sucuk."]
  ]
 },
@@ -138,10 +138,10 @@ const PSETS = [
   ["učitel","","öğretmen"],
   ["učit","","öğretmek"],
   ["čeština","","Çekçe"],
-  ["Krásná řeka!","","Ne güzel bir nehir!"],
+  ["To je krásné!","","Bu çok güzel!"],
   ["To je drahé!","","Bu pahalı!"],
   ["Máš vždycky hlad!","","Hep açsın!"],
-  ["Kdo učí češtinu?","","Çekçeyi kim öğretiyor?"]
+  ["Kurz pro cizince.","","Yabancılar için kurs."]
  ]
 },
 {
@@ -157,7 +157,7 @@ const PSETS = [
   ["činky","","dambıl, ağırlıklar"],
   ["břicho","","karın"],
   ["Kolik stojí vstup?","","Giriş ne kadar?"],
-  ["Chodíte často?","","Sık gelir misiniz?"],
+  ["Jóga pro záda.","","Sırt için yoga."],
   ["Kafe? V posilovně?","","Kahve mi? Spor salonunda mı?"],
   ["Dnes v sedm.","","Bugün yedide."]
  ]
@@ -184,7 +184,7 @@ const PSETS = [
  day:11,
  t:"Haftanın günleri (v pondělí, ve středu…); hava: prší, sněží, fouká vítr, svítí slunce, je zima / teplo; mevsimler",
  p:[
-  ["počasí","","hava"],
+  ["zima","","kış; soğuk"],
   ["jaké je počasí?","","hava nasıl?"],
   ["pondělí, úterý, středa","","pazartesi, salı, çarşamba"],
   ["pátek, sobota, neděle","","cuma, cumartesi, pazar"],
@@ -192,7 +192,7 @@ const PSETS = [
   ["stupeň","","derece"],
   ["březen, duben","","mart, nisan"],
   ["příští","","gelecek"],
-  ["V pondělí prší.","","Pazartesi yağmur yağıyor."],
+  ["Fouká vítr.","","Rüzgâr esiyor."],
   ["Je minus deset!","","Eksi on derece!"],
   ["Kdy je jaro?","","İlkbahar ne zaman?"],
   ["Nový týden.","","Yeni bir hafta."]
@@ -249,7 +249,7 @@ const PSETS = [
   ["Ahoj, kolego!","","Selam meslektaşım!"],
   ["Bratr hraje hokej.","","Erkek kardeşim hokey oynuyor."],
   ["Mám české jméno.","","Çek bir ismim var."],
-  ["Má rodinu?","","Ailesi var mı?"]
+  ["Dvě sestry.","","İki kız kardeş."]
  ]
 },
 {
@@ -264,10 +264,10 @@ const PSETS = [
   ["šunka","","jambon"],
   ["vajíčko","","yumurta"],
   ["saka, šaty","","ceketler, elbiseler"],
-  ["Tleskáš mezi větami!","","Bölümler arasında alkışlıyorsun!"],
-  ["Chlebíčky jsou krásné.","","Chlebíčekler çok güzel."],
+  ["Netleskám, slibuju!","","Alkışlamıyorum, söz!"],
+  ["Housle jsou fantastické.","","Keman harika."],
   ["A druhá polovina?","","Peki ikinci yarı?"],
-  ["Tak, přestávka!","","Evet, ara!"]
+  ["Dvacet minut.","","Yirmi dakika."]
  ]
 },
 {
@@ -277,13 +277,13 @@ const PSETS = [
   ["je devět hodin","","saat dokuz"],
   ["ve dvě","","ikide"],
   ["čtvrt na deset","","dokuzu çeyrek geçe"],
-  ["půl hodiny","","yarım saat"],
+  ["Zasedačka je volná.","","Toplantı odası boş."],
   ["včera večer","","dün akşam"],
   ["schůzka","","toplantı"],
   ["mít čas","","vakti olmak"],
   ["přesně","","tam, tam zamanında"],
-  ["Kdy je schůzka?","","Toplantı ne zaman?"],
-  ["Přesně v deset.","","Tam onda."],
+  ["Klient je důležitý.","","Müşteri önemli."],
+  ["Prezentace je hotová.","","Sunum hazır."],
   ["Dobře, rozumím.","","Tamam, anladım."],
   ["Ráno běhám.","","Sabahları koşuyorum."]
  ]
@@ -300,7 +300,7 @@ const PSETS = [
   ["šatna","","vestiyer"],
   ["labuť","","kuğu"],
   ["tančit","","dans etmek"],
-  ["Zase pozdě!","","Yine geç!"],
+  ["Místa jsou nahoře.","","Yerler yukarıda."],
   ["Kolik stojí program?","","Program ne kadar?"],
   ["Vím to!","","Biliyorum!"],
   ["To je divadlo!","","Burası tiyatro!"]
@@ -320,7 +320,7 @@ const PSETS = [
   ["pasáž","","pasaj"],
   ["Kde je pokladna?","","Gişe nerede?"],
   ["Reklamy už běží!","","Reklamlar başladı bile!"],
-  ["A v neděli?","","Peki pazar?"],
+  ["Staré kino.","","Eski sinema."],
   ["Lístky mám.","","Biletler bende."]
  ]
 },
@@ -336,9 +336,9 @@ const PSETS = [
   ["pračka","","çamaşır makinesi"],
   ["ach jo","","off, ah"],
   ["kdy máš volno?","","ne zaman boşsun?"],
-  ["Kdy je snídaně?","","Kahvaltı ne zaman?"],
+  ["Nemáme smetanu.","","Kremamız yok."],
   ["Nádobí umyju večer.","","Bulaşığı akşam yıkarım."],
-  ["Dohoda! Co vaříš?","","Anlaştık! Ne pişiriyorsun?"],
+  ["Dohoda!","","Anlaştık!"],
   ["Napiš nákupní seznam.","","Alışveriş listesi yaz."]
  ]
 },
@@ -372,9 +372,9 @@ const PSETS = [
   ["déšť","","yağmur"],
   ["je krásně","","hava çok güzel"],
   ["jet","","gitmek"],
-  ["Děkuju. Kam jedeme?","","Teşekkürler. Nereye gidiyoruz?"],
+  ["Kolik stojí kolo?","","Bisiklet ne kadar?"],
   ["Je to daleko?","","Uzak mı?"],
-  ["Rovně… a potom?","","Dümdüz… ya sonra?"],
+  ["Helma, prosím.","","Kask, lütfen."],
   ["Doleva, potom doprava.","","Sola, sonra sağa."]
  ]
 },
@@ -390,7 +390,7 @@ const PSETS = [
   ["dýchejte zhluboka","","derin nefes alın"],
   ["neschopenka","","hastalık raporu"],
   ["hodně pít","","bol sıvı almak"],
-  ["Mám horečku.","","Ateşim var."],
+  ["Antibiotika nepotřebujete.","","Antibiyotiğe ihtiyacınız yok."],
   ["Nádech, výdech.","","Nefes al, nefes ver."],
   ["Kolo a déšť…","","Bisiklet ve yağmur…"],
   ["Co mám dělat?","","Ne yapmalıyım?"]
@@ -428,7 +428,7 @@ const PSETS = [
   ["máš chvilku?","","bir dakikan var mı?"],
   ["Jak se máš?","","Nasılsın?"],
   ["To bude oslava!","","Bu bir kutlama olacak!"],
-  ["Kde bude oslava?","","Parti nerede olacak?"],
+  ["Máma nic neví.","","Annem hiçbir şey bilmiyor."],
   ["Pojedeme vlakem.","","Trenle gideceğiz."]
  ]
 },
@@ -443,11 +443,11 @@ const PSETS = [
   ["ach ne","","ah hayır"],
   ["nastupovat","","binmek"],
   ["plný","","dolu, kalabalık"],
-  ["zastávka","","durak"],
+  ["revizor","","kontrolör, biletçi"],
   ["Kde vystupujeme?","","Nerede iniyoruz?"],
   ["Jezdíš autobusem?","","Otobüsle mi gidiyorsun?"],
   ["Ano. Dobrý trénink!","","Evet. İyi antrenman!"],
-  ["Rychle, nastupuj!","","Çabuk, bin!"]
+  ["Rychle, pojď!","","Çabuk, gel!"]
  ]
 },
 {
@@ -458,7 +458,7 @@ const PSETS = [
   ["řízek","","şnitzel"],
   ["překvapený","","şaşırmış"],
   ["sfouknout svíčky","","mumları üflemek"],
-  ["svíčka","","mum"],
+  ["dárek","","hediye"],
   ["všichni","","herkes"],
   ["průvodčí","","kondüktör"],
   ["poštou","","postayla"],
@@ -480,9 +480,9 @@ const PSETS = [
   ["chytrý","","akıllı, akıllıca"],
   ["ještě jedno","","bir tane daha"],
   ["zvlášť, nebo dohromady?","","ayrı mı, birlikte mi?"],
-  ["Kolik stojí pivo?","","Bira ne kadar?"],
+  ["Na zdraví!","","Şerefe!"],
   ["Co to je?","","O ne?"],
-  ["Třetí pivo!","","Üçüncü bira!"],
+  ["Spropitné, deset procent.","","Bahşiş, yüzde on."],
   ["Tak zaplatíme?","","Ödeyelim mi?"]
  ]
 },
@@ -498,7 +498,7 @@ const PSETS = [
   ["vchod","","giriş"],
   ["minulý měsíc","","geçen ay"],
   ["zůstat","","kalmak"],
-  ["Jenom měsíc.","","Sadece bir ay."],
+  ["Klientka je spokojená.","","Müşteri memnun."],
   ["Děkuji, těším se.","","Teşekkür ederim, sabırsızlanıyorum."],
   ["Kolik bytů?","","Kaç daire?"],
   ["Kdy bude hotový?","","Ne zaman hazır olacak?"]
@@ -513,12 +513,12 @@ const PSETS = [
   ["úspěch","","başarı"],
   ["před měsícem","","bir ay önce"],
   ["přesně tak","","aynen öyle"],
-  ["líbit se","","hoşa gitmek"],
+  ["studenti","","öğrenciler"],
   ["co se vám líbí?","","neyi seviyorsunuz?"],
   ["nejvíc","","en çok"],
   ["{g:Byla|Byl} jsem nervózní.","","Çok heyecanlıydım."],
   ["Bez papíru!","","Kâğıtsız!"],
-  ["Jenom dvě chyby!","","Sadece iki hata!"],
+  ["Perfektní!","","Mükemmel!"],
   ["Slovník potřebuju!","","Sözlüğe ihtiyacım var!"]
  ]
 }

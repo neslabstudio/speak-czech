@@ -14,7 +14,7 @@ CEVIRI.en.P={
   "sorry",
   "Hello!",
   "I run every morning.",
-  "Sorry, I don't understand.",
+  "I live upstairs.",
   "That's good."
  ]
 },
@@ -31,7 +31,7 @@ CEVIRI.en.P={
   "bill",
   "What is it?",
   "Honey! Medovník, please.",
-  "With milk, please.",
+  "Without sugar.",
   "Water is free."
  ]
 },
@@ -47,9 +47,9 @@ CEVIRI.en.P={
   "forty",
   "sixty, seventy, eighty",
   "How many beers?",
-  "How much is the cheese?",
+  "Cheese and butter.",
   "Good. Do you have apples?",
-  "A kilo of apples, please."
+  "Ten eggs."
  ]
 },
 4:{
@@ -63,9 +63,9 @@ CEVIRI.en.P={
   "keys",
   "kitchen",
   "bedroom",
-  "The sofa in the kitchen?!",
+  "A box of books.",
   "Is that a picture?",
-  "You have a sofa.",
+  "A mug for you.",
   "Where is the milk?"
  ]
 },
@@ -99,7 +99,7 @@ CEVIRI.en.P={
   "twelve",
   "How much is a ticket?",
   "A hundred and twenty crowns?",
-  "A monthly ticket?",
+  "Three stations.",
   "Ninety minutes, please."
  ]
 },
@@ -115,8 +115,8 @@ CEVIRI.en.P={
   "cat",
   "always",
   "Slowly, please! I don't understand.",
-  "The cat is beautiful!",
-  "I don't know why.",
+  "Fat and lazy.",
+  "He's at home.",
   "Beer and sausage."
  ]
 },
@@ -131,10 +131,10 @@ CEVIRI.en.P={
   "teacher",
   "to teach",
   "Czech",
-  "What a beautiful river!",
+  "That's beautiful!",
   "That's expensive!",
   "You're always hungry!",
-  "Who teaches Czech?"
+  "A course for foreigners."
  ]
 },
 9:{
@@ -149,7 +149,7 @@ CEVIRI.en.P={
   "dumbbells, weights",
   "stomach",
   "How much is entry?",
-  "Do you go often?",
+  "Yoga for the back.",
   "Coffee? In the weights room?",
   "Today at seven."
  ]
@@ -174,7 +174,7 @@ CEVIRI.en.P={
 11:{
  t:"Days of the week (v pondělí, ve středu…); weather: prší, sněží, fouká vítr, svítí slunce, je zima / teplo; seasons",
  p:[
-  "weather",
+  "winter; cold",
   "what's the weather like?",
   "Monday, Tuesday, Wednesday",
   "Friday, Saturday, Sunday",
@@ -182,7 +182,7 @@ CEVIRI.en.P={
   "degree",
   "March, April",
   "next",
-  "It's raining on Monday.",
+  "It's windy.",
   "It's minus ten!",
   "When is spring?",
   "A new week."
@@ -236,7 +236,7 @@ CEVIRI.en.P={
   "Hi, colleague!",
   "My brother plays hockey.",
   "I have a Czech name.",
-  "Does he have a family?"
+  "Two sisters."
  ]
 },
 15:{
@@ -250,10 +250,10 @@ CEVIRI.en.P={
   "ham",
   "egg",
   "jackets, dresses",
-  "You're clapping between movements!",
-  "The open sandwiches look lovely.",
+  "I won't clap, I promise!",
+  "The violins are fantastic.",
   "And the second half?",
-  "Right, the interval!"
+  "Twenty minutes."
  ]
 },
 16:{
@@ -262,13 +262,13 @@ CEVIRI.en.P={
   "it's nine o'clock",
   "at two",
   "a quarter past nine",
-  "half an hour",
+  "The meeting room is free.",
   "last night",
   "meeting",
   "to have time",
   "exactly, on time",
-  "When is the meeting?",
-  "At ten sharp.",
+  "The client is important.",
+  "The presentation is ready.",
   "OK, I understand.",
   "I run in the mornings."
  ]
@@ -284,7 +284,7 @@ CEVIRI.en.P={
   "cloakroom",
   "swan",
   "to dance",
-  "Late again!",
+  "The seats are upstairs.",
   "How much is the programme?",
   "I know!",
   "This is the theatre!"
@@ -303,7 +303,7 @@ CEVIRI.en.P={
   "passage, arcade",
   "Where is the ticket office?",
   "The ads are already on!",
-  "And on Sunday?",
+  "An old cinema.",
   "I have the tickets."
  ]
 },
@@ -318,9 +318,9 @@ CEVIRI.en.P={
   "washing machine",
   "oh no",
   "when are you free?",
-  "When is breakfast?",
+  "We have no cream.",
   "I'll wash the dishes tonight.",
-  "Deal! What are you cooking?",
+  "Deal!",
   "Write a shopping list."
  ]
 },
@@ -352,9 +352,9 @@ CEVIRI.en.P={
   "rain",
   "it's lovely",
   "to go",
-  "Thank you. Where are we going?",
+  "How much is the bike?",
   "Is it far?",
-  "Straight on… and then?",
+  "A helmet, please.",
   "Left, then right."
  ]
 },
@@ -369,7 +369,7 @@ CEVIRI.en.P={
   "breathe deeply",
   "sick note",
   "to drink a lot",
-  "I have a temperature.",
+  "You don't need antibiotics.",
   "Breathe in, breathe out.",
   "A bike and rain…",
   "What should I do?"
@@ -405,7 +405,7 @@ CEVIRI.en.P={
   "do you have a moment?",
   "How are you?",
   "That'll be a party!",
-  "Where will the party be?",
+  "Mum knows nothing.",
   "We'll go by train."
  ]
 },
@@ -419,11 +419,11 @@ CEVIRI.en.P={
   "oh no",
   "to get on",
   "full",
-  "stop",
+  "ticket inspector",
   "Where do we get off?",
   "Do you go by bus?",
   "Yes. Good exercise!",
-  "Quick, get on!"
+  "Quick, come on!"
  ]
 },
 26:{
@@ -433,7 +433,7 @@ CEVIRI.en.P={
   "schnitzel",
   "surprised",
   "to blow out the candles",
-  "candle",
+  "present, gift",
   "everybody",
   "train conductor",
   "by post",
@@ -454,9 +454,9 @@ CEVIRI.en.P={
   "clever",
   "one more",
   "separately or together?",
-  "How much is a beer?",
+  "Cheers!",
   "What is it?",
-  "The third beer!",
+  "Tip, ten per cent.",
   "Shall we pay?"
  ]
 },
@@ -471,7 +471,7 @@ CEVIRI.en.P={
   "entrance",
   "last month",
   "to stay",
-  "Only a month.",
+  "The client is happy.",
   "Thank you, I'm looking forward to it.",
   "How many flats?",
   "When will it be ready?"
@@ -485,12 +485,12 @@ CEVIRI.en.P={
   "success",
   "a month ago",
   "exactly",
-  "to like",
+  "students",
   "what do you like?",
   "most",
   "I was nervous.",
   "Without notes!",
-  "Only two mistakes!",
+  "Perfect!",
   "I need a dictionary!"
  ]
 }

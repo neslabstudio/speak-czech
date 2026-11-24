@@ -198,6 +198,18 @@ ls.each do |l|
     hata("#{yer}: #{k} kelime (kalıp değilse en çok 3)") if k > 3 && !SOYLE_KALIPLAR.include?(s['cs'])
   end
 end
+# bir destede aynı kelime iki kez geçmez (2026-11-24): sözlük hâline göre (učit / učí aynı kelime);
+# cümlelerde kaçınılmaz olan yardımcı kelimeler sayılmaz
+SOYLE_SERBEST = %w[být bude mít v ve na a to se si já ty co kdy kde jak tak ano ne].freeze
+soz_lemma = sz[:otomatik][:lemma].merge(sz[:elle][:lemma])
+ls.each do |l|
+  yerler = Hash.new { |h, k| h[k] = [] }
+  l['speak'].each_with_index do |s, i|
+    kelimeler(ac(s['cs'], 'f')).map { |w| (soz_lemma[w] ? soz_lemma[w][0] : w).downcase.split.first }.uniq
+                                .each { |k| yerler[k] << i unless SOYLE_SERBEST.include?(k) }
+  end
+  yerler.each { |k, is| hata("ders #{l['no']} Söyle: \"#{k}\" #{is.size} kartta (#{is.join(', ')})") if is.size > 1 }
+end
 
 # ---------------------------------------------------------------- 4. dinleme süresi
 ls.each do |l|
