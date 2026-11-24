@@ -168,13 +168,24 @@ lemmalar.each do |l, x|
   hata("#{yer}: tr ya da en boş") if bos?(x['tr']) || bos?(x['en'])
   hata("#{yer}: durum taslak ya da onayli olmalı") unless DURUM.include?(x['durum'])
 end
-sz[:cozulmeyen].each { |s| hata("sozluk-ek.json: sözlük hâli bulunamadı (lemmalar'a ya da kelime listesine ekle): #{s}") }
+# sözlük hâli çözülemeyen giriş yalnızca biçim müfredatta geçiyorsa hata (ek bütün müfredat için yazıldı)
+sz[:cozulmeyen].each do |s|
+  hata("sozluk-ek.json: sözlük hâli bulunamadı (lemmalar'a ya da kelime listesine ekle): #{s}") if ilk.key?(s.split(' → ').first)
+end
 taslak = (ek['kelimeler'] || {}).values.count { |x| x['durum'] == 'taslak' } + lemmalar.values.count { |x| x['durum'] == 'taslak' }
 
 # ---------------------------------------------------------------- Söyle kartları
-# proje sahibinin kararı (2026-11-21): dikte özel isimleri iyi algılamıyor, uzun cümle sesli okunmuyor.
-# Söyle'de özel isim yok; kalıp olmayan kart en çok 3 kelime. 3 kelimeden uzun kalıplar burada sayılır.
-SOYLE_KALIPLAR = ['v roce šedesát osm', 'za pět minut sedm', 'bolí mě v krku', 'co se vám líbí?'].freeze
+# proje sahibinin kuralları (2026-11-21, 2026-11-24; docs/ders-haritasi.md):
+# - özel isim yok (dikte özel isimleri iyi algılamıyor);
+# - kart en çok 3 kelime; sayı içeren kalıplar ve SOYLE_UZUN'daki sık kalıplar daha uzun olabilir;
+# - bir derste en çok iki selamlaşma kartı;
+# - tek kelimelik bir kart aynı destedeki başka bir kartın içinde tekrar etmez (iki kalıp kelime paylaşabilir);
+# - ders başına 17–21 yeni kelime: kart sayısı, zıt çift kartları ("nahoře, dole") iki sayılır.
+SOYLE_UZUN = ['co se vám líbí?', 'bolí mě v krku'].freeze
+SAYILAR = %w[jeden jedna jedno dva dvě tři čtyři pět šest sedm osm devět deset jedenáct dvanáct třináct čtrnáct patnáct
+             šestnáct sedmnáct osmnáct devatenáct dvacet třicet čtyřicet padesát šedesát sedmdesát osmdesát devadesát
+             sto sta stě set tisíc půl čtvrt jedné osmi pěti deseti šesti šedesát].freeze
+SELAMLASMA = ['dobré ráno', 'dobrý den', 'dobrý večer', 'dobrou noc', 'na shledanou', 'ahoj'].freeze
 # özel isim: metinlerde cümle ortasında büyük harfle geçen kelimeler (Češi gibi halk adları hariç)
 ozel = Set.new
 ls.each do |l|
@@ -195,20 +206,84 @@ ls.each do |l|
     isim = kelimeler(s['cs'].gsub(/\{[^{}]*\}/, ' ')) & ozel.to_a
     hata("#{yer}: özel isim: #{isim.join(', ')}") if isim.any?
     k = s['cs'].gsub(/\{[^{}]*\}/, 'X').scan(/\p{L}+/).size
-    hata("#{yer}: #{k} kelime (kalıp değilse en çok 3)") if k > 3 && !SOYLE_KALIPLAR.include?(s['cs'])
+    sayili = (kelimeler(s['cs']) & SAYILAR).any?
+    hata("#{yer}: #{k} kelime (en çok 3; sayılı ya da sık kalıp değil)") if k > 3 && !sayili && !SOYLE_UZUN.include?(s['cs'])
   end
+  selam = l['speak'].count { |s| SELAMLASMA.include?(s['cs'].downcase.sub(/[!?.]+\z/, '')) }
+  hata("ders #{l['no']} Söyle: #{selam} selamlaşma kartı (en çok 2)") if selam > 2
+  cift = l['speak'].count { |s| s['cs'] =~ /\A[^\s,?!]+, [^\s,?!]+\z/ }
+  sayi = l['speak'].size + cift
+  hata("ders #{l['no']}: #{sayi} yeni kelime (17–21 olmalı)") unless (17..21).cover?(sayi)
 end
-# bir destede aynı kelime iki kez geçmez (2026-11-24): sözlük hâline göre (učit / učí aynı kelime);
+# tek kelimelik kart aynı destede başka bir kartın içinde tekrar etmez: sözlük hâline göre (učit / učí aynı kelime);
 # cümlelerde kaçınılmaz olan yardımcı kelimeler sayılmaz
 SOYLE_SERBEST = %w[být bude mít v ve na a to se si já ty co kdy kde jak tak ano ne].freeze
 soz_lemma = sz[:otomatik][:lemma].merge(sz[:elle][:lemma])
+lem = ->(w) { (soz_lemma[w] ? soz_lemma[w][0] : w).downcase.split.first }
 ls.each do |l|
   yerler = Hash.new { |h, k| h[k] = [] }
+  tek = {}
   l['speak'].each_with_index do |s, i|
-    kelimeler(ac(s['cs'], 'f')).map { |w| (soz_lemma[w] ? soz_lemma[w][0] : w).downcase.split.first }.uniq
-                                .each { |k| yerler[k] << i unless SOYLE_SERBEST.include?(k) }
+    ws = kelimeler(ac(s['cs'], 'f'))
+    tek[i] = ws.size == 1
+    ws.map(&lem).uniq.each { |k| yerler[k] << i unless SOYLE_SERBEST.include?(k) }
   end
-  yerler.each { |k, is| hata("ders #{l['no']} Söyle: \"#{k}\" #{is.size} kartta (#{is.join(', ')})") if is.size > 1 }
+  yerler.each do |k, is|
+    next unless is.size > 1 && is.any? { |i| tek[i] }
+    hata("ders #{l['no']} Söyle: \"#{k}\" #{is.size} kartta (#{is.map { |i| l['speak'][i]['cs'] }.join(' / ')})")
+  end
+end
+
+# ---------------------------------------------------------------- Oku sınırları ve öğretilmemiş kelime
+# Oku en çok 17 satır ve 30 cümle; satırda en çok 2 cümle, cümlede en çok 8 kelime.
+cumleler = ->(s) { s.gsub(/\{[^{}]*\}/, 'X').split(/(?<=[.!?…])\s+/).map(&:strip).reject(&:empty?) }
+etiketsiz = ->(s) { s.sub(/\A[^:„]{2,20}:\s*/, '') }
+ls.each do |l|
+  r = l['reading']
+  hata("ders #{l['no']} Oku: #{r.size} satır (en çok 17)") if r.size > 17
+  c = r.sum { |x| cumleler.(x['cs']).size }
+  hata("ders #{l['no']} Oku: #{c} cümle (en çok 30)") if c > 30
+  r.each_with_index do |x, i|
+    cc = cumleler.(x['cs'])
+    hata("ders #{l['no']} Oku satır #{i + 1}: #{cc.size} cümle (en çok 2)") if cc.size > 2
+    cc.each { |cu| k = cu.scan(/\p{L}+/).size; hata("ders #{l['no']} Oku satır #{i + 1}: #{k} kelimelik cümle (en çok 8)") if k > 8 }
+  end
+end
+# Oku, Dinle, sorular ve cevaplardaki her kelime ya bu dersin ya önceki derslerin kelime listesinde (sözlük hâline göre ya da
+# aynı kökle: bydlím → bydlí); kişi ve yer adları hariç.
+isimler = Set.new(ozel) + HERO_ACIK.values.flat_map { |h| [h[:ad], *h[:c].values] }.map(&:downcase)
+m['characters'].each { |c| kelimeler(c['name'].gsub(/\{[^{}]*\}/, ' ')).each { |w| isimler << w } }
+ogretilen = Set.new
+ogr_lemma = Set.new
+kok = ->(w) { sade(w)[0, 5] }
+ogr_kok = Set.new
+ls.each do |l|
+  (l['words'] + l['listening']['words'] + l['speak']).each do |w|
+    %w[f m].each { |g| kelimeler(ac(w['cs'], g)).each { |t| ogretilen << t; ogr_lemma << lem.(t); ogr_kok << kok.(t) if t.size >= 5 } }
+  end
+  metin = l['reading'].map { |x| etiketsiz.(x['cs']) } + l['listening']['lines'].map { |x| x['cs'] } +
+          l['readingQuestions'].flat_map { |x| [x['cs'], *x['answers']] } + l['trueFalse'].map { |x| etiketsiz.(x['cs']) } +
+          l['writing'].flat_map { |x| x['answers'] } + l['listening']['questions'].flat_map { |x| x['options'] }
+  yok = metin.flat_map { |s| %w[f m].flat_map { |g| kelimeler(ac(s, g)) } }.uniq.reject do |w|
+    isimler.include?(w) || ogretilen.include?(w) || ogr_lemma.include?(lem.(w)) || (w.size >= 5 && ogr_kok.include?(kok.(w)))
+  end
+  hata("ders #{l['no']}: öğretilmemiş kelime: #{yok.join(', ')}") if yok.any?
+end
+
+# ---------------------------------------------------------------- hitap
+# ty yalnızca Jakub (J) ve Klára (K) ile; herkesle vy. Konuşan Jakub ya da Klára ise "vy" biçimleri, değilse "ty"
+# biçimleri aranır (Oku metni).
+SAMIMI_IZ = /(?<!\p{L})(ty|tě|tebe|tobě|tvůj|tvoje|tvoji|ahoj|jsi|\p{L}+š)(?!\p{L})/i
+RESMI_IZ = /(?<!\p{L})(vy|vás|vám|váš|vaše|\p{L}+te)(?!\p{L})/i
+ls.each do |l|
+  diger = l['reading'].map { |x| x['speaker'] }.uniq - ['S']
+  samimi = !diger.empty? && (diger - %w[J K]).empty?
+  l['reading'].each_with_index do |x, i|
+    t = etiketsiz.(x['cs']).gsub(/\{[^{}]*\}/, ' ')
+    bul = t.scan(samimi ? RESMI_IZ : SAMIMI_IZ).flatten.reject { |w| isimler.include?(w.downcase) }
+    next if bul.empty?
+    hata("ders #{l['no']} Oku satır #{i + 1}: #{samimi ? 'samimi konuşmada vy' : 'resmî konuşmada ty'} (#{bul.join(', ')})")
+  end
 end
 
 # ---------------------------------------------------------------- 4. dinleme süresi
