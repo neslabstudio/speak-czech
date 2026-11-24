@@ -1,261 +1,310 @@
 # Ders haritası (taslak, onay bekliyor)
 
-Yeni müfredatın iskeleti: 29 ders → **40 ders**. Henüz içerik yazılmadı; bu harita onaylanınca önce ilk 4–5 ders
-yazılıp deneme sayfasında denenir.
+Yeni müfredatın iskeleti: 29 ders → **38 ders**. Pilot (ilk 5 ders) bu haritaya göre yeniden yazılacak; harita onaylanınca
+önce ilk 5 ders yazılıp deneme sayfasında denenir.
 
-## Kurallar (proje sahibinin kararları, 2026-11-24)
+## Yaklaşım (proje sahibinin kararı, 2026-11-24)
+
+- **Amaç öğretmek; hikâye araç.** Omurga, Çekçe öğrenmeye başlayan birinin izlediği yol: *být* ve şahıs zamirleri →
+  cinsiyet (*ten, ta, to*) → şimdiki zaman → sayılar → *-i hâli* → *v / na* → olumsuzluk → saat ve günler → *líbí se mi* →
+  *kam? do / na* → çoğul → *moct, muset* → dönüşlü fiiller → *mi / mě* → yön → araçla (*tramvají*) → kibar rica →
+  geçmiş zaman → gelecek zaman.
+- **Sahneler Prag'ın günlük hayatından** ve ana uygulamadan: koşu, yoga, metro, tramvay, Náplavka, seramik, galeri,
+  Ulusal Tiyatro, Rudolfinum, sinema, müze, bisiklet, birahane. Kültür ve sanat dersleri şehre dair küçük bir fikir verir.
+- **Her ders bağımsız.** Kahraman ve kadro aynı, ama hiçbir ders öncekinin devamı değil; art arda iki ders aynı yerde ya da
+  aynı kişiyle geçmez.
+- **Ana uygulamanın içeriğinin yaklaşık %70'i kalır:** günde ~27 kelime → 17–21, Oku ~45 cümle → en çok 30. Ayrıntı ve
+  yan konular çıkar (aşağıda liste).
+
+## Kurallar
 
 - **Kelime:** ders başına 17–21 yeni kelime. Bir kelime = bir sözlük hâli ya da 2–3 kelimelik bir kalıp; *nový / nová*
-  gibi eril / dişil çiftleri tek sayılır. Kelime çıkarmak yerine ders eklendi.
+  gibi eril / dişil çiftleri tek sayılır.
+- **Sohbet:** tam ve karşılıklı. Temel sorular (adın ne, kaç yaşındasın, ne iş yapıyorsun, nerelisin, nerede oturuyorsun)
+  sohbetin içinde sorulur, tam cümleyle cevaplanır ve *A vy? / A ty?* ile geri sorulur. Kimse sormadan bilgi verilmez
+  ("Jsem architektka." ancak soru gelince). Kısa, eksiltili replik ve cevap yok: *Ano, trochu.* değil, *Mluvím trochu
+  česky.* Cevap, dersin kalıbını tekrar eder.
+- **Oku:** en çok 17 satır, toplam en çok 30 cümle; bir satırda en çok 2 cümle, cümle 4–8 kelime. Gereksiz replik yok
+  ("Prosím, Bobíku!", "Ha ha", konu dışı şakalar, "Proto máte české jméno" gibi yorumlar). Bir konuşmaya çok ayrıntı ya da
+  ileri seviye bilgi yığılmaz.
 - **Söyle:** dersin bütün yeni kelimeleri ve 2–3 kelimelik kalıpları (*kolik je hodin?*, *jaké je počasí?*). Kalıp ezberlemek
   önemli. 3 kelimeden uzun kalıp yalnızca sayı içeriyorsa (*za pět minut sedm*, *v roce šedesát osm*) ya da çok kullanılan
-  bir kalıpsa (*co se vám líbí?*, *bolí mě v krku*); bunun dışında uzun satır yok. Zıt kelimeler tek kartta (*nahoře ↔ dole*): akılda daha kalıcı. Tek kelimelik bir
-  kart, aynı destedeki bir kalıbın içinde tekrar etmez (*promiňte* + *Promiňte, nerozumím* olmaz); iki kalıp aynı soru
-  kelimesini paylaşabilir (*kolik je hodin?*, *v kolik?*). Söyle'de hiçbir özel isim yok: kişi, kedi, köpek, sokak, durak,
-  semt, kurum, ülke (Konu'da olabilir). Kartta "/" ya da "↔" yok (ses bu işaretleri okur): eril / dişil çift kullanıcının
-  seçtiği biçimle gelir (*{architektka|architekt}*), zıt çift ve sayı biçimleri virgülle yazılır (*nahoře, dole*;
-  *dva, dvě*). Kelime listesinde iki biçim de görünür.
-- **Selamlaşma:** yalnızca gerektiği yerde (ilk karşılaşma, bir mekâna girip çıkma, Çek âdeti olan yerler); her konuşma
-  selamla başlayıp vedalaşmayla bitmek zorunda değil. Bir derste en çok iki selamlaşma kartı.
-- **Oku:** en çok 17 satır, toplam en çok 30 cümle. Bir satırda en çok 2 kısa cümle; ilk derslerde her satır tek bilgi.
-  Gereksiz replik yok ("Prosím, Bobíku!", "Ha ha", konu dışı şakalar, "Proto máte české jméno" gibi yorumlar).
-- **Öğretilmemiş kelime yok:** Oku ve Dinle'deki her kelime ya o dersin listesinde ya önceki derslerde; istisna kişi ve
-  yer adları (Söyle'de yine olmaz).
-- **Hitap:** *ty* yalnızca Jakub (ev arkadaşı) ve Klára (arkadaş; samimi konuşmayı ilk karşılaşmada Klára başlatır).
-  Herkesle *vy*: Nováková, garson, Věra, Tomáš, pan Dvořák, Petr (öğretmen), doktor, müşteri. "Můžeme si tykat?" gibi
-  cümleler hiçbir derste yok.
-- **Dinle:** tek kişinin 30–40 sn anlatımı kalır; aynı kelime kuralı geçerli.
+  bir kalıpsa (*kolik je ti let?*, *co se vám líbí?*, *bolí mě v krku*). Zıt kelimeler tek kartta (*nahoře ↔ dole*). Tek
+  kelimelik bir kart aynı destedeki bir kalıbın içinde tekrar etmez; iki kalıp aynı soru kelimesini paylaşabilir. Söyle'de
+  hiçbir özel isim yok: kişi, kedi, köpek, sokak, durak, semt, kurum, ülke (Konu'da olabilir). Kartta "/" ya da "↔" yok
+  (ses bu işaretleri okur): eril / dişil çift kullanıcının seçtiği biçimle gelir (*{architektka|architekt}*), zıt çift ve
+  sayı biçimleri virgülle yazılır (*nahoře, dole*; *dva, dvě*). Kelime listesinde iki biçim de görünür.
+- **Selamlaşma:** yalnızca gerektiği yerde (ilk karşılaşma, bir mekâna girip çıkma, Çek âdeti olan yerler); bir derste en
+  çok iki selamlaşma kartı.
+- **Öğretilmemiş kelime yok:** Oku, Dinle, sorular ve Yaz'daki her kelime ya o dersin listesinde ya önceki derslerde;
+  istisna kişi ve yer adları (Söyle'de yine olmaz).
+- **Hitap:** *ty* yalnızca Jakub (ev arkadaşı) ve Klára (Jakub'un kız kardeşi; samimi konuşmayı ilk karşılaşmada kendisi
+  başlatır). Herkesle *vy*: Nováková, garson, Věra, Tomáš, pan Dvořák, Petr (öğretmen), doktor. "Můžeme si tykat?" gibi
+  cümleler hiçbir derste yok. Yaşlı birine yaş sorulmaz.
+- **Dinle:** tek kişinin 30–40 sn anlatımı; aynı kelime kuralı geçerli.
 
-Kelime listelerinde **(yeni)** yazan kelimeler bugünkü müfredatta yok; dersi 17'ye tamamlamak için önerildi. **↔** zıt
-kelimelerin tek kartta olduğunu gösterir (iki kelime sayılır, bir kart).
+Kelime listelerinde **(yeni)** yazan kelimeler ana uygulamada yok. **↔** zıt kelimelerin tek kartta olduğunu gösterir
+(iki kelime sayılır, bir kart).
 
 ## Dersler
 
-### 1. Merhaba! · Nováková (vy)
-- Sahne: Tereza / Martin Prag'daki ilk sabahında merdivende alt kat komşusuyla selamlaşıyor (eski sürümün 1. dersi gibi kısa).
-- Konu: Çekçe nasıl okunur? Harfler ve sesler
-- Kelimeler (17): dobré ráno · na shledanou · jmenuji se · jak se jmenujete? (yeni) · těší mě · paní · pan · prosím · děkuji · ano ↔ ne · promiňte · nerozumím · mluvíte česky? · trochu · to je · pes
+### 1. Yeni komşu · Nováková (vy)
+- Sahne: apartmanın merdiveni, Vinohrady. Alt kat komşusu Nováková Hanım köpeği Bobík'le.
+- Konu: Çekçe sesler · *jsem, jste* · tanışma
+- Sohbet: Vy jste nová sousedka? · Jak se jmenujete? → A vy? · Kde bydlíte? → A vy? · Odkud jste? → A vy? · Mluvíte česky?
+- Kelimeler (21): dobrý den · na shledanou · ano ↔ ne · nový / nová · soused / sousedka · jak se jmenujete? · jmenuji se · těší mě · a vy? · kde bydlíte? · nahoře ↔ dole · odkud jste? · jsem z… · mluvíte česky? · trochu · pes · můj / moje · paní · děkuji
 
-### 2. Odkud jste? · Nováková (vy)
-- Sahne: ertesi gün kapı önünde; nereli, ne iş yapıyor, nerede oturuyor. Her satır tek bilgi ("Jsem architektka.").
-- Konu: Tanışma: Odkud jste? Co děláte? Bydlím…
-- Kelimeler (17): odkud jste? · jsem z… · bydlím · nahoře ↔ dole · tady ↔ tam · soused / sousedka · nový / nová · co děláte? · architekt / architektka · učitel / učitelka · rohlík · běhat · každé ráno · jak se máte? · mám se dobře
+### 2. Ofiste ilk gün · Tomáš, pan Dvořák (vy)
+- Sahne: Anděl'deki mimarlık ofisi; Tomáš ekibi tanıtıyor.
+- Konu: *být* ve şahıs zamirleri: já jsem, on je, my jsme… · Kdo je to?
+- Sohbet: Vy jste nová architektka? → Ano, jsem architektka. A vy? · Co děláte? → Dělám makety. A vy? · Kdo je to? → To je pan Dvořák. On je šéf.
+- Kelimeler (21): já · ty · on · ona · my · vy · oni · být · kdo je to? · to je · architekt / architektka · co děláte? · maketa · pan · šéf · kolega / kolegyně · ateliér · pracuji v… · vítejte · taky · ale
 
-### 3. Kafede: sipariş · garson (vy)
-- Sahne: kahve ve çay siparişi.
-- Konu: -i hâli: kávu, vodu · dám si, chci
-- Kelimeler (20): dobrý den · kavárna · káva · čaj · voda · mléko · cukr · med · javorový sirup · co si dáte? · chtít · nebo · číšník · máte…? · máme ↔ nemáme · jenom · dobře · a · hned
+### 3. Yeni ev · Jakub (ty)
+- Sahne: Vinohrady'deki daire; ev arkadaşı Jakub odaları gösteriyor, ilk *ahoj*.
+- Konu: Cinsiyet: *ten, ta, to* · sıfat uyumu: velký pokoj, velká kuchyně, velké okno
+- Sohbet: Co je to? → To je ložnice. · Jaký je pokoj? → Pokoj je malý, ale hezký. · Je tady skříň?
+- Kelimeler (21): ahoj · byt · pokoj (yeni) · kuchyně · ložnice · koupelna · okno · dveře · postel · skříň · stůl · židle · gauč · lednice · ten / ta / to · co je to? · velký ↔ malý · hezký · tady ↔ tam
 
-### 4. Kafede: tatlı ve hesap · garson (vy)
-- Sahne: pasta, beğendiniz mi, hesap ve ödeme.
-- Konu: s ve bez: s mlékem, bez cukru
-- Kelimeler (18): s ↔ bez · dort · medovník · kousek · dobrý · výborný · lepší · dnes · zítra · ještě něco? · chutná vám? · zdarma · účet · platit · kartou · hotově · zpátky
+### 4. Çekçe kursu: ne yapıyorsunuz? · Petr (vy)
+- Sahne: Karlovo náměstí'deki dil okulu; ilk ders, herkes gününü anlatıyor.
+- Konu: Şimdiki zaman: *-ám, -ím*: dělám, běhám, čtu, cvičím
+- Sohbet: Co děláte ráno? → Ráno běhám v parku. A vy, pane učiteli? → Já ráno čtu. · Co děláte večer?
+- Kelimeler (19): dobré ráno · učitel / učitelka · student / studentka · kurz · čeština · promiňte · nerozumím · dělat · běhat · cvičit · číst · poslouchat · hudba · kreslit · ráno ↔ večer · každý den · v parku · doma
 
-### 5. Bakkalda: 1–10 · Věra (vy)
-- Sahne: ekmek, peynir, yumurta alışverişi.
-- Konu: Sayılar 1–10 · Kolik stojí?
-- Kelimeler (17): jeden / jedna / jedno · dva / dvě · tři · čtyři · pět · šest · sedm · osm · devět · deset · kolik stojí? · koruna · chleba · sýr · máslo · vejce · jablko
+### 5. Bakkalda: 0–10 · Věra (vy)
+- Sahne: köşedeki bakkal (potraviny); kasada Věra.
+- Konu: Sayılar 1–10 · *mít*: máte, máme · Kolik stojí?
+- Sohbet: Máte chleba? → Ano, máme. / Ne, nemáme. · Kolik stojí rohlík? → Rohlík stojí tři koruny.
+- Kelimeler (21): jeden / jedna / jedno · dva / dvě · tři · čtyři · pět · šest · sedm · osm · devět · deset · kolik stojí? · koruna · máte…? · máme ↔ nemáme · chleba · rohlík · sýr · vejce · jablko · prosím
 
-### 6. Bakkalda: onlar ve yüzler · Věra (vy)
-- Sahne: alışveriş listesi, kilo, bira, poşet, toplam.
-- Konu: 20–100 ve yüzler · mít: mám, máte, máme
-- Kelimeler (18): dvacet · třicet · čtyřicet · padesát · šedesát · sedmdesát · osmdesát · devadesát · sto (dvě stě, tři sta) · mít · potřebovat · seznam · kilo · pivo · taška · v akci · dohromady · hezký víkend
+### 6. Kafede · garson (vy)
+- Sahne: Vinohrady'de küçük bir kafe.
+- Konu: *-i hâli*: kávu, vodu · *chci, dám si* · nebo
+- Sohbet: Co si dáte? → Dám si kávu. · S mlékem, nebo bez mléka? · Ještě něco? → Ano, kousek dortu. · Platíte kartou, nebo hotově?
+- Kelimeler (21): kavárna · káva · čaj · voda · mléko · cukr · co si dáte? · dám si · chci · nebo · s ↔ bez · dobrý · dort · kousek · jenom · ještě něco? · účet · platit · kartou ↔ hotově
 
-### 7. Yeni ev: odalar · Jakub (ty)
-- Sahne: ev arkadaşı Jakub evi gösteriyor; ilk "ahoj".
-- Konu: Kde je…? Kde jsou…? · je / jsou
-- Kelimeler (17): ahoj · byt · kuchyně · ložnice · koupelna · pracovna · postel · skříň · gauč · stůl · židle · okno · dveře · lednice · velký ↔ malý · kde je…? / kde jsou…?
+### 7. Metroda · Jakub (ty)
+- Sahne: Náměstí Míru istasyonu, bilet makinesi.
+- Konu: Sayılar 11–30, bileşik sayılar (dvacet jedna) · *jet*: jedu, jedeš
+- Sohbet: Kam jedeš? → Jedu do práce. A ty? · Kolik stojí jízdenka? → Jízdenka stojí třicet korun.
+- Kelimeler (18): metro · stanice · linka · jízdenka · přestup · kam jedeš? (yeni) · do práce · jedenáct · dvanáct · třináct · čtrnáct · patnáct · šestnáct · sedmnáct · osmnáct · devatenáct · dvacet · třicet
 
-### 8. Yeni ev: kutular · Jakub (ty)
-- Sahne: taşınma kutuları açılıyor; neyin nerede olduğu.
-- Konu: Co je to? ten, ta, to · v / na / u
-- Kelimeler (17): krabice · lampa · hrnek · obraz · zrcadlo · klíče · kniha · co je to? · ten / ta / to · v · na · u · pro mě / pro tebe · tohle · aha · moment · doma
+### 8. Garda: Klára ile tanışma · Klára (ty)
+- Sahne: Hlavní nádraží; Klára Brno'dan geliyor, tren gecikmiş. Samimi konuşmayı Klára başlatır ("Ahoj! Já jsem Klára.").
+- Konu: *ty* ve *vy*: jsi / jste, děláš / děláte · Kolik je ti let? Je mi…
+- Sohbet: Jak se máš? → Mám se dobře. A ty? · Kolik je ti let? → Je mi třicet jedna. A tobě? · Co děláš? → Jsem grafička. A ty? · Odkud jsi? → A ty?
+- Kelimeler (17): jak se máš? · dobře ↔ špatně · kolik je ti let? (yeni) · je mi … let · a tobě? (yeni) · a ty? · co děláš? (yeni) · grafik / grafička · odkud jsi? · sestra · bratr · vlak · nádraží · zpoždění · kufr (yeni) · unavený / unavená
 
-### 9. Ofiste ilk gün · Tomáš, pan Dvořák (vy)
-- Sahne: mimarlık ofisinde tanışma; "Pracuji v ateliéru." burada kendi satırında.
-- Konu: být ve şahıs zamirleri · ty ve vy farkı
-- Kelimeler (18): já · ty · on · ona · my · vy · oni · být · kdo? · co? · ateliér · pracuji v… · kolega / kolegyně · šéf · vítejte · ale · taky · práce
+### 9. Kutular: nerede? · Jakub (ty)
+- Sahne: taşınma kutuları açılıyor.
+- Konu: Kde je…? · *v / na* + -de hâli: v krabici, na stole · pod, vedle, u
+- Sohbet: Kde je lampa? → Lampa je v krabici. · Kde jsou klíče? → Klíče jsou na stole.
+- Kelimeler (18): kde je…? · v · na · pod · vedle · u · krabice · lampa · hrnek · obraz · zrcadlo · klíče · kniha · telefon · tohle · moment · tvůj / tvoje · pro tebe
 
-### 10. Ofiste: maket · Tomáš (vy)
-- Sahne: maketin başında kahve; şef nasıl biri.
-- Konu: z Prahy, v Praze · můj, tvůj, váš
-- Kelimeler (19): můj / moje · tvůj / tvoje · váš / vaše · z · kafe · číslo · maketa · krásný · přísný · hodný · přítel · ráno · jasně · otázka · potom · vždycky · rychle · vysvětlit · spolupráce
+### 10. Spor salonunda: yoga · Tomáš (vy)
+- Sahne: ofisin yakınındaki spor salonu; Tomáš sabah yogaya gidiyor.
+- Konu: Sık yapılan şeyler: často, v sedm · vücut: hlava, ruka, noha
+- Sohbet: Cvičíte často? → Ano, cvičím jógu každé ráno. A vy? · Je to těžké? → Ne, je to lehké.
+- Kelimeler (17): posilovna · jóga · trénink · často · měsíční permanentka · vstup · činky · hlava · ruka · noha · záda · břicho · těžký ↔ lehký · opravdu? · v sedm · relax
 
-### 11. Metro · Jakub (ty)
-- Sahne: aylık bilet, hatlar, aktarma.
-- Konu: 11–19, bileşik sayılar, yüzler ve bin
-- Kelimeler (21): jedenáct · dvanáct · třináct · čtrnáct · patnáct · šestnáct · sedmnáct · osmnáct · devatenáct · dvacet jedna (bileşik) · čtyři sta / pět set · tisíc · metro · stanice · linka · jízdenka · minuta · hodina · přestup · výstup · jet (jedu)
+### 11. Akşam yemeği · Jakub, Klára (ty)
+- Sahne: evde akşam yemeği; kedi Micka.
+- Konu: Olumsuzluk *ne-*: nejím, nemám, není · *mít rád / ráda*
+- Sohbet: Máš hlad? → Ano, mám hlad. · Jíš maso? → Ne, nejím maso. Jsem vegetariánka. A ty? · Máš rád svíčkovou?
+- Kelimeler (17): jíst · pít · mít hlad · maso · klobása · vegetarián / vegetariánka · vařit · knedlík · svíčková · smetana · mrkev · cibule · hodně · mít rád / ráda · to není pravda · kočka · dobrou noc
 
-### 12. Ana garda: Klára geliyor · Klára, Jakub (ty)
-- Sahne: tren gecikiyor; Klára gelir ve samimi konuşmayı kendisi başlatır ("Ahoj! Já jsem Klára.").
-- Konu: Jak se máš? · kdy, proč, protože
-- Kelimeler (17): jak se máš? · špatně · kdy? · proč? · protože · vlak · hlavní nádraží · zpoždění · nevím · hrozný · unavený / unavená · pomalu · mluvit · česky · koláč · spát · kufr (yeni)
+### 12. Haftanın günleri · Nováková (vy)
+- Sahne: merdivende kısa sohbet; Nováková'nın haftası ve kahramanın haftası.
+- Konu: v pondělí, ve středu, o víkendu · dnes, zítra, včera
+- Sohbet: Co děláte v pondělí? → V pondělí pracuji. A vy? · Kdy jste doma? → Jsem doma v sobotu.
+- Kelimeler (18): pondělí · úterý · středa · čtvrtek · pátek · sobota · neděle · víkend · týden · příští · dnes ↔ zítra · včera · kdy? · obvykle · vždycky · někdy (yeni) · nikdy
 
-### 13. Evde akşam · Jakub, Klára (ty)
-- Sahne: akşam yemeği, kedi Micka; eski sürümün "Evde akşam" dersi gibi rahat bir sahne.
-- Konu: Olumsuzluk: ne- (nejím, nespí, není) · mít rád / ráda
-- Kelimeler (19): dobrou noc · jíst · mít rád / ráda · to není pravda · mít hlad · pít · maso · klobása · vegetarián / vegetariánka · líný / líná · kočka · tlustý / tlustá · vařit · smetana · mrkev · knedlík · svíčková · hodně · cibule
+### 13. Hava ve koşu · Jakub (ty)
+- Sahne: sabah pencereden hava; kahraman koşuya çıkacak mı?
+- Konu: Hava: prší, je zima, je teplo · *proč? protože*
+- Sohbet: Jaké je počasí? → Prší a je zima. · Proč neběháš? → Protože prší. · Kdy běháš? → Nevím.
+- Kelimeler (20): jaké je počasí? · prší · sněží · fouká vítr · svítí slunce · mlha · je zima ↔ je teplo · je krásně · stupeň · minus · horký · déšť · sníh · deštník · bunda · zase · proč? · protože · nevím
 
-### 14. Cumartesi pazarda · Jakub (ty)
-- Sahne: Vltava kıyısında çiftçi pazarı; yağmur, bisikletli bir tanıdık.
-- Konu: Sıfatın nötr hâli: drahé, dobré, perfektní
-- Kelimeler (17): trh · dlouho · řeka · drahý / drahé · celý · kolo · pozor! · mokrý · prší · každý den · perfektní · kamarád / kamarádka · říkat · plán · večer · obchod · nápad
+### 14. Aylar ve mevsimler · Petr (vy)
+- Sahne: kursta doğum günleri ve mevsimler; Kanada'da ve Prag'da kış.
+- Konu: v březnu, v zimě, na jaře · Kdy máte narozeniny?
+- Sohbet: Kdy máte narozeniny? → V březnu. A vy? → V listopadu. · Jaká je zima v Kanadě? → V zimě je minus dvacet.
+- Kelimeler (19): narozeniny · měsíc · rok · jaro · léto · podzim · zima · leden (yeni) · únor (yeni) · březen · duben · květen (yeni) · červen · červenec · srpen (yeni) · září (yeni) · říjen (yeni) · listopad · prosinec
 
-### 15. Çekçe kursu · Petr (vy)
-- Sahne: kursa kayıt; öğretmen Petr planı anlatıyor.
-- Konu: týden, za tři týdny · o Praze · pro vás
-- Kelimeler (18): dobrý večer · učit · kurz · čeština · cizinec · student · první · lekce · pane učiteli! · úkol · týden · o · pro vás · už · kultura · koncert · divadlo · kino
+### 15. Náplavka pazarı · Klára (ty)
+- Sahne: cumartesi Vltava kıyısında çiftçi pazarı.
+- Konu: Sayılar 40–100 · nötr sıfat: to je drahé, to je levné
+- Sohbet: Kolik stojí kilo? → Kilo stojí padesát korun. · To je drahé! → Není, je to levné.
+- Kelimeler (18): trh · čtyřicet · padesát · šedesát · sedmdesát · osmdesát · devadesát · sto · kilo · drahý ↔ levný · celý · perfektní · řeka · kolo · pozor! · kamarád / kamarádka · nápad
 
-### 16. İlk ders: boş zaman · Petr (vy)
-- Sahne: kursta herkes boş zamanında ne yaptığını anlatıyor.
-- Konu: Şimdiki zaman: -ám, -ím, -u
-- Kelimeler (17): dělat · kreslit · chodit · jezdit · číst · poslouchat · hrát · zpívat · vidět · plakat · volný čas · když · kytara · hudba · film · fotbal · hokej
+### 16. Saat onda toplantı · pan Dvořák (vy)
+- Sahne: ofiste haftanın toplantı planı.
+- Konu: Saat: Kolik je hodin? V kolik? · dopoledne, odpoledne
+- Sohbet: Kolik je hodin? → Je devět hodin. · V kolik je schůzka? → Schůzka je v deset. · Máte čas odpoledne?
+- Kelimeler (18): kolik je hodin? · je devět hodin · v kolik? · v deset · ve dvě · teď · dopoledne ↔ odpoledne · schůzka · přesně · mít čas · klient · projekt · důležitý · prezentace · zasedačka · rozpočet · minuta
 
-### 17. Spor salonunda · Tomáš (vy)
-- Sahne: ofisin spor salonu; yoga ve ağırlıklar.
-- Konu: Vücut ve düzenli eylemler: chodím, cvičím · v sedm
-- Kelimeler (21): fitko · posilovna · jóga · vstup · měsíční permanentka · často · cvičit · běžet · trénink · činky · kávovar · hlava · ruka · noha · záda · břicho · těžký ↔ lehký · opravdu? · v sedm · relax
+### 17. Seramik atölyesi · Věra (vy)
+- Sahne: Věra'nın cumartesi seramik atölyesi.
+- Konu: Renkler ve sıfat uyumu: modrý, modrá, modré · Jaký? Jaká?
+- Sohbet: Jakou barvu chcete? → Chci modrou. A vy? · Jaká je ta miska? → Ta miska je zelená.
+- Kelimeler (18): keramika · dílna · každou sobotu · barva · jaký / jaká? · modrý · zelený · žlutý · bílý · červený · černý · hlína · miska · váza · pec · nejdřív · potom · za dva týdny
 
-### 18. Seramik atölyesi · Věra (vy)
-- Sahne: Věra'nın pazar seramik atölyesi.
-- Konu: Renkler ve sıfat uyumu: modrý, modrá, modré
-- Kelimeler (20): keramika · dílna · každou sobotu · barva · jaký / jaká? · modrý · zelený · žlutý · bílý · červený · růžový · hlína · koule · miska · váza · jako · trpělivost · pec · nejdřív · za dva týdny
+### 18. Galeride · Klára (ty)
+- Sahne: Národní galerie, Veletržní palác; modern sanat.
+- Konu: *líbí se mi / nelíbí se mi* · starý, moderní, zajímavý
+- Sohbet: Líbí se ti ten obraz? → Ano, líbí se mi. A tobě? · Jaká je ta socha? → Je moderní a zajímavá.
+- Kelimeler (17): galerie · výstava (yeni) · umění · malíř / malířka (yeni) · socha · moderní · starý · abstraktní · zajímavý · krásný · oblíbený · líbí se ti? (yeni) · líbí se mi · budova · vstupenka · dárek · příště
 
-### 19. Hava nasıl? · Jakub (ty)
-- Sahne: sabah koşusundan önce hava durumu.
-- Konu: Hava: je zima, je teplo, prší, sněží
-- Kelimeler (18): jaké je počasí? · sněží · fouká vítr · svítí slunce · mlha · mrak (yeni) · je zima ↔ je teplo · je krásně · stupeň · minus · dlouhý ↔ krátký · nevidím nic · zase · horký · déšť · sníh
+### 19. Aile fotoğrafları · Tomáš (vy)
+- Sahne: ofiste masadaki fotoğraflar.
+- Konu: İyelik: váš, jeho, její, náš · Máte sourozence?
+- Sohbet: Máte sourozence? → Mám bratra. A vy? · Kdo je to? → To je moje máma. · Jak se jmenuje váš táta?
+- Kelimeler (18): rodina · fotka · máma · táta · babička · děda · dítě / děti (yeni) · kluk · holka (yeni) · jméno · jeho · její · náš / naše · váš / vaše · máte sourozence? (yeni) · starší ↔ mladší (yeni) · v roce šedesát osm
 
-### 20. Günler ve mevsimler · Jakub (ty)
-- Sahne: haftanın planı; Toronto'da ve Prag'da mevsimler.
-- Konu: v pondělí, ve středu · v březnu, na jaře
-- Kelimeler (18): pondělí · úterý · středa · čtvrtek · pátek · sobota · neděle · víkend · příští · měsíc · rok · jaro · léto · podzim · zima · březen · duben · listopad
+### 20. Hafta sonu planı · Petr (vy)
+- Sahne: kursta cuma: herkes hafta sonu nereye gidiyor?
+- Konu: Kam? *jít / jet* + *do, na*: jdu do kina, jedu na výlet · jít ve chodit
+- Sohbet: Kam jdete v sobotu? → Jdu do divadla. A vy? → Já jedu na chatu. · S kým jdete?
+- Kelimeler (18): dobrý večer · kam? · jít · chodit · do · kino · divadlo · koncert · kultura · na výlet (yeni) · chata (yeni) · obchod · knihovna (yeni) · procházka (yeni) · s kým? (yeni) · spolu · sám / sama (yeni) · domů
 
-### 21. Galeride · Klára (ty)
-- Sahne: modern sanat galerisi; Klára ile resimler ve heykeller ("tykat" sahnesi yok).
-- Konu: ten, ta, to ve sıfat uyumu tekrarı: starý, stará, staré
-- Kelimeler (17): galerie · umění · moderní · budova · starý · hezký · socha · abstraktní · zajímavý · oblíbený · vstupenka · dárek · poslouchej · příště · hrad · palác · dávat
+### 21. Ulusal Tiyatro'da · Jakub (ty)
+- Sahne: Národní divadlo, bale gecesi; tramvay gecikiyor, vestiyer, koltuklar.
+- Konu: Saat tekrarı: v půl osmé, čtvrt na deset, za pět minut sedm
+- Sohbet: V kolik je balet? → Balet je v půl osmé. · Kde je naše místo? → Naše místo je na balkoně.
+- Kelimeler (17): v půl osmé (yeni) · čtvrt na deset · za pět minut sedm · tramvaj · pozdě · šatna · kabát · balet · představení (yeni) · tančit · herec / herečka (yeni) · labuť · balkon · vysoko · místo · řada · pšt!
 
-### 22. Aile fotoğrafları · Tomáš (vy)
-- Sahne: ofiste fotoğraflara bakılıyor; Tomáš'ın ailesi ("Můžeme si tykat?" yok).
-- Konu: İyelik: jeho, její, náš
-- Kelimeler (19): v roce šedesát osm · rodina · fotka · máma · táta · bratr · sestra · babička · děda · kluk · dítě · vnučka · jméno · jeho · její · náš / naše · proto · nejlepší · uvidíme
+### 22. Alışveriş listesi · Věra (vy)
+- Sahne: bakkalda hafta sonu alışverişi; indirimdekiler.
+- Konu: Çoğul: rohlíky, jablka, rajčata · *potřebovat*
+- Sohbet: Co potřebujete? → Potřebuji dva rohlíky a tři rajčata. · Máte tašku? → Ne, nemám. · Kolik to dělá?
+- Kelimeler (18): seznam · potřebovat · člověk / lidé · taška · v akci · máslo · šunka · rajče (yeni) · okurka · brambory · banán (yeni) · pomeranč · mouka (yeni) · rýže (yeni) · kus (yeni) · kolik to dělá? · dohromady · hezký víkend
 
-### 23. Konsere gidiyoruz · Tomáš (vy)
-- Sahne: filarmoni bileti; ne giyilecek.
-- Konu: Çoğul: lístky, saka, lidé
-- Kelimeler (17): lístek · skladatel · dnes večer · jdete? / jdu · filharmonie · symfonie · klasika · housle · elegantní · sako · šaty · jediný · člověk / lidé · teď · čekat · vedle · fantastický
+### 23. Rudolfinum'da konser · Tomáš (vy)
+- Sahne: Çek Filarmonisi konseri; arada chlebíček.
+- Konu: *moct* + mastar: můžu, můžete, můžeme · tleskat
+- Sohbet: Můžeme teď tleskat? → Ne, teď ještě ne. Můžeme tleskat potom. · Líbí se vám symfonie? → Ano, je fantastická.
+- Kelimeler (18): lístek · filharmonie · symfonie · skladatel · housle · klasika · elegantní · sako · šaty · moct (yeni) · tleskat · čekat · mezi · přestávka · chlebíček · začátek ↔ konec · fantastický
 
-### 24. Arada · Tomáš (vy)
-- Sahne: konser arası; ne zaman alkışlanır, chlebíček.
-- Konu: tleskám, tleskáš, tleská · mezi, až po
-- Kelimeler (17): přestávka · tleskat · mezi · věta · chlebíček · šunka · vajíčko · okurka · polovina · slibovat · hotový · až po · program · začátek ↔ konec · disciplína · práce je práce
+### 24. Sinemada · Klára (ty)
+- Sahne: Lucerna pasajındaki sinema; altyazılı Çek filmi.
+- Konu: Dönüşlü fiiller: *dívat se, těšit se, bát se*
+- Sohbet: Těšíš se na film? → Ano, těším se. A ty? · Bojíš se? → Nebojím se.
+- Kelimeler (17): dívat se · těšit se · bát se · odpočívat · film · titulky · anglický · pasáž · sál · pokladna · reklama · popcorn · pojď! · bláznivý · kůň · vzhůru nohama · celý den
 
-### 25. Saat onda toplantı · pan Dvořák (vy)
-- Sahne: toplantı saati, müşteri, sunum ve bütçe.
-- Konu: Saat: Kolik je hodin? V kolik?
-- Kelimeler (20): kolik je hodin? · je devět hodin · v kolik? · v deset · ve dvě · dopoledne · odpoledne · včera večer · schůzka · přesně · ještě není · klient · mít čas · stavba · důležitý · prezentace · zasedačka · projekt · tabulka · rozpočet
+### 25. Cumartesi sabahı · Jakub (ty)
+- Sahne: evde kahvaltı ve ev işleri.
+- Konu: *muset*: musím, musíš · vstávat, uklízet
+- Sohbet: Co musíš dělat dnes? → Musím uklízet. A ty? → Já musím nakoupit. · V kolik vstáváš?
+- Kelimeler (18): vstávat · spát · snídaně · marmeláda · pomerančový džus · muset · uklízet · vysávat (yeni) · nádobí · mýt / umýt · pračka · prádlo · nakoupit · učit se · dohoda · i · ach jo · ještě deset minut
 
-### 26. Ulusal Tiyatro'da · Jakub (ty)
-- Sahne: bale gecesi; tramvay gecikiyor, vestiyer, koltuklar.
-- Konu: Saat tekrarı: za pět minut sedm, v půl osmé, čtvrt na deset
-- Kelimeler (17): v půl osmé · čtvrt na deset · za pět minut sedm · tramvaj · pozdě · šatna · kabát · bunda · balet · labuť · tančit · herec / herečka (yeni) · balkon · vysoko · místo · řada · pšt!
+### 26. Müzede · Nováková (vy)
+- Sahne: Národní muzeum; indirimli bilet, merdivenler, kubbe.
+- Konu: *mi / mě*: je mi teplo, bolí mě nohy, mám žízeň
+- Sohbet: Je vám teplo? → Ano, je mi teplo. · Bolí vás nohy? → Ano, bolí mě nohy. · Máte žízeň?
+- Kelimeler (17): muzeum · senior · sleva · je mi teplo · bolí mě · mít žízeň · velryba · kostra · metr · kopule · schody · výtah · pěšky · náměstí · já zvu · se mnou · že?
 
-### 27. Sinemada · Jakub (ty)
-- Sahne: eski bir pasajdaki sinema; altyazılı Çek filmi.
-- Konu: Dönüşlü fiiller: dívat se, těšit se, bát se
-- Kelimeler (18): dívat se · těšit se · bát se · odpočívat · titulky · anglický · kůň · vzhůru nohama · svatý · bláznivý · popcorn · celý den · pasáž · sál · pokladna · telefon · reklama · pojď!
+### 27. Bisikletle Troja'ya · Petr (vy)
+- Sahne: kursla kiralık bisikletle Vltava boyunca.
+- Konu: Yön: rovně, doleva, doprava · přes, podél
+- Sohbet: Kam jedeme teď? → Jedeme rovně a potom doleva. · Je to daleko? → Ne, je to blízko.
+- Kelimeler (17): na kole · půjčovna · helma · přes · podél · rovně · doleva ↔ doprava · daleko ↔ blízko · most · park · kopec · cesta · zámek · zoo · limonáda
 
-### 28. Cumartesi sabahı · Jakub (ty)
-- Sahne: kahvaltı, ev işleri, alışveriş listesi.
-- Konu: muset · vstávat, učit se
-- Kelimeler (20): vstávat · obvykle · i · snídaně · marmeláda · pomerančový džus · muset · uklízet · nádobí · mýt / umýt · dohoda · napsat · nákupní seznam · nakoupit · učit se · pračka · prádlo · ach jo · kdy máš volno? · ještě deset minut
+### 28. Boş zaman · Jakub (ty)
+- Sahne: akşam evde; kim ne çalıyor, ne izliyor.
+- Konu: *hrát* + -i hâli / *hrát na*: hraju fotbal, hraju na kytaru · *rád / ráda* + fiil
+- Sohbet: Co děláš ve volném čase? → Hraju na kytaru. A ty? → Rád hraju hokej. · Díváš se na zápas?
+- Kelimeler (17): volný čas · hrát · zpívat · kytara · klavír (yeni) · fotbal · hokej · sport (yeni) · zápas (yeni) · tým (yeni) · fandit (yeni) · vyhrát (yeni) · vidět · televize (yeni) · když · rád / ráda · moc (yeni)
 
-### 29. Müzede · Nováková (vy)
-- Sahne: Nováková ile müze; indirimli bilet, merdivenler, kubbe.
-- Konu: mi / mě: bolí mě, je mi teplo, mně je … let
-- Kelimeler (19): muzeum · senior · sleva · mně je … let · je mi teplo · bolí mě · mít žízeň · velryba · kostra · metr · kopule · odtamtud · náměstí · schody · výtah · pěšky · já zvu · že? · se mnou
+### 29. Doktorda · doktorka (vy)
+- Sahne: Vinohrady'de muayenehane.
+- Konu: Co vás trápí? · bolí mě… · emir kipi: posaďte se, pijte
+- Sohbet: Co vás trápí? → Bolí mě v krku. · Od kdy? → Od neděle. · Máte horečku? → Ano, mám horečku.
+- Kelimeler (18): doktor / doktorka · ordinace · posaďte se · co vás trápí? · je mi špatně · bolí mě hlava · bolí mě v krku · horečka · kašel (yeni) · od kdy? · lék · tableta (yeni) · recept · hodně pít · tři dny doma · uzdravte se! · nemocný ↔ zdravý
 
-### 30. Bisikletle kır gezisi · Petr (vy)
-- Sahne: kiralık bisikletle nehir boyunca.
-- Konu: Yön: do, přes, podél · rovně, doleva, doprava
-- Kelimeler (20): na kole · půjčovna · na den · helma · do · podél · přes · kilometr · daleko ↔ blízko · rovně · doleva ↔ doprava · most · park · kopec · cesta · zámek · zoo · limonáda
+### 30. Tramvayla Karlín'e · Tomáš (vy)
+- Sahne: dolu tramvay, bilet kontrolü.
+- Konu: Araçla: jedu tramvají, metrem, autobusem · *jezdit* · nastupovat, vystupovat
+- Sohbet: Jak jezdíte do práce? → Jezdím tramvají. A vy? → Já jezdím metrem.
+- Kelimeler (18): jet tramvají · jezdit · autobus · auto · nastupovat ↔ vystupovat · příští zastávka · plný · dozadu · noční · nikdo · revizor · kontrola · aplikace · papírový · označit · pokuta · ach ne
 
-### 31. Doktorda · doktor (vy)
-- Sahne: muayene; şikâyet, ateş, öksürük.
-- Konu: Co vás trápí? · bolí mě · od kdy?
-- Kelimeler (19): doktor / doktorka · ordinace · posaďte se · co vás trápí? · je mi špatně · bolí mě hlava · bolí mě v krku · horečka · teplota (yeni) · kašel (yeni) · rýma (yeni) · tableta (yeni) · od kdy? · od neděle · v noci · kašlat · pusa · dýchejte zhluboka · venku
-
-### 32. Reçete ve dinlenme · doktor (vy), sonra Jakub (ty)
-- Sahne: reçete ve rapor; evde Jakub çay yapıyor, yağmurda ıslanmanın hikâyesi.
-- Konu: Emir kipi: posaďte se, pijte, otevřete · žádný
-- Kelimeler (17): viróza · antibiotika · lék · recept · neschopenka · hodně pít · tři dny doma · žádný · ani · uzdravte se! · nemocný · deštník · pláštěnka · zmoknout · domů · teploměr (yeni) · zdravý
-
-### 33. Resmî form · pan Dvořák (vy)
-- Sahne: yabancılar dairesi formu; adres, pasaport, imza.
+### 31. Form · pan Dvořák (vy)
+- Sahne: ofiste yabancılar dairesinin formu; adres, pasaport, imza.
 - Konu: Kibar rica: Máte chvilku? Můžete mi pomoct? Chtěla bych…
-- Kelimeler (19): máte chvilku? · můžete mi pomoct? · chtěl / chtěla bych · formulář · úřad · adresa · pas · zaměstnavatel · razítko · podepsat · datum · ukažte · počkejte, prosím · otevřeno ↔ zavřeno · od osmi do pěti · půjdu · přesnost · to jsme my
+- Sohbet: Máte chvilku? → Ano, mám. · Můžete mi pomoct? → Ano, rád. · Jaká je vaše adresa?
+- Kelimeler (18): máte chvilku? · můžete mi pomoct? · chtěl / chtěla bych · formulář · úřad · adresa · pas · zaměstnavatel · razítko · podepsat · datum · ukažte · počkejte, prosím · otevřeno ↔ zavřeno · od osmi do pěti · přesnost · to jsme my
 
-### 34. Doğum günü planı · Klára, telefonda (ty)
-- Sahne: annenin 60. yaşı için sürpriz parti; eski sürümün "Telefonda" dersi gibi.
+### 32. Hafta sonu ne yaptınız? · Petr (vy)
+- Sahne: kursta pazartesi: herkes hafta sonunu anlatıyor.
+- Konu: Geçmiş zaman: byl / byla jsem, dělal / dělala jste?
+- Sohbet: Co jste dělala o víkendu? → Byla jsem na vesnici. A vy? → Já jsem byl doma.
+- Kelimeler (17): byl / byla jsem · dělal / dělala jste? · o víkendu · vesnice · host · řízek · bramborový salát · smát se · všichni · velmi · nádherný · šťastný · najít · dostat · zapomenout · průvodčí · vlak mi ujel
+
+### 33. Koşu yarışı · Klára (ty)
+- Sahne: Stromovka'da 10 km koşusu; bitişte Klára ile.
+- Konu: Geçmiş zaman 2: běžel / běžela, šel / šla, jel / jela
+- Sohbet: Kolik kilometrů jsi běžela? → Běžela jsem deset kilometrů. A ty? · Jak jsi jela domů? → Jela jsem tramvají.
+- Kelimeler (17): běžet · závod (yeni) · půlmaraton (yeni) · kilometr · start ↔ cíl (yeni) · rychle ↔ pomalu · medaile (yeni) · boty (yeni) · trénovat (yeni) · šel / šla jsem (yeni) · jel / jela jsem · poprvé (yeni) · dokázat (yeni) · mít radost (yeni) · hrdý
+
+### 34. Birahanede · Tomáš (vy)
+- Sahne: Smíchov'da iş çıkışı birahane; tabaktaki çizgiler, hesap, bahşiş.
+- Konu: Sayı ve isim: koruna, koruny, korun · yüzler ve bin
+- Sohbet: Platíte zvlášť, nebo dohromady? → Zvlášť, prosím. · Kolik to dělá? → Tři sta dvacet korun.
+- Kelimeler (18): hospoda · točené pivo · na zdraví! · dražší · čárka · tácek · spočítat · zaplatit · dvě stě, pět set · tisíc · utopenec · nakládaný hermelín · ještě jedno · zvlášť, nebo dohromady? · spropitné · procento · chytrý · podívejte!
+
+### 35. Doğum günü planı · Klára, telefonda (ty)
+- Sahne: annelerinin 60. yaşı için sürpriz parti.
 - Konu: Gelecek zaman: bude, koupím, pojedeme, upeču
-- Kelimeler (20): narozeniny · bude jí šedesát · oslava · překvapení · nic neví · zahrada · u nás · přijet · pojedeme vlakem · začínat · v půl jedné · koupit · kytky · udělat · upéct · čokoládový · poslat zprávu · to nejde · máš chvilku? · pusu!
+- Sohbet: Co koupíme? → Koupíme kytky. · Jak tam pojedeme? → Pojedeme vlakem. · Máš chvilku?
+- Kelimeler (17): bude jí šedesát · oslava · pozvat (yeni) · překvapení · nic neví · zahrada · u nás · přijet · pojedeme vlakem · koupit · kytky · upéct · čokoládový · poslat zprávu · to nejde · máš chvilku? · v půl jedné
 
-### 35. Tramvayla şantiyeye · Tomáš (vy)
-- Sahne: dolu tramvay, bilet kontrolü, ceza.
-- Konu: Araçla gitmek: tramvají, metrem, autobusem
-- Kelimeler (18): nastupovat ↔ vystupovat · plný · jet tramvají · příští zastávka · dozadu · auto · autobus · nikdo · noční · revizor · odznak · kontrola · aplikace · papírový · označit · ach ne · pokuta
-
-### 36. Hafta sonu ne yaptınız? · Petr (vy)
-- Sahne: kursta hafta sonu anlatılıyor: doğum günü partisi, köy, kaçırılan tren.
-- Konu: Geçmiş zaman: byl, byla jsem
-- Kelimeler (21): byl / byla jsem · dělal / dělala jste? · o víkendu · host · řízek · bramborový salát · překvapený · smát se · sfouknout svíčky · všichni · velmi · ho / mu · najít · průvodčí · dostat · poštou · šťastný · zapomenout · vesnice · nádherný · vlak mi ujel
-
-### 37. Birahanede · Tomáš (vy)
-- Sahne: iş çıkışı birahane; tabaktaki çizgiler, hesap, bahşiş.
-- Konu: Sayı ve isim: koruna – koruny – korun
-- Kelimeler (21): hospoda · točené pivo · dražší · levný · podívejte! · čárka · tácek · spočítat · zaplatit · papír · tužka · chytrý · na zdraví! · utopenec · nakládaný hermelín · ocet · ještě jedno · zvlášť, nebo dohromady? · spropitné · procento · lhát
-
-### 38. Sunuma hazırlık · Tomáš (vy)
-- Sahne: ofiste yalnızca Tomáš ile; yeni apartman projesinin sunumu bilgisayarda hazırlanıyor. Müşteri yok, ikram sorusu
-  yok, kısa ve sade.
+### 36. Sunuma hazırlık · Tomáš (vy)
+- Sahne: ofiste yalnızca Tomáš ile; yeni apartman projesinin sunumu bilgisayarda. Müşteri yok, ikram sorusu yok.
 - Konu: Üç zaman bir arada: stavíme, budeme stavět, začali jsme
-- Kelimeler (17): prezentovat · počítač (yeni) · kancelář (yeni) · obrázek (yeni) · stavět · bytový dům · patro (yeni) · pokoj (yeni) · pro jednoho · zeleň · střecha · světlo (yeni) · začít · na jaře · za dva roky · spokojený · usmát se
+- Sohbet: Co budeme stavět? → Budeme stavět bytový dům. · Kdy začneme? → Začneme na jaře.
+- Kelimeler (17): prezentovat · počítač (yeni) · kancelář (yeni) · obrázek · stavět · bytový dům · patro (yeni) · pro jednoho · zeleň · střecha · světlo (yeni) · začít · na jaře · za dva roky · už · spokojený · usmát se
 
-### 39. Klára'ya ev bakıyoruz · Klára (ty)
-- Sahne: Klára Prag'a taşınmak istiyor; Karlín'de eski bir tuğla fabrikadan yapılmış binada kiralık daire. Ofis dersindeki
-  ayrıntılar (garaj, giriş, eski fabrika) burada, kendi sahnesinde.
-- Konu: Geçmiş ve gelecek tekrarı: byla jsem tu, budu bydlet · pod, vedle, u
-- Kelimeler (17): stěhovat se (yeni) · nájem (yeni) · měsíčně (yeni) · majitel (yeni) · smlouva (yeni) · centrum (yeni) · výhled (yeni) · sklep (yeni) · továrna · cihlový · historický · zůstat · minulý měsíc · vchod · pod · garáž · parkování
+### 37. Klára'ya ev bakıyoruz · Klára (ty)
+- Sahne: Klára Prag'a taşınmak istiyor; Karlín'de eski bir tuğla fabrikadan yapılmış binada kiralık daire.
+- Konu: Tekrar: geçmiş ve gelecek: byla jsem tu, budu bydlet
+- Sohbet: Kolik stojí nájem? → Nájem stojí dvacet tisíc měsíčně. · Líbí se ti výhled? → Ano, moc se mi líbí.
+- Kelimeler (18): stěhovat se (yeni) · nájem (yeni) · měsíčně · majitel (yeni) · smlouva (yeni) · centrum (yeni) · výhled (yeni) · sklep (yeni) · továrna · cihlový · historický · zůstat · minulý měsíc · vchod · garáž · parkování · tichý ↔ hlučný (yeni)
 
-### 40. Benim Prag'ım · Petr (vy)
-- Sahne: kursun son günü; beş dakikalık Çekçe konuşma, diploma.
-- Konu: líbí se mi · ilk ayın tekrarı
-- Kelimeler (20): líbí se mi · co se vám líbí? · nejvíc · nervózní · tréma · bábovka · opravit · nějaký · chyba · úspěch · to nic · před měsícem · gratulovat · diplom · slovník · hrdý · dál · přesně tak · nikdy · domov
+### 38. Benim Prag'ım · Petr (vy)
+- Sahne: kursun son günü; herkes beş dakika Çekçe konuşuyor, diploma.
+- Konu: *co se vám líbí?* · ilk ayların tekrarı
+- Sohbet: Co se vám v Praze líbí nejvíc? → Nejvíc se mi líbí Vltava. A vám?
+- Kelimeler (17): co se vám líbí? · nejvíc · nervózní · tréma · bábovka · opravit · nějaký · chyba · úspěch · to nic · před měsícem · gratulovat · diplom · slovník · dál · přesně tak · domov
 
-## Listeden çıkanlar (onayına)
+## Çıkanlar (onayına)
 
-- **Söyle'den çıkan özel isimler** (Konu'da ve metinde kalabilir): Kanada, kanadský, Češi, Labutí jezero, Pražský hrad'ın
-  "Pražský"ı, Česká filharmonie'nin "Česká"sı.
-- **Kural gereği:** můžeme si tykat? (iki derste).
-- **3 kelimeden uzun kalıplar:** je tam dobře vidět. (*v roce šedesát osm*, *co se vám líbí?* ve *bolí mě v krku* geri
-  geldi.)
-- **Aynı derste tekrar edenler:** to je pravda (*to není pravda* var), mít volno (*kdy máš volno?* var), podpis
-  (*podepsat* var), rovný (*rovně* var), označovač (*označit* var), svíčka (*sfouknout svíčky* var), teplý (*je teplo* var),
-  farmářský trh (*trh* var), mě nebolí nic
-  (*bolí mě* var), bude (*bude jí šedesát* var), jak? (*jak se máš?* var), počasí (*jaké je počasí?* var).
-- **Az kullanılan:** tajfun, zázrak, typický, finále, pozemek (arsa).
-- **Biçimi değişenler:** říká → říkat, podívej! → podívejte! (Tomáš ile *vy*), jdeme → jdete? / jdu, rozumím →
-  1. dersteki nerozumím ile öğretilir.
-- **Birden fazla derste geçenler** (učitel, můj, kniha, obraz, okno, barva, renkler, günler, kino, dárek, každý den,
-  trochu, vždycky, potom…) yalnızca ilk geçtikleri derste yeni sayıldı.
+Ana uygulamanın kelimelerinden ~85'i çıktı. Çoğu tek bir sahnenin ayrıntısı; ders sayısını şişirmemek için bırakıldı.
+
+- **Kafe ayrıntıları:** med, javorový sirup, medovník, výborný, lepší, chutná vám?, zdarma, zpátky, hned.
+- **Ofis ve iş:** číslo, přísný, hodný, přítel, jasně, otázka, vysvětlit, spolupráce, stavba, tabulka.
+- **Ev ve günlük hayat:** pracovna, aha, koláč, líný / líná, tlustý / tlustá, dlouho, mokrý, říkat, plán, napsat,
+  kdy máš volno?, výstup, hrozný, odtamtud.
+- **Kurs:** cizinec, první, lekce, úkol.
+- **Hava:** mrak, dlouhý ↔ krátký, nevidím nic.
+- **Spor ve seramik:** fitko, kávovar, plakat, růžový, koule, jako, trpělivost.
+- **Kültür:** hrad, palác, dávat, poslouchej, jediný, věta, polovina, slibovat, hotový, až po, program, disciplína,
+  svatý, vajíčko.
+- **Aile:** vnučka, proto, nejlepší, uvidíme.
+- **Doktor** (iki ders bire indi): teplota, rýma, v noci, kašlat, pusa, dýchejte zhluboka, venku, viróza, antibiotika,
+  neschopenka, žádný, ani, pláštěnka, zmoknout, teploměr.
+- **Diğer:** pusu!, odznak, překvapený, sfouknout svíčky, ho / mu, poštou, papír, tužka, ocet, lhát.
+- **Kalıbın içinde kalanlar** (ayrı kart değil): bydlím (*kde bydlíte?*), chtít (*chci*), jet (*kam jedeš?*), mluvit
+  (*mluvíte česky?*), mám se dobře (*jak se máš?*), hodina (*kolik je hodin?*), jdu (*jít*), mně je … let (*je mi … let*),
+  hlavní nádraží (*nádraží*), nákupní seznam (*seznam*), kafe (*káva*).
+- **Yararlı olup çıkanlar** (istersen geri koyarım): žádný, první, otázka, výborný, hrad.
 
 ## Uygulamaya etkisi
 
-- Ders sayısı `KONU`'nun uzunluğundan geliyor; kod değişmeden 40 dersle çalışır.
-- Ders numaraları değiştiği için ilerleme yeni ilerleme sürümüyle (v3) sıfırdan başlar (proje sahibi onayladı).
+- Ders sayısı `KONU`'nun uzunluğundan geliyor; kod değişmeden 38 dersle çalışır.
+- İlerleme yeni ilerleme sürümüyle (v3) sıfırdan başlar (proje sahibi onayladı).
+- Denetime eklenecek: *kolik je ti let?* uzun kalıp listesine; Oku'da 1–2 kelimelik cümle oranı.
 
 ## Selamlaşmalar
 
-Bir derste en çok iki selamlaşma kartı: *dobré ráno* ve *na shledanou* (1), *dobrý den* (3), *ahoj* (7), *dobrou noc* (13),
-*dobrý večer* (15). Metinlerde selamlaşma yalnızca gerektiği yerde kullanılır.
+Bir derste en çok iki selamlaşma kartı: *dobrý den* ve *na shledanou* (1), *ahoj* (3), *dobré ráno* (4), *dobrou noc* (11),
+*dobrý večer* (20). Metinlerde selamlaşma yalnızca gerektiği yerde kullanılır.
