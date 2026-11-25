@@ -759,5 +759,199 @@ CEVIRI.en.K=[
   ["Which one is \"I'm going to the cinema.\"?",["Jdu do kina.","Jdu na kino.","Jdu v kino."]],
   ["Which one is \"I often go to the cinema.\"?",["Do kina chodím často.","Do kina jdu často.","Do kina jedu často."]]
  ]
+},
+{
+ d:21,
+ t:"Time: v půl osmé · čtvrt na deset · za pět minut sedm",
+ what:"Czech counts half and quarter hours towards the next hour. půl osmé is \"half of eight\", i.e. 7:30. čtvrt na deset is \"a quarter to ten\" in the sense of a quarter of the way to ten, i.e. 9:15. For \"to the hour\" use za … minut: za pět minut sedm = five to seven.",
+ rows:[
+  ["půl osmé","7:30","half past seven"],
+  ["v půl osmé","v + půl","at half past seven"],
+  ["čtvrt na deset","9:15","quarter past nine"],
+  ["ve čtvrt na deset","ve + čtvrt","at quarter past nine"],
+  ["za pět minut sedm","6:55","five to seven"],
+  ["je pozdě","","it's late"]
+ ],
+ cmp:"English says \"half past seven\"; Czech says \"half of eight\": půl osmé. Always think of the next hour.",
+ tips:[
+  "půl and čtvrt use the next hour: 7:30 = půl osmé, 9:15 = čtvrt na deset.",
+  "At a time: v půl osmé, ve čtvrt na deset.",
+  "za pět minut sedm: \"seven in five minutes\", i.e. 6:55."
+ ],
+ err:"Saying \"v půl sedm\" for 7:30. 7:30 = v půl osmé.",
+ ex:[
+  ["V kolik je balet? – Balet je v půl osmé.","What time is the ballet? – The ballet is at half past seven."],
+  ["Kolik je hodin? – Je za pět minut sedm.","What time is it? – It's five to seven."],
+  ["Tramvaj jede ve čtvrt na deset.","The tram goes at quarter past nine."]
+ ],
+ more:[
+  {
+   h:"řada, místo",
+   p:"A theatre ticket shows řada (row) and místo (seat): řada pět, místo deset.",
+   ex:[["Kde je naše místo?","Where are our seats?"],["Naše místo je na balkoně.","Our seats are on the balcony."]]
+  }
+ ],
+ q:[
+  ["Which one is \"at half past seven\"?",["v půl osmé","v půl sedm","v sedm"]],
+  ["Which one is \"five to seven\"?",["za pět minut sedm","pět minut sedm","v sedm"]]
+ ]
+},
+{
+ d:22,
+ t:"Plural: rohlíky, jablka, rajčata · potřebovat",
+ what:"The plural depends on how the noun ends. Masculine and feminine nouns usually take -y or -e; neuter -o becomes -a. Use this plural with 2, 3, 4: dva rohlíky, tři rajčata. potřebovat = to need: potřebuji, potřebujete.",
+ rows:[
+  ["rohlík → rohlíky","masculine","roll → rolls"],
+  ["pomeranč → pomeranče","masculine, ending in -č","orange → oranges"],
+  ["okurka → okurky","feminine","cucumber → cucumbers"],
+  ["jablko → jablka","neuter","apple → apples"],
+  ["rajče → rajčata","neuter, ending in -e","tomato → tomatoes"],
+  ["člověk → lidé","irregular","person → people"],
+  ["potřebuji · potřebujete","potřebovat","I need · you need"]
+ ],
+ cmp:"As in English, 2, 3 and 4 take the plural: dva rohlíky (two rolls).",
+ tips:[
+  "2, 3, 4 + plural: dva banány, tři rajčata.",
+  "Some nouns are always plural: brambory (potatoes).",
+  "potřebovat takes the object form: Potřebuji rýži a mouku."
+ ],
+ err:"Saying \"dva rohlík\". With 2–4 use the plural: dva rohlíky.",
+ ex:[
+  [
+   "Co potřebujete? – Potřebuji dva rohlíky a tři rajčata.",
+   "What do you need? – I need two rolls and three tomatoes."
+  ],
+  [
+   "Kolik to dělá? – Dohromady to dělá devadesát osm korun.",
+   "How much is that? – Altogether it's ninety-eight crowns."
+  ],
+  ["Rajčata jsou dnes v akci.","The tomatoes are on offer today."]
+ ],
+ more:[
+  {
+   h:"5 and more",
+   p:"With 5 and more the noun takes another form: šest lidí (six people). Learn it as a phrase for now.",
+   ex:[["Vařím pro šest lidí.","I'm cooking for six people."],["Tady je hodně lidí.","There are a lot of people here."]]
+  }
+ ],
+ q:[
+  ["Which one is \"two rolls\"?",["dva rohlíky","dva rohlík","dvě rohlíky"]],
+  ["Which one is \"three tomatoes\"?",["tři rajčata","tři rajče","tři jablko"]]
+ ]
+},
+{
+ d:23,
+ t:"moct + infinitive: můžu, můžete, můžeme",
+ what:"moct = can, to be able to. The verb after it stays in the infinitive: Můžu čekat. Můžeme tleskat. Questions work the same: Můžeme teď tleskat?",
+ rows:[
+  ["já můžu","I","I can"],
+  ["ty můžeš","you","you can"],
+  ["on, ona může","he, she","he, she can"],
+  ["my můžeme","we","we can"],
+  ["vy můžete","you","you can"],
+  ["oni můžou","they","they can"],
+  ["nemůžu","ne-","I can't"]
+ ],
+ cmp:"Like English \"can\": can + verb → můžu + infinitive: můžu čekat (I can wait).",
+ tips:[
+  "moct + infinitive: můžu čekat, můžeme tleskat.",
+  "Negative: nemůžu, nemůžeme.",
+  "Polite question: Můžete…? (Could you…?)"
+ ],
+ err:"Saying \"Můžu čekám\". After moct use the infinitive: Můžu čekat.",
+ ex:[
+  [
+   "Můžeme teď tleskat? – Ne, teď ještě ne. Můžeme tleskat potom.",
+   "Can we clap now? – No, not yet. We can clap later."
+  ],
+  ["Líbí se vám symfonie? – Ano, je fantastická.","Do you like the symphony? – Yes, it's fantastic."],
+  ["Můžu tady čekat.","I can wait here."]
+ ],
+ more:[
+  {
+   h:"začátek, konec",
+   p:"The beginning and the end of a concert: začátek, konec. Kdy je začátek? Kdy je konec?",
+   ex:[["Začátek je v půl osmé.","It starts at half past seven."],["Konec je v deset.","It ends at ten."]]
+  }
+ ],
+ q:[
+  ["Which one is \"We can wait\"?",["Můžeme čekat.","Můžu čekat.","Můžete čekat."]],
+  ["Which one is \"Can we clap?\"",["Můžeme tleskat?","Můžete tleskat?","Můžu tleskat?"]]
+ ]
+},
+{
+ d:24,
+ t:"Reflexive verbs: dívat se, těšit se, bát se",
+ what:"Some verbs come with se: dívat se (to watch), těšit se (to look forward), bát se (to be afraid). se usually stands second in the sentence: Těšíš se na film? Já se taky těším.",
+ rows:[
+  ["dívám se","dívat se","I'm watching"],
+  ["díváme se","","we're watching"],
+  ["těším se na…","těšit se na + object form","I'm looking forward to…"],
+  ["těšíš se?","","are you looking forward?"],
+  ["bojím se","bát se","I'm afraid"],
+  ["nebojím se","ne-","I'm not afraid"]
+ ],
+ cmp:"Like \"to look forward to\", těšit se needs its small extra word: se.",
+ tips:[
+  "se stands second: Já se těším. Těšíš se?",
+  "dívat se na + object form: dívám se na film.",
+  "těšit se na + object form: těším se na film."
+ ],
+ err:"Saying \"Těším na film\" without se. Correct: Těším se na film.",
+ ex:[
+  ["Těšíš se na film? – Ano, těším se. A ty?","Are you looking forward to the film? – Yes, I am. And you?"],
+  ["Bojíš se? – Nebojím se.","Are you afraid? – I'm not afraid."],
+  ["Díváme se na film.","We're watching a film."]
+ ],
+ more:[
+  {
+   h:"odpočívat",
+   p:"odpočívat (to rest) has no se: Dnes celý den odpočívám.",
+   ex:[["Dnes celý den odpočívám.","Today I'm resting all day."],["Já dnes taky odpočívám.","I'm resting today too."]]
+  }
+ ],
+ q:[
+  ["Which one is \"Are you afraid?\"",["Bojíš se?","Bojíš?","Bojím se?"]],
+  ["Which one is \"I'm looking forward to the film\"?",["Těším se na film.","Těším na film.","Těšíš se na film."]]
+ ]
+},
+{
+ d:25,
+ t:"muset: musím, musíš · vstávat, uklízet",
+ what:"muset = to have to, must. The infinitive follows: Musím uklízet. Musíš vstávat.",
+ rows:[
+  ["já musím","I","I have to"],
+  ["ty musíš","you","you have to"],
+  ["on, ona musí","he, she","he, she has to"],
+  ["my musíme","we","we have to"],
+  ["vy musíte","you","you have to"],
+  ["vstávám · vstáváš","vstávat","I get up · you get up"]
+ ],
+ cmp:"Just like \"I have to clean\": musím + infinitive: Musím uklízet.",
+ tips:[
+  "muset + infinitive: musím nakoupit.",
+  "\"nemusím\" = I don't have to: Dnes nemusím vstávat.",
+  "i = also, even: Vysávám i kuchyni."
+ ],
+ err:"Saying \"Musím uklízím\". After muset use the infinitive: Musím uklízet.",
+ ex:[
+  [
+   "Co musíš dnes dělat? – Musím uklízet. A ty? – Já musím nakoupit.",
+   "What do you have to do today? – I have to tidy up. And you? – I have to do the shopping."
+  ],
+  ["V kolik vstáváš? – Vstávám v sedm.","What time do you get up? – I get up at seven."],
+  ["Ještě deset minut!","Ten more minutes!"]
+ ],
+ more:[
+  {
+   h:"mýt, umýt",
+   p:"mýt = to wash, umýt = to wash and finish. Myju nádobí: I'm washing the dishes. Musím umýt nádobí: I have to wash the dishes.",
+   ex:[["Myju nádobí.","I'm washing the dishes."],["Musím umýt nádobí.","I have to wash the dishes."]]
+  }
+ ],
+ q:[
+  ["Which one is \"I have to do the shopping\"?",["Musím nakoupit.","Musíš nakoupit.","Musí nakoupit."]],
+  ["Which one is \"What time do you get up?\"",["V kolik vstáváš?","V kolik vstávám?","Kolik vstáváš?"]]
+ ]
 }
 ];

@@ -734,5 +734,195 @@ const KONU=[
   ["\"Sinemaya gidiyorum.\" hangisi?",["Jdu do kina.","Jdu na kino.","Jdu v kino."]],
   ["\"Sinemaya sık giderim.\" hangisi?",["Do kina chodím často.","Do kina jdu často.","Do kina jedu často."]]
  ]
+},
+{
+ d:21,
+ t:"Saat: v půl osmé · čtvrt na deset · za pět minut sedm",
+ what:"Buçuk ve çeyrek Çekçede bir sonraki saate göre söylenir. půl osmé \"sekizin yarısı\", yani 7.30. čtvrt na deset \"ona çeyrek\", yani 9.15. \"… var\" için za … minut: za pět minut sedm = yediye beş var.",
+ rows:[
+  ["půl osmé","7.30","yedi buçuk"],
+  ["v půl osmé","v + půl","yedi buçukta"],
+  ["čtvrt na deset","9.15","dokuzu çeyrek geçiyor"],
+  ["ve čtvrt na deset","ve + čtvrt","dokuzu çeyrek geçe"],
+  ["za pět minut sedm","6.55","yediye beş var"],
+  ["je pozdě","","geç oldu"]
+ ],
+ cmp:"Türkçede \"yedi buçuk\" dersin, Çekçede \"sekizin yarısı\": půl osmé. Hep bir sonraki saati düşün.",
+ tips:[
+  "půl ve čtvrt bir sonraki saatle: 7.30 = půl osmé, 9.15 = čtvrt na deset.",
+  "Bir saatte: v půl osmé, ve čtvrt na deset.",
+  "za pět minut sedm: \"beş dakika sonra yedi\", yani 6.55."
+ ],
+ err:"\"v půl sedm\" demek (7.30 sanıp). 7.30 = v půl osmé.",
+ ex:[
+  ["V kolik je balet? – Balet je v půl osmé.","Bale saat kaçta? – Bale yedi buçukta."],
+  ["Kolik je hodin? – Je za pět minut sedm.","Saat kaç? – Yediye beş var."],
+  ["Tramvaj jede ve čtvrt na deset.","Tramvay dokuzu çeyrek geçe kalkıyor."]
+ ],
+ more:[
+  {
+   h:"řada, místo",
+   p:"Tiyatro biletinde řada (sıra) ve místo (koltuk) yazar: řada pět, místo deset.",
+   ex:[["Kde je naše místo?","Yerimiz nerede?"],["Naše místo je na balkoně.","Yerimiz balkonda."]]
+  }
+ ],
+ q:[
+  ["\"Yedi buçukta\" hangisi?",["v půl osmé","v půl sedm","v sedm"]],
+  ["\"Yediye beş var\" hangisi?",["za pět minut sedm","pět minut sedm","v sedm"]]
+ ]
+},
+{
+ d:22,
+ t:"Çoğul: rohlíky, jablka, rajčata · potřebovat",
+ what:"Çoğul, ismin sonuna göre değişir. Eril ve dişil isimler çoğunlukla -y ya da -e alır; nötr -o, -a olur. 2, 3, 4 ile bu çoğul kullanılır: dva rohlíky, tři rajčata. potřebovat = ihtiyacı olmak: potřebuji, potřebujete.",
+ rows:[
+  ["rohlík → rohlíky","eril","simit → simitler"],
+  ["pomeranč → pomeranče","eril, -č ile","portakal → portakallar"],
+  ["okurka → okurky","dişil","salatalık → salatalıklar"],
+  ["jablko → jablka","nötr","elma → elmalar"],
+  ["rajče → rajčata","nötr, -e ile","domates → domatesler"],
+  ["člověk → lidé","düzensiz","insan → insanlar"],
+  ["potřebuji · potřebujete","potřebovat","ihtiyacım var · ihtiyacınız var"]
+ ],
+ cmp:"Türkçede sayıdan sonra tekil dersin (iki simit); Çekçede 2, 3, 4'ten sonra çoğul: dva rohlíky.",
+ tips:[
+  "2, 3, 4 + çoğul: dva banány, tři rajčata.",
+  "Bazı isimler hep çoğul: brambory (patates).",
+  "potřebovat -i hâli ister: Potřebuji rýži a mouku."
+ ],
+ err:"\"dva rohlík\" demek. 2–4 ile çoğul: dva rohlíky.",
+ ex:[
+  [
+   "Co potřebujete? – Potřebuji dva rohlíky a tři rajčata.",
+   "Neye ihtiyacınız var? – İki simit ve üç domatese ihtiyacım var."
+  ],
+  ["Kolik to dělá? – Dohromady to dělá devadesát osm korun.","Ne kadar tutuyor? – Hepsi doksan sekiz kron."],
+  ["Rajčata jsou dnes v akci.","Domatesler bugün indirimde."]
+ ],
+ more:[
+  {
+   h:"5 ve üstü",
+   p:"5 ve üstü sayılarla isim başka bir biçim alır: šest lidí (altı kişi). Şimdilik kalıp olarak öğren.",
+   ex:[["Vařím pro šest lidí.","Altı kişiye yemek yapıyorum."],["Tady je hodně lidí.","Burada çok insan var."]]
+  }
+ ],
+ q:[
+  ["\"İki simit\" hangisi?",["dva rohlíky","dva rohlík","dvě rohlíky"]],
+  ["\"Üç domates\" hangisi?",["tři rajčata","tři rajče","tři jablko"]]
+ ]
+},
+{
+ d:23,
+ t:"moct + mastar: můžu, můžete, můžeme",
+ what:"moct = -abilmek. Arkasından fiilin mastarı gelir: Můžu čekat. Můžeme tleskat. Soru da aynı: Můžeme teď tleskat?",
+ rows:[
+  ["já můžu","ben","yapabilirim"],
+  ["ty můžeš","sen","yapabilirsin"],
+  ["on, ona může","o","yapabilir"],
+  ["my můžeme","biz","yapabiliriz"],
+  ["vy můžete","siz","yapabilirsiniz"],
+  ["oni můžou","onlar","yapabilirler"],
+  ["nemůžu","ne-","yapamam"]
+ ],
+ cmp:"Türkçede \"-abil\" fiile eklenir (bekleyebilirim); Çekçede ayrı bir fiil gelir: můžu čekat.",
+ tips:["moct + mastar: můžu čekat, můžeme tleskat.","Olumsuz: nemůžu, nemůžeme.","Kibar soru: Můžete…? (…abilir misiniz?)"],
+ err:"\"Můžu čekám\" demek. moct'tan sonra mastar: Můžu čekat.",
+ ex:[
+  [
+   "Můžeme teď tleskat? – Ne, teď ještě ne. Můžeme tleskat potom.",
+   "Şimdi alkışlayabilir miyiz? – Hayır, şimdi daha değil. Sonra alkışlayabiliriz."
+  ],
+  ["Líbí se vám symfonie? – Ano, je fantastická.","Senfoniyi beğeniyor musunuz? – Evet, harika."],
+  ["Můžu tady čekat.","Burada bekleyebilirim."]
+ ],
+ more:[
+  {
+   h:"začátek, konec",
+   p:"Konserin başı ve sonu: začátek, konec. Kdy je začátek? Kdy je konec?",
+   ex:[["Začátek je v půl osmé.","Başlangıç yedi buçukta."],["Konec je v deset.","Bitiş onda."]]
+  }
+ ],
+ q:[
+  ["\"Bekleyebiliriz\" hangisi?",["Můžeme čekat.","Můžu čekat.","Můžete čekat."]],
+  ["\"Alkışlayabilir miyiz?\" hangisi?",["Můžeme tleskat?","Můžete tleskat?","Můžu tleskat?"]]
+ ]
+},
+{
+ d:24,
+ t:"Dönüşlü fiiller: dívat se, těšit se, bát se",
+ what:"Bazı fiiller se ile kullanılır: dívat se (izlemek), těšit se (dört gözle beklemek), bát se (korkmak). se cümlede çoğunlukla ikinci sırada durur: Těšíš se na film? Já se taky těším.",
+ rows:[
+  ["dívám se","dívat se","izliyorum"],
+  ["díváme se","","izliyoruz"],
+  ["těším se na…","těšit se na + -i hâli","…i dört gözle bekliyorum"],
+  ["těšíš se?","","dört gözle bekliyor musun?"],
+  ["bojím se","bát se","korkuyorum"],
+  ["nebojím se","ne-","korkmuyorum"]
+ ],
+ cmp:"Türkçede \"dört gözle beklemek\" bir deyim; Çekçede tek fiil: těšit se.",
+ tips:[
+  "se ikinci sırada: Já se těším. Těšíš se?",
+  "dívat se na + -i hâli: dívám se na film.",
+  "těšit se na + -i hâli: těším se na film."
+ ],
+ err:"\"Těším na film\" demek, se'yi unutmak. Doğrusu: Těším se na film.",
+ ex:[
+  ["Těšíš se na film? – Ano, těším se. A ty?","Filmi dört gözle bekliyor musun? – Evet, bekliyorum. Ya sen?"],
+  ["Bojíš se? – Nebojím se.","Korkuyor musun? – Korkmuyorum."],
+  ["Díváme se na film.","Film izliyoruz."]
+ ],
+ more:[
+  {
+   h:"odpočívat",
+   p:"odpočívat (dinlenmek) se almaz: Dnes celý den odpočívám.",
+   ex:[
+    ["Dnes celý den odpočívám.","Bugün bütün gün dinleniyorum."],
+    ["Já dnes taky odpočívám.","Ben de bugün dinleniyorum."]
+   ]
+  }
+ ],
+ q:[
+  ["\"Korkuyor musun?\" hangisi?",["Bojíš se?","Bojíš?","Bojím se?"]],
+  ["\"Filmi dört gözle bekliyorum\" hangisi?",["Těším se na film.","Těším na film.","Těšíš se na film."]]
+ ]
+},
+{
+ d:25,
+ t:"muset: musím, musíš · vstávat, uklízet",
+ what:"muset = zorunda olmak, -mek lazım. Arkasından mastar gelir: Musím uklízet. Musíš vstávat.",
+ rows:[
+  ["já musím","ben","…mam lazım"],
+  ["ty musíš","sen","…man lazım"],
+  ["on, ona musí","o","…ması lazım"],
+  ["my musíme","biz","…mamız lazım"],
+  ["vy musíte","siz","…manız lazım"],
+  ["vstávám · vstáváš","vstávat","kalkıyorum · kalkıyorsun"]
+ ],
+ cmp:"Türkçede \"toplamam lazım\" dersin; Çekçede \"zorundayım toplamak\": Musím uklízet.",
+ tips:[
+  "muset + mastar: musím nakoupit.",
+  "\"nemusím\" = gerek yok: Dnes nemusím vstávat.",
+  "i = ve de, bile: Vysávám i kuchyni."
+ ],
+ err:"\"Musím uklízím\" demek. muset'ten sonra mastar: Musím uklízet.",
+ ex:[
+  [
+   "Co musíš dnes dělat? – Musím uklízet. A ty? – Já musím nakoupit.",
+   "Bugün ne yapman lazım? – Toplamam lazım. Ya sen? – Alışveriş yapmam lazım."
+  ],
+  ["V kolik vstáváš? – Vstávám v sedm.","Kaçta kalkıyorsun? – Yedide kalkıyorum."],
+  ["Ještě deset minut!","On dakika daha!"]
+ ],
+ more:[
+  {
+   h:"mýt, umýt",
+   p:"mýt = yıkamak, umýt = yıkayıp bitirmek. Myju nádobí: bulaşık yıkıyorum. Musím umýt nádobí: bulaşıkları yıkamam lazım.",
+   ex:[["Myju nádobí.","Bulaşık yıkıyorum."],["Musím umýt nádobí.","Bulaşıkları yıkamam lazım."]]
+  }
+ ],
+ q:[
+  ["\"Alışveriş yapmam lazım\" hangisi?",["Musím nakoupit.","Musíš nakoupit.","Musí nakoupit."]],
+  ["\"Kaçta kalkıyorsun?\" hangisi?",["V kolik vstáváš?","V kolik vstávám?","Kolik vstáváš?"]]
+ ]
 }
 ];

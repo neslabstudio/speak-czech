@@ -741,5 +741,150 @@ const DINLE=[
   ["Cumartesi nereye gidiyor?",["Do Prahy.","Do Brna.","Na chatu."]],
   ["Pazar günü ne yapıyor?",["Chodí na procházku.","Jde do obchodu.","Jde na koncert."]]
  ]
+},
+{
+ id:"g21",
+ day:21,
+ sec:30,
+ title:"Můj kamarád herec",
+ ttr:"Oyuncu arkadaşım",
+ scene:"Jakub oyuncu arkadaşını anlatıyor.",
+ lines:[
+  ["jakub","Já mám rád divadlo a chodím tam často.","Tiyatroyu severim ve oraya sık giderim."],
+  ["jakub","Můj kamarád Filip je herec v Národním divadle.","Arkadaşım Filip Ulusal Tiyatro'da oyuncu."],
+  ["jakub","Dnes večer mám vstupenku na jeho představení.","Bu akşam onun oyununa biletim var."],
+  ["jakub","Představení je v sedm, moje místo je dole.","Oyun yedide, benim yerim aşağıda."],
+  ["jakub","Filip je dobrý herec a taky tančí.","Filip iyi bir oyuncu, dans da ediyor."],
+  ["jakub","Potom jdeme spolu do kavárny.","Sonra birlikte kafeye gidiyoruz."]
+ ],
+ words:[
+  ["herec / herečka","oyuncu"],
+  ["představení","gösteri, oyun"],
+  ["tančit","dans etmek"],
+  ["místo","yer, koltuk"],
+  ["vstupenka","bilet"],
+  ["spolu","birlikte"]
+ ],
+ q:[
+  ["Filip ne iş yapıyor?",["Je herec.","Je učitel.","Je architekt."]],
+  ["Oyun saat kaçta?",["V sedm.","V půl osmé.","Ve čtvrt na deset."]],
+  ["Sonra nereye gidiyorlar?",["Do kavárny.","Domů.","Do kina."]]
+ ]
+},
+{
+ id:"g22",
+ day:22,
+ sec:30,
+ title:"Můj seznam",
+ ttr:"Listem",
+ scene:"Nováková Hanım cumartesi alışverişini anlatıyor.",
+ lines:[
+  ["novakova","V sobotu dopoledne chodím do obchodu.","Cumartesi öğleden önce dükkâna giderim."],
+  ["novakova","Mám vždycky malý seznam.","Her zaman küçük bir listem olur."],
+  ["novakova","Já potřebuji chleba, máslo a mléko.","Ekmeğe, tereyağına ve süte ihtiyacım var."],
+  ["novakova","Můj pes Bobík má rád šunku.","Köpeğim Bobík jambonu sever."],
+  ["novakova","Doma jsme jeden člověk a jeden pes.","Evde bir insan ve bir köpeğiz."],
+  ["novakova","Potom jdu domů a vařím.","Sonra eve gidip yemek yaparım."]
+ ],
+ words:[
+  ["seznam","liste"],
+  ["potřebovat","ihtiyacı olmak"],
+  ["máslo","tereyağı"],
+  ["šunka","jambon"],
+  ["člověk / lidé","insan, insanlar"],
+  ["obchod","dükkân"]
+ ],
+ q:[
+  ["Nováková Hanım ne zaman alışverişe gidiyor?",["V sobotu dopoledne.","V neděli odpoledne.","V pátek večer."]],
+  ["Bobík neyi seviyor?",["Šunku.","Sýr.","Máslo."]],
+  ["Evde kim var?",["Jeden člověk a jeden pes.","Dva lidé.","Jeden člověk a kočka."]]
+ ]
+},
+{
+ id:"g23",
+ day:23,
+ sec:30,
+ title:"Můj oblíbený skladatel",
+ ttr:"En sevdiğim besteci",
+ scene:"Tomáš klasik müziği ve konserleri anlatıyor.",
+ lines:[
+  ["tomas","Mám rád klasiku a chodím často na koncert.","Klasik müziği severim, konsere sık giderim."],
+  ["tomas","Můj oblíbený skladatel je Antonín Dvořák.","En sevdiğim besteci Antonín Dvořák."],
+  ["tomas","Můj šéf se taky jmenuje Dvořák!","Şefimin adı da Dvořák!"],
+  ["tomas","Na koncert chodím v elegantním saku.","Konsere şık bir ceketle giderim."],
+  ["tomas","O přestávce si dám chlebíček a čaj.","Arada bir sandviç ve çay alırım."],
+  ["tomas","Na konci vždycky tleskám.","Sonunda her zaman alkışlarım."]
+ ],
+ words:[
+  ["klasika","klasik müzik"],
+  ["skladatel","besteci"],
+  ["elegantní","şık"],
+  ["sako","ceket"],
+  ["přestávka","ara"],
+  ["tleskat","alkışlamak"]
+ ],
+ q:[
+  ["Tomáš neyi seviyor?",["Klasiku.","Balet.","Kino."]],
+  ["Arada ne yiyor?",["Chlebíček.","Dort.","Rohlík."]],
+  ["Konsere ne giyiyor?",["Elegantní sako.","Bundu.","Kabát."]]
+ ]
+},
+{
+ id:"g24",
+ day:24,
+ sec:30,
+ title:"Moje oblíbené kino",
+ ttr:"En sevdiğim sinema",
+ scene:"Klára hafta sonlarını ve sinemayı anlatıyor.",
+ lines:[
+  ["klara","V sobotu ráno běhám, ale odpoledne odpočívám.","Cumartesi sabahı koşarım, ama öğleden sonra dinlenirim."],
+  ["klara","Mám ráda kino a dívám se na filmy často.","Sinemayı severim, sık film izlerim."],
+  ["klara","Moje oblíbené kino je Lucerna.","En sevdiğim sinema Lucerna."],
+  ["klara","Na film se těším celý týden.","Film için bütün hafta sabırsızlanırım."],
+  ["klara","V kině mám vždycky popcorn.","Sinemada her zaman patlamış mısırım olur."],
+  ["klara","Potom jdu s kamarádkou do kavárny.","Sonra bir arkadaşımla kafeye giderim."]
+ ],
+ words:[
+  ["odpočívat","dinlenmek"],
+  ["dívat se","izlemek"],
+  ["těšit se","dört gözle beklemek"],
+  ["film","film"],
+  ["popcorn","patlamış mısır"],
+  ["kino","sinema"]
+ ],
+ q:[
+  ["Klára cumartesi sabahı ne yapıyor?",["Běhá.","Odpočívá.","Pracuje."]],
+  ["Sinemada ne yiyor?",["Popcorn.","Chlebíček.","Dort."]],
+  ["Sonra nereye gidiyor?",["Do kavárny.","Do kina.","Do práce."]]
+ ]
+},
+{
+ id:"g25",
+ day:25,
+ sec:30,
+ title:"Moje sobota",
+ ttr:"Cumartesim",
+ scene:"Věra Hanım cumartesisini anlatıyor.",
+ lines:[
+  ["vera","V sobotu vstávám v šest.","Cumartesi altıda kalkarım."],
+  ["vera","Nejdřív piju kávu a jím rohlík s marmeládou.","Önce kahve içer, reçelli simit yerim."],
+  ["vera","Potom musím uklízet a vysávat.","Sonra toplamam ve süpürmem lazım."],
+  ["vera","Dopoledne mám keramiku v dílně.","Öğleden önce atölyede seramik yaparım."],
+  ["vera","Odpoledne se učím anglicky.","Öğleden sonra İngilizce çalışırım."],
+  ["vera","Večer odpočívám a dívám se na film.","Akşam dinlenir, film izlerim."]
+ ],
+ words:[
+  ["vstávat","kalkmak"],
+  ["marmeláda","reçel"],
+  ["muset","zorunda olmak"],
+  ["uklízet","toplamak"],
+  ["vysávat","süpürmek"],
+  ["učit se","öğrenmek"]
+ ],
+ q:[
+  ["Věra Hanım cumartesi kaçta kalkıyor?",["V šest.","V sedm.","V deset."]],
+  ["Öğleden önce ne yapıyor?",["Má keramiku.","Spí.","Běhá."]],
+  ["Öğleden sonra ne yapıyor?",["Učí se anglicky.","Uklízí.","Spí."]]
+ ]
 }
 ];

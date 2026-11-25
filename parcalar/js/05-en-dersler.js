@@ -718,6 +718,195 @@ CEVIRI.en.L={
   "I'm going on a trip alone.",
   "Good evening!"
  ]
+},
+21:{
+ t:"Time: v půl osmé · čtvrt na deset · za pět minut sedm",
+ lines:[
+  "{A}: Hi, Jakub! The tram is late today.",
+  "Jakub: Hi, {A}! It's five to seven.",
+  "{A}: That's late! The ballet is at seven, isn't it?",
+  "Jakub: No, the ballet is at half past seven. We still have time.",
+  "{A}: That's good! Where's the cloakroom?",
+  "Jakub: The cloakroom is down here. I've got a coat too.",
+  "{A}: Where are our seats?",
+  "Jakub: Our seats are on the balcony. It's high up.",
+  "{A}: Which row are we in?",
+  "Jakub: It's row five, seats ten and eleven.",
+  "{A}: What time are we going home?",
+  "Jakub: The tram home goes at quarter past nine.",
+  "{A}: Good. Do you often go to the ballet?",
+  "Jakub: No, I go to the ballet sometimes. And you?",
+  "{A}: I often go to the theatre. But ballet is new for me.",
+  "Jakub: Shh! It's half past seven and the swan is dancing.",
+  "{A}: What a beautiful performance!"
+ ],
+ cq:["What time is the ballet?","Where is the cloakroom?","Where is Jakub's seat?","What time does the tram home go?"],
+ tf:["The tram is late.","The ballet is at seven.","Jakub's seat is downstairs.","Jakub goes to the ballet sometimes."],
+ w:[
+  "The ballet is at half past seven.",
+  "It's five to seven.",
+  "Where is the cloakroom?",
+  "Our seats are on the balcony.",
+  "The tram is late.",
+  "It's late.",
+  "The tram goes at quarter past nine."
+ ]
+},
+22:{
+ t:"Plural: rohlíky, jablka, rajčata · potřebovat",
+ lines:[
+  "Věra: Hello! What do you need today?",
+  "{A}: Hello! I need two rolls and three tomatoes.",
+  "Věra: The tomatoes are on offer today. Would you like a cucumber too?",
+  "{A}: Yes, one cucumber, please. Do you have potatoes too?",
+  "Věra: Yes, we have potatoes. Would you like a kilo?",
+  "{A}: Yes, a kilo, please. I also need rice and flour.",
+  "Věra: That's a long list! Are you cooking for a lot of people?",
+  "{A}: Yes, on Saturday I'm cooking for six people.",
+  "Věra: Do you need butter and ham too?",
+  "{A}: I need butter, but not ham. How much is an orange?",
+  "Věra: Oranges are ten crowns each. Bananas are on offer.",
+  "{A}: OK, I'd like two oranges and three bananas.",
+  "Věra: Do you need anything else?",
+  "{A}: How much is that altogether?",
+  "Věra: Altogether that's ninety-eight crowns. Do you have a bag?",
+  "{A}: No, I don't have a bag. I'll pay by card, please.",
+  "Věra: Thank you! Have a nice weekend!"
+ ],
+ cq:[
+  "How many rolls does {A} need?",
+  "How many people is {A} cooking for?",
+  "How much is an orange?",
+  "How much is it altogether?"
+ ],
+ tf:["The tomatoes are on offer today.","{A} needs ham.","An orange costs ten crowns.","{A} has a bag."],
+ w:[
+  "What do you need?",
+  "I need two rolls.",
+  "The tomatoes are on offer.",
+  "How much is that altogether?",
+  "Do you have a bag?",
+  "No, I don't have a bag.",
+  "Have a nice weekend!"
+ ]
+},
+23:{
+ t:"moct + infinitive: můžu, můžete, můžeme",
+ lines:[
+  "Tomáš: Good evening, {A}! Here are the tickets for the philharmonic.",
+  "{A}: Good evening, Tomáš! You have an elegant jacket.",
+  "Tomáš: Thank you! And you have {g:a beautiful dress|a nice jacket}.",
+  "{A}: What time does it start?",
+  "Tomáš: It starts at half past seven. We still have time.",
+  "{A}: Who is the composer today?",
+  "Tomáš: The composer is Antonín Dvořák. Today it's the New World Symphony.",
+  "{A}: Do you like classical music?",
+  "Tomáš: Yes, I like classical music. And you?",
+  "{A}: I like classical music too. I love the violin.",
+  "{A}: That's fantastic! Can we clap now?",
+  "Tomáš: No, not yet. We can clap later.",
+  "{A}: When is the interval? And when does it end?",
+  "Tomáš: The interval is in ten minutes. It ends at ten.",
+  "{A}: Can we eat open sandwiches in the interval?",
+  "Tomáš: Yes, the sandwiches are between the window and the door. But a lot of people are waiting there.",
+  "{A}: OK, we can wait together."
+ ],
+ cq:["What time does it start?","Who is the composer?","When does it end?","Where are the sandwiches?"],
+ tf:[
+  "Tomáš has an elegant jacket.",
+  "The interval is in ten minutes.",
+  "Tomáš doesn't like classical music.",
+  "It ends at nine."
+ ],
+ w:[
+  "Here is the ticket.",
+  "Can we clap now?",
+  "No, not yet.",
+  "Do you like the symphony?",
+  "Yes, it's fantastic.",
+  "The interval is in ten minutes.",
+  "I can wait."
+ ]
+},
+24:{
+ t:"Reflexive verbs: dívat se, těšit se, bát se",
+ lines:[
+  "Klára: Hi, {A}! This is the Lucerna arcade.",
+  "{A}: Hi, Klára! What's that up there?",
+  "Klára: That's a horse upside down; it's a sculpture.",
+  "{A}: What a crazy horse! Are you afraid of the horse?",
+  "Klára: No, I'm not afraid of the horse. And you?",
+  "{A}: I'm a bit afraid. It's upside down!",
+  "Klára: Come on, the cinema is here and the box office is next to it.",
+  "{A}: What's the film like? Is it a Czech film?",
+  "Klára: Yes, it's a Czech film with English subtitles.",
+  "{A}: Good. Are you looking forward to the film?",
+  "Klára: Yes, I'm looking forward to the film. And you?",
+  "{A}: I'm looking forward to it too. Where's our screen?",
+  "Klára: The screen is upstairs; the adverts are on now.",
+  "{A}: Would you like some popcorn?",
+  "Klára: Yes, I'll have popcorn. Today I'm resting all day!",
+  "{A}: I'm resting today too. Watching a film is relaxing.",
+  "Klára: Shh! We're watching now."
+ ],
+ cq:["Where is the upside-down horse?","What is the film like?","Where is the screen?","What does Klára have?"],
+ tf:[
+  "Klára is afraid of the horse.",
+  "The film has English subtitles.",
+  "The box office is next to the cinema.",
+  "Klára is working all day today."
+ ],
+ w:[
+  "Are you looking forward to the film?",
+  "Yes, I am. And you?",
+  "Are you afraid?",
+  "No, I'm not afraid.",
+  "We're watching a film.",
+  "Today I'm resting all day.",
+  "Where is the box office?"
+ ]
+},
+25:{
+ t:"muset: musím, musíš · vstávat, uklízet",
+ lines:[
+  "Jakub: Good morning! It's nine o'clock, are you still asleep?",
+  "{A}: Oh no! Ten more minutes, please.",
+  "Jakub: It's Saturday today, there's a lot to do!",
+  "{A}: OK, OK, I'm getting up. What's for breakfast?",
+  "Jakub: We have rolls, butter and jam. Would you like orange juice?",
+  "{A}: Yes, I will, thanks. What time do you get up?",
+  "Jakub: On Saturday I get up at seven. And you?",
+  "{A}: On Saturday I get up at ten!",
+  "Jakub: What do you have to do today?",
+  "{A}: I have to tidy up and vacuum. And you?",
+  "Jakub: I have to do the shopping and wash the dishes. The laundry is in the washing machine.",
+  "{A}: OK, I'll vacuum the kitchen too.",
+  "Jakub: And what are you doing this afternoon?",
+  "{A}: In the afternoon I have to study Czech.",
+  "Jakub: You tidy up and I cook. Is it a deal?",
+  "{A}: Yes, it's a deal!"
+ ],
+ cq:[
+  "What time does Jakub get up on Saturday?",
+  "What does Jakub have to do?",
+  "Where is the laundry?",
+  "What's for breakfast?"
+ ],
+ tf:[
+  "{A} gets up at ten on Saturday.",
+  "Jakub is vacuuming today.",
+  "There's jam for breakfast.",
+  "{A} rests in the afternoon."
+ ],
+ w:[
+  "What time do you get up on Saturday?",
+  "I have to tidy up.",
+  "I have to do the shopping.",
+  "What do you have to do today?",
+  "Ten more minutes!",
+  "I have to wash the dishes.",
+  "Is it a deal?"
+ ]
 }
 };
 Object.assign(UI_DIL.en,{
@@ -740,5 +929,10 @@ Kutular:"The boxes",
 "Seramik atölyesi":"The ceramics workshop",
 Galeride:"At the gallery",
 "Aile fotoğrafları":"Family photos",
-"Hafta sonu planı":"Weekend plans"
+"Hafta sonu planı":"Weekend plans",
+"Ulusal Tiyatro'da":"At the National Theatre",
+"Alışveriş listesi":"The shopping list",
+"Rudolfinum'da konser":"A concert at the Rudolfinum",
+Sinemada:"At the cinema",
+"Cumartesi sabahı":"Saturday morning"
 });

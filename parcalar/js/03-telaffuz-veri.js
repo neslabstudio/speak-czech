@@ -480,5 +480,122 @@ const PSETS = [
   ["{g:sama|sám}","","yalnız, tek başına"],
   ["domů","","eve"]
  ]
+},
+{
+ day:21,
+ t:"Saat: v půl osmé · čtvrt na deset · za pět minut sedm",
+ p:[
+  ["v půl osmé","","yedi buçukta"],
+  ["čtvrt na deset","","dokuzu çeyrek geçiyor"],
+  ["za pět minut sedm","","yediye beş var"],
+  ["tramvaj","","tramvay"],
+  ["pozdě","","geç"],
+  ["šatna","","vestiyer"],
+  ["kabát","","palto"],
+  ["balet","","bale"],
+  ["představení","","gösteri, oyun"],
+  ["tančit","","dans etmek"],
+  ["{g:herečka|herec}","","oyuncu"],
+  ["labuť","","kuğu"],
+  ["balkon","","balkon"],
+  ["vysoko","","yüksekte"],
+  ["místo","","yer, koltuk"],
+  ["řada","","sıra"],
+  ["pšt!","","şşt!"]
+ ]
+},
+{
+ day:22,
+ t:"Çoğul: rohlíky, jablka, rajčata · potřebovat",
+ p:[
+  ["seznam","","liste"],
+  ["potřebovat","","ihtiyacı olmak"],
+  ["člověk, lidé","","insan, insanlar"],
+  ["taška","","çanta, poşet"],
+  ["v akci","","indirimde"],
+  ["máslo","","tereyağı"],
+  ["šunka","","jambon"],
+  ["rajče","","domates"],
+  ["okurka","","salatalık"],
+  ["brambory","","patates"],
+  ["banán","","muz"],
+  ["pomeranč","","portakal"],
+  ["mouka","","un"],
+  ["rýže","","pirinç"],
+  ["kus","","tane"],
+  ["kolik to dělá?","","ne kadar tutuyor?"],
+  ["dohromady","","toplam, hepsi"],
+  ["hezký víkend","","iyi hafta sonları"]
+ ]
+},
+{
+ day:23,
+ t:"moct + mastar: můžu, můžete, můžeme",
+ p:[
+  ["lístek","","bilet"],
+  ["filharmonie","","filarmoni"],
+  ["symfonie","","senfoni"],
+  ["skladatel","","besteci"],
+  ["housle","","keman"],
+  ["klasika","","klasik müzik"],
+  ["elegantní","","şık"],
+  ["sako","","ceket"],
+  ["šaty","","elbise"],
+  ["moct","","-abilmek"],
+  ["tleskat","","alkışlamak"],
+  ["čekat","","beklemek"],
+  ["mezi","","arasında"],
+  ["přestávka","","ara"],
+  ["chlebíček","","küçük açık sandviç"],
+  ["začátek, konec","","başlangıç, bitiş"],
+  ["fantastický","","harika"]
+ ]
+},
+{
+ day:24,
+ t:"Dönüşlü fiiller: dívat se, těšit se, bát se",
+ p:[
+  ["dívat se","","izlemek, bakmak"],
+  ["těšit se","","dört gözle beklemek"],
+  ["bát se","","korkmak"],
+  ["odpočívat","","dinlenmek"],
+  ["film","","film"],
+  ["titulky","","altyazı"],
+  ["anglický","","İngilizce, İngiliz"],
+  ["pasáž","","pasaj"],
+  ["sál","","salon"],
+  ["pokladna","","gişe"],
+  ["reklama","","reklam"],
+  ["popcorn","","patlamış mısır"],
+  ["pojď!","","gel!"],
+  ["bláznivý","","çılgın"],
+  ["kůň","","at"],
+  ["vzhůru nohama","","baş aşağı"],
+  ["celý den","","bütün gün"]
+ ]
+},
+{
+ day:25,
+ t:"muset: musím, musíš · vstávat, uklízet",
+ p:[
+  ["vstávat","","kalkmak"],
+  ["spát","","uyumak"],
+  ["snídaně","","kahvaltı"],
+  ["marmeláda","","reçel"],
+  ["pomerančový džus","","portakal suyu"],
+  ["muset","","zorunda olmak"],
+  ["uklízet","","toplamak, temizlik yapmak"],
+  ["vysávat","","süpürmek (elektrik süpürgesiyle)"],
+  ["nádobí","","bulaşık"],
+  ["mýt, umýt","","yıkamak"],
+  ["pračka","","çamaşır makinesi"],
+  ["prádlo","","çamaşır"],
+  ["nakoupit","","alışveriş yapmak"],
+  ["učit se","","öğrenmek, ders çalışmak"],
+  ["dohoda","","anlaşma"],
+  ["i","","ve de, bile"],
+  ["ach jo","","off, eh"],
+  ["ještě deset minut","","on dakika daha"]
+ ]
 }
 ];

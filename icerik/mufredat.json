@@ -1,6 +1,6 @@
 {
  "name": "Çekçe Pratik – müfredat",
- "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–20. dersler)",
+ "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–25. dersler)",
  "format": [
   "Her ders: reading (iki kişilik okuma), words, listening (tek kişinin anlattığı dinleme), writing, questions. Metinler cs (Çekçe), tr (Türkçe), en (İngilizce).",
   "{A} = ana karakterin adı. {A5} = Çekçe seslenme hâli (Terezo / Martine). {A'in}, {A'i}, {A'e}, {A'le}, {A'den}, {A'lerin} = Türkçe ekli ad (Tereza'nın / Martin'in…).",
@@ -14575,6 +14575,3694 @@
        "Chodí na procházku.",
        "Jde do obchodu.",
        "Jde na koncert."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 21,
+   "title": {
+    "cs": "V kolik je balet?",
+    "tr": "Ulusal Tiyatro'da",
+    "en": "At the National Theatre"
+   },
+   "topic": {
+    "tr": "Saat: v půl osmé · čtvrt na deset · za pět minut sedm",
+    "en": "Time: v půl osmé · čtvrt na deset · za pět minut sedm"
+   },
+   "place": {
+    "tr": "Národní divadlo · cumartesi akşamı",
+    "en": "The National Theatre · Saturday evening"
+   },
+   "scene": {
+    "tr": "Bale gecesi. Tramvay rötarlı; {A} geç kaldığını sanıyor. Jakub vestiyerin yanında bekliyor.",
+    "en": "Ballet night. The tram is late and {A} thinks they're late. Jakub is waiting by the cloakroom."
+   },
+   "note": {
+    "tr": "Buçuk bir sonraki saatle söylenir: v půl osmé = yedi buçukta.",
+    "en": "Half past uses the next hour: v půl osmé = at half past seven."
+   },
+   "speak": [
+    {
+     "cs": "v půl osmé",
+     "tr": "yedi buçukta",
+     "en": "at half past seven"
+    },
+    {
+     "cs": "čtvrt na deset",
+     "tr": "dokuzu çeyrek geçiyor",
+     "en": "quarter past nine"
+    },
+    {
+     "cs": "za pět minut sedm",
+     "tr": "yediye beş var",
+     "en": "five to seven"
+    },
+    {
+     "cs": "tramvaj",
+     "tr": "tramvay",
+     "en": "tram"
+    },
+    {
+     "cs": "pozdě",
+     "tr": "geç",
+     "en": "late"
+    },
+    {
+     "cs": "šatna",
+     "tr": "vestiyer",
+     "en": "cloakroom"
+    },
+    {
+     "cs": "kabát",
+     "tr": "palto",
+     "en": "coat"
+    },
+    {
+     "cs": "balet",
+     "tr": "bale",
+     "en": "ballet"
+    },
+    {
+     "cs": "představení",
+     "tr": "gösteri, oyun",
+     "en": "performance"
+    },
+    {
+     "cs": "tančit",
+     "tr": "dans etmek",
+     "en": "to dance"
+    },
+    {
+     "cs": "{herečka|herec}",
+     "tr": "oyuncu",
+     "en": "actor"
+    },
+    {
+     "cs": "labuť",
+     "tr": "kuğu",
+     "en": "swan"
+    },
+    {
+     "cs": "balkon",
+     "tr": "balkon",
+     "en": "balcony"
+    },
+    {
+     "cs": "vysoko",
+     "tr": "yüksekte",
+     "en": "high up"
+    },
+    {
+     "cs": "místo",
+     "tr": "yer, koltuk",
+     "en": "seat, place"
+    },
+    {
+     "cs": "řada",
+     "tr": "sıra",
+     "en": "row"
+    },
+    {
+     "cs": "pšt!",
+     "tr": "şşt!",
+     "en": "shh!"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "S",
+     "cs": "Ahoj, Jakube! Tramvaj má dnes zpoždění.",
+     "tr": "Selam Jakub! Tramvay bugün rötarlı.",
+     "en": "Hi, Jakub! The tram is late today."
+    },
+    {
+     "speaker": "J",
+     "cs": "Ahoj, {A5}! Je za pět minut sedm.",
+     "tr": "Selam {A}! Yediye beş var.",
+     "en": "Hi, {A}! It's five to seven."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je pozdě! Balet je v sedm, ne?",
+     "tr": "Bu geç! Bale yedide, değil mi?",
+     "en": "That's late! The ballet is at seven, isn't it?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Ne, balet je v půl osmé. Máme ještě čas.",
+     "tr": "Hayır, bale yedi buçukta. Daha vaktimiz var.",
+     "en": "No, the ballet is at half past seven. We still have time."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je dobře! Kde je tady šatna?",
+     "tr": "İyi! Vestiyer nerede?",
+     "en": "That's good! Where's the cloakroom?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Šatna je tady dole. Já mám kabát taky.",
+     "tr": "Vestiyer aşağıda. Benim de paltom var.",
+     "en": "The cloakroom is down here. I've got a coat too."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kde je naše místo?",
+     "tr": "Yerimiz nerede?",
+     "en": "Where are our seats?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Naše místo je na balkoně. Je to vysoko.",
+     "tr": "Yerimiz balkonda. Yüksekte.",
+     "en": "Our seats are on the balcony. It's high up."
+    },
+    {
+     "speaker": "S",
+     "cs": "Jaká je naše řada?",
+     "tr": "Sıramız hangisi?",
+     "en": "Which row are we in?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Je to řada pět, místa deset a jedenáct.",
+     "tr": "Beşinci sıra, on ve on bir numaralı koltuklar.",
+     "en": "It's row five, seats ten and eleven."
+    },
+    {
+     "speaker": "S",
+     "cs": "V kolik jedeme domů?",
+     "tr": "Eve saat kaçta gidiyoruz?",
+     "en": "What time are we going home?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Tramvaj domů jede ve čtvrt na deset.",
+     "tr": "Eve giden tramvay dokuzu çeyrek geçe.",
+     "en": "The tram home goes at quarter past nine."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je dobře. Chodíš často na balet?",
+     "tr": "İyi. Baleye sık gider misin?",
+     "en": "Good. Do you often go to the ballet?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Ne, na balet chodím někdy. A ty?",
+     "tr": "Hayır, baleye bazen giderim. Ya sen?",
+     "en": "No, I go to the ballet sometimes. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já chodím často do divadla. Ale balet je pro mě nový.",
+     "tr": "Ben tiyatroya sık giderim. Ama bale benim için yeni.",
+     "en": "I often go to the theatre. But ballet is new for me."
+    },
+    {
+     "speaker": "J",
+     "cs": "Pšt! Je půl osmé a labuť tančí.",
+     "tr": "Şşt! Saat yedi buçuk, kuğu dans ediyor.",
+     "en": "Shh! It's half past seven and the swan is dancing."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je krásné představení!",
+     "tr": "Ne güzel bir gösteri!",
+     "en": "What a beautiful performance!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "v půl osmé",
+     "tr": "yedi buçukta",
+     "en": "at half past seven"
+    },
+    {
+     "cs": "čtvrt na deset",
+     "tr": "dokuzu çeyrek geçiyor",
+     "en": "quarter past nine"
+    },
+    {
+     "cs": "za pět minut sedm",
+     "tr": "yediye beş var",
+     "en": "five to seven"
+    },
+    {
+     "cs": "tramvaj",
+     "tr": "tramvay",
+     "en": "tram"
+    },
+    {
+     "cs": "pozdě",
+     "tr": "geç",
+     "en": "late"
+    },
+    {
+     "cs": "šatna",
+     "tr": "vestiyer",
+     "en": "cloakroom"
+    },
+    {
+     "cs": "kabát",
+     "tr": "palto",
+     "en": "coat"
+    },
+    {
+     "cs": "balet",
+     "tr": "bale",
+     "en": "ballet"
+    },
+    {
+     "cs": "představení",
+     "tr": "gösteri, oyun",
+     "en": "performance"
+    },
+    {
+     "cs": "tančit",
+     "tr": "dans etmek",
+     "en": "to dance"
+    },
+    {
+     "cs": "herec / herečka",
+     "tr": "oyuncu",
+     "en": "actor, actress"
+    },
+    {
+     "cs": "labuť",
+     "tr": "kuğu",
+     "en": "swan"
+    },
+    {
+     "cs": "balkon",
+     "tr": "balkon",
+     "en": "balcony"
+    },
+    {
+     "cs": "vysoko",
+     "tr": "yüksekte",
+     "en": "high up"
+    },
+    {
+     "cs": "místo",
+     "tr": "yer, koltuk",
+     "en": "seat, place"
+    },
+    {
+     "cs": "řada",
+     "tr": "sıra",
+     "en": "row"
+    },
+    {
+     "cs": "pšt!",
+     "tr": "şşt!",
+     "en": "shh!"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "V kolik je balet?",
+     "tr": "Bale saat kaçta?",
+     "en": "What time is the ballet?",
+     "answers": [
+      "Balet je v půl osmé.",
+      "Je v půl osmé.",
+      "V půl osmé."
+     ]
+    },
+    {
+     "cs": "Kde je šatna?",
+     "tr": "Vestiyer nerede?",
+     "en": "Where is the cloakroom?",
+     "answers": [
+      "Šatna je dole.",
+      "Šatna je tady dole.",
+      "Je dole.",
+      "Dole."
+     ]
+    },
+    {
+     "cs": "Kde je Jakubovo místo?",
+     "tr": "Jakub'un yeri nerede?",
+     "en": "Where is Jakub's seat?",
+     "answers": [
+      "Jakubovo místo je na balkoně.",
+      "Místo je na balkoně.",
+      "Je na balkoně.",
+      "Na balkoně."
+     ]
+    },
+    {
+     "cs": "V kolik jede tramvaj domů?",
+     "tr": "Eve giden tramvay saat kaçta?",
+     "en": "What time does the tram home go?",
+     "answers": [
+      "Tramvaj jede ve čtvrt na deset.",
+      "Jede ve čtvrt na deset.",
+      "Ve čtvrt na deset."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Tramvaj má zpoždění.",
+     "tr": "Tramvay rötarlı.",
+     "en": "The tram is late.",
+     "answer": true
+    },
+    {
+     "cs": "Balet je v sedm.",
+     "tr": "Bale yedide.",
+     "en": "The ballet is at seven.",
+     "answer": false
+    },
+    {
+     "cs": "Jakubovo místo je dole.",
+     "tr": "Jakub'un yeri aşağıda.",
+     "en": "Jakub's seat is downstairs.",
+     "answer": false
+    },
+    {
+     "cs": "Jakub chodí na balet někdy.",
+     "tr": "Jakub baleye bazen gider.",
+     "en": "Jakub goes to the ballet sometimes.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Saat: v půl osmé · čtvrt na deset · za pět minut sedm",
+     "what": "Buçuk ve çeyrek Çekçede bir sonraki saate göre söylenir. půl osmé \"sekizin yarısı\", yani 7.30. čtvrt na deset \"ona çeyrek\", yani 9.15. \"… var\" için za … minut: za pět minut sedm = yediye beş var.",
+     "rows": [
+      [
+       "půl osmé",
+       "7.30",
+       "yedi buçuk"
+      ],
+      [
+       "v půl osmé",
+       "v + půl",
+       "yedi buçukta"
+      ],
+      [
+       "čtvrt na deset",
+       "9.15",
+       "dokuzu çeyrek geçiyor"
+      ],
+      [
+       "ve čtvrt na deset",
+       "ve + čtvrt",
+       "dokuzu çeyrek geçe"
+      ],
+      [
+       "za pět minut sedm",
+       "6.55",
+       "yediye beş var"
+      ],
+      [
+       "je pozdě",
+       "",
+       "geç oldu"
+      ]
+     ],
+     "cmp": "Türkçede \"yedi buçuk\" dersin, Çekçede \"sekizin yarısı\": půl osmé. Hep bir sonraki saati düşün.",
+     "tips": [
+      "půl ve čtvrt bir sonraki saatle: 7.30 = půl osmé, 9.15 = čtvrt na deset.",
+      "Bir saatte: v půl osmé, ve čtvrt na deset.",
+      "za pět minut sedm: \"beş dakika sonra yedi\", yani 6.55."
+     ],
+     "err": "\"v půl sedm\" demek (7.30 sanıp). 7.30 = v půl osmé.",
+     "ex": [
+      [
+       "V kolik je balet? – Balet je v půl osmé.",
+       "Bale saat kaçta? – Bale yedi buçukta."
+      ],
+      [
+       "Kolik je hodin? – Je za pět minut sedm.",
+       "Saat kaç? – Yediye beş var."
+      ],
+      [
+       "Tramvaj jede ve čtvrt na deset.",
+       "Tramvay dokuzu çeyrek geçe kalkıyor."
+      ]
+     ],
+     "more": [
+      {
+       "h": "řada, místo",
+       "p": "Tiyatro biletinde řada (sıra) ve místo (koltuk) yazar: řada pět, místo deset.",
+       "ex": [
+        [
+         "Kde je naše místo?",
+         "Yerimiz nerede?"
+        ],
+        [
+         "Naše místo je na balkoně.",
+         "Yerimiz balkonda."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Yedi buçukta\" hangisi?",
+       [
+        "v půl osmé",
+        "v půl sedm",
+        "v sedm"
+       ]
+      ],
+      [
+       "\"Yediye beş var\" hangisi?",
+       [
+        "za pět minut sedm",
+        "pět minut sedm",
+        "v sedm"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Time: v půl osmé · čtvrt na deset · za pět minut sedm",
+     "what": "Czech counts half and quarter hours towards the next hour. půl osmé is \"half of eight\", i.e. 7:30. čtvrt na deset is \"a quarter to ten\" in the sense of a quarter of the way to ten, i.e. 9:15. For \"to the hour\" use za … minut: za pět minut sedm = five to seven.",
+     "rows": [
+      [
+       "půl osmé",
+       "7:30",
+       "half past seven"
+      ],
+      [
+       "v půl osmé",
+       "v + půl",
+       "at half past seven"
+      ],
+      [
+       "čtvrt na deset",
+       "9:15",
+       "quarter past nine"
+      ],
+      [
+       "ve čtvrt na deset",
+       "ve + čtvrt",
+       "at quarter past nine"
+      ],
+      [
+       "za pět minut sedm",
+       "6:55",
+       "five to seven"
+      ],
+      [
+       "je pozdě",
+       "",
+       "it's late"
+      ]
+     ],
+     "cmp": "English says \"half past seven\"; Czech says \"half of eight\": půl osmé. Always think of the next hour.",
+     "tips": [
+      "půl and čtvrt use the next hour: 7:30 = půl osmé, 9:15 = čtvrt na deset.",
+      "At a time: v půl osmé, ve čtvrt na deset.",
+      "za pět minut sedm: \"seven in five minutes\", i.e. 6:55."
+     ],
+     "err": "Saying \"v půl sedm\" for 7:30. 7:30 = v půl osmé.",
+     "ex": [
+      [
+       "V kolik je balet? – Balet je v půl osmé.",
+       "What time is the ballet? – The ballet is at half past seven."
+      ],
+      [
+       "Kolik je hodin? – Je za pět minut sedm.",
+       "What time is it? – It's five to seven."
+      ],
+      [
+       "Tramvaj jede ve čtvrt na deset.",
+       "The tram goes at quarter past nine."
+      ]
+     ],
+     "more": [
+      {
+       "h": "řada, místo",
+       "p": "A theatre ticket shows řada (row) and místo (seat): řada pět, místo deset.",
+       "ex": [
+        [
+         "Kde je naše místo?",
+         "Where are our seats?"
+        ],
+        [
+         "Naše místo je na balkoně.",
+         "Our seats are on the balcony."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"at half past seven\"?",
+       [
+        "v půl osmé",
+        "v půl sedm",
+        "v sedm"
+       ]
+      ],
+      [
+       "Which one is \"five to seven\"?",
+       [
+        "za pět minut sedm",
+        "pět minut sedm",
+        "v sedm"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Bale yedi buçukta.",
+     "en": "The ballet is at half past seven.",
+     "cs": "Balet je v půl osmé.",
+     "answers": [
+      "Balet je v půl osmé."
+     ]
+    },
+    {
+     "tr": "Yediye beş var.",
+     "en": "It's five to seven.",
+     "cs": "Je za pět minut sedm.",
+     "answers": [
+      "Je za pět minut sedm."
+     ]
+    },
+    {
+     "tr": "Vestiyer nerede?",
+     "en": "Where is the cloakroom?",
+     "cs": "Kde je šatna?",
+     "answers": [
+      "Kde je šatna?",
+      "Kde je tady šatna?"
+     ]
+    },
+    {
+     "tr": "Yerimiz balkonda.",
+     "en": "Our seats are on the balcony.",
+     "cs": "Naše místo je na balkoně.",
+     "answers": [
+      "Naše místo je na balkoně."
+     ]
+    },
+    {
+     "tr": "Tramvay rötarlı.",
+     "en": "The tram is late.",
+     "cs": "Tramvaj má zpoždění.",
+     "answers": [
+      "Tramvaj má zpoždění."
+     ]
+    },
+    {
+     "tr": "Geç oldu.",
+     "en": "It's late.",
+     "cs": "Je pozdě.",
+     "answers": [
+      "Je pozdě."
+     ]
+    },
+    {
+     "tr": "Tramvay dokuzu çeyrek geçe kalkıyor.",
+     "en": "The tram goes at quarter past nine.",
+     "cs": "Tramvaj jede ve čtvrt na deset.",
+     "answers": [
+      "Tramvaj jede ve čtvrt na deset."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Můj kamarád herec",
+     "tr": "Oyuncu arkadaşım",
+     "en": "My friend the actor"
+    },
+    "scene": {
+     "tr": "Jakub oyuncu arkadaşını anlatıyor.",
+     "en": "Jakub talks about his friend who is an actor."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "J",
+      "cs": "Já mám rád divadlo a chodím tam často.",
+      "tr": "Tiyatroyu severim ve oraya sık giderim.",
+      "en": "I like the theatre and I go there often."
+     },
+     {
+      "speaker": "J",
+      "cs": "Můj kamarád Filip je herec v Národním divadle.",
+      "tr": "Arkadaşım Filip Ulusal Tiyatro'da oyuncu.",
+      "en": "My friend Filip is an actor at the National Theatre."
+     },
+     {
+      "speaker": "J",
+      "cs": "Dnes večer mám vstupenku na jeho představení.",
+      "tr": "Bu akşam onun oyununa biletim var.",
+      "en": "Tonight I have a ticket for his performance."
+     },
+     {
+      "speaker": "J",
+      "cs": "Představení je v sedm, moje místo je dole.",
+      "tr": "Oyun yedide, benim yerim aşağıda.",
+      "en": "The performance is at seven, my seat is downstairs."
+     },
+     {
+      "speaker": "J",
+      "cs": "Filip je dobrý herec a taky tančí.",
+      "tr": "Filip iyi bir oyuncu, dans da ediyor.",
+      "en": "Filip is a good actor and he dances too."
+     },
+     {
+      "speaker": "J",
+      "cs": "Potom jdeme spolu do kavárny.",
+      "tr": "Sonra birlikte kafeye gidiyoruz.",
+      "en": "Then we go to a café together."
+     }
+    ],
+    "words": [
+     {
+      "cs": "herec / herečka",
+      "tr": "oyuncu",
+      "en": "actor, actress"
+     },
+     {
+      "cs": "představení",
+      "tr": "gösteri, oyun",
+      "en": "performance"
+     },
+     {
+      "cs": "tančit",
+      "tr": "dans etmek",
+      "en": "to dance"
+     },
+     {
+      "cs": "místo",
+      "tr": "yer, koltuk",
+      "en": "seat"
+     },
+     {
+      "cs": "vstupenka",
+      "tr": "bilet",
+      "en": "ticket"
+     },
+     {
+      "cs": "spolu",
+      "tr": "birlikte",
+      "en": "together"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Filip ne iş yapıyor?",
+      "en": "What does Filip do?",
+      "options": [
+       "Je herec.",
+       "Je učitel.",
+       "Je architekt."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Oyun saat kaçta?",
+      "en": "What time is the performance?",
+      "options": [
+       "V sedm.",
+       "V půl osmé.",
+       "Ve čtvrt na deset."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Sonra nereye gidiyorlar?",
+      "en": "Where do they go afterwards?",
+      "options": [
+       "Do kavárny.",
+       "Domů.",
+       "Do kina."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 22,
+   "title": {
+    "cs": "Co potřebujete?",
+    "tr": "Alışveriş listesi",
+    "en": "The shopping list"
+   },
+   "topic": {
+    "tr": "Çoğul: rohlíky, jablka, rajčata · potřebovat",
+    "en": "Plural: rohlíky, jablka, rajčata · potřebovat"
+   },
+   "place": {
+    "tr": "Köşedeki bakkal · cumartesi sabahı",
+    "en": "The corner shop · Saturday morning"
+   },
+   "scene": {
+    "tr": "{A} cumartesi akşamı altı kişiye yemek yapacak. Elinde uzun bir liste var; kasada Věra Hanım.",
+    "en": "{A} is cooking for six people on Saturday evening and has a long list. Paní Věra is at the till."
+   },
+   "note": {
+    "tr": "2, 3, 4 ile çoğul: dva rohlíky, tři rajčata.",
+    "en": "With 2, 3, 4 use the plural: dva rohlíky, tři rajčata."
+   },
+   "speak": [
+    {
+     "cs": "seznam",
+     "tr": "liste",
+     "en": "list"
+    },
+    {
+     "cs": "potřebovat",
+     "tr": "ihtiyacı olmak",
+     "en": "to need"
+    },
+    {
+     "cs": "člověk, lidé",
+     "tr": "insan, insanlar",
+     "en": "person, people"
+    },
+    {
+     "cs": "taška",
+     "tr": "çanta, poşet",
+     "en": "bag"
+    },
+    {
+     "cs": "v akci",
+     "tr": "indirimde",
+     "en": "on special offer"
+    },
+    {
+     "cs": "máslo",
+     "tr": "tereyağı",
+     "en": "butter"
+    },
+    {
+     "cs": "šunka",
+     "tr": "jambon",
+     "en": "ham"
+    },
+    {
+     "cs": "rajče",
+     "tr": "domates",
+     "en": "tomato"
+    },
+    {
+     "cs": "okurka",
+     "tr": "salatalık",
+     "en": "cucumber"
+    },
+    {
+     "cs": "brambory",
+     "tr": "patates",
+     "en": "potatoes"
+    },
+    {
+     "cs": "banán",
+     "tr": "muz",
+     "en": "banana"
+    },
+    {
+     "cs": "pomeranč",
+     "tr": "portakal",
+     "en": "orange"
+    },
+    {
+     "cs": "mouka",
+     "tr": "un",
+     "en": "flour"
+    },
+    {
+     "cs": "rýže",
+     "tr": "pirinç",
+     "en": "rice"
+    },
+    {
+     "cs": "kus",
+     "tr": "tane",
+     "en": "piece"
+    },
+    {
+     "cs": "kolik to dělá?",
+     "tr": "ne kadar tutuyor?",
+     "en": "how much is that?"
+    },
+    {
+     "cs": "dohromady",
+     "tr": "toplam, hepsi",
+     "en": "altogether"
+    },
+    {
+     "cs": "hezký víkend",
+     "tr": "iyi hafta sonları",
+     "en": "have a nice weekend"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "V",
+     "cs": "Dobrý den! Co dnes potřebujete?",
+     "tr": "İyi günler! Bugün neye ihtiyacınız var?",
+     "en": "Hello! What do you need today?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobrý den! Potřebuji dva rohlíky a tři rajčata.",
+     "tr": "İyi günler! İki simit ve üç domatese ihtiyacım var.",
+     "en": "Hello! I need two rolls and three tomatoes."
+    },
+    {
+     "speaker": "V",
+     "cs": "Rajčata jsou dnes v akci. Chcete taky okurku?",
+     "tr": "Domatesler bugün indirimde. Salatalık da ister misiniz?",
+     "en": "The tomatoes are on offer today. Would you like a cucumber too?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, jednu okurku, prosím. Máte taky brambory?",
+     "tr": "Evet, bir salatalık lütfen. Patates de var mı?",
+     "en": "Yes, one cucumber, please. Do you have potatoes too?"
+    },
+    {
+     "speaker": "V",
+     "cs": "Ano, brambory máme. Chcete jedno kilo?",
+     "tr": "Evet, patates var. Bir kilo ister misiniz?",
+     "en": "Yes, we have potatoes. Would you like a kilo?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, jedno kilo, prosím. Potřebuji ještě rýži a mouku.",
+     "tr": "Evet, bir kilo lütfen. Bir de pirinç ve una ihtiyacım var.",
+     "en": "Yes, a kilo, please. I also need rice and flour."
+    },
+    {
+     "speaker": "V",
+     "cs": "To je velký seznam! Vaříte pro hodně lidí?",
+     "tr": "Büyük bir liste! Çok kişiye mi yemek yapıyorsunuz?",
+     "en": "That's a long list! Are you cooking for a lot of people?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, v sobotu vařím pro šest lidí.",
+     "tr": "Evet, cumartesi altı kişiye yemek yapıyorum.",
+     "en": "Yes, on Saturday I'm cooking for six people."
+    },
+    {
+     "speaker": "V",
+     "cs": "Potřebujete taky máslo a šunku?",
+     "tr": "Tereyağı ve jambona da ihtiyacınız var mı?",
+     "en": "Do you need butter and ham too?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Máslo potřebuji, šunku ne. Kolik stojí pomeranč?",
+     "tr": "Tereyağı lazım, jambon değil. Portakal ne kadar?",
+     "en": "I need butter, but not ham. How much is an orange?"
+    },
+    {
+     "speaker": "V",
+     "cs": "Pomeranč stojí deset korun za kus. Banány jsou v akci.",
+     "tr": "Portakalın tanesi on kron. Muzlar indirimde.",
+     "en": "Oranges are ten crowns each. Bananas are on offer."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobře, chci dva pomeranče a tři banány.",
+     "tr": "Tamam, iki portakal ve üç muz istiyorum.",
+     "en": "OK, I'd like two oranges and three bananas."
+    },
+    {
+     "speaker": "V",
+     "cs": "Potřebujete ještě něco?",
+     "tr": "Başka bir şeye ihtiyacınız var mı?",
+     "en": "Do you need anything else?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Kolik to dělá dohromady?",
+     "tr": "Hepsi ne kadar tutuyor?",
+     "en": "How much is that altogether?"
+    },
+    {
+     "speaker": "V",
+     "cs": "Dohromady to dělá devadesát osm korun. Máte taky tašku?",
+     "tr": "Hepsi doksan sekiz kron. Çantanız da var mı?",
+     "en": "Altogether that's ninety-eight crowns. Do you have a bag?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ne, tašku nemám. Platím kartou, prosím.",
+     "tr": "Hayır, çantam yok. Kartla ödüyorum, lütfen.",
+     "en": "No, I don't have a bag. I'll pay by card, please."
+    },
+    {
+     "speaker": "V",
+     "cs": "Děkuji! Hezký víkend!",
+     "tr": "Teşekkürler! İyi hafta sonları!",
+     "en": "Thank you! Have a nice weekend!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "seznam",
+     "tr": "liste",
+     "en": "list"
+    },
+    {
+     "cs": "potřebovat",
+     "tr": "ihtiyacı olmak",
+     "en": "to need"
+    },
+    {
+     "cs": "člověk / lidé",
+     "tr": "insan, insanlar",
+     "en": "person, people"
+    },
+    {
+     "cs": "taška",
+     "tr": "çanta, poşet",
+     "en": "bag"
+    },
+    {
+     "cs": "v akci",
+     "tr": "indirimde",
+     "en": "on special offer"
+    },
+    {
+     "cs": "máslo",
+     "tr": "tereyağı",
+     "en": "butter"
+    },
+    {
+     "cs": "šunka",
+     "tr": "jambon",
+     "en": "ham"
+    },
+    {
+     "cs": "rajče",
+     "tr": "domates",
+     "en": "tomato"
+    },
+    {
+     "cs": "okurka",
+     "tr": "salatalık",
+     "en": "cucumber"
+    },
+    {
+     "cs": "brambory",
+     "tr": "patates",
+     "en": "potatoes"
+    },
+    {
+     "cs": "banán",
+     "tr": "muz",
+     "en": "banana"
+    },
+    {
+     "cs": "pomeranč",
+     "tr": "portakal",
+     "en": "orange"
+    },
+    {
+     "cs": "mouka",
+     "tr": "un",
+     "en": "flour"
+    },
+    {
+     "cs": "rýže",
+     "tr": "pirinç",
+     "en": "rice"
+    },
+    {
+     "cs": "kus",
+     "tr": "tane",
+     "en": "piece"
+    },
+    {
+     "cs": "kolik to dělá?",
+     "tr": "ne kadar tutuyor?",
+     "en": "how much is that?"
+    },
+    {
+     "cs": "dohromady",
+     "tr": "toplam, hepsi",
+     "en": "altogether"
+    },
+    {
+     "cs": "hezký víkend",
+     "tr": "iyi hafta sonları",
+     "en": "have a nice weekend"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kolik rohlíků potřebuje {A}?",
+     "tr": "{A} kaç simide ihtiyaç duyuyor?",
+     "en": "How many rolls does {A} need?",
+     "answers": [
+      "{A} potřebuje dva rohlíky.",
+      "Potřebuje dva rohlíky.",
+      "Dva rohlíky.",
+      "Dva."
+     ]
+    },
+    {
+     "cs": "Pro kolik lidí vaří {A}?",
+     "tr": "{A} kaç kişiye yemek yapıyor?",
+     "en": "How many people is {A} cooking for?",
+     "answers": [
+      "{A} vaří pro šest lidí.",
+      "Vaří pro šest lidí.",
+      "Pro šest lidí."
+     ]
+    },
+    {
+     "cs": "Kolik stojí pomeranč?",
+     "tr": "Portakal ne kadar?",
+     "en": "How much is an orange?",
+     "answers": [
+      "Pomeranč stojí deset korun.",
+      "Stojí deset korun.",
+      "Deset korun."
+     ]
+    },
+    {
+     "cs": "Kolik to dělá dohromady?",
+     "tr": "Hepsi ne kadar tutuyor?",
+     "en": "How much is it altogether?",
+     "answers": [
+      "Dohromady to dělá devadesát osm korun.",
+      "Devadesát osm korun."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Rajčata jsou dnes v akci.",
+     "tr": "Domatesler bugün indirimde.",
+     "en": "The tomatoes are on offer today.",
+     "answer": true
+    },
+    {
+     "cs": "{A} potřebuje šunku.",
+     "tr": "{A}'ın jambona ihtiyacı var.",
+     "en": "{A} needs ham.",
+     "answer": false
+    },
+    {
+     "cs": "Pomeranč stojí deset korun za kus.",
+     "tr": "Portakalın tanesi on kron.",
+     "en": "An orange costs ten crowns.",
+     "answer": true
+    },
+    {
+     "cs": "{A} má tašku.",
+     "tr": "{A}'ın çantası var.",
+     "en": "{A} has a bag.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Çoğul: rohlíky, jablka, rajčata · potřebovat",
+     "what": "Çoğul, ismin sonuna göre değişir. Eril ve dişil isimler çoğunlukla -y ya da -e alır; nötr -o, -a olur. 2, 3, 4 ile bu çoğul kullanılır: dva rohlíky, tři rajčata. potřebovat = ihtiyacı olmak: potřebuji, potřebujete.",
+     "rows": [
+      [
+       "rohlík → rohlíky",
+       "eril",
+       "simit → simitler"
+      ],
+      [
+       "pomeranč → pomeranče",
+       "eril, -č ile",
+       "portakal → portakallar"
+      ],
+      [
+       "okurka → okurky",
+       "dişil",
+       "salatalık → salatalıklar"
+      ],
+      [
+       "jablko → jablka",
+       "nötr",
+       "elma → elmalar"
+      ],
+      [
+       "rajče → rajčata",
+       "nötr, -e ile",
+       "domates → domatesler"
+      ],
+      [
+       "člověk → lidé",
+       "düzensiz",
+       "insan → insanlar"
+      ],
+      [
+       "potřebuji · potřebujete",
+       "potřebovat",
+       "ihtiyacım var · ihtiyacınız var"
+      ]
+     ],
+     "cmp": "Türkçede sayıdan sonra tekil dersin (iki simit); Çekçede 2, 3, 4'ten sonra çoğul: dva rohlíky.",
+     "tips": [
+      "2, 3, 4 + çoğul: dva banány, tři rajčata.",
+      "Bazı isimler hep çoğul: brambory (patates).",
+      "potřebovat -i hâli ister: Potřebuji rýži a mouku."
+     ],
+     "err": "\"dva rohlík\" demek. 2–4 ile çoğul: dva rohlíky.",
+     "ex": [
+      [
+       "Co potřebujete? – Potřebuji dva rohlíky a tři rajčata.",
+       "Neye ihtiyacınız var? – İki simit ve üç domatese ihtiyacım var."
+      ],
+      [
+       "Kolik to dělá? – Dohromady to dělá devadesát osm korun.",
+       "Ne kadar tutuyor? – Hepsi doksan sekiz kron."
+      ],
+      [
+       "Rajčata jsou dnes v akci.",
+       "Domatesler bugün indirimde."
+      ]
+     ],
+     "more": [
+      {
+       "h": "5 ve üstü",
+       "p": "5 ve üstü sayılarla isim başka bir biçim alır: šest lidí (altı kişi). Şimdilik kalıp olarak öğren.",
+       "ex": [
+        [
+         "Vařím pro šest lidí.",
+         "Altı kişiye yemek yapıyorum."
+        ],
+        [
+         "Tady je hodně lidí.",
+         "Burada çok insan var."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"İki simit\" hangisi?",
+       [
+        "dva rohlíky",
+        "dva rohlík",
+        "dvě rohlíky"
+       ]
+      ],
+      [
+       "\"Üç domates\" hangisi?",
+       [
+        "tři rajčata",
+        "tři rajče",
+        "tři jablko"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Plural: rohlíky, jablka, rajčata · potřebovat",
+     "what": "The plural depends on how the noun ends. Masculine and feminine nouns usually take -y or -e; neuter -o becomes -a. Use this plural with 2, 3, 4: dva rohlíky, tři rajčata. potřebovat = to need: potřebuji, potřebujete.",
+     "rows": [
+      [
+       "rohlík → rohlíky",
+       "masculine",
+       "roll → rolls"
+      ],
+      [
+       "pomeranč → pomeranče",
+       "masculine, ending in -č",
+       "orange → oranges"
+      ],
+      [
+       "okurka → okurky",
+       "feminine",
+       "cucumber → cucumbers"
+      ],
+      [
+       "jablko → jablka",
+       "neuter",
+       "apple → apples"
+      ],
+      [
+       "rajče → rajčata",
+       "neuter, ending in -e",
+       "tomato → tomatoes"
+      ],
+      [
+       "člověk → lidé",
+       "irregular",
+       "person → people"
+      ],
+      [
+       "potřebuji · potřebujete",
+       "potřebovat",
+       "I need · you need"
+      ]
+     ],
+     "cmp": "As in English, 2, 3 and 4 take the plural: dva rohlíky (two rolls).",
+     "tips": [
+      "2, 3, 4 + plural: dva banány, tři rajčata.",
+      "Some nouns are always plural: brambory (potatoes).",
+      "potřebovat takes the object form: Potřebuji rýži a mouku."
+     ],
+     "err": "Saying \"dva rohlík\". With 2–4 use the plural: dva rohlíky.",
+     "ex": [
+      [
+       "Co potřebujete? – Potřebuji dva rohlíky a tři rajčata.",
+       "What do you need? – I need two rolls and three tomatoes."
+      ],
+      [
+       "Kolik to dělá? – Dohromady to dělá devadesát osm korun.",
+       "How much is that? – Altogether it's ninety-eight crowns."
+      ],
+      [
+       "Rajčata jsou dnes v akci.",
+       "The tomatoes are on offer today."
+      ]
+     ],
+     "more": [
+      {
+       "h": "5 and more",
+       "p": "With 5 and more the noun takes another form: šest lidí (six people). Learn it as a phrase for now.",
+       "ex": [
+        [
+         "Vařím pro šest lidí.",
+         "I'm cooking for six people."
+        ],
+        [
+         "Tady je hodně lidí.",
+         "There are a lot of people here."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"two rolls\"?",
+       [
+        "dva rohlíky",
+        "dva rohlík",
+        "dvě rohlíky"
+       ]
+      ],
+      [
+       "Which one is \"three tomatoes\"?",
+       [
+        "tři rajčata",
+        "tři rajče",
+        "tři jablko"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Neye ihtiyacınız var?",
+     "en": "What do you need?",
+     "cs": "Co potřebujete?",
+     "answers": [
+      "Co potřebujete?"
+     ]
+    },
+    {
+     "tr": "İki simide ihtiyacım var.",
+     "en": "I need two rolls.",
+     "cs": "Potřebuji dva rohlíky.",
+     "answers": [
+      "Potřebuji dva rohlíky."
+     ]
+    },
+    {
+     "tr": "Domatesler indirimde.",
+     "en": "The tomatoes are on offer.",
+     "cs": "Rajčata jsou v akci.",
+     "answers": [
+      "Rajčata jsou v akci."
+     ]
+    },
+    {
+     "tr": "Hepsi ne kadar tutuyor?",
+     "en": "How much is that altogether?",
+     "cs": "Kolik to dělá dohromady?",
+     "answers": [
+      "Kolik to dělá dohromady?",
+      "Kolik to dělá?",
+      "Dohromady kolik to dělá?"
+     ]
+    },
+    {
+     "tr": "Çantanız var mı?",
+     "en": "Do you have a bag?",
+     "cs": "Máte tašku?",
+     "answers": [
+      "Máte tašku?"
+     ]
+    },
+    {
+     "tr": "Hayır, çantam yok.",
+     "en": "No, I don't have a bag.",
+     "cs": "Ne, nemám tašku.",
+     "answers": [
+      "Ne, nemám tašku.",
+      "Ne, tašku nemám.",
+      "Nemám tašku."
+     ]
+    },
+    {
+     "tr": "İyi hafta sonları!",
+     "en": "Have a nice weekend!",
+     "cs": "Hezký víkend!",
+     "answers": [
+      "Hezký víkend!"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Můj seznam",
+     "tr": "Listem",
+     "en": "My list"
+    },
+    "scene": {
+     "tr": "Nováková Hanım cumartesi alışverişini anlatıyor.",
+     "en": "Paní Nováková talks about her Saturday shopping."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "N",
+      "cs": "V sobotu dopoledne chodím do obchodu.",
+      "tr": "Cumartesi öğleden önce dükkâna giderim.",
+      "en": "On Saturday morning I go to the shop."
+     },
+     {
+      "speaker": "N",
+      "cs": "Mám vždycky malý seznam.",
+      "tr": "Her zaman küçük bir listem olur.",
+      "en": "I always have a small list."
+     },
+     {
+      "speaker": "N",
+      "cs": "Já potřebuji chleba, máslo a mléko.",
+      "tr": "Ekmeğe, tereyağına ve süte ihtiyacım var.",
+      "en": "I need bread, butter and milk."
+     },
+     {
+      "speaker": "N",
+      "cs": "Můj pes Bobík má rád šunku.",
+      "tr": "Köpeğim Bobík jambonu sever.",
+      "en": "My dog Bobík likes ham."
+     },
+     {
+      "speaker": "N",
+      "cs": "Doma jsme jeden člověk a jeden pes.",
+      "tr": "Evde bir insan ve bir köpeğiz.",
+      "en": "At home we're one person and one dog."
+     },
+     {
+      "speaker": "N",
+      "cs": "Potom jdu domů a vařím.",
+      "tr": "Sonra eve gidip yemek yaparım.",
+      "en": "Then I go home and cook."
+     }
+    ],
+    "words": [
+     {
+      "cs": "seznam",
+      "tr": "liste",
+      "en": "list"
+     },
+     {
+      "cs": "potřebovat",
+      "tr": "ihtiyacı olmak",
+      "en": "to need"
+     },
+     {
+      "cs": "máslo",
+      "tr": "tereyağı",
+      "en": "butter"
+     },
+     {
+      "cs": "šunka",
+      "tr": "jambon",
+      "en": "ham"
+     },
+     {
+      "cs": "člověk / lidé",
+      "tr": "insan, insanlar",
+      "en": "person, people"
+     },
+     {
+      "cs": "obchod",
+      "tr": "dükkân",
+      "en": "shop"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Nováková Hanım ne zaman alışverişe gidiyor?",
+      "en": "When does Paní Nováková go shopping?",
+      "options": [
+       "V sobotu dopoledne.",
+       "V neděli odpoledne.",
+       "V pátek večer."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Bobík neyi seviyor?",
+      "en": "What does Bobík like?",
+      "options": [
+       "Šunku.",
+       "Sýr.",
+       "Máslo."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Evde kim var?",
+      "en": "Who is at home?",
+      "options": [
+       "Jeden člověk a jeden pes.",
+       "Dva lidé.",
+       "Jeden člověk a kočka."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 23,
+   "title": {
+    "cs": "Můžeme teď tleskat?",
+    "tr": "Rudolfinum'da konser",
+    "en": "A concert at the Rudolfinum"
+   },
+   "topic": {
+    "tr": "moct + mastar: můžu, můžete, můžeme",
+    "en": "moct + infinitive: můžu, můžete, můžeme"
+   },
+   "place": {
+    "tr": "Rudolfinum · cuma akşamı",
+    "en": "The Rudolfinum · Friday evening"
+   },
+   "scene": {
+    "tr": "Tomáš'ın Çek Filarmonisi için iki bileti var. Program: Dvořák'ın Yeni Dünya Senfonisi.",
+    "en": "Tomáš has two tickets for the Czech Philharmonic. The programme: Dvořák's New World Symphony."
+   },
+   "note": {
+    "tr": "moct + mastar: Můžeme tleskat? Můžu čekat.",
+    "en": "moct + infinitive: Můžeme tleskat? Můžu čekat."
+   },
+   "speak": [
+    {
+     "cs": "lístek",
+     "tr": "bilet",
+     "en": "ticket"
+    },
+    {
+     "cs": "filharmonie",
+     "tr": "filarmoni",
+     "en": "philharmonic"
+    },
+    {
+     "cs": "symfonie",
+     "tr": "senfoni",
+     "en": "symphony"
+    },
+    {
+     "cs": "skladatel",
+     "tr": "besteci",
+     "en": "composer"
+    },
+    {
+     "cs": "housle",
+     "tr": "keman",
+     "en": "violin"
+    },
+    {
+     "cs": "klasika",
+     "tr": "klasik müzik",
+     "en": "classical music"
+    },
+    {
+     "cs": "elegantní",
+     "tr": "şık",
+     "en": "elegant"
+    },
+    {
+     "cs": "sako",
+     "tr": "ceket",
+     "en": "jacket"
+    },
+    {
+     "cs": "šaty",
+     "tr": "elbise",
+     "en": "dress"
+    },
+    {
+     "cs": "moct",
+     "tr": "-abilmek",
+     "en": "can, to be able to"
+    },
+    {
+     "cs": "tleskat",
+     "tr": "alkışlamak",
+     "en": "to clap"
+    },
+    {
+     "cs": "čekat",
+     "tr": "beklemek",
+     "en": "to wait"
+    },
+    {
+     "cs": "mezi",
+     "tr": "arasında",
+     "en": "between"
+    },
+    {
+     "cs": "přestávka",
+     "tr": "ara",
+     "en": "interval"
+    },
+    {
+     "cs": "chlebíček",
+     "tr": "küçük açık sandviç",
+     "en": "open sandwich"
+    },
+    {
+     "cs": "začátek, konec",
+     "tr": "başlangıç, bitiş",
+     "en": "beginning, end"
+    },
+    {
+     "cs": "fantastický",
+     "tr": "harika",
+     "en": "fantastic"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "T",
+     "cs": "Dobrý večer, {A5}! Tady jsou lístky na filharmonii.",
+     "tr": "İyi akşamlar {A}! Filarmoni biletleri burada.",
+     "en": "Good evening, {A}! Here are the tickets for the philharmonic."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobrý večer, Tomáši! Máte elegantní sako.",
+     "tr": "İyi akşamlar Tomáš! Ceketiniz çok şık.",
+     "en": "Good evening, Tomáš! You have an elegant jacket."
+    },
+    {
+     "speaker": "T",
+     "cs": "Děkuji! A vy máte {krásné šaty|hezké sako}.",
+     "tr": "Teşekkürler! Sizin de {elbiseniz çok güzel|ceketiniz çok güzel}.",
+     "en": "Thank you! And you have {a beautiful dress|a nice jacket}."
+    },
+    {
+     "speaker": "S",
+     "cs": "V kolik je začátek?",
+     "tr": "Başlangıç saat kaçta?",
+     "en": "What time does it start?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Začátek je v půl osmé. Máme ještě čas.",
+     "tr": "Başlangıç yedi buçukta. Daha vaktimiz var.",
+     "en": "It starts at half past seven. We still have time."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kdo je dnes skladatel?",
+     "tr": "Bugün besteci kim?",
+     "en": "Who is the composer today?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Skladatel je Antonín Dvořák. Dnes je Novosvětská symfonie.",
+     "tr": "Besteci Antonín Dvořák. Bugün Yeni Dünya Senfonisi var.",
+     "en": "The composer is Antonín Dvořák. Today it's the New World Symphony."
+    },
+    {
+     "speaker": "S",
+     "cs": "Líbí se vám klasika?",
+     "tr": "Klasik müziği sever misiniz?",
+     "en": "Do you like classical music?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Ano, klasika se mi líbí. A vám?",
+     "tr": "Evet, klasik müziği severim. Ya siz?",
+     "en": "Yes, I like classical music. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Klasika se mi taky líbí. Mám {ráda|rád} housle.",
+     "tr": "Ben de klasik müziği severim. Kemanı severim.",
+     "en": "I like classical music too. I love the violin."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je fantastické! Můžeme teď tleskat?",
+     "tr": "Harika! Şimdi alkışlayabilir miyiz?",
+     "en": "That's fantastic! Can we clap now?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Ne, teď ještě ne. Můžeme tleskat potom.",
+     "tr": "Hayır, şimdi daha değil. Sonra alkışlayabiliriz.",
+     "en": "No, not yet. We can clap later."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kdy je přestávka? A kdy je konec?",
+     "tr": "Ara ne zaman? Peki bitiş ne zaman?",
+     "en": "When is the interval? And when does it end?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Přestávka je za deset minut. Konec je v deset.",
+     "tr": "Ara on dakika sonra. Bitiş onda.",
+     "en": "The interval is in ten minutes. It ends at ten."
+    },
+    {
+     "speaker": "S",
+     "cs": "Můžeme o přestávce jíst chlebíčky?",
+     "tr": "Arada sandviç yiyebilir miyiz?",
+     "en": "Can we eat open sandwiches in the interval?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Ano, chlebíčky jsou mezi oknem a dveřmi. Ale tam čeká hodně lidí.",
+     "tr": "Evet, sandviçler pencereyle kapının arasında. Ama orada çok insan bekliyor.",
+     "en": "Yes, the sandwiches are between the window and the door. But a lot of people are waiting there."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobře, můžeme čekat spolu.",
+     "tr": "Tamam, birlikte bekleyebiliriz.",
+     "en": "OK, we can wait together."
+    }
+   ],
+   "words": [
+    {
+     "cs": "lístek",
+     "tr": "bilet",
+     "en": "ticket"
+    },
+    {
+     "cs": "filharmonie",
+     "tr": "filarmoni",
+     "en": "philharmonic"
+    },
+    {
+     "cs": "symfonie",
+     "tr": "senfoni",
+     "en": "symphony"
+    },
+    {
+     "cs": "skladatel",
+     "tr": "besteci",
+     "en": "composer"
+    },
+    {
+     "cs": "housle",
+     "tr": "keman",
+     "en": "violin"
+    },
+    {
+     "cs": "klasika",
+     "tr": "klasik müzik",
+     "en": "classical music"
+    },
+    {
+     "cs": "elegantní",
+     "tr": "şık",
+     "en": "elegant"
+    },
+    {
+     "cs": "sako",
+     "tr": "ceket",
+     "en": "jacket"
+    },
+    {
+     "cs": "šaty",
+     "tr": "elbise",
+     "en": "dress"
+    },
+    {
+     "cs": "moct",
+     "tr": "-abilmek",
+     "en": "can, to be able to"
+    },
+    {
+     "cs": "tleskat",
+     "tr": "alkışlamak",
+     "en": "to clap"
+    },
+    {
+     "cs": "čekat",
+     "tr": "beklemek",
+     "en": "to wait"
+    },
+    {
+     "cs": "mezi",
+     "tr": "arasında",
+     "en": "between"
+    },
+    {
+     "cs": "přestávka",
+     "tr": "ara",
+     "en": "interval"
+    },
+    {
+     "cs": "chlebíček",
+     "tr": "küçük açık sandviç",
+     "en": "open sandwich"
+    },
+    {
+     "cs": "začátek, konec",
+     "tr": "başlangıç, bitiş",
+     "en": "beginning, end"
+    },
+    {
+     "cs": "fantastický",
+     "tr": "harika",
+     "en": "fantastic"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "V kolik je začátek?",
+     "tr": "Başlangıç saat kaçta?",
+     "en": "What time does it start?",
+     "answers": [
+      "Začátek je v půl osmé.",
+      "Je v půl osmé.",
+      "V půl osmé."
+     ]
+    },
+    {
+     "cs": "Kdo je skladatel?",
+     "tr": "Besteci kim?",
+     "en": "Who is the composer?",
+     "answers": [
+      "Skladatel je Antonín Dvořák.",
+      "Je to Antonín Dvořák.",
+      "Antonín Dvořák.",
+      "Dvořák."
+     ]
+    },
+    {
+     "cs": "Kdy je konec?",
+     "tr": "Bitiş ne zaman?",
+     "en": "When does it end?",
+     "answers": [
+      "Konec je v deset.",
+      "Je v deset.",
+      "V deset."
+     ]
+    },
+    {
+     "cs": "Kde jsou chlebíčky?",
+     "tr": "Sandviçler nerede?",
+     "en": "Where are the sandwiches?",
+     "answers": [
+      "Chlebíčky jsou mezi oknem a dveřmi.",
+      "Jsou mezi oknem a dveřmi.",
+      "Mezi oknem a dveřmi."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Tomáš má elegantní sako.",
+     "tr": "Tomáš'ın şık bir ceketi var.",
+     "en": "Tomáš has an elegant jacket.",
+     "answer": true
+    },
+    {
+     "cs": "Přestávka je za deset minut.",
+     "tr": "Ara on dakika sonra.",
+     "en": "The interval is in ten minutes.",
+     "answer": true
+    },
+    {
+     "cs": "Tomáš nemá rád klasiku.",
+     "tr": "Tomáš klasik müziği sevmiyor.",
+     "en": "Tomáš doesn't like classical music.",
+     "answer": false
+    },
+    {
+     "cs": "Konec je v devět.",
+     "tr": "Bitiş dokuzda.",
+     "en": "It ends at nine.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "moct + mastar: můžu, můžete, můžeme",
+     "what": "moct = -abilmek. Arkasından fiilin mastarı gelir: Můžu čekat. Můžeme tleskat. Soru da aynı: Můžeme teď tleskat?",
+     "rows": [
+      [
+       "já můžu",
+       "ben",
+       "yapabilirim"
+      ],
+      [
+       "ty můžeš",
+       "sen",
+       "yapabilirsin"
+      ],
+      [
+       "on, ona může",
+       "o",
+       "yapabilir"
+      ],
+      [
+       "my můžeme",
+       "biz",
+       "yapabiliriz"
+      ],
+      [
+       "vy můžete",
+       "siz",
+       "yapabilirsiniz"
+      ],
+      [
+       "oni můžou",
+       "onlar",
+       "yapabilirler"
+      ],
+      [
+       "nemůžu",
+       "ne-",
+       "yapamam"
+      ]
+     ],
+     "cmp": "Türkçede \"-abil\" fiile eklenir (bekleyebilirim); Çekçede ayrı bir fiil gelir: můžu čekat.",
+     "tips": [
+      "moct + mastar: můžu čekat, můžeme tleskat.",
+      "Olumsuz: nemůžu, nemůžeme.",
+      "Kibar soru: Můžete…? (…abilir misiniz?)"
+     ],
+     "err": "\"Můžu čekám\" demek. moct'tan sonra mastar: Můžu čekat.",
+     "ex": [
+      [
+       "Můžeme teď tleskat? – Ne, teď ještě ne. Můžeme tleskat potom.",
+       "Şimdi alkışlayabilir miyiz? – Hayır, şimdi daha değil. Sonra alkışlayabiliriz."
+      ],
+      [
+       "Líbí se vám symfonie? – Ano, je fantastická.",
+       "Senfoniyi beğeniyor musunuz? – Evet, harika."
+      ],
+      [
+       "Můžu tady čekat.",
+       "Burada bekleyebilirim."
+      ]
+     ],
+     "more": [
+      {
+       "h": "začátek, konec",
+       "p": "Konserin başı ve sonu: začátek, konec. Kdy je začátek? Kdy je konec?",
+       "ex": [
+        [
+         "Začátek je v půl osmé.",
+         "Başlangıç yedi buçukta."
+        ],
+        [
+         "Konec je v deset.",
+         "Bitiş onda."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Bekleyebiliriz\" hangisi?",
+       [
+        "Můžeme čekat.",
+        "Můžu čekat.",
+        "Můžete čekat."
+       ]
+      ],
+      [
+       "\"Alkışlayabilir miyiz?\" hangisi?",
+       [
+        "Můžeme tleskat?",
+        "Můžete tleskat?",
+        "Můžu tleskat?"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "moct + infinitive: můžu, můžete, můžeme",
+     "what": "moct = can, to be able to. The verb after it stays in the infinitive: Můžu čekat. Můžeme tleskat. Questions work the same: Můžeme teď tleskat?",
+     "rows": [
+      [
+       "já můžu",
+       "I",
+       "I can"
+      ],
+      [
+       "ty můžeš",
+       "you",
+       "you can"
+      ],
+      [
+       "on, ona může",
+       "he, she",
+       "he, she can"
+      ],
+      [
+       "my můžeme",
+       "we",
+       "we can"
+      ],
+      [
+       "vy můžete",
+       "you",
+       "you can"
+      ],
+      [
+       "oni můžou",
+       "they",
+       "they can"
+      ],
+      [
+       "nemůžu",
+       "ne-",
+       "I can't"
+      ]
+     ],
+     "cmp": "Like English \"can\": can + verb → můžu + infinitive: můžu čekat (I can wait).",
+     "tips": [
+      "moct + infinitive: můžu čekat, můžeme tleskat.",
+      "Negative: nemůžu, nemůžeme.",
+      "Polite question: Můžete…? (Could you…?)"
+     ],
+     "err": "Saying \"Můžu čekám\". After moct use the infinitive: Můžu čekat.",
+     "ex": [
+      [
+       "Můžeme teď tleskat? – Ne, teď ještě ne. Můžeme tleskat potom.",
+       "Can we clap now? – No, not yet. We can clap later."
+      ],
+      [
+       "Líbí se vám symfonie? – Ano, je fantastická.",
+       "Do you like the symphony? – Yes, it's fantastic."
+      ],
+      [
+       "Můžu tady čekat.",
+       "I can wait here."
+      ]
+     ],
+     "more": [
+      {
+       "h": "začátek, konec",
+       "p": "The beginning and the end of a concert: začátek, konec. Kdy je začátek? Kdy je konec?",
+       "ex": [
+        [
+         "Začátek je v půl osmé.",
+         "It starts at half past seven."
+        ],
+        [
+         "Konec je v deset.",
+         "It ends at ten."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"We can wait\"?",
+       [
+        "Můžeme čekat.",
+        "Můžu čekat.",
+        "Můžete čekat."
+       ]
+      ],
+      [
+       "Which one is \"Can we clap?\"",
+       [
+        "Můžeme tleskat?",
+        "Můžete tleskat?",
+        "Můžu tleskat?"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Bilet burada.",
+     "en": "Here is the ticket.",
+     "cs": "Tady je lístek.",
+     "answers": [
+      "Tady je lístek.",
+      "Lístek je tady."
+     ]
+    },
+    {
+     "tr": "Şimdi alkışlayabilir miyiz?",
+     "en": "Can we clap now?",
+     "cs": "Můžeme teď tleskat?",
+     "answers": [
+      "Můžeme teď tleskat?",
+      "Můžeme tleskat teď?"
+     ]
+    },
+    {
+     "tr": "Hayır, şimdi daha değil.",
+     "en": "No, not yet.",
+     "cs": "Ne, teď ještě ne.",
+     "answers": [
+      "Ne, teď ještě ne."
+     ]
+    },
+    {
+     "tr": "Senfoniyi beğeniyor musunuz?",
+     "en": "Do you like the symphony?",
+     "cs": "Líbí se vám symfonie?",
+     "answers": [
+      "Líbí se vám symfonie?",
+      "Líbí se vám ta symfonie?"
+     ]
+    },
+    {
+     "tr": "Evet, harika.",
+     "en": "Yes, it's fantastic.",
+     "cs": "Ano, je fantastická.",
+     "answers": [
+      "Ano, je fantastická.",
+      "Ano, symfonie je fantastická.",
+      "Ano, je to fantastické."
+     ]
+    },
+    {
+     "tr": "Ara on dakika sonra.",
+     "en": "The interval is in ten minutes.",
+     "cs": "Přestávka je za deset minut.",
+     "answers": [
+      "Přestávka je za deset minut."
+     ]
+    },
+    {
+     "tr": "Bekleyebilirim.",
+     "en": "I can wait.",
+     "cs": "Můžu čekat.",
+     "answers": [
+      "Můžu čekat.",
+      "Já můžu čekat."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Můj oblíbený skladatel",
+     "tr": "En sevdiğim besteci",
+     "en": "My favourite composer"
+    },
+    "scene": {
+     "tr": "Tomáš klasik müziği ve konserleri anlatıyor.",
+     "en": "Tomáš talks about classical music and concerts."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "T",
+      "cs": "Mám rád klasiku a chodím často na koncert.",
+      "tr": "Klasik müziği severim, konsere sık giderim.",
+      "en": "I like classical music and I often go to concerts."
+     },
+     {
+      "speaker": "T",
+      "cs": "Můj oblíbený skladatel je Antonín Dvořák.",
+      "tr": "En sevdiğim besteci Antonín Dvořák.",
+      "en": "My favourite composer is Antonín Dvořák."
+     },
+     {
+      "speaker": "T",
+      "cs": "Můj šéf se taky jmenuje Dvořák!",
+      "tr": "Şefimin adı da Dvořák!",
+      "en": "My boss's name is Dvořák too!"
+     },
+     {
+      "speaker": "T",
+      "cs": "Na koncert chodím v elegantním saku.",
+      "tr": "Konsere şık bir ceketle giderim.",
+      "en": "I go to concerts in an elegant jacket."
+     },
+     {
+      "speaker": "T",
+      "cs": "O přestávce si dám chlebíček a čaj.",
+      "tr": "Arada bir sandviç ve çay alırım.",
+      "en": "In the interval I have an open sandwich and tea."
+     },
+     {
+      "speaker": "T",
+      "cs": "Na konci vždycky tleskám.",
+      "tr": "Sonunda her zaman alkışlarım.",
+      "en": "At the end I always clap."
+     }
+    ],
+    "words": [
+     {
+      "cs": "klasika",
+      "tr": "klasik müzik",
+      "en": "classical music"
+     },
+     {
+      "cs": "skladatel",
+      "tr": "besteci",
+      "en": "composer"
+     },
+     {
+      "cs": "elegantní",
+      "tr": "şık",
+      "en": "elegant"
+     },
+     {
+      "cs": "sako",
+      "tr": "ceket",
+      "en": "jacket"
+     },
+     {
+      "cs": "přestávka",
+      "tr": "ara",
+      "en": "interval"
+     },
+     {
+      "cs": "tleskat",
+      "tr": "alkışlamak",
+      "en": "to clap"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Tomáš neyi seviyor?",
+      "en": "What does Tomáš like?",
+      "options": [
+       "Klasiku.",
+       "Balet.",
+       "Kino."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Arada ne yiyor?",
+      "en": "What does he eat in the interval?",
+      "options": [
+       "Chlebíček.",
+       "Dort.",
+       "Rohlík."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Konsere ne giyiyor?",
+      "en": "What does he wear to concerts?",
+      "options": [
+       "Elegantní sako.",
+       "Bundu.",
+       "Kabát."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 24,
+   "title": {
+    "cs": "Těšíš se na film?",
+    "tr": "Sinemada",
+    "en": "At the cinema"
+   },
+   "topic": {
+    "tr": "Dönüşlü fiiller: dívat se, těšit se, bát se",
+    "en": "Reflexive verbs: dívat se, těšit se, bát se"
+   },
+   "place": {
+    "tr": "Lucerna pasajı ve sineması · pazar öğleden sonra",
+    "en": "The Lucerna arcade and cinema · Sunday afternoon"
+   },
+   "scene": {
+    "tr": "Klára ile Lucerna sinemasındasınız: altyazılı bir Çek filmi. Pasajın tavanında baş aşağı asılı bir at heykeli var.",
+    "en": "You and Klára are at the Lucerna cinema for a Czech film with subtitles. A horse sculpture hangs upside down from the arcade ceiling."
+   },
+   "note": {
+    "tr": "se ikinci sırada durur: Těšíš se? Já se těším.",
+    "en": "se usually comes second: Těšíš se? Já se těším."
+   },
+   "speak": [
+    {
+     "cs": "dívat se",
+     "tr": "izlemek, bakmak",
+     "en": "to watch, to look"
+    },
+    {
+     "cs": "těšit se",
+     "tr": "dört gözle beklemek",
+     "en": "to look forward"
+    },
+    {
+     "cs": "bát se",
+     "tr": "korkmak",
+     "en": "to be afraid"
+    },
+    {
+     "cs": "odpočívat",
+     "tr": "dinlenmek",
+     "en": "to rest"
+    },
+    {
+     "cs": "film",
+     "tr": "film",
+     "en": "film"
+    },
+    {
+     "cs": "titulky",
+     "tr": "altyazı",
+     "en": "subtitles"
+    },
+    {
+     "cs": "anglický",
+     "tr": "İngilizce, İngiliz",
+     "en": "English"
+    },
+    {
+     "cs": "pasáž",
+     "tr": "pasaj",
+     "en": "arcade"
+    },
+    {
+     "cs": "sál",
+     "tr": "salon",
+     "en": "hall, screen"
+    },
+    {
+     "cs": "pokladna",
+     "tr": "gişe",
+     "en": "box office"
+    },
+    {
+     "cs": "reklama",
+     "tr": "reklam",
+     "en": "advert"
+    },
+    {
+     "cs": "popcorn",
+     "tr": "patlamış mısır",
+     "en": "popcorn"
+    },
+    {
+     "cs": "pojď!",
+     "tr": "gel!",
+     "en": "come on!"
+    },
+    {
+     "cs": "bláznivý",
+     "tr": "çılgın",
+     "en": "crazy"
+    },
+    {
+     "cs": "kůň",
+     "tr": "at",
+     "en": "horse"
+    },
+    {
+     "cs": "vzhůru nohama",
+     "tr": "baş aşağı",
+     "en": "upside down"
+    },
+    {
+     "cs": "celý den",
+     "tr": "bütün gün",
+     "en": "all day"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "K",
+     "cs": "Ahoj, {A5}! Tady je pasáž Lucerna.",
+     "tr": "Selam {A}! Lucerna pasajı burası.",
+     "en": "Hi, {A}! This is the Lucerna arcade."
+    },
+    {
+     "speaker": "S",
+     "cs": "Ahoj, Kláro! Co je to nahoře?",
+     "tr": "Selam Klára! Yukarıdaki ne?",
+     "en": "Hi, Klára! What's that up there?"
+    },
+    {
+     "speaker": "K",
+     "cs": "To je kůň vzhůru nohama, je to socha.",
+     "tr": "Baş aşağı bir at, bir heykel.",
+     "en": "That's a horse upside down; it's a sculpture."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je bláznivý kůň! Bojíš se koně?",
+     "tr": "Ne çılgın bir at! Attan korkuyor musun?",
+     "en": "What a crazy horse! Are you afraid of the horse?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ne, nebojím se koně. A ty?",
+     "tr": "Hayır, attan korkmuyorum. Ya sen?",
+     "en": "No, I'm not afraid of the horse. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já se trochu bojím. Je vzhůru nohama!",
+     "tr": "Ben biraz korkuyorum. Baş aşağı!",
+     "en": "I'm a bit afraid. It's upside down!"
+    },
+    {
+     "speaker": "K",
+     "cs": "Pojď, kino je tady a pokladna je vedle.",
+     "tr": "Gel, sinema burada, gişe de yanında.",
+     "en": "Come on, the cinema is here and the box office is next to it."
+    },
+    {
+     "speaker": "S",
+     "cs": "Jaký je ten film? Je to český film?",
+     "tr": "Film nasıl? Çek filmi mi?",
+     "en": "What's the film like? Is it a Czech film?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, je to český film s anglickými titulky.",
+     "tr": "Evet, İngilizce altyazılı bir Çek filmi.",
+     "en": "Yes, it's a Czech film with English subtitles."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je dobře. Těšíš se na film?",
+     "tr": "İyi. Filmi dört gözle bekliyor musun?",
+     "en": "Good. Are you looking forward to the film?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, těším se na film. A ty?",
+     "tr": "Evet, filmi dört gözle bekliyorum. Ya sen?",
+     "en": "Yes, I'm looking forward to the film. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já se taky těším. Kde je náš sál?",
+     "tr": "Ben de dört gözle bekliyorum. Salonumuz nerede?",
+     "en": "I'm looking forward to it too. Where's our screen?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Sál je nahoře, teď je tam reklama.",
+     "tr": "Salon yukarıda, şimdi reklam var.",
+     "en": "The screen is upstairs; the adverts are on now."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dáš si popcorn?",
+     "tr": "Patlamış mısır ister misin?",
+     "en": "Would you like some popcorn?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, dám si popcorn. Dnes celý den odpočívám!",
+     "tr": "Evet, mısır alırım. Bugün bütün gün dinleniyorum!",
+     "en": "Yes, I'll have popcorn. Today I'm resting all day!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já dnes taky odpočívám. Dívat se na film je relax.",
+     "tr": "Ben de bugün dinleniyorum. Film izlemek rahatlatıcı.",
+     "en": "I'm resting today too. Watching a film is relaxing."
+    },
+    {
+     "speaker": "K",
+     "cs": "Pšt! Teď se díváme.",
+     "tr": "Şşt! Şimdi izliyoruz.",
+     "en": "Shh! We're watching now."
+    }
+   ],
+   "words": [
+    {
+     "cs": "dívat se",
+     "tr": "izlemek, bakmak",
+     "en": "to watch, to look"
+    },
+    {
+     "cs": "těšit se",
+     "tr": "dört gözle beklemek",
+     "en": "to look forward"
+    },
+    {
+     "cs": "bát se",
+     "tr": "korkmak",
+     "en": "to be afraid"
+    },
+    {
+     "cs": "odpočívat",
+     "tr": "dinlenmek",
+     "en": "to rest"
+    },
+    {
+     "cs": "film",
+     "tr": "film",
+     "en": "film"
+    },
+    {
+     "cs": "titulky",
+     "tr": "altyazı",
+     "en": "subtitles"
+    },
+    {
+     "cs": "anglický",
+     "tr": "İngilizce, İngiliz",
+     "en": "English"
+    },
+    {
+     "cs": "pasáž",
+     "tr": "pasaj",
+     "en": "arcade"
+    },
+    {
+     "cs": "sál",
+     "tr": "salon",
+     "en": "hall, screen"
+    },
+    {
+     "cs": "pokladna",
+     "tr": "gişe",
+     "en": "box office"
+    },
+    {
+     "cs": "reklama",
+     "tr": "reklam",
+     "en": "advert"
+    },
+    {
+     "cs": "popcorn",
+     "tr": "patlamış mısır",
+     "en": "popcorn"
+    },
+    {
+     "cs": "pojď!",
+     "tr": "gel!",
+     "en": "come on!"
+    },
+    {
+     "cs": "bláznivý",
+     "tr": "çılgın",
+     "en": "crazy"
+    },
+    {
+     "cs": "kůň",
+     "tr": "at",
+     "en": "horse"
+    },
+    {
+     "cs": "vzhůru nohama",
+     "tr": "baş aşağı",
+     "en": "upside down"
+    },
+    {
+     "cs": "celý den",
+     "tr": "bütün gün",
+     "en": "all day"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kde je kůň vzhůru nohama?",
+     "tr": "Baş aşağı at nerede?",
+     "en": "Where is the upside-down horse?",
+     "answers": [
+      "Kůň je nahoře.",
+      "Je nahoře.",
+      "Nahoře.",
+      "Kůň je v pasáži.",
+      "V pasáži."
+     ]
+    },
+    {
+     "cs": "Jaký je ten film?",
+     "tr": "Film nasıl?",
+     "en": "What is the film like?",
+     "answers": [
+      "Je to český film s anglickými titulky.",
+      "Je to český film.",
+      "Český film."
+     ]
+    },
+    {
+     "cs": "Kde je sál?",
+     "tr": "Salon nerede?",
+     "en": "Where is the screen?",
+     "answers": [
+      "Sál je nahoře.",
+      "Je nahoře.",
+      "Nahoře."
+     ]
+    },
+    {
+     "cs": "Co si dá Klára?",
+     "tr": "Klára ne alıyor?",
+     "en": "What does Klára have?",
+     "answers": [
+      "Klára si dá popcorn.",
+      "Dá si popcorn.",
+      "Popcorn."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Klára se bojí koně.",
+     "tr": "Klára attan korkuyor.",
+     "en": "Klára is afraid of the horse.",
+     "answer": false
+    },
+    {
+     "cs": "Film má anglické titulky.",
+     "tr": "Filmin İngilizce altyazısı var.",
+     "en": "The film has English subtitles.",
+     "answer": true
+    },
+    {
+     "cs": "Pokladna je vedle kina.",
+     "tr": "Gişe sinemanın yanında.",
+     "en": "The box office is next to the cinema.",
+     "answer": true
+    },
+    {
+     "cs": "Klára dnes celý den pracuje.",
+     "tr": "Klára bugün bütün gün çalışıyor.",
+     "en": "Klára is working all day today.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Dönüşlü fiiller: dívat se, těšit se, bát se",
+     "what": "Bazı fiiller se ile kullanılır: dívat se (izlemek), těšit se (dört gözle beklemek), bát se (korkmak). se cümlede çoğunlukla ikinci sırada durur: Těšíš se na film? Já se taky těším.",
+     "rows": [
+      [
+       "dívám se",
+       "dívat se",
+       "izliyorum"
+      ],
+      [
+       "díváme se",
+       "",
+       "izliyoruz"
+      ],
+      [
+       "těším se na…",
+       "těšit se na + -i hâli",
+       "…i dört gözle bekliyorum"
+      ],
+      [
+       "těšíš se?",
+       "",
+       "dört gözle bekliyor musun?"
+      ],
+      [
+       "bojím se",
+       "bát se",
+       "korkuyorum"
+      ],
+      [
+       "nebojím se",
+       "ne-",
+       "korkmuyorum"
+      ]
+     ],
+     "cmp": "Türkçede \"dört gözle beklemek\" bir deyim; Çekçede tek fiil: těšit se.",
+     "tips": [
+      "se ikinci sırada: Já se těším. Těšíš se?",
+      "dívat se na + -i hâli: dívám se na film.",
+      "těšit se na + -i hâli: těším se na film."
+     ],
+     "err": "\"Těším na film\" demek, se'yi unutmak. Doğrusu: Těším se na film.",
+     "ex": [
+      [
+       "Těšíš se na film? – Ano, těším se. A ty?",
+       "Filmi dört gözle bekliyor musun? – Evet, bekliyorum. Ya sen?"
+      ],
+      [
+       "Bojíš se? – Nebojím se.",
+       "Korkuyor musun? – Korkmuyorum."
+      ],
+      [
+       "Díváme se na film.",
+       "Film izliyoruz."
+      ]
+     ],
+     "more": [
+      {
+       "h": "odpočívat",
+       "p": "odpočívat (dinlenmek) se almaz: Dnes celý den odpočívám.",
+       "ex": [
+        [
+         "Dnes celý den odpočívám.",
+         "Bugün bütün gün dinleniyorum."
+        ],
+        [
+         "Já dnes taky odpočívám.",
+         "Ben de bugün dinleniyorum."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Korkuyor musun?\" hangisi?",
+       [
+        "Bojíš se?",
+        "Bojíš?",
+        "Bojím se?"
+       ]
+      ],
+      [
+       "\"Filmi dört gözle bekliyorum\" hangisi?",
+       [
+        "Těším se na film.",
+        "Těším na film.",
+        "Těšíš se na film."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Reflexive verbs: dívat se, těšit se, bát se",
+     "what": "Some verbs come with se: dívat se (to watch), těšit se (to look forward), bát se (to be afraid). se usually stands second in the sentence: Těšíš se na film? Já se taky těším.",
+     "rows": [
+      [
+       "dívám se",
+       "dívat se",
+       "I'm watching"
+      ],
+      [
+       "díváme se",
+       "",
+       "we're watching"
+      ],
+      [
+       "těším se na…",
+       "těšit se na + object form",
+       "I'm looking forward to…"
+      ],
+      [
+       "těšíš se?",
+       "",
+       "are you looking forward?"
+      ],
+      [
+       "bojím se",
+       "bát se",
+       "I'm afraid"
+      ],
+      [
+       "nebojím se",
+       "ne-",
+       "I'm not afraid"
+      ]
+     ],
+     "cmp": "Like \"to look forward to\", těšit se needs its small extra word: se.",
+     "tips": [
+      "se stands second: Já se těším. Těšíš se?",
+      "dívat se na + object form: dívám se na film.",
+      "těšit se na + object form: těším se na film."
+     ],
+     "err": "Saying \"Těším na film\" without se. Correct: Těším se na film.",
+     "ex": [
+      [
+       "Těšíš se na film? – Ano, těším se. A ty?",
+       "Are you looking forward to the film? – Yes, I am. And you?"
+      ],
+      [
+       "Bojíš se? – Nebojím se.",
+       "Are you afraid? – I'm not afraid."
+      ],
+      [
+       "Díváme se na film.",
+       "We're watching a film."
+      ]
+     ],
+     "more": [
+      {
+       "h": "odpočívat",
+       "p": "odpočívat (to rest) has no se: Dnes celý den odpočívám.",
+       "ex": [
+        [
+         "Dnes celý den odpočívám.",
+         "Today I'm resting all day."
+        ],
+        [
+         "Já dnes taky odpočívám.",
+         "I'm resting today too."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"Are you afraid?\"",
+       [
+        "Bojíš se?",
+        "Bojíš?",
+        "Bojím se?"
+       ]
+      ],
+      [
+       "Which one is \"I'm looking forward to the film\"?",
+       [
+        "Těším se na film.",
+        "Těším na film.",
+        "Těšíš se na film."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Filmi dört gözle bekliyor musun?",
+     "en": "Are you looking forward to the film?",
+     "cs": "Těšíš se na film?",
+     "answers": [
+      "Těšíš se na film?"
+     ]
+    },
+    {
+     "tr": "Evet, bekliyorum. Ya sen?",
+     "en": "Yes, I am. And you?",
+     "cs": "Ano, těším se. A ty?",
+     "answers": [
+      "Ano, těším se. A ty?",
+      "Ano, těším se na film. A ty?"
+     ]
+    },
+    {
+     "tr": "Korkuyor musun?",
+     "en": "Are you afraid?",
+     "cs": "Bojíš se?",
+     "answers": [
+      "Bojíš se?"
+     ]
+    },
+    {
+     "tr": "Hayır, korkmuyorum.",
+     "en": "No, I'm not afraid.",
+     "cs": "Ne, nebojím se.",
+     "answers": [
+      "Ne, nebojím se.",
+      "Nebojím se."
+     ]
+    },
+    {
+     "tr": "Film izliyoruz.",
+     "en": "We're watching a film.",
+     "cs": "Díváme se na film.",
+     "answers": [
+      "Díváme se na film."
+     ]
+    },
+    {
+     "tr": "Bugün bütün gün dinleniyorum.",
+     "en": "Today I'm resting all day.",
+     "cs": "Dnes celý den odpočívám.",
+     "answers": [
+      "Dnes celý den odpočívám.",
+      "Dnes odpočívám celý den.",
+      "Celý den dnes odpočívám."
+     ]
+    },
+    {
+     "tr": "Gişe nerede?",
+     "en": "Where is the box office?",
+     "cs": "Kde je pokladna?",
+     "answers": [
+      "Kde je pokladna?"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Moje oblíbené kino",
+     "tr": "En sevdiğim sinema",
+     "en": "My favourite cinema"
+    },
+    "scene": {
+     "tr": "Klára hafta sonlarını ve sinemayı anlatıyor.",
+     "en": "Klára talks about her weekends and the cinema."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "K",
+      "cs": "V sobotu ráno běhám, ale odpoledne odpočívám.",
+      "tr": "Cumartesi sabahı koşarım, ama öğleden sonra dinlenirim.",
+      "en": "On Saturday morning I run, but in the afternoon I rest."
+     },
+     {
+      "speaker": "K",
+      "cs": "Mám ráda kino a dívám se na filmy často.",
+      "tr": "Sinemayı severim, sık film izlerim.",
+      "en": "I love the cinema and I watch films often."
+     },
+     {
+      "speaker": "K",
+      "cs": "Moje oblíbené kino je Lucerna.",
+      "tr": "En sevdiğim sinema Lucerna.",
+      "en": "My favourite cinema is the Lucerna."
+     },
+     {
+      "speaker": "K",
+      "cs": "Na film se těším celý týden.",
+      "tr": "Film için bütün hafta sabırsızlanırım.",
+      "en": "I look forward to the film all week."
+     },
+     {
+      "speaker": "K",
+      "cs": "V kině mám vždycky popcorn.",
+      "tr": "Sinemada her zaman patlamış mısırım olur.",
+      "en": "At the cinema I always have popcorn."
+     },
+     {
+      "speaker": "K",
+      "cs": "Potom jdu s kamarádkou do kavárny.",
+      "tr": "Sonra bir arkadaşımla kafeye giderim.",
+      "en": "Then I go to a café with a friend."
+     }
+    ],
+    "words": [
+     {
+      "cs": "odpočívat",
+      "tr": "dinlenmek",
+      "en": "to rest"
+     },
+     {
+      "cs": "dívat se",
+      "tr": "izlemek",
+      "en": "to watch"
+     },
+     {
+      "cs": "těšit se",
+      "tr": "dört gözle beklemek",
+      "en": "to look forward"
+     },
+     {
+      "cs": "film",
+      "tr": "film",
+      "en": "film"
+     },
+     {
+      "cs": "popcorn",
+      "tr": "patlamış mısır",
+      "en": "popcorn"
+     },
+     {
+      "cs": "kino",
+      "tr": "sinema",
+      "en": "cinema"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Klára cumartesi sabahı ne yapıyor?",
+      "en": "What does Klára do on Saturday morning?",
+      "options": [
+       "Běhá.",
+       "Odpočívá.",
+       "Pracuje."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Sinemada ne yiyor?",
+      "en": "What does she eat at the cinema?",
+      "options": [
+       "Popcorn.",
+       "Chlebíček.",
+       "Dort."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Sonra nereye gidiyor?",
+      "en": "Where does she go afterwards?",
+      "options": [
+       "Do kavárny.",
+       "Do kina.",
+       "Do práce."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 25,
+   "title": {
+    "cs": "Co musíš dnes dělat?",
+    "tr": "Cumartesi sabahı",
+    "en": "Saturday morning"
+   },
+   "topic": {
+    "tr": "muset: musím, musíš · vstávat, uklízet",
+    "en": "muset: musím, musíš · vstávat, uklízet"
+   },
+   "place": {
+    "tr": "Evde · cumartesi sabahı",
+    "en": "At home · Saturday morning"
+   },
+   "scene": {
+    "tr": "Saat dokuz; {A} hâlâ uyuyor. Jakub çoktan kalkmış, kahvaltı hazır. Bugün ev işi var.",
+    "en": "It's nine o'clock and {A} is still asleep. Jakub has been up for ages and breakfast is ready. Today there are chores."
+   },
+   "note": {
+    "tr": "muset + mastar: Musím uklízet. Musíš nakoupit.",
+    "en": "muset + infinitive: Musím uklízet. Musíš nakoupit."
+   },
+   "speak": [
+    {
+     "cs": "vstávat",
+     "tr": "kalkmak",
+     "en": "to get up"
+    },
+    {
+     "cs": "spát",
+     "tr": "uyumak",
+     "en": "to sleep"
+    },
+    {
+     "cs": "snídaně",
+     "tr": "kahvaltı",
+     "en": "breakfast"
+    },
+    {
+     "cs": "marmeláda",
+     "tr": "reçel",
+     "en": "jam"
+    },
+    {
+     "cs": "pomerančový džus",
+     "tr": "portakal suyu",
+     "en": "orange juice"
+    },
+    {
+     "cs": "muset",
+     "tr": "zorunda olmak",
+     "en": "to have to, must"
+    },
+    {
+     "cs": "uklízet",
+     "tr": "toplamak, temizlik yapmak",
+     "en": "to tidy up, to clean"
+    },
+    {
+     "cs": "vysávat",
+     "tr": "süpürmek (elektrik süpürgesiyle)",
+     "en": "to vacuum"
+    },
+    {
+     "cs": "nádobí",
+     "tr": "bulaşık",
+     "en": "the dishes"
+    },
+    {
+     "cs": "mýt, umýt",
+     "tr": "yıkamak",
+     "en": "to wash"
+    },
+    {
+     "cs": "pračka",
+     "tr": "çamaşır makinesi",
+     "en": "washing machine"
+    },
+    {
+     "cs": "prádlo",
+     "tr": "çamaşır",
+     "en": "laundry"
+    },
+    {
+     "cs": "nakoupit",
+     "tr": "alışveriş yapmak",
+     "en": "to do the shopping"
+    },
+    {
+     "cs": "učit se",
+     "tr": "öğrenmek, ders çalışmak",
+     "en": "to learn, to study"
+    },
+    {
+     "cs": "dohoda",
+     "tr": "anlaşma",
+     "en": "deal"
+    },
+    {
+     "cs": "i",
+     "tr": "ve de, bile",
+     "en": "and also, even"
+    },
+    {
+     "cs": "ach jo",
+     "tr": "off, eh",
+     "en": "oh well, sigh"
+    },
+    {
+     "cs": "ještě deset minut",
+     "tr": "on dakika daha",
+     "en": "ten more minutes"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "J",
+     "cs": "Dobré ráno! Je devět hodin, ty ještě spíš?",
+     "tr": "Günaydın! Saat dokuz, hâlâ uyuyor musun?",
+     "en": "Good morning! It's nine o'clock, are you still asleep?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ach jo! Ještě deset minut, prosím.",
+     "tr": "Off! On dakika daha, lütfen.",
+     "en": "Oh no! Ten more minutes, please."
+    },
+    {
+     "speaker": "J",
+     "cs": "Dnes je sobota, je hodně práce!",
+     "tr": "Bugün cumartesi, çok iş var!",
+     "en": "It's Saturday today, there's a lot to do!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobře, dobře, vstávám. Co máme na snídani?",
+     "tr": "Tamam, tamam, kalkıyorum. Kahvaltıda ne var?",
+     "en": "OK, OK, I'm getting up. What's for breakfast?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Máme rohlíky, máslo a marmeládu. Dáš si pomerančový džus?",
+     "tr": "Simit, tereyağı ve reçel var. Portakal suyu ister misin?",
+     "en": "We have rolls, butter and jam. Would you like orange juice?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, dám si džus, děkuji. V kolik vstáváš ty?",
+     "tr": "Evet, meyve suyu alayım, teşekkürler. Sen kaçta kalkıyorsun?",
+     "en": "Yes, I will, thanks. What time do you get up?"
+    },
+    {
+     "speaker": "J",
+     "cs": "V sobotu vstávám v sedm. A ty?",
+     "tr": "Cumartesi yedide kalkarım. Ya sen?",
+     "en": "On Saturday I get up at seven. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já vstávám v sobotu v deset!",
+     "tr": "Ben cumartesi onda kalkarım!",
+     "en": "On Saturday I get up at ten!"
+    },
+    {
+     "speaker": "J",
+     "cs": "Co musíš dnes dělat?",
+     "tr": "Bugün ne yapman lazım?",
+     "en": "What do you have to do today?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Musím uklízet a vysávat. A ty?",
+     "tr": "Toplamam ve süpürmem lazım. Ya sen?",
+     "en": "I have to tidy up and vacuum. And you?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Já musím nakoupit a umýt nádobí. Prádlo je v pračce.",
+     "tr": "Benim alışveriş yapmam ve bulaşıkları yıkamam lazım. Çamaşır makinede.",
+     "en": "I have to do the shopping and wash the dishes. The laundry is in the washing machine."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobře, já vysávám i kuchyni.",
+     "tr": "Tamam, ben mutfağı da süpürürüm.",
+     "en": "OK, I'll vacuum the kitchen too."
+    },
+    {
+     "speaker": "J",
+     "cs": "A co děláš odpoledne?",
+     "tr": "Peki öğleden sonra ne yapıyorsun?",
+     "en": "And what are you doing this afternoon?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Odpoledne se musím učit česky.",
+     "tr": "Öğleden sonra Çekçe çalışmam lazım.",
+     "en": "In the afternoon I have to study Czech."
+    },
+    {
+     "speaker": "J",
+     "cs": "Ty uklízíš a já vařím. Je to dohoda?",
+     "tr": "Sen topluyorsun, ben yemek yapıyorum. Anlaştık mı?",
+     "en": "You tidy up and I cook. Is it a deal?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, je to dohoda!",
+     "tr": "Evet, anlaştık!",
+     "en": "Yes, it's a deal!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "vstávat",
+     "tr": "kalkmak",
+     "en": "to get up"
+    },
+    {
+     "cs": "spát",
+     "tr": "uyumak",
+     "en": "to sleep"
+    },
+    {
+     "cs": "snídaně",
+     "tr": "kahvaltı",
+     "en": "breakfast"
+    },
+    {
+     "cs": "marmeláda",
+     "tr": "reçel",
+     "en": "jam"
+    },
+    {
+     "cs": "pomerančový džus",
+     "tr": "portakal suyu",
+     "en": "orange juice"
+    },
+    {
+     "cs": "muset",
+     "tr": "zorunda olmak",
+     "en": "to have to, must"
+    },
+    {
+     "cs": "uklízet",
+     "tr": "toplamak, temizlik yapmak",
+     "en": "to tidy up, to clean"
+    },
+    {
+     "cs": "vysávat",
+     "tr": "süpürmek (elektrik süpürgesiyle)",
+     "en": "to vacuum"
+    },
+    {
+     "cs": "nádobí",
+     "tr": "bulaşık",
+     "en": "the dishes"
+    },
+    {
+     "cs": "mýt / umýt",
+     "tr": "yıkamak",
+     "en": "to wash"
+    },
+    {
+     "cs": "pračka",
+     "tr": "çamaşır makinesi",
+     "en": "washing machine"
+    },
+    {
+     "cs": "prádlo",
+     "tr": "çamaşır",
+     "en": "laundry"
+    },
+    {
+     "cs": "nakoupit",
+     "tr": "alışveriş yapmak",
+     "en": "to do the shopping"
+    },
+    {
+     "cs": "učit se",
+     "tr": "öğrenmek, ders çalışmak",
+     "en": "to learn, to study"
+    },
+    {
+     "cs": "dohoda",
+     "tr": "anlaşma",
+     "en": "deal"
+    },
+    {
+     "cs": "i",
+     "tr": "ve de, bile",
+     "en": "and also, even"
+    },
+    {
+     "cs": "ach jo",
+     "tr": "off, eh",
+     "en": "oh well, sigh"
+    },
+    {
+     "cs": "ještě deset minut",
+     "tr": "on dakika daha",
+     "en": "ten more minutes"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "V kolik vstává Jakub v sobotu?",
+     "tr": "Jakub cumartesi kaçta kalkıyor?",
+     "en": "What time does Jakub get up on Saturday?",
+     "answers": [
+      "Jakub vstává v sedm.",
+      "Vstává v sedm.",
+      "V sedm."
+     ]
+    },
+    {
+     "cs": "Co musí dělat Jakub?",
+     "tr": "Jakub ne yapmalı?",
+     "en": "What does Jakub have to do?",
+     "answers": [
+      "Jakub musí nakoupit a umýt nádobí.",
+      "Musí nakoupit a umýt nádobí.",
+      "Nakoupit a umýt nádobí."
+     ]
+    },
+    {
+     "cs": "Kde je prádlo?",
+     "tr": "Çamaşır nerede?",
+     "en": "Where is the laundry?",
+     "answers": [
+      "Prádlo je v pračce.",
+      "Je v pračce.",
+      "V pračce."
+     ]
+    },
+    {
+     "cs": "Co je na snídani?",
+     "tr": "Kahvaltıda ne var?",
+     "en": "What's for breakfast?",
+     "answers": [
+      "Na snídani jsou rohlíky, máslo a marmeláda.",
+      "Rohlíky, máslo a marmeláda."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "{A} vstává v sobotu v deset.",
+     "tr": "{A} cumartesi onda kalkıyor.",
+     "en": "{A} gets up at ten on Saturday.",
+     "answer": true
+    },
+    {
+     "cs": "Jakub dnes vysává.",
+     "tr": "Jakub bugün süpürüyor.",
+     "en": "Jakub is vacuuming today.",
+     "answer": false
+    },
+    {
+     "cs": "Na snídani je marmeláda.",
+     "tr": "Kahvaltıda reçel var.",
+     "en": "There's jam for breakfast.",
+     "answer": true
+    },
+    {
+     "cs": "Odpoledne {A} odpočívá.",
+     "tr": "{A} öğleden sonra dinleniyor.",
+     "en": "{A} rests in the afternoon.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "muset: musím, musíš · vstávat, uklízet",
+     "what": "muset = zorunda olmak, -mek lazım. Arkasından mastar gelir: Musím uklízet. Musíš vstávat.",
+     "rows": [
+      [
+       "já musím",
+       "ben",
+       "…mam lazım"
+      ],
+      [
+       "ty musíš",
+       "sen",
+       "…man lazım"
+      ],
+      [
+       "on, ona musí",
+       "o",
+       "…ması lazım"
+      ],
+      [
+       "my musíme",
+       "biz",
+       "…mamız lazım"
+      ],
+      [
+       "vy musíte",
+       "siz",
+       "…manız lazım"
+      ],
+      [
+       "vstávám · vstáváš",
+       "vstávat",
+       "kalkıyorum · kalkıyorsun"
+      ]
+     ],
+     "cmp": "Türkçede \"toplamam lazım\" dersin; Çekçede \"zorundayım toplamak\": Musím uklízet.",
+     "tips": [
+      "muset + mastar: musím nakoupit.",
+      "\"nemusím\" = gerek yok: Dnes nemusím vstávat.",
+      "i = ve de, bile: Vysávám i kuchyni."
+     ],
+     "err": "\"Musím uklízím\" demek. muset'ten sonra mastar: Musím uklízet.",
+     "ex": [
+      [
+       "Co musíš dnes dělat? – Musím uklízet. A ty? – Já musím nakoupit.",
+       "Bugün ne yapman lazım? – Toplamam lazım. Ya sen? – Alışveriş yapmam lazım."
+      ],
+      [
+       "V kolik vstáváš? – Vstávám v sedm.",
+       "Kaçta kalkıyorsun? – Yedide kalkıyorum."
+      ],
+      [
+       "Ještě deset minut!",
+       "On dakika daha!"
+      ]
+     ],
+     "more": [
+      {
+       "h": "mýt, umýt",
+       "p": "mýt = yıkamak, umýt = yıkayıp bitirmek. Myju nádobí: bulaşık yıkıyorum. Musím umýt nádobí: bulaşıkları yıkamam lazım.",
+       "ex": [
+        [
+         "Myju nádobí.",
+         "Bulaşık yıkıyorum."
+        ],
+        [
+         "Musím umýt nádobí.",
+         "Bulaşıkları yıkamam lazım."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Alışveriş yapmam lazım\" hangisi?",
+       [
+        "Musím nakoupit.",
+        "Musíš nakoupit.",
+        "Musí nakoupit."
+       ]
+      ],
+      [
+       "\"Kaçta kalkıyorsun?\" hangisi?",
+       [
+        "V kolik vstáváš?",
+        "V kolik vstávám?",
+        "Kolik vstáváš?"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "muset: musím, musíš · vstávat, uklízet",
+     "what": "muset = to have to, must. The infinitive follows: Musím uklízet. Musíš vstávat.",
+     "rows": [
+      [
+       "já musím",
+       "I",
+       "I have to"
+      ],
+      [
+       "ty musíš",
+       "you",
+       "you have to"
+      ],
+      [
+       "on, ona musí",
+       "he, she",
+       "he, she has to"
+      ],
+      [
+       "my musíme",
+       "we",
+       "we have to"
+      ],
+      [
+       "vy musíte",
+       "you",
+       "you have to"
+      ],
+      [
+       "vstávám · vstáváš",
+       "vstávat",
+       "I get up · you get up"
+      ]
+     ],
+     "cmp": "Just like \"I have to clean\": musím + infinitive: Musím uklízet.",
+     "tips": [
+      "muset + infinitive: musím nakoupit.",
+      "\"nemusím\" = I don't have to: Dnes nemusím vstávat.",
+      "i = also, even: Vysávám i kuchyni."
+     ],
+     "err": "Saying \"Musím uklízím\". After muset use the infinitive: Musím uklízet.",
+     "ex": [
+      [
+       "Co musíš dnes dělat? – Musím uklízet. A ty? – Já musím nakoupit.",
+       "What do you have to do today? – I have to tidy up. And you? – I have to do the shopping."
+      ],
+      [
+       "V kolik vstáváš? – Vstávám v sedm.",
+       "What time do you get up? – I get up at seven."
+      ],
+      [
+       "Ještě deset minut!",
+       "Ten more minutes!"
+      ]
+     ],
+     "more": [
+      {
+       "h": "mýt, umýt",
+       "p": "mýt = to wash, umýt = to wash and finish. Myju nádobí: I'm washing the dishes. Musím umýt nádobí: I have to wash the dishes.",
+       "ex": [
+        [
+         "Myju nádobí.",
+         "I'm washing the dishes."
+        ],
+        [
+         "Musím umýt nádobí.",
+         "I have to wash the dishes."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"I have to do the shopping\"?",
+       [
+        "Musím nakoupit.",
+        "Musíš nakoupit.",
+        "Musí nakoupit."
+       ]
+      ],
+      [
+       "Which one is \"What time do you get up?\"",
+       [
+        "V kolik vstáváš?",
+        "V kolik vstávám?",
+        "Kolik vstáváš?"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Cumartesi kaçta kalkıyorsun?",
+     "en": "What time do you get up on Saturday?",
+     "cs": "V kolik vstáváš v sobotu?",
+     "answers": [
+      "V kolik vstáváš v sobotu?",
+      "V sobotu v kolik vstáváš?"
+     ]
+    },
+    {
+     "tr": "Toplamam lazım.",
+     "en": "I have to tidy up.",
+     "cs": "Musím uklízet.",
+     "answers": [
+      "Musím uklízet.",
+      "Já musím uklízet."
+     ]
+    },
+    {
+     "tr": "Alışveriş yapmam lazım.",
+     "en": "I have to do the shopping.",
+     "cs": "Musím nakoupit.",
+     "answers": [
+      "Musím nakoupit.",
+      "Já musím nakoupit."
+     ]
+    },
+    {
+     "tr": "Bugün ne yapman lazım?",
+     "en": "What do you have to do today?",
+     "cs": "Co musíš dnes dělat?",
+     "answers": [
+      "Co musíš dnes dělat?",
+      "Co musíš dělat dnes?",
+      "Co dnes musíš dělat?"
+     ]
+    },
+    {
+     "tr": "On dakika daha!",
+     "en": "Ten more minutes!",
+     "cs": "Ještě deset minut!",
+     "answers": [
+      "Ještě deset minut!"
+     ]
+    },
+    {
+     "tr": "Bulaşıkları yıkamam lazım.",
+     "en": "I have to wash the dishes.",
+     "cs": "Musím umýt nádobí.",
+     "answers": [
+      "Musím umýt nádobí."
+     ]
+    },
+    {
+     "tr": "Anlaştık mı?",
+     "en": "Is it a deal?",
+     "cs": "Je to dohoda?",
+     "answers": [
+      "Je to dohoda?"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Moje sobota",
+     "tr": "Cumartesim",
+     "en": "My Saturday"
+    },
+    "scene": {
+     "tr": "Věra Hanım cumartesisini anlatıyor.",
+     "en": "Paní Věra talks about her Saturday."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "V",
+      "cs": "V sobotu vstávám v šest.",
+      "tr": "Cumartesi altıda kalkarım.",
+      "en": "On Saturday I get up at six."
+     },
+     {
+      "speaker": "V",
+      "cs": "Nejdřív piju kávu a jím rohlík s marmeládou.",
+      "tr": "Önce kahve içer, reçelli simit yerim.",
+      "en": "First I drink coffee and eat a roll with jam."
+     },
+     {
+      "speaker": "V",
+      "cs": "Potom musím uklízet a vysávat.",
+      "tr": "Sonra toplamam ve süpürmem lazım.",
+      "en": "Then I have to tidy up and vacuum."
+     },
+     {
+      "speaker": "V",
+      "cs": "Dopoledne mám keramiku v dílně.",
+      "tr": "Öğleden önce atölyede seramik yaparım.",
+      "en": "In the morning I have ceramics at the workshop."
+     },
+     {
+      "speaker": "V",
+      "cs": "Odpoledne se učím anglicky.",
+      "tr": "Öğleden sonra İngilizce çalışırım.",
+      "en": "In the afternoon I study English."
+     },
+     {
+      "speaker": "V",
+      "cs": "Večer odpočívám a dívám se na film.",
+      "tr": "Akşam dinlenir, film izlerim.",
+      "en": "In the evening I rest and watch a film."
+     }
+    ],
+    "words": [
+     {
+      "cs": "vstávat",
+      "tr": "kalkmak",
+      "en": "to get up"
+     },
+     {
+      "cs": "marmeláda",
+      "tr": "reçel",
+      "en": "jam"
+     },
+     {
+      "cs": "muset",
+      "tr": "zorunda olmak",
+      "en": "to have to"
+     },
+     {
+      "cs": "uklízet",
+      "tr": "toplamak",
+      "en": "to tidy up"
+     },
+     {
+      "cs": "vysávat",
+      "tr": "süpürmek",
+      "en": "to vacuum"
+     },
+     {
+      "cs": "učit se",
+      "tr": "öğrenmek",
+      "en": "to learn"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Věra Hanım cumartesi kaçta kalkıyor?",
+      "en": "What time does Paní Věra get up on Saturday?",
+      "options": [
+       "V šest.",
+       "V sedm.",
+       "V deset."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Öğleden önce ne yapıyor?",
+      "en": "What does she do in the morning?",
+      "options": [
+       "Má keramiku.",
+       "Spí.",
+       "Běhá."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Öğleden sonra ne yapıyor?",
+      "en": "What does she do in the afternoon?",
+      "options": [
+       "Učí se anglicky.",
+       "Uklízí.",
+       "Spí."
       ],
       "answer": 0
      }

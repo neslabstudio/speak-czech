@@ -461,5 +461,117 @@ CEVIRI.en.P={
   "alone",
   "home (direction)"
  ]
+},
+21:{
+ t:"Time: v půl osmé · čtvrt na deset · za pět minut sedm",
+ p:[
+  "at half past seven",
+  "quarter past nine",
+  "five to seven",
+  "tram",
+  "late",
+  "cloakroom",
+  "coat",
+  "ballet",
+  "performance",
+  "to dance",
+  "actor",
+  "swan",
+  "balcony",
+  "high up",
+  "seat, place",
+  "row",
+  "shh!"
+ ]
+},
+22:{
+ t:"Plural: rohlíky, jablka, rajčata · potřebovat",
+ p:[
+  "list",
+  "to need",
+  "person, people",
+  "bag",
+  "on special offer",
+  "butter",
+  "ham",
+  "tomato",
+  "cucumber",
+  "potatoes",
+  "banana",
+  "orange",
+  "flour",
+  "rice",
+  "piece",
+  "how much is that?",
+  "altogether",
+  "have a nice weekend"
+ ]
+},
+23:{
+ t:"moct + infinitive: můžu, můžete, můžeme",
+ p:[
+  "ticket",
+  "philharmonic",
+  "symphony",
+  "composer",
+  "violin",
+  "classical music",
+  "elegant",
+  "jacket",
+  "dress",
+  "can, to be able to",
+  "to clap",
+  "to wait",
+  "between",
+  "interval",
+  "open sandwich",
+  "beginning, end",
+  "fantastic"
+ ]
+},
+24:{
+ t:"Reflexive verbs: dívat se, těšit se, bát se",
+ p:[
+  "to watch, to look",
+  "to look forward",
+  "to be afraid",
+  "to rest",
+  "film",
+  "subtitles",
+  "English",
+  "arcade",
+  "hall, screen",
+  "box office",
+  "advert",
+  "popcorn",
+  "come on!",
+  "crazy",
+  "horse",
+  "upside down",
+  "all day"
+ ]
+},
+25:{
+ t:"muset: musím, musíš · vstávat, uklízet",
+ p:[
+  "to get up",
+  "to sleep",
+  "breakfast",
+  "jam",
+  "orange juice",
+  "to have to, must",
+  "to tidy up, to clean",
+  "to vacuum",
+  "the dishes",
+  "to wash",
+  "washing machine",
+  "laundry",
+  "to do the shopping",
+  "to learn, to study",
+  "deal",
+  "and also, even",
+  "oh well, sigh",
+  "ten more minutes"
+ ]
 }
 };

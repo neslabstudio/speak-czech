@@ -360,6 +360,96 @@ g20:{
   ["Where does she go on Saturday?",["Do Prahy.","Do Brna.","Na chatu."]],
   ["What does she do on Sunday?",["Chodí na procházku.","Jde do obchodu.","Jde na koncert."]]
  ]
+},
+g21:{
+ ttr:"My friend the actor",
+ scene:"Jakub talks about his friend who is an actor.",
+ lines:[
+  "I like the theatre and I go there often.",
+  "My friend Filip is an actor at the National Theatre.",
+  "Tonight I have a ticket for his performance.",
+  "The performance is at seven, my seat is downstairs.",
+  "Filip is a good actor and he dances too.",
+  "Then we go to a café together."
+ ],
+ words:["actor, actress","performance","to dance","seat","ticket","together"],
+ q:[
+  ["What does Filip do?",["Je herec.","Je učitel.","Je architekt."]],
+  ["What time is the performance?",["V sedm.","V půl osmé.","Ve čtvrt na deset."]],
+  ["Where do they go afterwards?",["Do kavárny.","Domů.","Do kina."]]
+ ]
+},
+g22:{
+ ttr:"My list",
+ scene:"Paní Nováková talks about her Saturday shopping.",
+ lines:[
+  "On Saturday morning I go to the shop.",
+  "I always have a small list.",
+  "I need bread, butter and milk.",
+  "My dog Bobík likes ham.",
+  "At home we're one person and one dog.",
+  "Then I go home and cook."
+ ],
+ words:["list","to need","butter","ham","person, people","shop"],
+ q:[
+  ["When does Paní Nováková go shopping?",["V sobotu dopoledne.","V neděli odpoledne.","V pátek večer."]],
+  ["What does Bobík like?",["Šunku.","Sýr.","Máslo."]],
+  ["Who is at home?",["Jeden člověk a jeden pes.","Dva lidé.","Jeden člověk a kočka."]]
+ ]
+},
+g23:{
+ ttr:"My favourite composer",
+ scene:"Tomáš talks about classical music and concerts.",
+ lines:[
+  "I like classical music and I often go to concerts.",
+  "My favourite composer is Antonín Dvořák.",
+  "My boss's name is Dvořák too!",
+  "I go to concerts in an elegant jacket.",
+  "In the interval I have an open sandwich and tea.",
+  "At the end I always clap."
+ ],
+ words:["classical music","composer","elegant","jacket","interval","to clap"],
+ q:[
+  ["What does Tomáš like?",["Klasiku.","Balet.","Kino."]],
+  ["What does he eat in the interval?",["Chlebíček.","Dort.","Rohlík."]],
+  ["What does he wear to concerts?",["Elegantní sako.","Bundu.","Kabát."]]
+ ]
+},
+g24:{
+ ttr:"My favourite cinema",
+ scene:"Klára talks about her weekends and the cinema.",
+ lines:[
+  "On Saturday morning I run, but in the afternoon I rest.",
+  "I love the cinema and I watch films often.",
+  "My favourite cinema is the Lucerna.",
+  "I look forward to the film all week.",
+  "At the cinema I always have popcorn.",
+  "Then I go to a café with a friend."
+ ],
+ words:["to rest","to watch","to look forward","film","popcorn","cinema"],
+ q:[
+  ["What does Klára do on Saturday morning?",["Běhá.","Odpočívá.","Pracuje."]],
+  ["What does she eat at the cinema?",["Popcorn.","Chlebíček.","Dort."]],
+  ["Where does she go afterwards?",["Do kavárny.","Do kina.","Do práce."]]
+ ]
+},
+g25:{
+ ttr:"My Saturday",
+ scene:"Paní Věra talks about her Saturday.",
+ lines:[
+  "On Saturday I get up at six.",
+  "First I drink coffee and eat a roll with jam.",
+  "Then I have to tidy up and vacuum.",
+  "In the morning I have ceramics at the workshop.",
+  "In the afternoon I study English.",
+  "In the evening I rest and watch a film."
+ ],
+ words:["to get up","jam","to have to","to tidy up","to vacuum","to learn"],
+ q:[
+  ["What time does Paní Věra get up on Saturday?",["V šest.","V sedm.","V deset."]],
+  ["What does she do in the morning?",["Má keramiku.","Spí.","Běhá."]],
+  ["What does she do in the afternoon?",["Učí se anglicky.","Uklízí.","Spí."]]
+ ]
 }
 };
 CEVIRI.en.KADRO={
