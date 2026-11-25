@@ -1330,6 +1330,237 @@ const L = [
   ["Dört yumurta, lütfen.",["Čtyři vejce, prosím."]],
   ["Dokuz kron.",["Devět korun."]]
  ]
+},
+{
+ day:6,
+ t:"-i hâli: kávu, vodu · dám si, chci · nebo",
+ lines:[
+  ["Číšník: Dobrý den! Co si dáte?","Garson: İyi günler! Ne alırsınız?"],
+  ["{A}: Dobrý den. Dám si kávu, prosím.","{A}: İyi günler. Kahve alacağım, lütfen."],
+  ["Číšník: S mlékem, nebo bez mléka?","Garson: Sütlü mü, sütsüz mü?"],
+  ["{A}: Dám si kávu s mlékem, ale bez cukru.","{A}: Sütlü kahve alacağım ama şekersiz."],
+  ["Číšník: Chcete taky vodu, nebo čaj?","Garson: Su ya da çay da ister misiniz?"],
+  ["{A}: Dám si vodu, čaj nechci.","{A}: Su alacağım, çay istemiyorum."],
+  ["Číšník: Dáte si ještě něco?","Garson: Başka bir şey alır mısınız?"],
+  ["{A}: Ano, dám si kousek dortu.","{A}: Evet, bir dilim pasta alacağım."],
+  ["Číšník: Máme jenom jeden dort, ale je dobrý.","Garson: Sadece bir çeşit pastamız var ama lezzetli."],
+  ["{A}: Káva je dobrá a dort je taky dobrý. Platit, prosím!","{A}: Kahve güzel, pasta da güzel. Hesap, lütfen!"],
+  ["Číšník: Tady je účet. Platíte kartou, nebo hotově?","Garson: Buyurun hesap. Kartla mı, nakit mi ödüyorsunuz?"],
+  ["{A}: Platím kartou, prosím.","{A}: Kartla ödüyorum, lütfen."],
+  ["Číšník: Děkuji. Na shledanou!","Garson: Teşekkürler. Hoşça kalın!"],
+  ["{A}: Na shledanou!","{A}: Hoşça kalın!"]
+ ],
+ cq:[
+  ["Co si dá {A}?","{A} ne alıyor?",["{A} si dá kávu s mlékem.","Dá si kávu s mlékem.","Kávu s mlékem."]],
+  ["Chce {A} čaj?","{A} çay istiyor mu?",["Ne, {A} nechce čaj.","Ne, nechce čaj.","Ne, nechce."]],
+  ["Jak platí {A}?","{A} nasıl ödüyor?",["{A} platí kartou.","Platí kartou.","Kartou."]]
+ ],
+ tf:[
+  ["{A} si dá kávu bez mléka.",false,"{A} sütsüz kahve alıyor."],
+  ["{A} chce vodu.",true,"{A} su istiyor."],
+  ["V kavárně mají jenom jeden dort.",true,"Kafede sadece bir çeşit pasta var."],
+  ["{A} platí hotově.",false,"{A} nakit ödüyor."]
+ ],
+ w:[
+  ["Kahve alacağım, lütfen.",["Dám si kávu, prosím."]],
+  ["Sütlü mü, sütsüz mü?",["S mlékem, nebo bez mléka?"]],
+  ["Su istiyorum.",["Chci vodu."]],
+  ["Bir dilim pasta alacağım.",["Dám si kousek dortu."]],
+  ["Başka bir şey alır mısınız?",["Dáte si ještě něco?","Ještě něco?"]],
+  ["Kartla mı, nakit mi ödüyorsunuz?",["Platíte kartou, nebo hotově?"]],
+  ["Kartla ödüyorum.",["Platím kartou."]]
+ ]
+},
+{
+ day:7,
+ t:"Sayılar 11–30 · jet: jedu, jedeš",
+ lines:[
+  ["Jakub: Ahoj! Kam jedeš, {A5}?","Jakub: Merhaba! Nereye gidiyorsun, {A}?"],
+  ["{A}: Jedu do práce. A ty?","{A}: İşe gidiyorum. Ya sen?"],
+  ["Jakub: Já jedu taky do práce.","Jakub: Ben de işe gidiyorum."],
+  ["{A}: Kolik minut jedeš do práce?","{A}: İşe kaç dakikada gidiyorsun?"],
+  ["Jakub: Jedu dvacet pět minut. A ty?","Jakub: Yirmi beş dakika gidiyorum. Ya sen?"],
+  [
+   "{A}: Já jedu jenom patnáct minut. Kolik stojí jízdenka?",
+   "{A}: Ben sadece on beş dakika gidiyorum. Bilet ne kadar?"
+  ],
+  ["Jakub: Jízdenka stojí třicet korun.","Jakub: Bilet otuz kron."],
+  ["{A}: Ale já mám jenom dvacet korun.","{A}: Ama bende sadece yirmi kron var."],
+  ["Jakub: Jízdenku platíš kartou, ne hotově.","Jakub: Bileti kartla ödüyorsun, nakit değil."],
+  ["{A}: Děkuji. A kde je přestup?","{A}: Teşekkürler. Peki aktarma nerede?"],
+  ["Jakub: Přestup je na Můstku. To jsou jenom dvě stanice.","Jakub: Aktarma Můstek'te. Sadece iki durak."],
+  ["{A}: A kolik stanic má linka A?","{A}: Peki A hattında kaç durak var?"],
+  [
+   "Jakub: Linka A má sedmnáct stanic. Tady je metro, jedeme!",
+   "Jakub: A hattında on yedi durak var. İşte metro, gidelim!"
+  ]
+ ],
+ cq:[
+  ["Kam jede {A}?","{A} nereye gidiyor?",["{A} jede do práce.","Jede do práce.","Do práce."]],
+  ["Kolik stojí jízdenka?","Bilet ne kadar?",["Jízdenka stojí třicet korun.","Stojí třicet korun.","Třicet korun."]],
+  ["Kde je přestup?","Aktarma nerede?",["Přestup je na Můstku.","Je na Můstku.","Na Můstku."]]
+ ],
+ tf:[
+  ["Jakub jede do práce dvacet pět minut.",true,"Jakub işe yirmi beş dakikada gidiyor."],
+  ["{A} jede do práce třicet minut.",false,"{A} işe otuz dakikada gidiyor."],
+  ["Jízdenka stojí dvacet korun.",false,"Bilet yirmi kron."],
+  ["Přestup je na Můstku.",true,"Aktarma Můstek'te."]
+ ],
+ w:[
+  ["Nereye gidiyorsun?",["Kam jedeš?"]],
+  ["İşe gidiyorum.",["Jedu do práce."]],
+  ["Bilet ne kadar?",["Kolik stojí jízdenka?"]],
+  ["Bilet otuz kron.",["Jízdenka stojí třicet korun."]],
+  ["Aktarma nerede?",["Kde je přestup?"]],
+  ["Yirmi beş dakika gidiyorum.",["Jedu dvacet pět minut."]],
+  ["Sadece on beş kronum var.",["Mám jenom patnáct korun."]]
+ ]
+},
+{
+ day:8,
+ t:"ty ve vy: jsi, jste · Kolik je ti let?",
+ lines:[
+  ["Klára: Ahoj! Ty jsi {A}?","Klára: Merhaba! Sen {A} misin?"],
+  ["{A}: Ano, já jsem {A}. A ty jsi Klára?","{A}: Evet, ben {A}. Sen de Klára mısın?"],
+  [
+   "Klára: Ano, já jsem Klára, Jakubova sestra. Vlak z Brna má zpoždění.",
+   "Klára: Evet, ben Klára, Jakub'un kız kardeşi. Brno treni rötarlı."
+  ],
+  ["{A}: Jak se máš, Kláro?","{A}: Nasılsın, Klára?"],
+  ["Klára: Mám se dobře, jenom jsem trochu unavená. A ty?","Klára: İyiyim, sadece biraz yorgunum. Ya sen?"],
+  ["{A}: Já se mám taky dobře.","{A}: Ben de iyiyim."],
+  ["Klára: A kde je můj bratr?","Klára: Peki ağabeyim nerede?"],
+  ["{A}: Jakub je doma a pracuje.","{A}: Jakub evde, çalışıyor."],
+  ["Klára: Odkud jsi, {A5}?","Klára: Nerelisin, {A}?"],
+  ["{A}: Jsem z Kanady. A ty?","{A}: Kanadalıyım. Ya sen?"],
+  ["Klára: Já jsem z Brna.","Klára: Ben Brnoluyum."],
+  ["{A}: Kolik je ti let, Kláro?","{A}: Kaç yaşındasın, Klára?"],
+  ["Klára: Je mi dvacet sedm let. A tobě?","Klára: Yirmi yedi yaşındayım. Ya sen?"],
+  ["{A}: Je mi třicet jedna let. A co děláš?","{A}: Otuz bir yaşındayım. Peki ne iş yapıyorsun?"],
+  ["Klára: Já jsem grafička v Brně. A ty?","Klára: Brno'da grafik tasarımcıyım. Ya sen?"],
+  ["{A}: Já jsem {g:architektka|architekt} v Praze.","{A}: Ben Prag'da mimarım."],
+  ["Klára: To je hezké! Tady je můj kufr, jedeme!","Klára: Ne güzel! İşte bavulum, gidelim!"]
+ ],
+ cq:[
+  ["Odkud je Klára?","Klára nereli?",["Klára je z Brna.","Je z Brna.","Z Brna."]],
+  ["Kolik let je Kláře?","Klára kaç yaşında?",["Kláře je dvacet sedm let.","Dvacet sedm let.","Dvacet sedm."]],
+  ["Co dělá Klára?","Klára ne iş yapıyor?",["Klára je grafička.","Je grafička.","Je grafička v Brně."]],
+  ["Kde je Jakub?","Jakub nerede?",["Jakub je doma.","Je doma.","Doma."]]
+ ],
+ tf:[
+  ["Vlak z Brna má zpoždění.",true,"Brno treni rötarlı."],
+  ["Klára se má špatně.",false,"Klára kötü."],
+  ["Kláře je třicet jedna let.",false,"Klára otuz bir yaşında."],
+  ["Klára je Jakubova sestra.",true,"Klára Jakub'un kız kardeşi."]
+ ],
+ w:[
+  ["Nasılsın?",["Jak se máš?"]],
+  ["İyiyim. Ya sen?",["Mám se dobře. A ty?","Mám se dobře, a ty?"]],
+  ["Kaç yaşındasın?",["Kolik je ti let?"]],
+  ["Otuz bir yaşındayım.",["Je mi třicet jedna let.","Je mi třicet jedna."]],
+  ["Ne iş yapıyorsun?",["Co děláš?"]],
+  ["Nerelisin?",["Odkud jsi?"]],
+  ["Tren rötarlı.",["Vlak má zpoždění."]]
+ ]
+},
+{
+ day:9,
+ t:"Kde je…? · v, na · pod, vedle, u",
+ lines:[
+  ["{A}: Jakube, kde je moje lampa?","{A}: Jakub, lambam nerede?"],
+  ["Jakub: Tvoje lampa je tady, v krabici.","Jakub: Lamban burada, kutunun içinde."],
+  ["{A}: A kde je můj hrnek?","{A}: Peki kupam nerede?"],
+  ["Jakub: Hrnek je v kuchyni, vedle lednice.","Jakub: Kupa mutfakta, buzdolabının yanında."],
+  ["{A}: Děkuji! A co je tohle?","{A}: Teşekkürler! Peki bu ne?"],
+  ["Jakub: To je obraz. Je to pro tebe!","Jakub: Bu bir tablo. Senin için!"],
+  ["{A}: Ten obraz je pro mě? Děkuji!","{A}: Bu tablo benim için mi? Teşekkürler!"],
+  ["Jakub: Moment, kde je můj telefon?","Jakub: Dur bir dakika, telefonum nerede?"],
+  ["{A}: Tvůj telefon je na gauči, pod knihou.","{A}: Telefonun kanepede, kitabın altında."],
+  ["Jakub: Děkuji. A kde jsou moje klíče?","Jakub: Teşekkürler. Peki anahtarlarım nerede?"],
+  ["{A}: Klíče jsou u dveří, vedle zrcadla.","{A}: Anahtarlar kapının yanında, aynanın yanında."],
+  ["Jakub: U dveří klíče nejsou.","Jakub: Kapının yanında anahtar yok."],
+  ["{A}: Moment… Tady jsou, v krabici!","{A}: Dur bir dakika… İşte burada, kutunun içinde!"]
+ ],
+ cq:[
+  ["Kde je lampa?","Lamba nerede?",["Lampa je v krabici.","Je v krabici.","V krabici."]],
+  ["Kde je hrnek?","Kupa nerede?",["Hrnek je v kuchyni, vedle lednice.","Hrnek je v kuchyni.","V kuchyni."]],
+  [
+   "Kde je Jakubův telefon?",
+   "Jakub'un telefonu nerede?",
+   ["Telefon je na gauči, pod knihou.","Telefon je na gauči.","Na gauči."]
+  ],
+  ["Kde jsou klíče?","Anahtarlar nerede?",["Klíče jsou v krabici.","Jsou v krabici.","V krabici."]]
+ ],
+ tf:[
+  ["Ten obraz je pro Jakuba.",false,"Tablo Jakub için."],
+  ["Hrnek je v kuchyni.",true,"Kupa mutfakta."],
+  ["Telefon je pod stolem.",false,"Telefon masanın altında."],
+  ["Klíče jsou v krabici.",true,"Anahtarlar kutunun içinde."]
+ ],
+ w:[
+  ["Lambam nerede?",["Kde je moje lampa?"]],
+  ["Lamba kutuda.",["Lampa je v krabici."]],
+  ["Anahtarlar masada.",["Klíče jsou na stole."]],
+  ["Telefon kanepede.",["Telefon je na gauči."]],
+  ["Kupa buzdolabının yanında.",["Hrnek je vedle lednice."]],
+  ["Bu ne?",["Co je tohle?","Co je to?"]],
+  ["Bu senin için.",["To je pro tebe.","Je to pro tebe."]]
+ ]
+},
+{
+ day:10,
+ t:"často, každé ráno, v sedm · vücut",
+ lines:[
+  ["Tomáš: Dobré ráno! Vy cvičíte tady v posilovně?","Tomáš: Günaydın! Siz burada, bu salonda mı spor yapıyorsunuz?"],
+  ["{A}: Dobré ráno, Tomáši! Ano, mám měsíční permanentku.","{A}: Günaydın Tomáš! Evet, aylık üyeliğim var."],
+  ["Tomáš: A cvičíte často?","Tomáš: Peki sık spor yapıyor musunuz?"],
+  ["{A}: Ano, cvičím často. A vy?","{A}: Evet, sık yapıyorum. Ya siz?"],
+  ["Tomáš: Já cvičím jógu každé ráno v sedm.","Tomáš: Ben her sabah yedide yoga yapıyorum."],
+  ["{A}: Opravdu? A je to těžké?","{A}: Gerçekten mi? Peki zor mu?"],
+  ["Tomáš: Ne, je to lehké. Je to relax.","Tomáš: Hayır, kolay. Rahatlatıcı."],
+  ["{A}: Je jóga dobrá pro záda?","{A}: Yoga sırt için iyi mi?"],
+  ["Tomáš: Ano, je dobrá pro záda a břicho.","Tomáš: Evet, sırt ve karın için iyi."],
+  ["{A}: A je dobrá taky pro hlavu?","{A}: Peki kafa için de iyi mi?"],
+  ["Tomáš: Ano, pro hlavu je to relax.","Tomáš: Evet, kafayı rahatlatıyor."],
+  ["{A}: A co děláte večer?","{A}: Peki akşam ne yapıyorsunuz?"],
+  ["Tomáš: Večer mám trénink s činkami. A vy?","Tomáš: Akşam dambıllarla antrenmanım var. Ya siz?"],
+  ["{A}: Já ráno běhám a večer cvičím doma.","{A}: Ben sabah koşuyorum, akşam evde spor yapıyorum."],
+  ["Tomáš: Jóga je v sedm. Vstup je tady!","Tomáš: Yoga saat yedide. Giriş burada!"],
+  ["{A}: Děkuji! Cvičím jógu taky.","{A}: Teşekkürler! Ben de yoga yapıyorum."]
+ ],
+ cq:[
+  [
+   "V kolik cvičí Tomáš jógu?",
+   "Tomáš saat kaçta yoga yapıyor?",
+   ["Tomáš cvičí jógu v sedm.","Cvičí jógu v sedm.","V sedm."]
+  ],
+  ["Je jóga těžká?","Yoga zor mu?",["Ne, jóga je lehká.","Ne, je to lehké.","Ne."]],
+  [
+   "Pro co je jóga dobrá?",
+   "Yoga ne için iyi?",
+   ["Jóga je dobrá pro záda a břicho.","Je dobrá pro záda a břicho.","Pro záda a břicho."]
+  ],
+  [
+   "Co dělá Tomáš večer?",
+   "Tomáš akşam ne yapıyor?",
+   ["Tomáš má večer trénink s činkami.","Má trénink s činkami.","Má trénink."]
+  ]
+ ],
+ tf:[
+  ["Tomáš cvičí jógu každé ráno.",true,"Tomáš her sabah yoga yapıyor."],
+  ["Jóga je těžká.",false,"Yoga zor."],
+  ["{A} má měsíční permanentku.",true,"{A} aylık üyelik kartına sahip."],
+  ["Tomáš večer běhá v parku.",false,"Tomáš akşam parkta koşuyor."]
+ ],
+ w:[
+  ["Sık spor yapıyor musunuz?",["Cvičíte často?"]],
+  ["Her sabah yoga yapıyorum.",["Cvičím jógu každé ráno.","Každé ráno cvičím jógu."]],
+  ["Zor mu?",["Je to těžké?"]],
+  ["Hayır, kolay.",["Ne, je to lehké."]],
+  ["Yoga sırt için iyi.",["Jóga je dobrá pro záda."]],
+  ["Yoga saat yedide.",["Jóga je v sedm."]],
+  ["Aylık üyeliğim var.",["Mám měsíční permanentku."]]
+ ]
 }
 ];
 /* ders adları (17-akis.js: KURS.dersAd); İngilizceleri 05-en-dersler.js'de UI_DIL.en'e eklenir */
@@ -1338,7 +1569,12 @@ const DERS_AD={
 2:"Ofiste ilk gün",
 3:"Yeni ev",
 4:"Çekçe kursu",
-5:"Bakkalda: 1–10"
+5:"Bakkalda: 1–10",
+6:"Kafede",
+7:"Metroda",
+8:"Garda: Klára",
+9:"Kutular",
+10:"Spor salonunda: yoga"
 };
 const PSETS = [
 /* Söyle: p: [Çekçe, okunuş (boş: ekran okunus() ile üretir), Türkçe]. scripts/donustur.rb ile icerik/mufredat.json'dan üretildi; elle düzenleme. */
@@ -1467,6 +1703,124 @@ const PSETS = [
   ["vejce","","yumurta"],
   ["jablko","","elma"],
   ["prosím","","lütfen; buyurun"]
+ ]
+},
+{
+ day:6,
+ t:"-i hâli: kávu, vodu · dám si, chci · nebo",
+ p:[
+  ["kavárna","","kafe"],
+  ["káva","","kahve"],
+  ["čaj","","çay"],
+  ["voda","","su"],
+  ["mléko","","süt"],
+  ["cukr","","şeker"],
+  ["co si dáte?","","ne alırsınız?"],
+  ["dám si","","… alacağım (sipariş)"],
+  ["chci","","istiyorum"],
+  ["nebo","","ya da, yoksa"],
+  ["s, bez","","-li, -siz (s mlékem: sütlü, bez mléka: sütsüz)"],
+  ["dobrý","","iyi, güzel, lezzetli"],
+  ["dort","","pasta"],
+  ["kousek","","parça, dilim"],
+  ["jenom","","sadece"],
+  ["ještě něco?","","başka bir şey?"],
+  ["účet","","hesap"],
+  ["platit","","ödemek"],
+  ["kartou, hotově","","kartla, nakit"]
+ ]
+},
+{
+ day:7,
+ t:"Sayılar 11–30 · jet: jedu, jedeš",
+ p:[
+  ["metro","","metro"],
+  ["stanice","","istasyon, durak"],
+  ["linka","","hat"],
+  ["jízdenka","","bilet"],
+  ["přestup","","aktarma"],
+  ["kam jedeš?","","nereye gidiyorsun?"],
+  ["do práce","","işe"],
+  ["minuta","","dakika"],
+  ["jedenáct","","on bir"],
+  ["dvanáct","","on iki"],
+  ["třináct","","on üç"],
+  ["čtrnáct","","on dört"],
+  ["patnáct","","on beş"],
+  ["šestnáct","","on altı"],
+  ["sedmnáct","","on yedi"],
+  ["osmnáct","","on sekiz"],
+  ["devatenáct","","on dokuz"],
+  ["dvacet","","yirmi"],
+  ["třicet","","otuz"]
+ ]
+},
+{
+ day:8,
+ t:"ty ve vy: jsi, jste · Kolik je ti let?",
+ p:[
+  ["jak se máš?","","nasılsın?"],
+  ["dobře, špatně","","iyi, kötü"],
+  ["kolik je ti let?","","kaç yaşındasın?"],
+  ["je mi … let","","… yaşındayım"],
+  ["a tobě?","","ya sen? (yaş için)"],
+  ["a ty?","","ya sen?"],
+  ["co děláš?","","ne iş yapıyorsun?; ne yapıyorsun?"],
+  ["{g:grafička|grafik}","","grafik tasarımcı"],
+  ["odkud jsi?","","nerelisin?"],
+  ["sestra","","kız kardeş, abla"],
+  ["bratr","","erkek kardeş, ağabey"],
+  ["vlak","","tren"],
+  ["nádraží","","gar, istasyon"],
+  ["zpoždění","","rötar, gecikme"],
+  ["kufr","","bavul"],
+  ["{g:unavená|unavený}","","yorgun"]
+ ]
+},
+{
+ day:9,
+ t:"Kde je…? · v, na · pod, vedle, u",
+ p:[
+  ["kde je…?","","… nerede?"],
+  ["v","","içinde, -de"],
+  ["na","","üstünde, -de"],
+  ["pod","","altında"],
+  ["vedle","","yanında"],
+  ["u","","yanında, -in yanında"],
+  ["krabice","","kutu"],
+  ["lampa","","lamba"],
+  ["hrnek","","kupa"],
+  ["obraz","","tablo, resim"],
+  ["zrcadlo","","ayna"],
+  ["klíče","","anahtarlar"],
+  ["kniha","","kitap"],
+  ["telefon","","telefon"],
+  ["tohle","","bu"],
+  ["moment","","bir dakika, dur"],
+  ["tvůj, tvoje","","senin"],
+  ["pro tebe","","senin için"]
+ ]
+},
+{
+ day:10,
+ t:"často, každé ráno, v sedm · vücut",
+ p:[
+  ["posilovna","","spor salonu"],
+  ["jóga","","yoga"],
+  ["trénink","","antrenman"],
+  ["často","","sık sık"],
+  ["měsíční permanentka","","aylık üyelik kartı"],
+  ["vstup","","giriş"],
+  ["činky","","dambıl, ağırlık"],
+  ["hlava","","baş, kafa"],
+  ["ruka","","kol, el"],
+  ["noha","","bacak, ayak"],
+  ["záda","","sırt"],
+  ["břicho","","karın"],
+  ["těžký, lehký","","zor, kolay; ağır, hafif"],
+  ["opravdu?","","gerçekten mi?"],
+  ["v sedm","","saat yedide"],
+  ["relax","","rahatlama"]
  ]
 }
 ];
@@ -1654,6 +2008,183 @@ const KONU=[
   ["\"Ne kadar?\" hangisi?",["Kolik stojí?","Máte…?","Prosím?"]],
   ["\"Altı kron\" hangisi?",["šest korun","šest koruny","šest koruna"]]
  ]
+},
+{
+ d:6,
+ t:"-i hâli: kávu, vodu · dám si, chci",
+ what:"Sipariş verirken ya da bir şey isterken isim -i hâline girer. -a ile biten dişil isim -u olur: káva → kávu, voda → vodu. Eril ve nötr isimlerin çoğu değişmez: čaj, dort, mléko.",
+ rows:[
+  ["káva → kávu","-a → -u","kahve → kahveyi"],
+  ["voda → vodu","-a → -u","su → suyu"],
+  ["čaj, dort","değişmez","çay, pasta"],
+  ["mléko","değişmez","süt"],
+  ["dám si …","sipariş","… alacağım"],
+  ["chci … · nechci …","chtít","… istiyorum · … istemiyorum"]
+ ],
+ cmp:"Türkçede de \"kahve\" → \"kahveyi\" olur. Çekçede bu değişim en çok -a ile biten dişil isimlerde görünür: kávu, vodu.",
+ tips:[
+  "Garson Co si dáte? diye sorar; cevap Dám si … ile başlar.",
+  "nebo = ya da: S mlékem, nebo bez mléka?",
+  "s ve bez ismi değiştirir: s mlékem, bez mléka, bez cukru. Şimdilik kalıp olarak ezberle."
+ ],
+ err:"\"Dám si káva\" demek. káva -i hâlinde kávu olur: Dám si kávu.",
+ ex:[
+  ["Dám si kávu s mlékem.","Sütlü kahve alacağım."],
+  ["Dám si vodu, čaj nechci.","Su alacağım, çay istemiyorum."],
+  ["Platíte kartou, nebo hotově?","Kartla mı, nakit mi ödüyorsunuz?"]
+ ],
+ more:[
+  {
+   h:"Platit, prosím!",
+   p:"Çek kafelerinde hesabı böyle istersin. Garson Platíte kartou, nebo hotově? diye sorar; cevap Platím kartou. ya da Platím hotově.",
+   ex:[["Platit, prosím!","Hesap, lütfen!"],["Platím hotově.","Nakit ödüyorum."]]
+  }
+ ],
+ q:[
+  ["\"Kahve alacağım.\" hangisi?",["Dám si kávu.","Dám si káva.","Dám si kávy."]],
+  ["\"Sütsüz\" hangisi?",["bez mléka","s mlékem","bez mléko"]]
+ ]
+},
+{
+ d:7,
+ t:"Sayılar 11–30 · jet: jedu, jedeš",
+ what:"11–19 arası sayılar -náct ile biter. 20 ve 30'dan sonra birler, Türkçedeki gibi arkadan gelir: dvacet pět = yirmi beş. jet araçla gitmek demek; kişiye göre çekimi düzensiz.",
+ rows:[
+  ["jedenáct, dvanáct","11, 12","on bir, on iki"],
+  ["třináct … devatenáct","-náct","on üç … on dokuz"],
+  ["dvacet, třicet","20, 30","yirmi, otuz"],
+  ["dvacet pět","20 + 5","yirmi beş"],
+  ["já jedu · ty jedeš","jet","gidiyorum · gidiyorsun"],
+  ["my jedeme · vy jedete","jet","gidiyoruz · gidiyorsunuz"]
+ ],
+ cmp:"Türkçedeki gibi büyük sayı önce gelir: dvacet pět = yirmi beş. 11–19 ise tek kelime: sonundaki -náct \"on\" demek.",
+ tips:[
+  "jet = araçla gitmek: metro, tramvay, araba.",
+  "5 ve üstü sayılardan sonra: korun, minut, stanic (dvacet pět minut).",
+  "Prag metrosunda üç hat var: A, B, C. Hatlar değişirken přestup (aktarma) yaparsın."
+ ],
+ err:"\"dvacet pět koruny\" demek. 5 ile biten sayıdan sonra: dvacet pět korun.",
+ ex:[
+  ["Kam jedeš? – Jedu do práce.","Nereye gidiyorsun? – İşe gidiyorum."],
+  ["Jízdenka stojí třicet korun.","Bilet otuz kron."],
+  ["Jedu dvacet pět minut.","Yirmi beş dakika gidiyorum."]
+ ],
+ more:[
+  {
+   h:"jedenáct … devatenáct",
+   p:"Bazı sayılar -náct'tan önce kısalır: čtyři → čtrnáct, pět → patnáct, devět → devatenáct. Vurgu yine ilk hecede: PAT-náct.",
+   ex:[["patnáct minut","on beş dakika"],["devatenáct korun","on dokuz kron"]]
+  }
+ ],
+ q:[["\"On beş\" hangisi?",["patnáct","pět","dvacet pět"]],["\"Gidiyorsun\" hangisi?",["jedeš","jedu","jedeme"]]]
+},
+{
+ d:8,
+ t:"ty ve vy: jsi, jste · Kolik je ti let?",
+ what:"Arkadaşa ve aileye ty (sen), tanımadığına ve iş yerinde vy (siz) dersin. Fiil de değişir: jsi / jste, děláš / děláte. Yaşı Çekçede \"bana … yıl\" diye söylersin: Je mi … let.",
+ rows:[
+  ["odkud jsi?","ty","nerelisin?"],
+  ["odkud jste?","vy","nerelisiniz?"],
+  ["co děláš?","ty","ne iş yapıyorsun?"],
+  ["co děláte?","vy","ne iş yapıyorsunuz?"],
+  ["jak se máš?","ty","nasılsın?"],
+  ["kolik je ti let? · je mi … let","ty","kaç yaşındasın? · … yaşındayım"]
+ ],
+ cmp:"Türkçedeki sen / siz farkının aynısı. Çekçede fiilin sonu da değişir: ty ile çoğu zaman -š (děláš, máš), vy ile -te (děláte).",
+ tips:[
+  "ty ile fiil çoğu zaman -š ile biter: děláš, máš, jedeš. jsi istisna.",
+  "Yaş: Je mi dvacet sedm let. 1–4'ten sonra roky gelir; sonra öğreneceksin.",
+  "Soruyu geri sormak için A ty?, yaş sorusunda A tobě?"
+ ],
+ err:"\"Jsem třicet jedna let\" demek. Doğrusu: Je mi třicet jedna let.",
+ ex:[
+  ["Jak se máš? – Mám se dobře. A ty?","Nasılsın? – İyiyim. Ya sen?"],
+  ["Kolik je ti let? – Je mi dvacet sedm let.","Kaç yaşındasın? – Yirmi yedi yaşındayım."],
+  ["Co děláš? – Jsem grafička.","Ne iş yapıyorsun? – Grafik tasarımcıyım."]
+ ],
+ more:[
+  {
+   h:"A ty? ve A tobě?",
+   p:"Çoğu soruyu A ty? ile geri sorarsın. Yaş sorusu \"sana\" ile kurulduğu için (je ti) geri sorarken A tobě? dersin.",
+   ex:[["Je mi dvacet sedm let. A tobě?","Yirmi yedi yaşındayım. Ya sen?"],["Mám se dobře. A ty?","İyiyim. Ya sen?"]]
+  }
+ ],
+ q:[
+  ["\"Nerelisin?\" (samimi) hangisi?",["Odkud jsi?","Odkud jste?","Kde bydlíte?"]],
+  ["\"Otuz bir yaşındayım.\" hangisi?",["Je mi třicet jedna let.","Jsem třicet jedna let.","Mám třicet jedna let."]]
+ ]
+},
+{
+ d:9,
+ t:"Kde je…? · v, na · pod, vedle, u",
+ what:"Bir şeyin yerini sorarken Kde je…?, çoğulda Kde jsou…? dersin. v (içinde) ve na (üstünde) ile isim -de hâline girer: krabice → v krabici, stůl → na stole. pod, vedle ve u da ismi değiştirir.",
+ rows:[
+  ["v krabici","krabice → krabici","kutuda"],
+  ["v kuchyni","kuchyně → kuchyni","mutfakta"],
+  ["na stole","stůl → stole","masada"],
+  ["na gauči","gauč → gauči","kanepede"],
+  ["pod knihou","pod + -ou, -em","kitabın altında"],
+  ["vedle lednice · u dveří","vedle, u + -e, -í","buzdolabının yanında · kapının yanında"]
+ ],
+ cmp:"Türkçede -de eki ismin sonuna gelir (kutuda). Çekçede önce v ya da na gelir, isim de biraz değişir: v krabici.",
+ tips:[
+  "v = içinde (v krabici), na = üstünde (na stole).",
+  "pod (altında), vedle ve u (yanında) da ismi değiştirir. Şimdilik kalıp olarak ezberle.",
+  "Tek şey için Kde je…?, çoğul için Kde jsou…? (klíče, dveře)."
+ ],
+ err:"\"v stůl\" demek. Üstünde için na, isim de değişir: na stole.",
+ ex:[
+  ["Kde je lampa? – Lampa je v krabici.","Lamba nerede? – Lamba kutuda."],
+  ["Klíče jsou na stole.","Anahtarlar masada."],
+  ["Telefon je na gauči, pod knihou.","Telefon kanepede, kitabın altında."]
+ ],
+ more:[
+  {
+   h:"tvůj, tvoje",
+   p:"Samimi konuşmada \"senin\": tvůj (eril), tvoje (dişil, nötr, çoğul). Kendi eşyan için můj, moje.",
+   ex:[["Tvoje lampa je v krabici.","Lamban kutuda."],["Kde je můj telefon?","Telefonum nerede?"]]
+  }
+ ],
+ q:[
+  ["\"Masada\" hangisi?",["na stole","v stole","na stůl"]],
+  ["\"Lamba kutuda.\" hangisi?",["Lampa je v krabici.","Lampa je na krabice.","Lampa je v krabice."]]
+ ]
+},
+{
+ d:10,
+ t:"často, každé ráno, v sedm · vücut",
+ what:"Ne sıklıkla yaptığını často (sık sık), každý den, každé ráno ile söylersin. Saat için v + sayı: v sedm = saat yedide. Vücut kelimeleri: hlava, ruka, noha, záda, břicho.",
+ rows:[
+  ["často","sıklık","sık sık"],
+  ["každý den · každé ráno","každý, každé","her gün · her sabah"],
+  ["v sedm","v + sayı","saat yedide"],
+  ["hlava · ruka · noha","dişil","baş · kol, el · bacak, ayak"],
+  ["záda","hep çoğul","sırt"],
+  ["břicho","nötr","karın"]
+ ],
+ cmp:"Türkçede \"saat yedide\", Çekçede v sedm. \"Her\" için každý; nötr isimle každé: každé ráno.",
+ tips:[
+  "často = sık sık: Cvičíte často? – Ano, cvičím často.",
+  "záda (sırt) hep çoğul: Záda jsou…",
+  "ruka hem kol hem el, noha hem bacak hem ayak demek."
+ ],
+ err:"\"každý ráno\" demek. ráno nötr: každé ráno.",
+ ex:[
+  ["Cvičíte často? – Ano, cvičím často.","Sık spor yapıyor musunuz? – Evet, sık yapıyorum."],
+  ["Cvičím jógu každé ráno v sedm.","Her sabah yedide yoga yapıyorum."],
+  ["Jóga je dobrá pro záda.","Yoga sırt için iyi."]
+ ],
+ more:[
+  {
+   h:"těžký, lehký",
+   p:"těžký hem \"zor\" hem \"ağır\", lehký hem \"kolay\" hem \"hafif\" demek. Bir iş için: Je to těžké? Bir eşya için: Činky jsou těžké.",
+   ex:[["Je to těžké? – Ne, je to lehké.","Zor mu? – Hayır, kolay."],["Činky jsou těžké.","Dambıllar ağır."]]
+  }
+ ],
+ q:[
+  ["\"Her sabah\" hangisi?",["každé ráno","každý ráno","každá ráno"]],
+  ["\"Saat yedide\" hangisi?",["v sedm","na sedm","sedm"]]
+ ]
 }
 ];
 /* Dinleme: konuşan kadro (KADRO), ana karakterin sesi (HERO_V) ve her dersin dinlemesi (DINLE: lines [konuşan, Çekçe,
@@ -1685,12 +2216,12 @@ klara:{
  job:"Brno'da grafik tasarımcı",
  about:"Çok hızlı konuşur ve modern sanatı sever. Vejetaryen. Kedisi Micka şişman ve tembel, ama Klára onu çok sever.",
  likes:"Galeriler, kediler, sürprizler",
- style:"Hızlı ve neşeli; 13. dersten sonra \"ty\" der.",
+ style:"Hızlı ve neşeli; \"ty\" der.",
  cz:{
   job:"Grafička v Brně",
   about:"Mluví velmi rychle a má ráda moderní umění. Je vegetariánka. Její kočka Micka je tlustá a líná, ale Klára ji má moc ráda.",
   likes:"Galerie, kočky, překvapení",
-  style:"Rychle a vesele; od 13. lekce říká „ty“."
+  style:"Rychle a vesele; říká „ty“."
  },
  v:{p:1.35,r:1.12,vi:1}
 },
@@ -1738,12 +2269,12 @@ tomas:{
  job:"Mimar, maket yapar",
  about:"Ostravalı ve Ostrava birasının en iyisi olduğunu düşünür. Çok kahve içer, spor salonunda bile. Konser bileti bulur ama bölümler arasında alkışlar.",
  likes:"Kahve, maketler, cuma akşamı birahane",
- style:"Neşeli ve esprili; 14. dersten sonra \"ty\" der.",
+ style:"Neşeli ve esprili; \"vy\" der.",
  cz:{
   job:"Architekt, dělá makety",
   about:"Je z Ostravy a myslí si, že ostravské pivo je nejlepší. Pije moc kafe, i ve fitku. Sežene lístky na koncert, ale tleská mezi větami.",
   likes:"Kafe, makety, hospoda v pátek",
-  style:"Vesele a s vtipem; od 14. lekce říká „ty“."
+  style:"Vesele a s vtipem; říká „vy“."
  },
  v:{m:true,p:0.64,r:1.08,mp:1.12}
 },
@@ -1978,6 +2509,144 @@ const DINLE=[
   ["Ne yok?",["Sýr.","Chleba.","Vejce."]],
   ["Bir yumurta kaç kron?",["Šest korun.","Tři koruny.","Deset korun."]]
  ]
+},
+{
+ id:"g6",
+ day:6,
+ sec:30,
+ title:"V kavárně",
+ ttr:"Kafede",
+ scene:"Garson kafeyi ve her gün gelen bir müşteriyi anlatıyor.",
+ lines:[
+  ["cisnik","Dobrý den! Pracuji tady v kavárně.","İyi günler! Burada, kafede çalışıyorum."],
+  ["cisnik","Máme kávu, čaj, vodu a dort.","Kahve, çay, su ve pasta var."],
+  ["cisnik","Dort máme jenom jeden, ale je dobrý.","Sadece bir çeşit pastamız var ama lezzetli."],
+  ["cisnik","{A} je tady každý den.","{A} her gün burada."],
+  ["cisnik","{g:Ona|On} si dá kávu s mlékem, ale bez cukru.","Sütlü ama şekersiz kahve alıyor."],
+  ["cisnik","{A} platí kartou a mluví trochu česky.","{A} kartla ödüyor ve biraz Çekçe konuşuyor."]
+ ],
+ words:[
+  ["kavárna","kafe"],
+  ["káva","kahve"],
+  ["čaj","çay"],
+  ["dort","pasta"],
+  ["s, bez","-li, -siz"],
+  ["kartou, hotově","kartla, nakit"]
+ ],
+ q:[
+  ["Kafede ne var?",["Kávu, čaj, vodu a dort.","Jenom kávu.","Sýr a chleba."]],
+  ["{A} kahveyi nasıl içiyor?",["S mlékem.","Bez mléka.","Jenom čaj."]],
+  ["Kafede kaç çeşit pasta var?",["Jenom jeden.","Dva.","Deset."]]
+ ]
+},
+{
+ id:"g7",
+ day:7,
+ sec:30,
+ title:"Jedu do práce",
+ ttr:"İşe gidiyorum",
+ scene:"{A} her sabah işe nasıl gittiğini anlatıyor.",
+ lines:[
+  [0,"Bydlím na Vinohradech a pracuji na Andělu.","Vinohrady'de oturuyorum, Anděl'de çalışıyorum."],
+  [0,"Každý den jedu do práce metrem.","Her gün işe metroyla gidiyorum."],
+  [0,"Jízdenka stojí třicet korun.","Bilet otuz kron."],
+  [0,"Na Můstku mám přestup, linka B.","Můstek'te aktarma yapıyorum, B hattına."],
+  [0,"Jedu jenom patnáct minut.","Sadece on beş dakika gidiyorum."],
+  [0,"V metru čtu nebo poslouchám hudbu.","Metroda kitap okuyorum ya da müzik dinliyorum."]
+ ],
+ words:[["metro","metro"],["jízdenka","bilet"],["přestup","aktarma"],["linka","hat"],["patnáct","on beş"],["třicet","otuz"]],
+ q:[
+  ["{A} kaç dakika gidiyor?",["Patnáct minut.","Dvacet pět minut.","Třicet minut."]],
+  ["Aktarma nerede?",["Na Můstku.","Na Andělu.","Na Vinohradech."]],
+  ["{A} metroda ne yapıyor?",["Čte nebo poslouchá hudbu.","Běhá.","Kreslí."]]
+ ]
+},
+{
+ id:"g8",
+ day:8,
+ sec:30,
+ title:"Jmenuji se Klára",
+ ttr:"Benim adım Klára",
+ scene:"Klára kendini ve Prag'a yolculuğunu anlatıyor.",
+ lines:[
+  ["klara","Ahoj! Jsem Klára a je mi dvacet sedm let.","Merhaba! Ben Klára, yirmi yedi yaşındayım."],
+  ["klara","Jsem z Brna a jsem grafička.","Brnoluyum ve grafik tasarımcıyım."],
+  ["klara","Jakub je můj bratr. Bydlí v Praze.","Jakub ağabeyim. Prag'da oturuyor."],
+  ["klara","Vlak z Brna má zpoždění.","Brno treni rötarlı."],
+  ["klara","Na nádraží je {A}. Je z Kanady.","Garda {A} var. Kanadalı."],
+  ["klara","Jsem trochu unavená, ale mám se dobře.","Biraz yorgunum ama iyiyim."]
+ ],
+ words:[
+  ["sestra","kız kardeş"],
+  ["bratr","erkek kardeş"],
+  ["vlak","tren"],
+  ["nádraží","gar"],
+  ["zpoždění","rötar"],
+  ["unavený / unavená","yorgun"]
+ ],
+ q:[
+  ["Klára kaç yaşında?",["Dvacet sedm.","Třicet jedna.","Dvacet."]],
+  ["Klára ne iş yapıyor?",["Je grafička.","Je architektka.","Je učitelka."]],
+  ["Klára nasıl?",["Je trochu unavená.","Má se špatně.","Je doma."]]
+ ]
+},
+{
+ id:"g9",
+ day:9,
+ sec:30,
+ title:"Můj pokoj",
+ ttr:"Odam",
+ scene:"Jakub odasını ve yine kaybolan anahtarlarını anlatıyor.",
+ lines:[
+  ["jakub","Ahoj! Jsem Jakub a tohle je můj pokoj.","Merhaba! Ben Jakub, burası da benim odam."],
+  ["jakub","Můj stůl je u okna. Postel je vedle skříně.","Masam pencerenin yanında. Yatak dolabın yanında."],
+  ["jakub","Na stole je můj telefon a lampa.","Masada telefonum ve bir lamba var."],
+  ["jakub","Pod postelí je krabice. V krabici jsou knihy.","Yatağın altında bir kutu var. Kutuda kitaplar var."],
+  ["jakub","Ale kde jsou moje klíče?","Ama anahtarlarım nerede?"],
+  ["jakub","Moment… Jsou v kuchyni, v lednici!","Dur bir dakika… Mutfakta, buzdolabının içinde!"]
+ ],
+ words:[
+  ["u","yanında"],
+  ["vedle","yanında"],
+  ["pod","altında"],
+  ["krabice","kutu"],
+  ["klíče","anahtarlar"],
+  ["telefon","telefon"]
+ ],
+ q:[
+  ["Jakub'un masası nerede?",["U okna.","Vedle skříně.","V kuchyni."]],
+  ["Kitaplar nerede?",["V krabici pod postelí.","Na stole.","U okna."]],
+  ["Anahtarlar nerede?",["V lednici.","Na stole.","Pod postelí."]]
+ ]
+},
+{
+ id:"g10",
+ day:10,
+ sec:30,
+ title:"Můj trénink",
+ ttr:"Antrenmanım",
+ scene:"Tomáš her gün nasıl spor yaptığını anlatıyor.",
+ lines:[
+  ["tomas","Jmenuji se Tomáš a cvičím každý den.","Benim adım Tomáš, her gün spor yapıyorum."],
+  ["tomas","Ráno v sedm cvičím jógu.","Sabah yedide yoga yapıyorum."],
+  ["tomas","Jóga je lehká a je dobrá pro záda.","Yoga kolay ve sırt için iyi."],
+  ["tomas","Večer mám trénink s činkami.","Akşam dambıllarla antrenmanım var."],
+  ["tomas","Činky jsou dobré pro ruce.","Dambıllar kollar için iyi."],
+  ["tomas","Běhám taky, to je dobré pro nohy.","Koşuyorum da, bu bacaklar için iyi."]
+ ],
+ words:[
+  ["jóga","yoga"],
+  ["trénink","antrenman"],
+  ["činky","dambıl"],
+  ["záda","sırt"],
+  ["ruka","kol, el"],
+  ["noha","bacak, ayak"]
+ ],
+ q:[
+  ["Tomáš sabah yedide ne yapıyor?",["Cvičí jógu.","Běhá.","Má trénink s činkami."]],
+  ["Dambıllar ne için iyi?",["Pro ruce.","Pro záda.","Pro hlavu."]],
+  ["Tomáš akşam ne yapıyor?",["Má trénink s činkami.","Cvičí jógu.","Je doma."]]
+ ]
 }
 ];
 /* çeviri en: okuma ve yazma (CEVIRI.en.L, anahtar ders numarası) ve ders adları (UI_DIL.en). scripts/donustur.rb ile icerik/mufredat.json'dan üretildi; elle düzenleme. */
@@ -2137,6 +2806,164 @@ CEVIRI.en.L={
   "Four eggs, please.",
   "Nine crowns."
  ]
+},
+6:{
+ t:"Accusative: kávu, vodu · dám si, chci · nebo",
+ lines:[
+  "Waiter: Hello! What will you have?",
+  "{A}: Hello. I'll have a coffee, please.",
+  "Waiter: With milk or without?",
+  "{A}: I'll have a coffee with milk, but no sugar.",
+  "Waiter: Would you like some water or tea too?",
+  "{A}: I'll have water, I don't want tea.",
+  "Waiter: Would you like anything else?",
+  "{A}: Yes, I'll have a piece of cake.",
+  "Waiter: We only have one cake, but it is good.",
+  "{A}: The coffee is good and the cake is good too. The bill, please!",
+  "Waiter: Here is the bill. Are you paying by card or in cash?",
+  "{A}: I'm paying by card, please.",
+  "Waiter: Thank you. Goodbye!",
+  "{A}: Goodbye!"
+ ],
+ cq:["What does {A} order?","Does {A} want tea?","How does {A} pay?"],
+ tf:["{A} orders coffee without milk.","{A} wants water.","The café has only one cake.","{A} pays in cash."],
+ w:[
+  "I'll have a coffee, please.",
+  "With milk or without?",
+  "I want water.",
+  "I'll have a piece of cake.",
+  "Would you like anything else?",
+  "Are you paying by card or in cash?",
+  "I'm paying by card."
+ ]
+},
+7:{
+ t:"Numbers 11–30 · jet: jedu, jedeš",
+ lines:[
+  "Jakub: Hi! Where are you going, {A}?",
+  "{A}: I'm going to work. And you?",
+  "Jakub: I'm going to work too.",
+  "{A}: How many minutes does it take you to get to work?",
+  "Jakub: It takes me twenty-five minutes. And you?",
+  "{A}: It takes me only fifteen minutes. How much is a ticket?",
+  "Jakub: A ticket costs thirty crowns.",
+  "{A}: But I only have twenty crowns.",
+  "Jakub: You pay for the ticket by card, not in cash.",
+  "{A}: Thanks. And where do I change?",
+  "Jakub: You change at Můstek. It is only two stops.",
+  "{A}: And how many stops does line A have?",
+  "Jakub: Line A has seventeen stops. Here is the metro, let's go!"
+ ],
+ cq:["Where is {A} going?","How much is a ticket?","Where is the transfer?"],
+ tf:[
+  "Jakub takes twenty-five minutes to get to work.",
+  "{A} takes thirty minutes to get to work.",
+  "A ticket costs twenty crowns.",
+  "The transfer is at Můstek."
+ ],
+ w:[
+  "Where are you going?",
+  "I'm going to work.",
+  "How much is a ticket?",
+  "A ticket costs thirty crowns.",
+  "Where is the transfer?",
+  "It takes me twenty-five minutes.",
+  "I only have fifteen crowns."
+ ]
+},
+8:{
+ t:"ty and vy: jsi, jste · Kolik je ti let?",
+ lines:[
+  "Klára: Hi! Are you {A}?",
+  "{A}: Yes, I'm {A}. And you are Klára?",
+  "Klára: Yes, I'm Klára, Jakub's sister. The train from Brno is late.",
+  "{A}: How are you, Klára?",
+  "Klára: I'm fine, just a little tired. And you?",
+  "{A}: I'm fine too.",
+  "Klára: And where is my brother?",
+  "{A}: Jakub is at home, working.",
+  "Klára: Where are you from, {A}?",
+  "{A}: I'm from Canada. And you?",
+  "Klára: I'm from Brno.",
+  "{A}: How old are you, Klára?",
+  "Klára: I'm twenty-seven. And you?",
+  "{A}: I'm thirty-one. And what do you do?",
+  "Klára: I'm a graphic designer in Brno. And you?",
+  "{A}: I'm an architect in Prague.",
+  "Klára: That's nice! Here's my suitcase, let's go!"
+ ],
+ cq:["Where is Klára from?","How old is Klára?","What does Klára do?","Where is Jakub?"],
+ tf:["The train from Brno is late.","Klára is not well.","Klára is thirty-one.","Klára is Jakub's sister."],
+ w:[
+  "How are you?",
+  "I'm fine. And you?",
+  "How old are you?",
+  "I'm thirty-one.",
+  "What do you do?",
+  "Where are you from?",
+  "The train is late."
+ ]
+},
+9:{
+ t:"Kde je…? · v, na · pod, vedle, u",
+ lines:[
+  "{A}: Jakub, where is my lamp?",
+  "Jakub: Your lamp is here, in the box.",
+  "{A}: And where is my mug?",
+  "Jakub: The mug is in the kitchen, next to the fridge.",
+  "{A}: Thanks! And what is this?",
+  "Jakub: It's a picture. It's for you!",
+  "{A}: This picture is for me? Thank you!",
+  "Jakub: Just a moment, where is my phone?",
+  "{A}: Your phone is on the sofa, under the book.",
+  "Jakub: Thanks. And where are my keys?",
+  "{A}: The keys are by the door, next to the mirror.",
+  "Jakub: The keys aren't by the door.",
+  "{A}: Just a moment… Here they are, in the box!"
+ ],
+ cq:["Where is the lamp?","Where is the mug?","Where is Jakub's phone?","Where are the keys?"],
+ tf:["The picture is for Jakub.","The mug is in the kitchen.","The phone is under the table.","The keys are in the box."],
+ w:[
+  "Where is my lamp?",
+  "The lamp is in the box.",
+  "The keys are on the table.",
+  "The phone is on the sofa.",
+  "The mug is next to the fridge.",
+  "What is this?",
+  "It's for you."
+ ]
+},
+10:{
+ t:"často, každé ráno, v sedm · the body",
+ lines:[
+  "Tomáš: Good morning! Do you work out here at this gym?",
+  "{A}: Good morning, Tomáš! Yes, I have a monthly pass.",
+  "Tomáš: And do you work out often?",
+  "{A}: Yes, I work out often. And you?",
+  "Tomáš: I do yoga every morning at seven.",
+  "{A}: Really? And is it hard?",
+  "Tomáš: No, it's easy. It's relaxing.",
+  "{A}: Is yoga good for the back?",
+  "Tomáš: Yes, it is good for the back and the belly.",
+  "{A}: And is it good for the head too?",
+  "Tomáš: Yes, it relaxes the head.",
+  "{A}: And what do you do in the evening?",
+  "Tomáš: In the evening I have a workout with weights. And you?",
+  "{A}: I run in the morning and work out at home in the evening.",
+  "Tomáš: Yoga is at seven. The entrance is here!",
+  "{A}: Thanks! I'll do yoga too."
+ ],
+ cq:["What time does Tomáš do yoga?","Is yoga hard?","What is yoga good for?","What does Tomáš do in the evening?"],
+ tf:["Tomáš does yoga every morning.","Yoga is hard.","{A} has a monthly pass.","Tomáš runs in the park in the evening."],
+ w:[
+  "Do you work out often?",
+  "I do yoga every morning.",
+  "Is it hard?",
+  "No, it's easy.",
+  "Yoga is good for the back.",
+  "Yoga is at seven.",
+  "I have a monthly pass."
+ ]
 }
 };
 Object.assign(UI_DIL.en,{
@@ -2144,7 +2971,12 @@ Object.assign(UI_DIL.en,{
 "Ofiste ilk gün":"First day at the studio",
 "Yeni ev":"The new flat",
 "Çekçe kursu":"Czech class",
-"Bakkalda: 1–10":"At the shop: 1–10"
+"Bakkalda: 1–10":"At the shop: 1–10",
+Kafede:"At the café",
+Metroda:"On the metro",
+"Garda: Klára":"At the station: Klára",
+Kutular:"The boxes",
+"Spor salonunda: yoga":"At the gym: yoga"
 });
 /* çeviri en: dinleme (CEVIRI.en.D, anahtar dinlemenin id'si) ve kadro (CEVIRI.en.KADRO). scripts/donustur.rb ile icerik/mufredat.json'dan üretildi; elle düzenleme. */
 CEVIRI.en=CEVIRI.en||{};
@@ -2238,6 +3070,96 @@ g5:{
   ["What don't they have?",["Sýr.","Chleba.","Vejce."]],
   ["How much is one egg?",["Šest korun.","Tři koruny.","Deset korun."]]
  ]
+},
+g6:{
+ ttr:"At the café",
+ scene:"The waiter talks about the café and a customer who comes every day.",
+ lines:[
+  "Hello! I work here at the café.",
+  "We have coffee, tea, water and cake.",
+  "We have only one cake, but it is good.",
+  "{A} is here every day.",
+  "{g:She|He} has coffee with milk, but without sugar.",
+  "{A} pays by card and speaks a little Czech."
+ ],
+ words:["café","coffee","tea","cake","with, without","by card, in cash"],
+ q:[
+  ["What does the café have?",["Kávu, čaj, vodu a dort.","Jenom kávu.","Sýr a chleba."]],
+  ["How does {A} take the coffee?",["S mlékem.","Bez mléka.","Jenom čaj."]],
+  ["How many cakes does the café have?",["Jenom jeden.","Dva.","Deset."]]
+ ]
+},
+g7:{
+ ttr:"I'm going to work",
+ scene:"{A} talks about getting to work every morning.",
+ lines:[
+  "I live in Vinohrady and I work at Anděl.",
+  "Every day I go to work by metro.",
+  "A ticket costs thirty crowns.",
+  "At Můstek I change to line B.",
+  "It takes me only fifteen minutes.",
+  "On the metro I read or listen to music."
+ ],
+ words:["metro","ticket","transfer","line","fifteen","thirty"],
+ q:[
+  ["How long does it take {A}?",["Patnáct minut.","Dvacet pět minut.","Třicet minut."]],
+  ["Where does {A} change?",["Na Můstku.","Na Andělu.","Na Vinohradech."]],
+  ["What does {A} do on the metro?",["Čte nebo poslouchá hudbu.","Běhá.","Kreslí."]]
+ ]
+},
+g8:{
+ ttr:"My name is Klára",
+ scene:"Klára talks about herself and her trip to Prague.",
+ lines:[
+  "Hi! I'm Klára and I'm twenty-seven.",
+  "I'm from Brno and I'm a graphic designer.",
+  "Jakub is my brother. He lives in Prague.",
+  "The train from Brno is late.",
+  "{A} is at the station. {g:She|He} is from Canada.",
+  "I'm a little tired, but I'm fine."
+ ],
+ words:["sister","brother","train","station","delay","tired"],
+ q:[
+  ["How old is Klára?",["Dvacet sedm.","Třicet jedna.","Dvacet."]],
+  ["What does Klára do?",["Je grafička.","Je architektka.","Je učitelka."]],
+  ["How is Klára?",["Je trochu unavená.","Má se špatně.","Je doma."]]
+ ]
+},
+g9:{
+ ttr:"My room",
+ scene:"Jakub talks about his room and his keys, which are lost again.",
+ lines:[
+  "Hi! I'm Jakub and this is my room.",
+  "My desk is by the window. The bed is next to the wardrobe.",
+  "On the desk there is my phone and a lamp.",
+  "There is a box under the bed. There are books in the box.",
+  "But where are my keys?",
+  "Just a moment… They are in the kitchen, in the fridge!"
+ ],
+ words:["by","next to","under","box","keys","phone"],
+ q:[
+  ["Where is Jakub's desk?",["U okna.","Vedle skříně.","V kuchyni."]],
+  ["Where are the books?",["V krabici pod postelí.","Na stole.","U okna."]],
+  ["Where are the keys?",["V lednici.","Na stole.","Pod postelí."]]
+ ]
+},
+g10:{
+ ttr:"My workout",
+ scene:"Tomáš talks about how he works out every day.",
+ lines:[
+  "My name is Tomáš and I work out every day.",
+  "At seven in the morning I do yoga.",
+  "Yoga is easy and good for the back.",
+  "In the evening I have a workout with weights.",
+  "Weights are good for the arms.",
+  "I run too; that is good for the legs."
+ ],
+ words:["yoga","workout","weights","back","arm, hand","leg, foot"],
+ q:[
+  ["What does Tomáš do at seven in the morning?",["Cvičí jógu.","Běhá.","Má trénink s činkami."]],
+  ["What are weights good for?",["Pro ruce.","Pro záda.","Pro hlavu."]],
+  ["What does Tomáš do in the evening?",["Má trénink s činkami.","Cvičí jógu.","Je doma."]]
+ ]
 }
 };
 CEVIRI.en.KADRO={
@@ -2253,7 +3175,7 @@ klara:{
  job:"Graphic designer in Brno",
  about:"She talks very fast and loves modern art. She's a vegetarian. Her cat Micka is fat and lazy, but Klára loves her.",
  likes:"Galleries, cats, surprises",
- style:"Fast and cheerful; says \"ty\" from lesson 13."
+ style:"Fast and cheerful; says \"ty\"."
 },
 novakova:{
  role:"Downstairs neighbour",
@@ -2274,7 +3196,7 @@ tomas:{
  job:"Architect who makes models",
  about:"He's from Ostrava and thinks Ostrava beer is the best. He drinks a lot of coffee, even at the gym. He finds concert tickets, but claps between the movements.",
  likes:"Coffee, models, the pub on Friday",
- style:"Cheerful and joking; says \"ty\" from lesson 14."
+ style:"Cheerful and joking; says \"vy\"."
 },
 petr:{
  role:"Czech teacher",
@@ -2500,6 +3422,186 @@ CEVIRI.en.K=[
   ["Which one is \"How much is it?\"",["Kolik stojí?","Máte…?","Prosím?"]],
   ["Which one is \"six crowns\"?",["šest korun","šest koruny","šest koruna"]]
  ]
+},
+{
+ d:6,
+ t:"Accusative: kávu, vodu · dám si, chci",
+ what:"When you order or ask for something, the noun takes the accusative. A feminine noun in -a changes to -u: káva → kávu, voda → vodu. Most masculine and neuter nouns stay the same: čaj, dort, mléko.",
+ rows:[
+  ["káva → kávu","-a → -u","coffee"],
+  ["voda → vodu","-a → -u","water"],
+  ["čaj, dort","no change","tea, cake"],
+  ["mléko","no change","milk"],
+  ["dám si …","ordering","I'll have …"],
+  ["chci … · nechci …","chtít","I want … · I don't want …"]
+ ],
+ cmp:"English nouns do not change when they are the object. In Czech, feminine nouns in -a do: Dám si kávu.",
+ tips:[
+  "The waiter asks Co si dáte?; your answer starts with Dám si …",
+  "nebo = or: S mlékem, nebo bez mléka?",
+  "s and bez change the noun too: s mlékem, bez mléka, bez cukru. Learn them as set phrases for now."
+ ],
+ err:"Saying \"Dám si káva\". In the accusative káva becomes kávu: Dám si kávu.",
+ ex:[
+  ["Dám si kávu s mlékem.","I'll have a coffee with milk."],
+  ["Dám si vodu, čaj nechci.","I'll have water, I don't want tea."],
+  ["Platíte kartou, nebo hotově?","Are you paying by card or in cash?"]
+ ],
+ more:[
+  {
+   h:"Platit, prosím!",
+   p:"This is how you ask for the bill in a Czech café. The waiter asks Platíte kartou, nebo hotově?; you answer Platím kartou. or Platím hotově.",
+   ex:[["Platit, prosím!","The bill, please!"],["Platím hotově.","I'm paying in cash."]]
+  }
+ ],
+ q:[
+  ["Which one is \"I'll have a coffee.\"?",["Dám si kávu.","Dám si káva.","Dám si kávy."]],
+  ["Which one is \"without milk\"?",["bez mléka","s mlékem","bez mléko"]]
+ ]
+},
+{
+ d:7,
+ t:"Numbers 11–30 · jet: jedu, jedeš",
+ what:"Numbers 11–19 end in -náct. After 20 and 30 the units follow, as in English: dvacet pět = twenty-five. jet means to go by vehicle; its forms are irregular.",
+ rows:[
+  ["jedenáct, dvanáct","11, 12","eleven, twelve"],
+  ["třináct … devatenáct","-náct","thirteen … nineteen"],
+  ["dvacet, třicet","20, 30","twenty, thirty"],
+  ["dvacet pět","20 + 5","twenty-five"],
+  ["já jedu · ty jedeš","jet","I'm going · you're going"],
+  ["my jedeme · vy jedete","jet","we're going · you're going"]
+ ],
+ cmp:"Like English -teen, Czech -náct makes 11–19: patnáct = fifteen.",
+ tips:[
+  "jet = to go by vehicle: metro, tram, car.",
+  "After 5 and more use korun, minut, stanic (dvacet pět minut).",
+  "The Prague metro has three lines: A, B, C. To switch lines you make a přestup (transfer)."
+ ],
+ err:"Saying \"dvacet pět koruny\". After a number ending in 5: dvacet pět korun.",
+ ex:[
+  ["Kam jedeš? – Jedu do práce.","Where are you going? – I'm going to work."],
+  ["Jízdenka stojí třicet korun.","A ticket costs thirty crowns."],
+  ["Jedu dvacet pět minut.","It takes me twenty-five minutes."]
+ ],
+ more:[
+  {
+   h:"jedenáct … devatenáct",
+   p:"Some numbers get shorter before -náct: čtyři → čtrnáct, pět → patnáct, devět → devatenáct. The stress stays on the first syllable: PAT-náct.",
+   ex:[["patnáct minut","fifteen minutes"],["devatenáct korun","nineteen crowns"]]
+  }
+ ],
+ q:[
+  ["Which one is \"fifteen\"?",["patnáct","pět","dvacet pět"]],
+  ["Which one is \"you are going\"?",["jedeš","jedu","jedeme"]]
+ ]
+},
+{
+ d:8,
+ t:"ty and vy: jsi, jste · Kolik je ti let?",
+ what:"Use ty with friends and family, vy with people you don't know and at work. The verb changes too: jsi / jste, děláš / děláte. Age is said as \"to me are … years\": Je mi … let.",
+ rows:[
+  ["odkud jsi?","ty","where are you from?"],
+  ["odkud jste?","vy","where are you from? (formal)"],
+  ["co děláš?","ty","what do you do?"],
+  ["co děláte?","vy","what do you do? (formal)"],
+  ["jak se máš?","ty","how are you?"],
+  ["kolik je ti let? · je mi … let","ty","how old are you? · I'm … years old"]
+ ],
+ cmp:"English has one \"you\"; Czech has two, and the verb ending changes: with ty usually -š (děláš, máš), with vy -te (děláte).",
+ tips:[
+  "With ty the verb usually ends in -š: děláš, máš, jedeš. jsi is the exception.",
+  "Age: Je mi dvacet sedm let. After 1–4 you say roky; that comes later.",
+  "To ask back, say A ty?; for age, say A tobě?"
+ ],
+ err:"Saying \"Jsem třicet jedna let\". The right way: Je mi třicet jedna let.",
+ ex:[
+  ["Jak se máš? – Mám se dobře. A ty?","How are you? – I'm fine. And you?"],
+  ["Kolik je ti let? – Je mi dvacet sedm let.","How old are you? – I'm twenty-seven."],
+  ["Co děláš? – Jsem grafička.","What do you do? – I'm a graphic designer."]
+ ],
+ more:[
+  {
+   h:"A ty? and A tobě?",
+   p:"You ask most questions back with A ty? The age question uses \"to you\" (je ti), so you ask it back with A tobě?",
+   ex:[["Je mi dvacet sedm let. A tobě?","I'm twenty-seven. And you?"],["Mám se dobře. A ty?","I'm fine. And you?"]]
+  }
+ ],
+ q:[
+  ["Which one is \"Where are you from?\" (informal)",["Odkud jsi?","Odkud jste?","Kde bydlíte?"]],
+  ["Which one is \"I'm thirty-one.\"?",["Je mi třicet jedna let.","Jsem třicet jedna let.","Mám třicet jedna let."]]
+ ]
+},
+{
+ d:9,
+ t:"Kde je…? · v, na · pod, vedle, u",
+ what:"To ask where something is, say Kde je…?; for plurals Kde jsou…? After v (in) and na (on) the noun changes: krabice → v krabici, stůl → na stole. pod, vedle and u change the noun too.",
+ rows:[
+  ["v krabici","krabice → krabici","in the box"],
+  ["v kuchyni","kuchyně → kuchyni","in the kitchen"],
+  ["na stole","stůl → stole","on the table"],
+  ["na gauči","gauč → gauči","on the sofa"],
+  ["pod knihou","pod + -ou, -em","under the book"],
+  ["vedle lednice · u dveří","vedle, u + -e, -í","next to the fridge · by the door"]
+ ],
+ cmp:"In English only the preposition shows the place. In Czech the noun changes too: v krabici, na stole.",
+ tips:[
+  "v = in (v krabici), na = on (na stole).",
+  "pod (under), vedle and u (next to, by) change the noun too. Learn them as set phrases for now.",
+  "For one thing say Kde je…?, for plurals Kde jsou…? (klíče, dveře)."
+ ],
+ err:"Saying \"v stůl\". For \"on\" use na, and the noun changes: na stole.",
+ ex:[
+  ["Kde je lampa? – Lampa je v krabici.","Where's the lamp? – The lamp is in the box."],
+  ["Klíče jsou na stole.","The keys are on the table."],
+  ["Telefon je na gauči, pod knihou.","The phone is on the sofa, under the book."]
+ ],
+ more:[
+  {
+   h:"tvůj, tvoje",
+   p:"Informal \"your\": tvůj (masculine), tvoje (feminine, neuter, plural). For your own things: můj, moje.",
+   ex:[["Tvoje lampa je v krabici.","Your lamp is in the box."],["Kde je můj telefon?","Where is my phone?"]]
+  }
+ ],
+ q:[
+  ["Which one is \"on the table\"?",["na stole","v stole","na stůl"]],
+  ["Which one is \"The lamp is in the box.\"?",["Lampa je v krabici.","Lampa je na krabice.","Lampa je v krabice."]]
+ ]
+},
+{
+ d:10,
+ t:"často, každé ráno, v sedm · the body",
+ what:"Say how often you do something with často (often), každý den, každé ráno. For the time use v + number: v sedm = at seven. Body words: hlava, ruka, noha, záda, břicho.",
+ rows:[
+  ["často","how often","often"],
+  ["každý den · každé ráno","každý, každé","every day · every morning"],
+  ["v sedm","v + number","at seven"],
+  ["hlava · ruka · noha","feminine","head · arm, hand · leg, foot"],
+  ["záda","always plural","back"],
+  ["břicho","neuter","belly"]
+ ],
+ cmp:"English says \"at seven\", Czech v sedm. \"Every\" is každý; with a neuter noun každé: každé ráno.",
+ tips:[
+  "často = often: Cvičíte často? – Ano, cvičím často.",
+  "záda (back) is always plural: Záda jsou…",
+  "ruka means both arm and hand, noha both leg and foot."
+ ],
+ err:"Saying \"každý ráno\". ráno is neuter: každé ráno.",
+ ex:[
+  ["Cvičíte často? – Ano, cvičím často.","Do you work out often? – Yes, I do."],
+  ["Cvičím jógu každé ráno v sedm.","I do yoga every morning at seven."],
+  ["Jóga je dobrá pro záda.","Yoga is good for the back."]
+ ],
+ more:[
+  {
+   h:"těžký, lehký",
+   p:"těžký means both \"hard\" and \"heavy\", lehký both \"easy\" and \"light\". For a task: Je to těžké? For a thing: Činky jsou těžké.",
+   ex:[["Je to těžké? – Ne, je to lehké.","Is it hard? – No, it's easy."],["Činky jsou těžké.","The weights are heavy."]]
+  }
+ ],
+ q:[
+  ["Which one is \"every morning\"?",["každé ráno","každý ráno","každá ráno"]],
+  ["Which one is \"at seven\"?",["v sedm","na sedm","sedm"]]
+ ]
 }
 ];
 /* çeviri en: telaffuz (CEVIRI.en.P, anahtar ders numarası). scripts/donustur.rb ile icerik/mufredat.json'dan üretildi; elle düzenleme. */
@@ -2625,6 +3727,119 @@ CEVIRI.en.P={
   "egg",
   "apple",
   "please; here you are"
+ ]
+},
+6:{
+ t:"Accusative: kávu, vodu · dám si, chci · nebo",
+ p:[
+  "café",
+  "coffee",
+  "tea",
+  "water",
+  "milk",
+  "sugar",
+  "what will you have?",
+  "I'll have …",
+  "I want",
+  "or",
+  "with, without",
+  "good, tasty",
+  "cake",
+  "a piece",
+  "only",
+  "anything else?",
+  "bill",
+  "to pay",
+  "by card, in cash"
+ ]
+},
+7:{
+ t:"Numbers 11–30 · jet: jedu, jedeš",
+ p:[
+  "metro, underground",
+  "station, stop",
+  "line",
+  "ticket",
+  "transfer, change",
+  "where are you going?",
+  "to work",
+  "minute",
+  "eleven",
+  "twelve",
+  "thirteen",
+  "fourteen",
+  "fifteen",
+  "sixteen",
+  "seventeen",
+  "eighteen",
+  "nineteen",
+  "twenty",
+  "thirty"
+ ]
+},
+8:{
+ t:"ty and vy: jsi, jste · Kolik je ti let?",
+ p:[
+  "how are you?",
+  "well, badly",
+  "how old are you?",
+  "I'm … years old",
+  "and you? (for age)",
+  "and you?",
+  "what do you do?",
+  "graphic designer",
+  "where are you from?",
+  "sister",
+  "brother",
+  "train",
+  "railway station",
+  "delay",
+  "suitcase",
+  "tired"
+ ]
+},
+9:{
+ t:"Kde je…? · v, na · pod, vedle, u",
+ p:[
+  "where is …?",
+  "in",
+  "on, at",
+  "under",
+  "next to",
+  "by, at",
+  "box",
+  "lamp",
+  "mug",
+  "picture",
+  "mirror",
+  "keys",
+  "book",
+  "phone",
+  "this",
+  "just a moment",
+  "your",
+  "for you"
+ ]
+},
+10:{
+ t:"často, každé ráno, v sedm · the body",
+ p:[
+  "gym",
+  "yoga",
+  "workout, training",
+  "often",
+  "monthly pass",
+  "entrance; admission",
+  "weights, dumbbells",
+  "head",
+  "arm, hand",
+  "leg, foot",
+  "back",
+  "belly",
+  "hard, easy; heavy, light",
+  "really?",
+  "at seven",
+  "relaxation"
  ]
 }
 };
@@ -3088,65 +4303,112 @@ const GLOSS={
 "architekt":"mimar",
 "architektka":"mimar",
 "ateliér":"mimarlık ofisi, atölye",
+"bez":"-siz (s mlékem: sütlü, bez mléka: sütsüz)",
+"bratr":"erkek kardeş, ağabey",
 "byt":"daire, ev",
 "být":"olmak",
 "běhat":"koşmak",
+"břicho":"karın",
 "chleba":"ekmek",
+"cukr":"şeker",
 "cvičit":"spor yapmak, egzersiz yapmak",
 "deset":"on",
+"devatenáct":"on dokuz",
 "devět":"dokuz",
+"dobře":"iyi",
 "dole":"aşağıda",
 "doma":"evde",
+"dort":"pasta",
 "dva":"iki",
+"dvacet":"yirmi",
+"dvanáct":"on iki",
 "dveře":"kapı",
 "děkuji":"teşekkür ederim",
 "dělat":"yapmak",
 "gauč":"kanepe",
+"grafik":"grafik tasarımcı",
 "hezký":"güzel, hoş",
+"hlava":"baş, kafa",
+"hrnek":"kupa",
 "hudba":"müzik",
 "jablko":"elma",
 "jeden":"bir",
+"jedenáct":"on bir",
 "jedna":"bir",
 "jedno":"bir",
+"jenom":"sadece",
 "já":"ben",
+"jízdenka":"bilet",
+"jóga":"yoga",
+"kartou":"kartla",
+"kavárna":"kafe",
+"klíče":"anahtarlar",
+"kniha":"kitap",
 "kolega":"iş arkadaşı, meslektaş",
 "kolegyně":"iş arkadaşı, meslektaş",
 "koruna":"kron (Kč)",
 "koupelna":"banyo",
+"kousek":"parça, dilim",
+"krabice":"kutu",
 "kreslit":"resim çizmek",
 "kuchyně":"mutfak",
+"kufr":"bavul",
 "kurz":"kurs",
+"káva":"kahve",
+"lampa":"lamba",
 "lednice":"buzdolabı",
+"lehký":"zor, kolay; ağır, hafif",
+"linka":"hat",
 "ložnice":"yatak odası",
 "maketa":"maket",
 "malý":"küçük",
+"metro":"metro",
+"minuta":"dakika",
+"mléko":"süt",
 "moje":"benim",
+"moment":"bir dakika, dur",
 "my":"biz",
 "můj":"benim",
 "nahoře":"yukarıda",
 "ne":"hayır",
+"nebo":"ya da, yoksa",
 "nerozumím":"anlamıyorum",
+"noha":"bacak, ayak",
 "nová":"yeni",
 "nový":"yeni",
+"obraz":"tablo, resim",
 "okno":"pencere",
 "on":"o (erkek)",
 "ona":"o (kadın)",
 "oni":"onlar",
+"opravdu":"gerçekten mi?",
 "osm":"sekiz",
+"osmnáct":"on sekiz",
 "pan":"bay, Bey",
 "paní":"hanım, Hanım",
+"patnáct":"on beş",
 "pes":"köpek",
+"platit":"ödemek",
+"pod":"altında",
 "pokoj":"oda",
+"posilovna":"spor salonu",
 "poslouchat":"dinlemek",
 "postel":"yatak",
 "promiňte":"affedersiniz",
 "prosím":"lütfen; buyurun",
 "pět":"beş",
+"přestup":"aktarma",
+"relax":"rahatlama",
 "rohlík":"rohlík (küçük, uzun beyaz ekmek)",
+"ruka":"kol, el",
+"s":"-li",
 "sedm":"yedi",
+"sedmnáct":"on yedi",
+"sestra":"kız kardeş, abla",
 "skříň":"dolap, gardırop",
 "soused":"komşu (erkek / kadın)",
 "sousedka":"komşu (erkek / kadın)",
+"stanice":"istasyon, durak",
 "student":"öğrenci",
 "studentka":"öğrenci",
 "stůl":"masa",
@@ -3155,21 +4417,46 @@ const GLOSS={
 "tady":"burada",
 "taky":"de, da; ayrıca",
 "tam":"orada",
+"telefon":"telefon",
 "ten":"bu, şu (eril / dişil / nötr)",
+"tohle":"bu",
 "trochu":"biraz",
+"trénink":"antrenman",
+"tvoje":"senin",
+"tvůj":"senin",
 "ty":"sen (samimi)",
+"těžký":"zor, kolay; ağır, hafif",
 "tři":"üç",
+"třicet":"otuz",
+"třináct":"on üç",
+"u":"yanında, -in yanında",
+"unavená":"yorgun",
+"unavený":"yorgun",
 "učitel":"öğretmen",
 "učitelka":"öğretmen",
+"vedle":"yanında",
 "vejce":"yumurta",
 "velký":"büyük",
 "večer":"akşam",
+"vlak":"tren",
+"voda":"su",
+"vstup":"giriş",
 "vy":"siz (resmî; çoğul)",
 "vítejte":"hoş geldiniz",
+"zpoždění":"rötar, gecikme",
+"zrcadlo":"ayna",
+"záda":"sırt",
+"účet":"hesap",
+"čaj":"çay",
+"často":"sık sık",
 "čeština":"Çekçe",
+"činky":"dambıl, ağırlık",
+"čtrnáct":"on dört",
 "čtyři":"dört",
 "číst":"okumak",
 "šest":"altı",
+"šestnáct":"on altı",
+"špatně":"kötü",
 "šéf":"şef, patron",
 "židle":"sandalye"
 };
@@ -3179,65 +4466,112 @@ const GLOSS_EN={
 "architekt":"architect",
 "architektka":"architect",
 "ateliér":"studio",
+"bez":"without",
+"bratr":"brother",
 "byt":"flat",
 "být":"to be",
 "běhat":"to run",
+"břicho":"belly",
 "chleba":"bread",
+"cukr":"sugar",
 "cvičit":"to exercise",
 "deset":"ten",
+"devatenáct":"nineteen",
 "devět":"nine",
+"dobře":"well",
 "dole":"downstairs",
 "doma":"at home",
+"dort":"cake",
 "dva":"two",
+"dvacet":"twenty",
+"dvanáct":"twelve",
 "dveře":"door",
 "děkuji":"thank you",
 "dělat":"to do",
 "gauč":"sofa",
+"grafik":"graphic designer",
 "hezký":"nice, pretty",
+"hlava":"head",
+"hrnek":"mug",
 "hudba":"music",
 "jablko":"apple",
 "jeden":"one",
+"jedenáct":"eleven",
 "jedna":"one",
 "jedno":"one",
+"jenom":"only",
 "já":"I",
+"jízdenka":"ticket",
+"jóga":"yoga",
+"kartou":"by card",
+"kavárna":"café",
+"klíče":"keys",
+"kniha":"book",
 "kolega":"colleague",
 "kolegyně":"colleague",
 "koruna":"crown (Czech currency)",
 "koupelna":"bathroom",
+"kousek":"a piece",
+"krabice":"box",
 "kreslit":"to draw",
 "kuchyně":"kitchen",
+"kufr":"suitcase",
 "kurz":"course",
+"káva":"coffee",
+"lampa":"lamp",
 "lednice":"fridge",
+"lehký":"hard, easy; heavy, light",
+"linka":"line",
 "ložnice":"bedroom",
 "maketa":"(architectural) model",
 "malý":"small",
+"metro":"metro, underground",
+"minuta":"minute",
+"mléko":"milk",
 "moje":"my",
+"moment":"just a moment",
 "my":"we",
 "můj":"my",
 "nahoře":"upstairs",
 "ne":"no",
+"nebo":"or",
 "nerozumím":"I don't understand",
+"noha":"leg, foot",
 "nová":"new",
 "nový":"new",
+"obraz":"picture",
 "okno":"window",
 "on":"he",
 "ona":"she",
 "oni":"they",
+"opravdu":"really?",
 "osm":"eight",
+"osmnáct":"eighteen",
 "pan":"Mr",
 "paní":"Mrs, Ms",
+"patnáct":"fifteen",
 "pes":"dog",
+"platit":"to pay",
+"pod":"under",
 "pokoj":"room",
+"posilovna":"gym",
 "poslouchat":"to listen",
 "postel":"bed",
 "promiňte":"sorry; excuse me",
 "prosím":"please; here you are",
 "pět":"five",
+"přestup":"transfer, change",
+"relax":"relaxation",
 "rohlík":"rohlík (bread roll)",
+"ruka":"arm, hand",
+"s":"with",
 "sedm":"seven",
+"sedmnáct":"seventeen",
+"sestra":"sister",
 "skříň":"wardrobe",
 "soused":"neighbour (m / f)",
 "sousedka":"neighbour (m / f)",
+"stanice":"station, stop",
 "student":"student",
 "studentka":"student",
 "stůl":"table",
@@ -3246,28 +4580,53 @@ const GLOSS_EN={
 "tady":"here",
 "taky":"too, also",
 "tam":"there",
+"telefon":"phone",
 "ten":"this, that (m / f / n)",
+"tohle":"this",
 "trochu":"a little",
+"trénink":"workout, training",
+"tvoje":"your (informal)",
+"tvůj":"your (informal)",
 "ty":"you (informal)",
+"těžký":"hard, easy; heavy, light",
 "tři":"three",
+"třicet":"thirty",
+"třináct":"thirteen",
+"u":"by, at",
+"unavená":"tired",
+"unavený":"tired",
 "učitel":"teacher",
 "učitelka":"teacher",
+"vedle":"next to",
 "vejce":"egg",
 "velký":"big",
 "večer":"in the evening",
+"vlak":"train",
+"voda":"water",
+"vstup":"entrance; admission",
 "vy":"you (formal; plural)",
 "vítejte":"welcome",
+"zpoždění":"delay",
+"zrcadlo":"mirror",
+"záda":"back",
+"účet":"bill",
+"čaj":"tea",
+"často":"often",
 "čeština":"Czech (language)",
+"činky":"weights, dumbbells",
+"čtrnáct":"fourteen",
 "čtyři":"four",
 "číst":"to read",
 "šest":"six",
+"šestnáct":"sixteen",
+"špatně":"badly",
 "šéf":"boss",
 "židle":"chair"
 };
 const LEMMA={
 
 };
-const INF=new Set(["běhat","cvičit","kreslit","poslouchat","číst"]);
+const INF=new Set(["běhat","cvičit","kreslit","platit","poslouchat","číst"]);
 /* elle yazılan ek: icerik/sozluk-ek.json */
 Object.assign(GLOSS,{
 "a":"ve; peki (a vy?: ya siz?)",
@@ -3347,6 +4706,7 @@ Object.assign(GLOSS,{
 "divné":"tuhaf, garip (nötr)",
 "dlouhá":"uzun (dişil)",
 "dny":"günler (tři dny: üç gün)",
+"do":"-e, -a; içine (do práce: işe)",
 "dobrou":"iyi (dobrou noc: iyi geceler)",
 "dobrá":"iyi, güzel, lezzetli (dişil)",
 "dobré":"iyi (dobré ráno: günaydın)",
@@ -3357,11 +4717,13 @@ Object.assign(GLOSS,{
 "drahá":"pahalı (dişil)",
 "druhá":"ikinci (dişil)",
 "dubnu":"nisanda (v dubnu)",
+"dveří":"kapının (u dveří: kapının yanında)",
 "dvořák":"Dvořák (soyadı: ofisin şefi; besteci Antonín Dvořák)",
 "dvořáka":"Dvořák (pana Dvořáka: Dvořák Bey'in; -in hâli)",
 "dvořáku":"Dvořák Bey! (seslenme: pane Dvořáku)",
 "dvě":"iki (dişil ve nötr: dvě vejce)",
 "dá":"dá si: (yiyecek, içecek) alıyor",
+"dám":"dám si: alacağım (sipariş)",
 "dáme":"alalım, alırız (dáme si něco?: bir şey alalım mı?)",
 "dáte":"alırsınız (co si dáte?: ne alırsınız?)",
 "dáš":"alırsın (dáš si: ne alırsın?)",
@@ -3375,6 +4737,7 @@ Object.assign(GLOSS,{
 "dělá":"yapıyor",
 "dělám":"yapıyorum",
 "děláte":"yapıyorsunuz (co děláte?: ne iş yapıyorsunuz?)",
+"děláš":"yapıyorsun; co děláš?: ne iş yapıyorsun?",
 "dům":"ev, bina",
 "džus":"meyve suyu",
 "e":"e (e-mail)",
@@ -3389,6 +4752,7 @@ Object.assign(GLOSS,{
 "františek":"František (erkek adı; ressam František Kupka)",
 "galerii":"galeride (v galerii)",
 "garáži":"garajda (v garáži)",
+"gauči":"kanepede (na gauči)",
 "grafička":"grafik tasarımcı (kadın)",
 "gratuluji":"tebrik ederim",
 "ha":"ha (gülme sesi)",
@@ -3420,6 +4784,8 @@ Object.assign(GLOSS,{
 "jakuba":"Jakub'un, Jakub'dan (od Jakuba; -in hâli)",
 "jakube":"Jakub! (seslenme)",
 "jakubem":"Jakub'la (s Jakubem)",
+"jakubova":"Jakub'un (Jakubova sestra)",
+"jakubův":"Jakub'un (Jakubův telefon)",
 "javorový":"akçaağaç (javorový sirup: akçaağaç şurubu)",
 "javorovým":"akçaağaç (s javorovým sirupem: akçaağaç şurubuyla)",
 "jazz":"caz",
@@ -3428,12 +4794,16 @@ Object.assign(GLOSS,{
 "jdou":"gidiyorlar (yürüyerek)",
 "je":"(o) -dir; var",
 "jede":"(araçla) gidiyor",
+"jedeme":"(araçla) gidiyoruz; gidelim!",
+"jedete":"(araçla) gidiyorsunuz",
+"jedeš":"(araçla) gidiyorsun",
 "jediné":"tek (moje jediné sako: tek ceketim)",
 "jedli":"yediniz, yediler (co jste jedli?)",
 "jednoho":"bir (pro jednoho: bir kişi için)",
 "jednou":"bir kez (jednou týdně: haftada bir)",
 "jedné":"bir (v půl jedné: on iki buçukta)",
 "jedou":"(araçla) gidiyorlar",
+"jedu":"(araçla) gidiyorum",
 "jel":"(araçla) gitti (eril)",
 "jela":"(araçla) gitti (dişil)",
 "jeli":"(araçla) gittik, gittiler",
@@ -3458,6 +4828,7 @@ Object.assign(GLOSS,{
 "jízdenek":"bilet (kontrola jízdenek: bilet kontrolü)",
 "jízdenkou":"biletle (s jízdenkou)",
 "jízdenku":"bilet (-i hâli)",
+"jógu":"yoga (cvičím jógu: yoga yapıyorum)",
 "józe":"yogada (na józe)",
 "k":"-e, -a (k snídani: kahvaltıda, kahvaltıya)",
 "kam":"nereye",
@@ -3486,7 +4857,10 @@ Object.assign(GLOSS,{
 "klára":"Klára (Jakub'un kız kardeşi)",
 "kláro":"Klára! (seslenme)",
 "kláry":"Klára'nın (máma Kláry: Klára'nın annesi)",
+"kláře":"Klára'ya (kolik let je Kláře?: Klára kaç yaşında?)",
 "knihami":"kitaplarla (s knihami)",
+"knihou":"kitabın (pod knihou: kitabın altında)",
+"knihy":"kitaplar",
 "knížecí":"Knížecí (Na Knížecí: Anděl'de çıkış ve otobüs durağı)",
 "koho":"kimi, kimin (od koho: kimden)",
 "kola":"bisikletler",
@@ -3520,6 +4894,9 @@ Object.assign(GLOSS,{
 "křižíkova":"Křižíkova (Karlín'de cadde ve tramvay durağı)",
 "labutí":"kuğu (sıfat; Labutí jezero: Kuğu Gölü)",
 "lampu":"lamba (-i hâli)",
+"lednici":"buzdolabında (v lednici)",
+"lehká":"kolay; hafif (dişil)",
+"lehké":"kolay; hafif (nötr)",
 "let":"yıl (pět let: beş yıl, beş yaş)",
 "levnější":"daha ucuz",
 "lidi":"insanlar (-i hâli; günlük dilde lidé yerine de)",
@@ -3541,11 +4918,14 @@ Object.assign(GLOSS,{
 "martinovi":"Martin'e; Martin'de (-e, -de hâli)",
 "max":"Max (köpek adı)",
 "medem":"balla (s medem)",
+"metrem":"metroyla",
+"metru":"metroda (v metru)",
 "metrů":"metre (22 metrů)",
 "mi":"bana (je mi teplo: sıcakladım)",
 "micka":"Micka (Klára'nın kedisi)",
 "micku":"Micka'yı (-i hâli)",
 "minulý":"geçen (minulý měsíc: geçen ay)",
+"minut":"dakika (kolik minut?: kaç dakika?)",
 "misku":"kase (-i hâli)",
 "mluvil":"konuştu (eril; mluvil jste: konuştunuz)",
 "mluvila":"konuştu (dişil; mluvila jste: konuştunuz)",
@@ -3593,9 +4973,11 @@ Object.assign(GLOSS,{
 "nebolí":"ağrımıyor",
 "neběhám":"koşmuyorum",
 "nechce":"istemiyor",
+"nechci":"istemiyorum",
 "neděli":"pazar (každou neděli: her pazar)",
 "nejde":"gitmiyor; olmuyor (to nejde: olmaz)",
 "nejedeme":"(araçla) gitmiyoruz",
+"nejsou":"(onlar) değil; yok",
 "nelíbí":"hoşa gitmiyor (nelíbí se mi: sevmiyorum, hoşuma gitmiyor)",
 "nelžou":"yalan söylemezler (čárky nelžou: çizgiler yalan söylemez)",
 "nemají":"yok (onların)",
@@ -3632,6 +5014,7 @@ Object.assign(GLOSS,{
 "noc":"gece",
 "noci":"gece (v noci: geceleyin)",
 "nohama":"bacaklar, ayaklar (vzhůru nohama: baş aşağı)",
+"nohy":"bacaklar, ayaklar",
 "novou":"yeni (novou sousedku: -i hâli, dişil)",
 "novákovou":"Nováková (s paní Novákovou: Nováková Hanım'la)",
 "nováková":"Nováková (soyadı; alt kat komşusu)",
@@ -3654,6 +5037,7 @@ Object.assign(GLOSS,{
 "odkud":"nereden",
 "odpočíváme":"dinleniyoruz",
 "odznakem":"rozetle (s odznakem)",
+"okna":"pencerenin (u okna: pencerenin yanında)",
 "oslavu":"kutlama, parti (-i hâli)",
 "oslavě":"kutlama (o oslavě: kutlama hakkında)",
 "osmi":"sekiz (od osmi: sekizden)",
@@ -3674,6 +5058,7 @@ Object.assign(GLOSS,{
 "papíru":"kâğıt (bez papíru: kâğıtsız)",
 "parku":"parka (do parku); parkta (v parku)",
 "permanentka":"abonman, üyelik kartı",
+"permanentku":"üyelik kartı (mám permanentku)",
 "petr":"Petr (Çekçe öğretmeni)",
 "petra":"Petr (od Petra: Petr'den)",
 "petrem":"Petr'le (s Petrem)",
@@ -3685,6 +5070,7 @@ Object.assign(GLOSS,{
 "platím":"ödüyorum",
 "platíme":"ödüyoruz",
 "platíte":"ödüyorsunuz; ödüyor musunuz?",
+"platíš":"ödüyorsun",
 "pláštěnku":"yağmurluk (-i hâli)",
 "po":"sonra (po schůzce: toplantıdan sonra)",
 "podívejte":"bakın (podívejte se)",
@@ -3694,9 +5080,11 @@ Object.assign(GLOSS,{
 "pop":"pop (müzik)",
 "posaďte":"oturun (posaďte se)",
 "posilovnu":"ağırlık salonu (-i hâli)",
+"posilovně":"spor salonunda (v posilovně)",
 "poslala":"gönderdi (dişil)",
 "poslouchá":"dinliyor",
 "poslouchám":"dinliyorum",
+"postelí":"yatağın (pod postelí: yatağın altında)",
 "potravinách":"bakkalda (v potravinách)",
 "potřebuje":"ihtiyacı var",
 "potřebuji":"ihtiyacım var",
@@ -3711,7 +5099,9 @@ Object.assign(GLOSS,{
 "praze":"Prag'da (v Praze); Prag hakkında (o Praze)",
 "pražský":"Prag (sıfat; Pražský hrad: Prag Kalesi)",
 "prezentaci":"sunum (-i hâli)",
+"pro":"için (pro tebe: senin için)",
 "promiň":"pardon, kusura bakma (ty ile)",
+"práce":"iş (do práce: işe)",
 "práci":"iş (v práci: işte; do práce: işe)",
 "pršelo":"yağmur yağdı",
 "pán":"bey, beyefendi (pán z Kanady: Kanadalı bir bey)",
@@ -3733,6 +5123,7 @@ Object.assign(GLOSS,{
 "rohlíků":"rohlík (pět rohlíků: beş rohlík)",
 "roku":"yıl (z roku 1928: 1928 yılından)",
 "roky":"yıllar (za dva roky: iki yıl sonra)",
+"ruce":"kollar, eller",
 "rudolfinu":"Rudolfinum'da (v Rudolfinu)",
 "ráno":"sabah",
 "sadech":"bahçelerde, parkta (v sadech)",
@@ -3750,6 +5141,7 @@ Object.assign(GLOSS,{
 "si":"kendine (dát si, tykat si)",
 "sirup":"şurup",
 "sirupem":"şurupla (s sirupem)",
+"skříně":"dolabın (vedle skříně: dolabın yanında)",
 "slevu":"indirim (-i hâli)",
 "slibuje":"söz veriyor",
 "slibuji":"söz veriyorum",
@@ -3766,6 +5158,8 @@ Object.assign(GLOSS,{
 "starou":"eski (se starou továrnou: eski fabrikayla; dişil)",
 "stavbě":"şantiyede (na stavbě)",
 "stojí":"(fiyatı) …; duruyor (kolik stojí?: ne kadar?)",
+"stole":"masada (na stole)",
+"stolem":"masanın (pod stolem: masanın altında)",
 "stě":"yüz (dvě stě: iki yüz)",
 "super":"süper",
 "svítilo":"parlıyordu (svítilo slunce: güneş parlıyordu)",
@@ -3789,6 +5183,7 @@ Object.assign(GLOSS,{
 "tleskají":"alkışlıyorlar",
 "tleská":"alkışlıyor",
 "to":"bu, o",
+"tobě":"sana (a tobě?: ya sen?)",
 "tomáš":"Tomáš (ofisteki iş arkadaşı)",
 "tomáše":"Tomáš'ın (-in hâli)",
 "tomáši":"Tomáš! (seslenme)",
@@ -3893,6 +5288,7 @@ Object.assign(GLOSS,{
 "zpívali":"şarkı söylediler",
 "zpívá":"şarkı söylüyor",
 "zpíváte":"şarkı söylüyorsunuz; şarkı söylüyor musunuz?",
+"zrcadla":"aynanın (vedle zrcadla: aynanın yanında)",
 "zvu":"davet ediyorum; já zvu: benden, ben ısmarlıyorum",
 "á":"uzun a: \"aa\" diye okunur",
 "ááá":"aaa (ağzı açıp ses çıkarma)",
@@ -3912,6 +5308,7 @@ Object.assign(GLOSS,{
 "české":"Çek (české jméno: Çek ismi)",
 "český":"Çek, Çekçe (sıfat; český film: Çek filmi)",
 "češtiny":"Çekçe (kurz češtiny: Çekçe kursu; -in hâli)",
+"činkami":"dambıllarla (s činkami)",
 "člověk":"insan",
 "čte":"okuyor",
 "čtete":"okuyorsunuz",
@@ -4011,6 +5408,7 @@ Object.assign(GLOSS_EN,{
 "divné":"strange (neuter)",
 "dlouhá":"long (feminine)",
 "dny":"days (tři dny: three days)",
+"do":"to, into (do práce: to work)",
 "dobrou":"good (dobrou noc: good night)",
 "dobrá":"good, tasty (feminine)",
 "dobré":"good (dobré ráno: good morning)",
@@ -4021,11 +5419,13 @@ Object.assign(GLOSS_EN,{
 "drahá":"expensive (feminine)",
 "druhá":"second (feminine)",
 "dubnu":"in April (v dubnu)",
+"dveří":"of the door (u dveří: by the door)",
 "dvořák":"Dvořák (surname: the head of the studio; composer Antonín Dvořák)",
 "dvořáka":"Dvořák (pana Dvořáka: Mr Dvořák's; genitive)",
 "dvořáku":"Mr Dvořák! (vocative: pane Dvořáku)",
 "dvě":"two (feminine and neuter: dvě vejce)",
 "dá":"dá si: has, orders (food or drink)",
+"dám":"dám si: I'll have (ordering)",
 "dáme":"we'll have (dáme si něco?: shall we have something?)",
 "dáte":"you'll have (co si dáte?: what will you have?)",
 "dáš":"you'll have (dáš si: what will you have?)",
@@ -4039,6 +5439,7 @@ Object.assign(GLOSS_EN,{
 "dělá":"does, makes (he/she)",
 "dělám":"I do, I make",
 "děláte":"you do (co děláte?: what do you do?)",
+"děláš":"you do; co děláš?: what do you do?",
 "dům":"house, building",
 "džus":"juice",
 "e":"e (e-mail)",
@@ -4053,6 +5454,7 @@ Object.assign(GLOSS_EN,{
 "františek":"František (male first name; the painter František Kupka)",
 "galerii":"in the gallery (v galerii)",
 "garáži":"in the garage (v garáži)",
+"gauči":"on the sofa (na gauči)",
 "grafička":"graphic designer (female)",
 "gratuluji":"congratulations",
 "ha":"ha (laughter)",
@@ -4084,6 +5486,8 @@ Object.assign(GLOSS_EN,{
 "jakuba":"Jakub's, from Jakub (od Jakuba; genitive)",
 "jakube":"Jakub! (vocative)",
 "jakubem":"with Jakub (s Jakubem)",
+"jakubova":"Jakub's (Jakubova sestra)",
+"jakubův":"Jakub's (Jakubův telefon)",
 "javorový":"maple (javorový sirup: maple syrup)",
 "javorovým":"maple (s javorovým sirupem: with maple syrup)",
 "jazz":"jazz",
@@ -4092,12 +5496,16 @@ Object.assign(GLOSS_EN,{
 "jdou":"they go (on foot)",
 "je":"is; there is",
 "jede":"goes (by vehicle)",
+"jedeme":"we go (by vehicle); let's go!",
+"jedete":"you go (by vehicle; formal or plural)",
+"jedeš":"you go (by vehicle)",
 "jediné":"only (moje jediné sako: my only jacket)",
 "jedli":"ate (co jste jedli?: what did you eat?)",
 "jednoho":"one (pro jednoho: for one person)",
 "jednou":"once (jednou týdně: once a week)",
 "jedné":"one (v půl jedné: at half past twelve)",
 "jedou":"they go (by vehicle)",
+"jedu":"I go (by vehicle)",
 "jel":"went (by vehicle; masculine)",
 "jela":"went (by vehicle; feminine)",
 "jeli":"went (by vehicle; plural)",
@@ -4122,6 +5530,7 @@ Object.assign(GLOSS_EN,{
 "jízdenek":"tickets (kontrola jízdenek: ticket inspection)",
 "jízdenkou":"with the ticket (s jízdenkou)",
 "jízdenku":"ticket (accusative)",
+"jógu":"yoga (cvičím jógu: I do yoga)",
 "józe":"at yoga (na józe)",
 "k":"to, for (k snídani: for breakfast)",
 "kam":"where (to)",
@@ -4150,7 +5559,10 @@ Object.assign(GLOSS_EN,{
 "klára":"Klára (Jakub's sister)",
 "kláro":"Klára! (vocative)",
 "kláry":"Klára's (máma Kláry: Klára's mum)",
+"kláře":"to Klára (kolik let je Kláře?: how old is Klára?)",
 "knihami":"with books (s knihami)",
+"knihou":"the book (pod knihou: under the book)",
+"knihy":"books",
 "knížecí":"Knížecí (Na Knížecí: an exit and bus stop at Anděl)",
 "koho":"whom, whose (od koho: from whom)",
 "kola":"bikes",
@@ -4184,6 +5596,9 @@ Object.assign(GLOSS_EN,{
 "křižíkova":"Křižíkova (a street and tram stop in Karlín)",
 "labutí":"swan (adjective; Labutí jezero: Swan Lake)",
 "lampu":"lamp (accusative)",
+"lednici":"in the fridge (v lednici)",
+"lehká":"easy; light (feminine)",
+"lehké":"easy; light (neuter)",
 "let":"years (pět let: five years)",
 "levnější":"cheaper",
 "lidi":"people (accusative; also everyday form of lidé)",
@@ -4205,11 +5620,14 @@ Object.assign(GLOSS_EN,{
 "martinovi":"to Martin; about Martin (dative, locative)",
 "max":"Max (a dog's name)",
 "medem":"with honey (s medem)",
+"metrem":"by metro",
+"metru":"on the metro (v metru)",
 "metrů":"metres (22 metrů)",
 "mi":"(to) me (je mi teplo: I'm warm)",
 "micka":"Micka (Klára's cat)",
 "micku":"Micka (accusative)",
 "minulý":"last (minulý měsíc: last month)",
+"minut":"minutes (kolik minut?: how many minutes?)",
 "misku":"bowl (accusative)",
 "mluvil":"spoke (masculine; mluvil jste: you spoke)",
 "mluvila":"spoke (feminine; mluvila jste: you spoke)",
@@ -4257,9 +5675,11 @@ Object.assign(GLOSS_EN,{
 "nebolí":"doesn't hurt",
 "neběhám":"I don't run",
 "nechce":"doesn't want",
+"nechci":"I don't want",
 "neděli":"Sunday (každou neděli: every Sunday)",
 "nejde":"doesn't go; doesn't work (to nejde: that won't work)",
 "nejedeme":"we don't go (by vehicle)",
+"nejsou":"(they) aren't; there aren't",
 "nelíbí":"doesn't please (nelíbí se mi: I don't like it)",
 "nelžou":"don't lie (čárky nelžou: the marks don't lie)",
 "nemají":"they don't have",
@@ -4296,6 +5716,7 @@ Object.assign(GLOSS_EN,{
 "noc":"night",
 "noci":"night (v noci: at night)",
 "nohama":"legs (vzhůru nohama: upside down)",
+"nohy":"legs, feet",
 "novou":"new (novou sousedku: accusative, feminine)",
 "novákovou":"Nováková (s paní Novákovou: with Mrs Nováková)",
 "nováková":"Nováková (surname; the downstairs neighbour)",
@@ -4318,6 +5739,7 @@ Object.assign(GLOSS_EN,{
 "odkud":"where from",
 "odpočíváme":"we rest",
 "odznakem":"with a badge (s odznakem)",
+"okna":"of the window (u okna: by the window)",
 "oslavu":"party, celebration (accusative)",
 "oslavě":"party (o oslavě: about the party)",
 "osmi":"eight (od osmi: from eight)",
@@ -4338,6 +5760,7 @@ Object.assign(GLOSS_EN,{
 "papíru":"paper (bez papíru: without notes)",
 "parku":"to the park (do parku); in the park (v parku)",
 "permanentka":"season ticket, membership pass",
+"permanentku":"pass (mám permanentku: I have a pass)",
 "petr":"Petr (the Czech teacher)",
 "petra":"Petr (od Petra: from Petr)",
 "petrem":"with Petr (s Petrem)",
@@ -4349,6 +5772,7 @@ Object.assign(GLOSS_EN,{
 "platím":"I pay",
 "platíme":"we pay",
 "platíte":"you pay; are you paying?",
+"platíš":"you pay",
 "pláštěnku":"raincoat (accusative)",
 "po":"after (po schůzce: after the meeting)",
 "podívejte":"look (formal imperative; podívejte se)",
@@ -4358,9 +5782,11 @@ Object.assign(GLOSS_EN,{
 "pop":"pop (music)",
 "posaďte":"sit down (posaďte se)",
 "posilovnu":"weights room (accusative)",
+"posilovně":"at the gym (v posilovně)",
 "poslala":"sent (feminine)",
 "poslouchá":"listens (he/she)",
 "poslouchám":"I listen",
+"postelí":"the bed (pod postelí: under the bed)",
 "potravinách":"at the corner shop (v potravinách)",
 "potřebuje":"needs (he/she)",
 "potřebuji":"I need",
@@ -4375,7 +5801,9 @@ Object.assign(GLOSS_EN,{
 "praze":"in Prague (v Praze); about Prague (o Praze)",
 "pražský":"Prague (adjective; Pražský hrad: Prague Castle)",
 "prezentaci":"presentation (accusative)",
+"pro":"for (pro tebe: for you)",
 "promiň":"sorry (informal)",
+"práce":"work (do práce: to work)",
 "práci":"work (v práci: at work)",
 "pršelo":"it rained",
 "pán":"gentleman, man (pán z Kanady: a man from Canada)",
@@ -4397,6 +5825,7 @@ Object.assign(GLOSS_EN,{
 "rohlíků":"rolls (pět rohlíků: five rolls)",
 "roku":"year (z roku 1928: from 1928)",
 "roky":"years (za dva roky: in two years)",
+"ruce":"arms, hands",
 "rudolfinu":"at the Rudolfinum (v Rudolfinu)",
 "ráno":"morning",
 "sadech":"in the gardens, in the park (v sadech)",
@@ -4414,6 +5843,7 @@ Object.assign(GLOSS_EN,{
 "si":"(to) oneself (dát si, tykat si)",
 "sirup":"syrup",
 "sirupem":"with syrup (s sirupem)",
+"skříně":"of the wardrobe (vedle skříně: next to the wardrobe)",
 "slevu":"discount (accusative)",
 "slibuje":"promises (he/she)",
 "slibuji":"I promise",
@@ -4430,6 +5860,8 @@ Object.assign(GLOSS_EN,{
 "starou":"old (se starou továrnou: with the old factory; feminine)",
 "stavbě":"on the building site (na stavbě)",
 "stojí":"costs; stands (kolik stojí?: how much is it?)",
+"stole":"on the table (na stole)",
+"stolem":"the table (pod stolem: under the table)",
 "stě":"hundred (dvě stě: two hundred)",
 "super":"great, super",
 "svítilo":"was shining (svítilo slunce: the sun was shining)",
@@ -4453,6 +5885,7 @@ Object.assign(GLOSS_EN,{
 "tleskají":"they clap",
 "tleská":"claps (he/she)",
 "to":"this, that, it",
+"tobě":"to you (a tobě?: and you?)",
 "tomáš":"Tomáš (the colleague at the studio)",
 "tomáše":"Tomáš's (genitive)",
 "tomáši":"Tomáš! (vocative)",
@@ -4557,6 +5990,7 @@ Object.assign(GLOSS_EN,{
 "zpívali":"sang (plural)",
 "zpívá":"sings (he/she)",
 "zpíváte":"you sing (formal or plural)",
+"zrcadla":"of the mirror (vedle zrcadla: next to the mirror)",
 "zvu":"I invite; já zvu: my treat",
 "á":"long a: pronounced \"aa\"",
 "ááá":"aah",
@@ -4576,6 +6010,7 @@ Object.assign(GLOSS_EN,{
 "české":"Czech (české jméno: a Czech name)",
 "český":"Czech (adjective; český film: a Czech film)",
 "češtiny":"Czech (kurz češtiny: Czech course; genitive)",
+"činkami":"with weights (s činkami)",
 "člověk":"person, human",
 "čte":"reads (he/she)",
 "čtete":"you read (formal or plural)",
@@ -4622,9 +6057,16 @@ Object.assign(LEMMA,{
 "běhám":["běhat","v","koşmak","to run"],
 "běháte":["běhat","v","koşmak","to run"],
 "běháš":["běhat","v","koşmak","to run"],
+"chce":["chtít","v","istemek","to want"],
+"chcete":["chtít","v","istemek","to want"],
+"chci":["chtít","v","istemek","to want"],
+"chtějí":["chtít","v","istemek","to want"],
+"chtěla":["chtít","v","istemek","to want"],
 "chutná":["chutnat","v","(tadı) hoşa gitmek","to taste good"],
 "chvilku":["chvilka","n","an, kısa süre","a moment"],
 "chybí":["chybět","v","eksik olmak","to be missing"],
+"cukrem":["cukr","n","şeker","sugar"],
+"cukru":["cukr","n","şeker","sugar"],
 "cvičí":["cvičit","v","spor yapmak, egzersiz yapmak","to exercise"],
 "cvičím":["cvičit","v","spor yapmak, egzersiz yapmak","to exercise"],
 "cvičíte":["cvičit","v","spor yapmak, egzersiz yapmak","to exercise"],
@@ -4637,11 +6079,14 @@ Object.assign(LEMMA,{
 "dobré":["dobrý","n","iyi","good"],
 "domem":["dům","n","ev, bina","house, building"],
 "domy":["dům","n","ev, bina","house, building"],
+"dortu":["dort","n","pasta","cake"],
 "druhá":["druhý","n","ikinci","second"],
+"dveří":["dveře","n","kapı","door"],
 "dvořáka":["Dvořák","n","Dvořák (ofisin şefi; besteci Antonín Dvořák)","Dvořák (the head of the studio; composer Antonín Dvořák)"],
 "dvořáku":["Dvořák","n","Dvořák (ofisin şefi; besteci Antonín Dvořák)","Dvořák (the head of the studio; composer Antonín Dvořák)"],
 "dvě":["dva","n","iki","two"],
 "dá":["dát si","v","(yiyecek, içecek) almak","to have (food or drink)"],
+"dám":["dát si","v","(yiyecek, içecek) almak","to have (food or drink)"],
 "dáme":["dát si","v","(yiyecek, içecek) almak","to have (food or drink)"],
 "dáte":["dát si","v","(yiyecek, içecek) almak","to have (food or drink)"],
 "dáš":["dát si","v","(yiyecek, içecek) almak","to have (food or drink)"],
@@ -4655,23 +6100,37 @@ Object.assign(LEMMA,{
 "dělá":["dělat","v","yapmak","to do, to make"],
 "dělám":["dělat","v","yapmak","to do, to make"],
 "děláte":["dělat","v","yapmak","to do, to make"],
+"děláš":["dělat","v","yapmak","to do, to make"],
 "fouká":["foukat","v","esmek, üflemek","to blow"],
+"gauči":["gauč","n","kanepe","sofa"],
 "hermelíny":["hermelín","n","hermelín (Çek beyaz küflü peyniri)","hermelín (Czech soft white cheese)"],
 "hezká":["hezký","n","güzel, hoş","nice, pretty"],
 "hezké":["hezký","n","güzel, hoş","nice, pretty"],
 "hlavního":["hlavní","n","ana, baş","main"],
+"hlavu":["hlava","n","baş, kafa","head"],
 "hudbu":["hudba","n","müzik","music"],
 "jablek":["jablko","n","elma","apple"],
 "jablka":["jablko","n","elma","apple"],
 "jakuba":["Jakub","n","Jakub (ev arkadaşı)","Jakub (the flatmate)"],
 "jakube":["Jakub","n","Jakub (ev arkadaşı)","Jakub (the flatmate)"],
 "jakubem":["Jakub","n","Jakub (ev arkadaşı)","Jakub (the flatmate)"],
+"jakubova":["Jakub","n","Jakub (ev arkadaşı)","Jakub (the flatmate)"],
+"jakubův":["Jakub","n","Jakub (ev arkadaşı)","Jakub (the flatmate)"],
 "javorovým":["javorový","n","akçaağaç (sıfat)","maple (adjective)"],
 "jde":["jít","v","gitmek (yürüyerek)","to go (on foot)"],
 "jdou":["jít","v","gitmek (yürüyerek)","to go (on foot)"],
 "je":["být","v","olmak; -dir","to be"],
+"jede":["jet","v","(araçla) gitmek","to go (by vehicle)"],
+"jedeme":["jet","v","(araçla) gitmek","to go (by vehicle)"],
+"jedete":["jet","v","(araçla) gitmek","to go (by vehicle)"],
+"jedeš":["jet","v","(araçla) gitmek","to go (by vehicle)"],
 "jednoho":["jeden","n","bir","one"],
 "jedné":["jeden","n","bir","one"],
+"jedou":["jet","v","(araçla) gitmek","to go (by vehicle)"],
+"jedu":["jet","v","(araçla) gitmek","to go (by vehicle)"],
+"jel":["jet","v","(araçla) gitmek","to go (by vehicle)"],
+"jela":["jet","v","(araçla) gitmek","to go (by vehicle)"],
+"jeli":["jet","v","(araçla) gitmek","to go (by vehicle)"],
 "ji":["ona","n","o (kadın)","she"],
 "jmenuje":["jmenovat se","v","adı … olmak","to be called"],
 "jmenujete":["jmenovat se","v","adı … olmak","to be called"],
@@ -4683,25 +6142,44 @@ Object.assign(LEMMA,{
 "jsou":["být","v","olmak; -dir","to be"],
 "jste":["být","v","olmak; -dir","to be"],
 "jít":["jít","v","gitmek (yürüyerek)","to go (on foot)"],
+"jízdenek":["jízdenka","n","bilet","ticket"],
+"jízdenkou":["jízdenka","n","bilet","ticket"],
+"jízdenku":["jízdenka","n","bilet","ticket"],
+"jógu":["jóga","n","yoga","yoga"],
+"józe":["jóga","n","yoga","yoga"],
 "kanadu":["Kanada","n","Kanada","Canada"],
 "kanady":["Kanada","n","Kanada","Canada"],
 "kanadě":["Kanada","n","Kanada","Canada"],
 "karlína":["Karlín","n","Karlín (Prag'da semt)","Karlín (a district of Prague)"],
 "karlíně":["Karlín","n","Karlín (Prag'da semt)","Karlín (a district of Prague)"],
+"kavárně":["kavárna","n","kafe","café"],
 "každou":["každý","n","her","every, each"],
 "každé":["každý","n","her","every, each"],
 "klientkou":["klientka","n","müşteri (kadın)","client (female)"],
 "kláro":["Klára","n","Klára (Jakub'un kız kardeşi)","Klára (Jakub's sister)"],
 "kláry":["Klára","n","Klára (Jakub'un kız kardeşi)","Klára (Jakub's sister)"],
+"kláře":["Klára","n","Klára (Jakub'un kız kardeşi)","Klára (Jakub's sister)"],
+"knihami":["kniha","n","kitap","book"],
+"knihou":["kniha","n","kitap","book"],
+"knihy":["kniha","n","kitap","book"],
 "kolego":["kolega","n","iş arkadaşı, meslektaş","colleague"],
 "kolegové":["kolega","n","iş arkadaşı, meslektaş","colleague"],
 "korun":["koruna","n","kron (Kč)","crown (Czech currency)"],
 "koruny":["koruna","n","kron (Kč)","crown (Czech currency)"],
+"krabici":["krabice","n","kutu","box"],
 "kreslí":["kreslit","v","resim çizmek","to draw"],
 "kreslím":["kreslit","v","resim çizmek","to draw"],
 "kuchyni":["kuchyně","n","mutfak","kitchen"],
 "kupkův":["Kupka","n","Kupka (ressam František Kupka)","Kupka (the painter František Kupka)"],
 "kurzu":["kurz","n","kurs","course"],
+"kávou":["káva","n","kahve","coffee"],
+"kávu":["káva","n","kahve","coffee"],
+"kávy":["káva","n","kahve","coffee"],
+"lampu":["lampa","n","lamba","lamp"],
+"lednici":["lednice","n","buzdolabı","fridge"],
+"lehká":["lehký","n","zor, kolay; ağır, hafif","hard, easy; heavy, light"],
+"lehké":["lehký","n","zor, kolay; ağır, hafif","hard, easy; heavy, light"],
+"let":["rok","n","yıl","year"],
 "lidi":["člověk","n","insan (çoğulu lidé)","person, human (plural lidé)"],
 "lidé":["člověk","n","insan (çoğulu lidé)","person, human (plural lidé)"],
 "ložnici":["ložnice","n","yatak odası","bedroom"],
@@ -4715,13 +6193,18 @@ Object.assign(LEMMA,{
 "martine":["Martin","n","Martin (ana karakter, erkek)","Martin (the main character, male)"],
 "martinem":["Martin","n","Martin (ana karakter, erkek)","Martin (the main character, male)"],
 "martinovi":["Martin","n","Martin (ana karakter, erkek)","Martin (the main character, male)"],
+"metrem":["metro","n","metro","metro, underground"],
+"metru":["metro","n","metro","metro, underground"],
 "mi":["já","n","ben","I"],
 "micku":["Micka","n","Micka (Klára'nın kedisi)","Micka (Klára's cat)"],
+"minut":["minuta","n","dakika","minute"],
 "mluvil":["mluvit","v","konuşmak","to speak"],
 "mluvila":["mluvit","v","konuşmak","to speak"],
 "mluví":["mluvit","v","konuşmak","to speak"],
 "mluvím":["mluvit","v","konuşmak","to speak"],
 "mluvíte":["mluvit","v","konuşmak","to speak"],
+"mléka":["mléko","n","süt","milk"],
+"mlékem":["mléko","n","süt","milk"],
 "mnou":["já","n","ben","I"],
 "mně":["já","n","ben","I"],
 "moji":["můj","n","benim","my"],
@@ -4741,7 +6224,11 @@ Object.assign(LEMMA,{
 "můžeme":["moct","v","-ebilmek","can, to be able to"],
 "můžete":["moct","v","-ebilmek","can, to be able to"],
 "neběhám":["běhat","v","koşmak","to run"],
+"nechce":["chtít","v","istemek","to want"],
+"nechci":["chtít","v","istemek","to want"],
 "nejde":["jít","v","gitmek (yürüyerek)","to go (on foot)"],
+"nejedeme":["jet","v","(araçla) gitmek","to go (by vehicle)"],
+"nejsou":["být","v","olmak; -dir","to be"],
 "nelíbí":["líbit se","v","hoşa gitmek","to please, to be liked"],
 "nemají":["mít","v","sahip olmak; -si var","to have"],
 "nemluvím":["mluvit","v","konuşmak","to speak"],
@@ -4759,6 +6246,8 @@ Object.assign(LEMMA,{
 "neví":["vědět","v","bilmek","to know"],
 "nevěděla":["vědět","v","bilmek","to know"],
 "noci":["noc","n","gece","night"],
+"nohama":["noha","n","bacak, ayak","leg, foot"],
+"nohy":["noha","n","bacak, ayak","leg, foot"],
 "novou":["nový","n","yeni","new"],
 "novákovou":["Nováková","n","Nováková (alt kat komşusu)","Nováková (the downstairs neighbour)"],
 "nové":["nový","n","yeni","new"],
@@ -4766,6 +6255,8 @@ Object.assign(LEMMA,{
 "náplavku":["Náplavka","n","Náplavka (Vltava kıyısında pazar yeri)","Náplavka (the Vltava embankment with a market)"],
 "národním":["národní","n","ulusal","national"],
 "nás":["my","n","biz","we"],
+"obrazy":["obraz","n","tablo, resim","picture"],
+"okna":["okno","n","pencere","window"],
 "osmi":["osm","n","sekiz","eight"],
 "osmé":["osmý","n","sekizinci","eighth"],
 "ostravy":["Ostrava","n","Ostrava (Çekya'nın doğusunda şehir)","Ostrava (a city in the east of Czechia)"],
@@ -4776,15 +6267,25 @@ Object.assign(LEMMA,{
 "pana":["pan","n","bay, Bey","Mr"],
 "pane":["pan","n","bay, Bey","Mr"],
 "parku":["park","n","park","park"],
+"permanentku":["permanentka","n","üyelik kartı, abonman","pass, membership card"],
 "petra":["Petr","n","Petr (Çekçe öğretmeni)","Petr (the Czech teacher)"],
 "petrem":["Petr","n","Petr (Çekçe öğretmeni)","Petr (the Czech teacher)"],
 "peče":["péct","v","(fırında) pişirmek","to bake"],
+"platí":["platit","v","ödemek","to pay"],
+"platím":["platit","v","ödemek","to pay"],
+"platíme":["platit","v","ödemek","to pay"],
+"platíte":["platit","v","ödemek","to pay"],
+"platíš":["platit","v","ödemek","to pay"],
 "podívejte":["podívat se","v","bakmak, göz atmak","to have a look"],
+"pojedeme":["jet","v","(araçla) gitmek","to go (by vehicle)"],
 "pomoct":["pomoct","v","yardım etmek","to help"],
 "posaďte":["posadit se","v","oturmak (yerleşmek)","to sit down"],
+"posilovnu":["posilovna","n","spor salonu","gym"],
+"posilovně":["posilovna","n","spor salonu","gym"],
 "poslala":["poslat","v","göndermek","to send"],
 "poslouchá":["poslouchat","v","dinlemek","to listen"],
 "poslouchám":["poslouchat","v","dinlemek","to listen"],
+"postelí":["postel","n","yatak","bed"],
 "potravinách":["potraviny","n","bakkal, gıda dükkânı","grocery, corner shop"],
 "pracuje":["pracovat","v","çalışmak","to work"],
 "pracuji":["pracovat","v","çalışmak","to work"],
@@ -4796,16 +6297,25 @@ Object.assign(LEMMA,{
 "pěti":["pět","n","beş","five"],
 "půjde":["jít","v","gitmek (yürüyerek)","to go (on foot)"],
 "riegrových":["Riegrovy sady","n","Riegrovy sady (Vinohrady'de park)","Riegrovy sady (a park in Vinohrady)"],
+"roce":["rok","n","yıl","year"],
 "rohlíky":["rohlík","n","rohlík (küçük, uzun beyaz ekmek)","rohlík (bread roll)"],
 "rohlíků":["rohlík","n","rohlík (küçük, uzun beyaz ekmek)","rohlík (bread roll)"],
+"roku":["rok","n","yıl","year"],
+"roky":["rok","n","yıl","year"],
+"ruce":["ruka","n","kol, el","arm, hand"],
 "rudolfinu":["Rudolfinum","n","Rudolfinum (Prag'da konser salonu)","Rudolfinum (a concert hall in Prague)"],
 "sadech":["sady","n","bahçeler, park","gardens, park"],
+"sestry":["sestra","n","kız kardeş, abla","sister"],
 "sfoukla":["sfouknout","v","üfleyip söndürmek","to blow out"],
 "sfouknout":["sfouknout","v","üfleyip söndürmek","to blow out"],
+"skříně":["skříň","n","dolap, gardırop","wardrobe"],
 "souseda":["soused","n","komşu (erkek / kadın)","neighbour (m / f)"],
 "sousedku":["sousedka","n","komşu (erkek / kadın)","neighbour (m / f)"],
 "sousedé":["soused","n","komşu (erkek / kadın)","neighbour (m / f)"],
+"stanic":["stanice","n","istasyon, durak","station, stop"],
 "stojí":["stát","v","durmak; (fiyatı) tutmak","to stand; to cost"],
+"stole":["stůl","n","masa","table"],
+"stolem":["stůl","n","masa","table"],
 "svítilo":["svítit","v","parlamak, ışık vermek","to shine"],
 "svítí":["svítit","v","parlamak, ışık vermek","to shine"],
 "tebe":["ty","n","sen (samimi)","you (informal)"],
@@ -4815,6 +6325,7 @@ Object.assign(LEMMA,{
 "terezu":["Tereza","n","Tereza (ana karakter, kadın)","Tereza (the main character, female)"],
 "terezy":["Tereza","n","Tereza (ana karakter, kadın)","Tereza (the main character, female)"],
 "ti":["ty","n","sen (samimi)","you (informal)"],
+"tobě":["ty","n","sen (samimi)","you (informal)"],
 "tomáše":["Tomáš","n","Tomáš (ofisteki iş arkadaşı)","Tomáš (the colleague at the studio)"],
 "tomáši":["Tomáš","n","Tomáš (ofisteki iş arkadaşı)","Tomáš (the colleague at the studio)"],
 "toronta":["Toronto","n","Toronto (Kanada'da şehir)","Toronto (a city in Canada)"],
@@ -4830,6 +6341,8 @@ Object.assign(LEMMA,{
 "těšit":["těšit se","v","sabırsızlanmak, dört gözle beklemek","to look forward"],
 "těší":["těšit","v","sevindirmek (těší mě: memnun oldum)","to please (těší mě: nice to meet you)"],
 "těším":["těšit se","v","sabırsızlanmak, dört gözle beklemek","to look forward"],
+"těžká":["těžký","n","zor, kolay; ağır, hafif","hard, easy; heavy, light"],
+"těžké":["těžký","n","zor, kolay; ağır, hafif","hard, easy; heavy, light"],
 "ujel":["ujet","v","(araç) kalkıp gitmek, kaçmak","to leave, to drive off"],
 "ukážu":["ukázat","v","göstermek","to show"],
 "uzdravte":["uzdravit se","v","iyileşmek","to get well"],
@@ -4843,8 +6356,12 @@ Object.assign(LEMMA,{
 "velké":["velký","n","büyük","big"],
 "vinohrad":["Vinohrady","n","Vinohrady (Prag'da semt)","Vinohrady (a district of Prague)"],
 "vinohradech":["Vinohrady","n","Vinohrady (Prag'da semt)","Vinohrady (a district of Prague)"],
+"vlakem":["vlak","n","tren","train"],
+"vlaku":["vlak","n","tren","train"],
 "vltavu":["Vltava","n","Vltava (Prag'dan geçen nehir)","the Vltava (the river through Prague)"],
 "vltavy":["Vltava","n","Vltava (Prag'dan geçen nehir)","the Vltava (the river through Prague)"],
+"vodu":["voda","n","su","water"],
+"vody":["voda","n","su","water"],
 "volná":["volný","n","boş, serbest, müsait","free, available"],
 "volném":["volný","n","boş, serbest, müsait","free, available"],
 "vykat":["vykat","v","\"vy\" ile (siz diye) konuşmak","to use \"vy\" (formal you)"],
@@ -4856,11 +6373,13 @@ Object.assign(LEMMA,{
 "zakazuje":["zakazovat","v","yasaklamak","to forbid"],
 "zprávu":["zpráva","n","mesaj; haber","message; news"],
 "zprávy":["zpráva","n","mesaj; haber","message; news"],
+"zrcadla":["zrcadlo","n","ayna","mirror"],
 "zvu":["zvát","v","davet etmek; ısmarlamak","to invite; to treat"],
 "čase":["čas","n","zaman","time"],
 "česká":["český","n","Çek, Çekçe (sıfat)","Czech (adjective)"],
 "české":["český","n","Çek, Çekçe (sıfat)","Czech (adjective)"],
 "češtiny":["čeština","n","Çekçe","Czech (language)"],
+"činkami":["činky","n","dambıl, ağırlık","weights, dumbbells"],
 "čte":["číst","v","okumak","to read"],
 "čtete":["číst","v","okumak","to read"],
 "čtu":["číst","v","okumak","to read"],
@@ -4873,6 +6392,7 @@ Object.assign(LEMMA,{
  "bydlet",
  "bát",
  "být",
+ "chtít",
  "chutnat",
  "chybět",
  "dát",
@@ -4880,6 +6400,7 @@ Object.assign(LEMMA,{
  "dýchat",
  "dělat",
  "foukat",
+ "jet",
  "jmenovat",
  "jít",
  "líbit",
