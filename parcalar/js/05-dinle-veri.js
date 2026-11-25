@@ -1035,5 +1035,150 @@ const DINLE=[
   ["Eve neyle dönüyor?",["Nočním autobusem nebo tramvají.","Autem.","Na kole."]],
   ["Bazen neyi yanında olmuyor?",["Klíče.","Jízdenku.","Telefon."]]
  ]
+},
+{
+ id:"g31",
+ day:31,
+ sec:30,
+ title:"Přesnost je důležitá",
+ ttr:"Dakiklik önemli",
+ scene:"Dvořák Bey ofisteki düzeni anlatıyor.",
+ lines:[
+  ["dvorak","Jsem šéf a mám rád přesnost.","Şefim ve dakikliği severim."],
+  ["dvorak","V ateliéru je otevřeno od osmi do pěti.","Ofis sekizden beşe açık."],
+  ["dvorak","Já jsem tady vždycky v osm.","Ben burada her zaman sekizde olurum."],
+  ["dvorak","Pozdě nemám rád.","Geç kalmayı sevmem."],
+  ["dvorak","V sobotu a v neděli je zavřeno.","Cumartesi ve pazar kapalı."],
+  ["dvorak","Ale já jsem tady někdy taky v sobotu!","Ama ben bazen cumartesi de buradayım!"]
+ ],
+ words:[
+  ["přesnost","dakiklik"],
+  ["otevřeno, zavřeno","açık, kapalı"],
+  ["od osmi do pěti","sekizden beşe"],
+  ["šéf","şef"],
+  ["pozdě","geç"],
+  ["vždycky","her zaman"]
+ ],
+ q:[
+  ["Ofis kaçtan kaça açık?",["Od osmi do pěti.","Celý den.","Jenom ráno."]],
+  ["Dvořák Bey her gün kaçta ofiste?",["V osm.","V devět.","V deset."]],
+  ["Hafta sonu ofis nasıl?",["Je zavřeno.","Je otevřeno.","Je plný."]]
+ ]
+},
+{
+ id:"g32",
+ day:32,
+ sec:30,
+ title:"Vlak mi ujel",
+ ttr:"Treni kaçırdım",
+ scene:"Věra Hanım hafta sonunu anlatıyor.",
+ lines:[
+  ["vera","V sobotu jsem byla na vesnici u sestry.","Cumartesi köyde kız kardeşimdeydim."],
+  ["vera","Ráno mi ujel vlak!","Sabah treni kaçırdım!"],
+  ["vera","Na nádraží jsem čekala hodinu.","İstasyonda bir saat bekledim."],
+  ["vera","Sestra vařila řízek a bramborový salát.","Kız kardeşim şnitzel ve patates salatası yaptı."],
+  ["vera","Byli jsme tam všichni a smáli jsme se.","Hepimiz oradaydık ve güldük."],
+  ["vera","Byla jsem velmi šťastná.","Çok mutluydum."]
+ ],
+ words:[
+  ["vlak mi ujel","treni kaçırdım"],
+  ["vesnice","köy"],
+  ["řízek","şnitzel"],
+  ["bramborový salát","patates salatası"],
+  ["smát se","gülmek"],
+  ["šťastný","mutlu"]
+ ],
+ q:[
+  ["Věra Hanım cumartesi neredeydi?",["Na vesnici.","V Praze.","Doma."]],
+  ["Sabah ne oldu?",["Vlak jí ujel.","Zapomněla telefon.","Byla nemocná."]],
+  ["Kız kardeşi ne pişirdi?",["Řízek a bramborový salát.","Svíčkovou.","Knedlíky."]]
+ ]
+},
+{
+ id:"g33",
+ day:33,
+ sec:30,
+ title:"Půlmaraton poprvé",
+ ttr:"İlk yarı maratonum",
+ scene:"Klára ilk yarı maratonunu anlatıyor.",
+ lines:[
+  ["klara","Včera jsem běžela půlmaraton, poprvé.","Dün ilk kez yarı maraton koştum."],
+  ["klara","Ráno jsem šla na start pěšky.","Sabah başlangıca yürüyerek gittim."],
+  ["klara","Měla jsem nové boty.","Yeni ayakkabılarım vardı."],
+  ["klara","Na startu jsem běžela rychle.","Başlangıçta hızlı koştum."],
+  ["klara","Teď mě bolí nohy, ale dokázala jsem to.","Şimdi bacaklarım ağrıyor, ama başardım."],
+  ["klara","Mám medaili a jsem hrdá!","Madalyam var ve gururluyum!"]
+ ],
+ words:[
+  ["běžet","koşmak"],
+  ["poprvé","ilk kez"],
+  ["boty","ayakkabı"],
+  ["start, cíl","başlangıç, bitiş"],
+  ["dokázat","başarmak"],
+  ["medaile","madalya"]
+ ],
+ q:[
+  ["Klára ne zaman koştu?",["Včera.","Dnes.","V neděli."]],
+  ["Başlangıca nasıl gitti?",["Pěšky.","Tramvají.","Na kole."]],
+  ["Neyi yeniydi?",["Boty.","Medaile.","Bunda."]]
+ ]
+},
+{
+ id:"g34",
+ day:34,
+ sec:30,
+ title:"Moje hospoda",
+ ttr:"Birahanem",
+ scene:"Petr sevdiği birahaneyi anlatıyor.",
+ lines:[
+  ["petr","V pátek chodím s kamarády do hospody.","Cuma günleri arkadaşlarımla birahaneye giderim."],
+  ["petr","Točené pivo tam stojí padesát korun.","Orada fıçı bira elli kron."],
+  ["petr","Já si dám vždycky dvě piva a utopence.","Ben her zaman iki bira ve turşu sosis alırım."],
+  ["petr","Do hospody jezdím na kole.","Birahaneye bisikletle giderim."],
+  ["petr","V kavárně je pivo dražší.","Kafede bira daha pahalı."],
+  ["petr","V sobotu jsem tam zaplatil pět set korun!","Cumartesi orada beş yüz kron ödedim!"]
+ ],
+ words:[
+  ["hospoda","birahane"],
+  ["točené pivo","fıçı bira"],
+  ["čárka","çizgi"],
+  ["tácek","bardak altlığı"],
+  ["dražší","daha pahalı"],
+  ["zaplatit","ödemek"]
+ ],
+ q:[
+  ["Petr cuma günleri nereye gidiyor?",["Do hospody.","Do kina.","Do posilovny."]],
+  ["Bira kaç kron?",["Padesát korun.","Sto korun.","Dvacet korun."]],
+  ["Cumartesi ne kadar ödedi?",["Pět set korun.","Dvě stě korun.","Tisíc korun."]]
+ ]
+},
+{
+ id:"g35",
+ day:35,
+ sec:30,
+ title:"Oslava pro mámu",
+ ttr:"Anneme parti",
+ scene:"Klára annesinin partisini anlatıyor.",
+ lines:[
+  ["klara","Moje máma má v sobotu narozeniny.","Annemin cumartesi doğum günü."],
+  ["klara","Bude jí šedesát a bude oslava.","Altmış yaşına girecek ve parti olacak."],
+  ["klara","Já pozvu rodinu a kamarády.","Aileyi ve arkadaşları davet edeceğim."],
+  ["klara","Já upeču čokoládový dort.","Ben çikolatalı pasta pişireceğim."],
+  ["klara","Jakub koupí kytky.","Jakub çiçek alacak."],
+  ["klara","Máma nic neví, je to překvapení!","Annemin hiçbir şeyden haberi yok, bu bir sürpriz!"]
+ ],
+ words:[
+  ["oslava","parti"],
+  ["pozvat","davet etmek"],
+  ["upéct","pişirmek"],
+  ["čokoládový","çikolatalı"],
+  ["překvapení","sürpriz"],
+  ["nic neví","hiçbir şey bilmiyor"]
+ ],
+ q:[
+  ["Annesinin doğum günü ne zaman?",["V sobotu.","V neděli.","V pátek."]],
+  ["Klára ne yapacak?",["Upeče dort.","Koupí kytky.","Pošle zprávu."]],
+  ["Jakub ne alacak?",["Kytky.","Dort.","Čokoládu."]]
+ ]
 }
 ];

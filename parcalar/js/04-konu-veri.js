@@ -1116,5 +1116,199 @@ const KONU=[
   ["\"Tramvayla gidiyorum\" hangisi?",["Jedu tramvají.","Jedu tramvaj.","Jedu s tramvají."]],
   ["\"Metroyla giderim (her gün)\" hangisi?",["Jezdím metrem.","Jezdím metro.","Jedu metro."]]
  ]
+},
+{
+ d:31,
+ t:"Kibar rica: Máte chvilku? Můžete mi pomoct? Chtěla bych…",
+ what:"Kibar bir ricaya Máte chvilku? (Bir dakikanız var mı?) ile başlarsın. Sonra Můžete mi pomoct? (Bana yardım edebilir misiniz?). İsteğini chtěl / chtěla bych (…mak isterdim) ile söylersin. Emir kipi prosím ile kibar olur: Počkejte, prosím.",
+ rows:[
+  ["máte chvilku?","","bir dakikanız var mı?"],
+  ["můžete mi pomoct?","moct + mastar","bana yardım edebilir misiniz?"],
+  ["chtěl bych","erkek","isterdim"],
+  ["chtěla bych","kadın","isterdim"],
+  ["ukažte · počkejte","emir (vy)","gösterin · bekleyin"],
+  ["od osmi do pěti","od … do …","sekizden beşe"]
+ ],
+ cmp:"Türkçedeki \"…mak isterdim\" gibi: Chtěla bych… \"chci\" (istiyorum) daha doğrudan.",
+ tips:[
+  "Rica başlatmak için: Máte chvilku?",
+  "chtěl / chtěla bych + mastar: Chtěl bych jít zítra.",
+  "Emir + prosím kibar olur: Počkejte, prosím."
+ ],
+ err:"\"Chci bych\" demek. Doğrusu: chtěla bych (kadın), chtěl bych (erkek).",
+ ex:[
+  ["Máte chvilku? – Ano, mám chvilku.","Bir dakikanız var mı? – Evet, var."],
+  ["Můžete mi pomoct? – Ano, můžu vám pomoct.","Bana yardım edebilir misiniz? – Evet, edebilirim."],
+  ["Jaká je vaše adresa? – Moje adresa je Mánesova dvacet.","Adresiniz ne? – Adresim Mánesova yirmi."]
+ ],
+ more:[
+  {
+   h:"otevřeno, zavřeno",
+   p:"Kapıdaki yazılar: otevřeno (açık), zavřeno (kapalı). Saatler od … do … ile: od osmi do pěti.",
+   ex:[
+    ["Na úřadě je otevřeno od osmi do pěti.","Daire sekizden beşe açık."],
+    ["V neděli je zavřeno.","Pazar günü kapalı."]
+   ]
+  }
+ ],
+ q:[
+  ["\"Bana yardım edebilir misiniz?\" hangisi?",["Můžete mi pomoct?","Můžu vám pomoct?","Můžete pomoct?"]],
+  ["\"İsterdim\" (kadın) hangisi?",["Chtěla bych","Chtěl bych","Chci bych"]]
+ ]
+},
+{
+ d:32,
+ t:"Geçmiş zaman: byl / byla jsem · dělal / dělala jste?",
+ what:"Geçmiş zaman fiilin -l biçimi ve být ile yapılır: byl jsem (erkek), byla jsem (kadın). Soru: Co jste dělal? Co jste dělala? Üçüncü kişide být düşer: Jakub zapomněl telefon.",
+ rows:[
+  ["já jsem byl / byla","ben","…dım"],
+  ["ty jsi byl / byla","sen","…dın"],
+  ["on byl · ona byla","o","…dı"],
+  ["my jsme byli","biz","…dık"],
+  ["vy jste byl / byla","siz (kibar)","…dınız"],
+  ["oni byli","onlar","…dılar"],
+  ["dělat → dělal, dělala","-t → -l, -la","yaptı"]
+ ],
+ cmp:"Türkçede \"-dı\" eki kadın ve erkek için aynı; Çekçede ayrı: byl / byla.",
+ tips:[
+  "Mastarın -t'si düşer, -l gelir: dělat → dělal, hrát → hrál.",
+  "Kadın -la: byla, dělala, vařila.",
+  "Üçüncü kişide jsem ya da jste yok: Jakub zapomněl telefon."
+ ],
+ err:"\"Já byl jsem\" demek. jsem ikinci sırada durur: Byl jsem doma. Já jsem byl doma.",
+ ex:[
+  [
+   "Co jste dělala o víkendu? – Byla jsem na vesnici. A vy? – Já jsem byl doma.",
+   "Hafta sonu ne yaptınız? – Köydeydim. Ya siz? – Ben evdeydim."
+  ],
+  ["Řízek byl nádherný!","Şnitzel harikaydı!"],
+  ["Všichni jsme se smáli.","Hepimiz güldük."]
+ ],
+ more:[
+  {
+   h:"vlak mi ujel",
+   p:"\"Treni kaçırdım\" Çekçede \"tren benden kaçtı\": Vlak mi ujel.",
+   ex:[["Vlak mi ujel!","Treni kaçırdım!"],["Jakub zapomněl telefon.","Jakub telefonunu unuttu."]]
+  }
+ ],
+ q:[
+  ["\"Köydeydim\" (kadın) hangisi?",["Byla jsem na vesnici.","Byl jsem na vesnici.","Jsem byla na vesnici."]],
+  ["\"Ne yaptınız?\" (erkeğe) hangisi?",["Co jste dělal?","Co jste dělala?","Co jsi dělal?"]]
+ ]
+},
+{
+ d:33,
+ t:"Geçmiş zaman 2: běžel / běžela · šel / šla · jel / jela",
+ what:"Hareket fiillerinin geçmişi: běžet → běžel, běžela; jít → šel, šla (düzensiz); jet → jel, jela. jsem ve jsi ikinci sırada durur: Běžela jsem deset kilometrů. Jak jsi jela domů?",
+ rows:[
+  ["běžet → běžel, běžela","koşmak","koştu"],
+  ["jít → šel, šla","yürüyerek gitmek (düzensiz)","gitti"],
+  ["jet → jel, jela","araçla gitmek","gitti"],
+  ["běžela jsem","kadın, ben","koştum"],
+  ["jel jsi?","erkek, sen","gittin mi?"],
+  ["dokázala jsem to","dokázat","başardım"]
+ ],
+ cmp:"Türkçede tek \"gitti\" var; Çekçede yürüyerek šel, araçla jel.",
+ tips:[
+  "jít → šel, šla: bambaşka bir kök.",
+  "ty ile soru: Kolik jsi běžela? Jak jsi jel?",
+  "mít radost = sevinmek: Mám velkou radost."
+ ],
+ err:"\"Jel jsem pěšky\" demek. Yürüyerek gittiysen: Šel jsem pěšky.",
+ ex:[
+  [
+   "Kolik kilometrů jsi běžela? – Běžela jsem deset kilometrů. A ty?",
+   "Kaç kilometre koştun? – On kilometre koştum. Ya sen?"
+  ],
+  ["Jak jsi jela domů? – Jela jsem tramvají.","Eve nasıl gittin? – Tramvayla gittim."],
+  ["Šla jsem pěšky.","Yürüyerek gittim."]
+ ],
+ more:[
+  {
+   h:"rychle, pomalu",
+   p:"Nasıl? rychle (hızlı), pomalu (yavaş).",
+   ex:[["Na startu jsem běžela rychle.","Başlangıçta hızlı koştum."],["Potom jsem běžela pomalu.","Sonra yavaş koştum."]]
+  }
+ ],
+ q:[
+  ["\"Yürüyerek gittim\" (kadın) hangisi?",["Šla jsem pěšky.","Jela jsem pěšky.","Šel jsem pěšky."]],
+  ["\"Tramvayla mı gittin?\" (erkeğe) hangisi?",["Jel jsi tramvají?","Šel jsi tramvají?","Jela jsi tramvají?"]]
+ ]
+},
+{
+ d:34,
+ t:"Sayı ve isim: koruna, koruny, korun · yüzler ve bin",
+ what:"Sayıdan sonra isim üç biçim alır: 1 → koruna, 2–4 → koruny, 5 ve üstü → korun. Yüzler: sto, dvě stě, tři sta, pět set. Bin: tisíc.",
+ rows:[
+  ["jedna koruna","1","bir kron"],
+  ["dvě koruny","2, 3, 4","iki kron"],
+  ["pět korun","5 ve üstü","beş kron"],
+  ["sto · dvě stě","100 · 200","yüz · iki yüz"],
+  ["tři sta · čtyři sta","300 · 400","üç yüz · dört yüz"],
+  ["pět set · šest set","500 · 600","beş yüz · altı yüz"],
+  ["tisíc","1000","bin"]
+ ],
+ cmp:"Türkçede sayıdan sonra isim değişmez: iki kron, beş kron. Çekçede değişir: dvě koruny, pět korun.",
+ tips:[
+  "1: koruna, 2–4: koruny, 5 ve üstü: korun (saatteki gibi: hodina, hodiny, hodin).",
+  "Yüzler: sto, dvě stě, tři sta, pět set.",
+  "Fiyat sorusu: Kolik to dělá?"
+ ],
+ err:"\"pět koruny\" demek. 5 ve üstü: pět korun.",
+ ex:[
+  ["Platíte zvlášť, nebo dohromady? – Zvlášť, prosím.","Ayrı mı ödüyorsunuz, birlikte mi? – Ayrı, lütfen."],
+  ["Kolik to dělá? – Tři sta dvacet korun.","Ne kadar tutuyor? – Üç yüz yirmi kron."],
+  ["Na zdraví!","Şerefe!"]
+ ],
+ more:[
+  {
+   h:"spropitné",
+   p:"Çek birahanesinde bahşiş genelde yüzde on: deset procent.",
+   ex:[
+    ["Spropitné je obvykle deset procent.","Bahşiş genelde yüzde on."],
+    ["Tady máte dvě stě korun.","Buyurun, iki yüz kron."]
+   ]
+  }
+ ],
+ q:[
+  ["\"Beş kron\" hangisi?",["pět korun","pět koruny","pět koruna"]],
+  ["\"Üç yüz\" hangisi?",["tři sta","tři sto","tři set"]]
+ ]
+},
+{
+ d:35,
+ t:"Gelecek zaman: bude, koupím, pojedeme, upeču",
+ what:"Gelecek zaman iki türlü yapılır. být'in gelecek biçimi: bude oslava (parti olacak), bude jí šedesát (altmış yaşına girecek). Bitmiş bir eylemi anlatan fiillerin şimdiki biçimi de geleceği anlatır: koupím (alacağım), upeču (pişireceğim), pojedeme (gideceğiz).",
+ rows:[
+  ["bude","být","olacak"],
+  ["bude jí šedesát","","altmış yaşına girecek"],
+  ["koupím · koupíme","koupit","alacağım · alacağız"],
+  ["upeču · upečeš","upéct","pişireceğim · pişireceksin"],
+  ["pojedeme vlakem","jet → pojedu","trenle gideceğiz"],
+  ["přijedu","přijet","geleceğim"]
+ ],
+ cmp:"Türkçede \"-ecek\" eki; Çekçede bazı fiillerin şimdiki biçimi zaten geleceği anlatır: koupím = alacağım.",
+ tips:[
+  "být: budu, budeš, bude, budeme.",
+  "koupit, upéct, přijet: şimdiki biçimleri gelecek demektir.",
+  "jet → pojedu, pojedeme: gideceğim, gideceğiz."
+ ],
+ err:"\"Budu koupit\" demek. Doğrusu: Koupím.",
+ ex:[
+  ["Co koupíme? – Koupíme kytky.","Ne alacağız? – Çiçek alacağız."],
+  ["Jak tam pojedeme? – Pojedeme vlakem.","Oraya nasıl gideceğiz? – Trenle gideceğiz."],
+  ["Máš chvilku? – Ano, mám chvilku.","Bir dakikan var mı? – Evet, var."]
+ ],
+ more:[
+  {
+   h:"to nejde",
+   p:"Olmaz, mümkün değil: To nejde.",
+   ex:[["To nejde, v pátek je máma doma.","Olmaz, cuma günü annem evde."],["Pošlu ti zprávu.","Sana mesaj atarım."]]
+  }
+ ],
+ q:[
+  ["\"Çiçek alacağız\" hangisi?",["Koupíme kytky.","Budeme koupit kytky.","Koupím kytky."]],
+  ["\"Trenle gideceğiz\" hangisi?",["Pojedeme vlakem.","Jedeme vlak.","Pojedu vlakem."]]
+ ]
 }
 ];

@@ -1092,6 +1092,191 @@ CEVIRI.en.L={
   "The tram is full.",
   "There's a ticket check!"
  ]
+},
+31:{
+ t:"Polite requests: Máte chvilku? Můžete mi pomoct? Chtěla bych…",
+ lines:[
+  "{A}: Hello, Mr Dvořák. Do you have a moment?",
+  "Mr Dvořák: Yes, I have a moment. How can I help you?",
+  "{A}: I have a form for the authorities. Can you help me?",
+  "Mr Dvořák: Yes, I can help you. Show me the form.",
+  "{A}: Here's the form. What's an employer?",
+  "Mr Dvořák: The employer is our studio. That's us!",
+  "{A}: What's the studio's address?",
+  "Mr Dvořák: The address is Plzeňská ten, Prague five. And what's your address?",
+  "{A}: My address is Mánesova twenty, Prague two.",
+  "Mr Dvořák: Good, and do you have your passport here?",
+  "{A}: Yes, here's my passport.",
+  "Mr Dvořák: You have to sign here. And the date, please.",
+  "{A}: When is the office open?",
+  "Mr Dvořák: The office is open from eight to five.",
+  "{A}: I'd like to go tomorrow at eight.",
+  "Mr Dvořák: Good, punctuality is important! Please wait, here's the stamp.",
+  "{A}: Thank you very much, Mr Dvořák!"
+ ],
+ cq:["Who is the employer?","What's the studio's address?","When is the office open?","What does Mr Dvořák have?"],
+ tf:[
+  "Mr Dvořák doesn't have a moment.",
+  "The employer is the studio.",
+  "{A} doesn't have a passport.",
+  "The office is open from eight to five."
+ ],
+ w:[
+  "Do you have a moment?",
+  "Can you help me?",
+  "What's your address?",
+  "Do you have a passport?",
+  "Please wait.",
+  "I'd like to go tomorrow.",
+  "It's closed on Sunday."
+ ]
+},
+32:{
+ t:"Past tense: byl / byla jsem · dělal / dělala jste?",
+ lines:[
+  "Petr: Good morning! What did you do at the weekend?",
+  "{A}: At the weekend I was in a village. And you?",
+  "Petr: I was at home. I played the guitar.",
+  "{A}: How nice! Do you play the guitar often?",
+  "Petr: Yes, I play every day. Where is the village?",
+  "{A}: The village is close, only an hour by train.",
+  "Petr: Were you there on your own?",
+  "{A}: No, I was there with Jakub. We were guests at his grandmother's.",
+  "Petr: What did you eat there?",
+  "{A}: Grandma made schnitzel and potato salad. The schnitzel was wonderful!",
+  "Petr: How did you get home?",
+  "{A}: We went by train. Jakub forgot his phone on the train!",
+  "Petr: Oh no! And then what?",
+  "{A}: The conductor found the phone.",
+  "Petr: And did Jakub get the phone back?",
+  "{A}: Yes, he got the phone in Prague. We all laughed!",
+  "Petr: That's a good ending! Jakub was very happy, wasn't he?"
+ ],
+ cq:["Where was {A} at the weekend?","What did Petr do at the weekend?","What did Grandma cook?","Who found the phone?"],
+ tf:[
+  "Petr was in a village at the weekend.",
+  "Jakub and {A} were in the village.",
+  "Jakub forgot his phone.",
+  "Jakub didn't get the phone back."
+ ],
+ w:[
+  "What did you do at the weekend? (to Petr)",
+  "I was in a village.",
+  "I was at home.",
+  "I missed the train!",
+  "I forgot my phone.",
+  "We all laughed.",
+  "The schnitzel was wonderful."
+ ]
+},
+33:{
+ t:"Past tense 2: běžel / běžela · šel / šla · jel / jela",
+ lines:[
+  "Klára: Hi, {A}! You've made it to the finish!",
+  "{A}: Hi, Klára! Yes, and I've got a medal!",
+  "Klára: How many kilometres did you run?",
+  "{A}: I ran ten kilometres. And you?",
+  "Klára: I ran a half marathon, for the first time!",
+  "{A}: You ran a half marathon? That's fantastic!",
+  "Klára: Yes, I made it! I'm really glad.",
+  "{A}: Did you run fast or slowly?",
+  "Klára: At the start I ran fast, then slowly.",
+  "{A}: Do you train every day?",
+  "Klára: Yes, I train every morning in the park. And you?",
+  "{A}: I train on Saturdays and Sundays.",
+  "Klára: How did you get to the start this morning?",
+  "{A}: I went by tram. And you?",
+  "Klára: I walked; I live nearby.",
+  "{A}: My legs hurt, but I'm proud!",
+  "Klára: I'm proud too! Come on, let's go for a tea."
+ ],
+ cq:["What did Klára run?","How did Klára run at the start?","When does Klára train?","How did Klára get to the start?"],
+ tf:[
+  "{A} doesn't have a medal.",
+  "Klára ran a half marathon for the first time.",
+  "Klára walked to the start.",
+  "Klára lives far away."
+ ],
+ w:[
+  "How many kilometres did you run? (to Klára)",
+  "I ran ten kilometres.",
+  "How did you get home? (to Klára)",
+  "I went by tram.",
+  "I walked.",
+  "I'm really glad.",
+  "I'm proud."
+ ]
+},
+34:{
+ t:"Numbers and nouns: koruna, koruny, korun · hundreds and a thousand",
+ lines:[
+  "Tomáš: Here's our pub. Will you have a draught beer?",
+  "{A}: Yes, I'll have a beer. And you?",
+  "Tomáš: I'll have a beer too. Cheers!",
+  "{A}: Cheers! What's that on the beer mat?",
+  "Tomáš: Those are tally marks. One line is one beer.",
+  "{A}: How clever! What do you eat here?",
+  "Tomáš: I like pickled sausages and marinated cheese.",
+  "{A}: What is utopenec?",
+  "Tomáš: Utopenec is a sausage with onion.",
+  "{A}: And what is hermelín?",
+  "Tomáš: Hermelín is a cheese. Look, here it is!",
+  "{A}: Will you have one more beer?",
+  "Tomáš: No, thanks, I have two lines. Can we pay, please?",
+  "Waiter: Are you paying separately or together?",
+  "{A}: We're paying separately, please. How much is it?",
+  "Waiter: You've had two beers and a hermelín. That's a hundred and eighty crowns.",
+  "{A}: Here's two hundred crowns. The tip is for you."
+ ],
+ cq:[
+  "What does one line mean?",
+  "What is utopenec?",
+  "Are they paying separately or together?",
+  "How many lines does Tomáš have?"
+ ],
+ tf:["Tomáš likes pickled sausages.","Hermelín is a sausage.","They're paying together.","Tomáš has one more beer."],
+ w:[
+  "Cheers!",
+  "Are you paying separately or together?",
+  "We're paying separately, please.",
+  "How much is it?",
+  "Three hundred and twenty crowns.",
+  "One more beer, please.",
+  "Look!"
+ ]
+},
+35:{
+ t:"Future: bude, koupím, pojedeme, upeču",
+ lines:[
+  "Klára: Hi, {A}! Do you have a moment now?",
+  "{A}: Hi, Klára! Yes, I have a moment.",
+  "Klára: On Saturday Mum turns sixty. There'll be a big party!",
+  "{A}: How lovely! Where will the party be?",
+  "Klára: At our place, in the garden. I want to invite you!",
+  "{A}: Thank you, I'd love to come!",
+  "Klára: It's a surprise; Mum doesn't know anything.",
+  "{A}: What shall we buy her?",
+  "Klára: We'll buy her flowers. And I'll bake a cake.",
+  "{A}: What kind of cake will you bake?",
+  "Klára: I'll bake a chocolate cake. Mum loves chocolate.",
+  "{A}: How will we get there?",
+  "Klára: We'll go by train on Saturday. Jakub is coming too.",
+  "{A}: What time is the train?",
+  "Klára: The train is at half past twelve. I'll send you a message.",
+  "{A}: Can I come on Friday and help?",
+  "Klára: That won't work, I'm at work on Friday."
+ ],
+ cq:["How old will Mum be?","Where will the party be?","What will Klára bake?","What time is the train?"],
+ tf:["Mum doesn't know anything.","They'll buy flowers.","They'll go by car.","{A} can come on Friday."],
+ w:[
+  "Do you have a moment?",
+  "What shall we buy?",
+  "We'll buy flowers.",
+  "How will we get there?",
+  "We'll go by train.",
+  "That's not possible.",
+  "I'll send you a message."
+ ]
 }
 };
 Object.assign(UI_DIL.en,{
@@ -1124,5 +1309,10 @@ Sinemada:"At the cinema",
 "Bisikletle Troja'ya":"By bike to Troja",
 "Boş zaman":"Free time",
 Doktorda:"At the doctor's",
-"Tramvayla Karlín'e":"By tram to Karlín"
+"Tramvayla Karlín'e":"By tram to Karlín",
+Form:"The form",
+"Hafta sonu ne yaptınız?":"What did you do at the weekend?",
+"Koşu yarışı":"The race",
+Birahanede:"At the pub",
+"Doğum günü planı":"Planning a birthday"
 });

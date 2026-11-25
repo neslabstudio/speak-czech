@@ -681,5 +681,114 @@ CEVIRI.en.P={
   "fine",
   "oh no"
  ]
+},
+31:{
+ t:"Polite requests: Máte chvilku? Můžete mi pomoct? Chtěla bych…",
+ p:[
+  "do you have a moment?",
+  "can you help me?",
+  "I'd like",
+  "form",
+  "office, authority",
+  "address",
+  "passport",
+  "employer",
+  "stamp",
+  "to sign",
+  "date",
+  "show me",
+  "please wait",
+  "open, closed",
+  "from eight to five",
+  "punctuality",
+  "that's us"
+ ]
+},
+32:{
+ t:"Past tense: byl / byla jsem · dělal / dělala jste?",
+ p:[
+  "I was",
+  "what did you do?",
+  "at the weekend",
+  "village",
+  "guest",
+  "schnitzel",
+  "potato salad",
+  "to laugh",
+  "everybody",
+  "very",
+  "wonderful",
+  "happy",
+  "to find",
+  "to get",
+  "to forget",
+  "conductor",
+  "I missed the train"
+ ]
+},
+33:{
+ t:"Past tense 2: běžel / běžela · šel / šla · jel / jela",
+ p:[
+  "to run",
+  "race",
+  "half marathon",
+  "kilometre",
+  "start, finish",
+  "fast, slowly",
+  "medal",
+  "shoes",
+  "to train",
+  "I went (on foot)",
+  "I went (by transport)",
+  "for the first time",
+  "to manage, to make it",
+  "I'm glad",
+  "proud"
+ ]
+},
+34:{
+ t:"Numbers and nouns: koruna, koruny, korun · hundreds and a thousand",
+ p:[
+  "pub",
+  "draught beer",
+  "cheers!",
+  "more expensive",
+  "tally mark",
+  "beer mat",
+  "to count up",
+  "to pay",
+  "two hundred, five hundred",
+  "thousand",
+  "pickled sausage",
+  "marinated cheese",
+  "one more",
+  "separately or together?",
+  "tip",
+  "per cent",
+  "clever",
+  "look!"
+ ]
+},
+35:{
+ t:"Future: bude, koupím, pojedeme, upeču",
+ p:[
+  "she'll be sixty",
+  "party, celebration",
+  "to invite",
+  "surprise",
+  "doesn't know anything",
+  "garden",
+  "at our place",
+  "to come (by transport)",
+  "we'll go by train",
+  "to buy",
+  "flowers",
+  "to bake",
+  "chocolate",
+  "to send a message",
+  "that's not possible",
+  "do you have a moment?",
+  "at half past twelve"
+ ]
 }
 };

@@ -1148,5 +1148,205 @@ CEVIRI.en.K=[
   ["Which one is \"I'm going by tram\"?",["Jedu tramvají.","Jedu tramvaj.","Jedu s tramvají."]],
   ["Which one is \"I go by metro (every day)\"?",["Jezdím metrem.","Jezdím metro.","Jedu metro."]]
  ]
+},
+{
+ d:31,
+ t:"Polite requests: Máte chvilku? Můžete mi pomoct? Chtěla bych…",
+ what:"Start a polite request with Máte chvilku? (Do you have a moment?), then Můžete mi pomoct? (Can you help me?). Say what you want with chtěl / chtěla bych (I would like). An imperative with prosím is polite: Počkejte, prosím.",
+ rows:[
+  ["máte chvilku?","","do you have a moment?"],
+  ["můžete mi pomoct?","moct + infinitive","can you help me?"],
+  ["chtěl bych","man","I'd like"],
+  ["chtěla bych","woman","I'd like"],
+  ["ukažte · počkejte","imperative (vy)","show · wait"],
+  ["od osmi do pěti","od … do …","from eight to five"]
+ ],
+ cmp:"Like English \"I would like…\": Chtěla bych… \"chci\" (I want) is more direct.",
+ tips:[
+  "To start a request: Máte chvilku?",
+  "chtěl / chtěla bych + infinitive: Chtěl bych jít zítra.",
+  "Imperative + prosím is polite: Počkejte, prosím."
+ ],
+ err:"Saying \"Chci bych\". Correct: chtěla bych (woman), chtěl bych (man).",
+ ex:[
+  ["Máte chvilku? – Ano, mám chvilku.","Do you have a moment? – Yes, I do."],
+  ["Můžete mi pomoct? – Ano, můžu vám pomoct.","Can you help me? – Yes, I can help you."],
+  ["Jaká je vaše adresa? – Moje adresa je Mánesova dvacet.","What's your address? – My address is Mánesova twenty."]
+ ],
+ more:[
+  {
+   h:"otevřeno, zavřeno",
+   p:"Signs on doors: otevřeno (open), zavřeno (closed). Opening hours with od … do …: od osmi do pěti.",
+   ex:[
+    ["Na úřadě je otevřeno od osmi do pěti.","The office is open from eight to five."],
+    ["V neděli je zavřeno.","It's closed on Sunday."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"Can you help me?\"",["Můžete mi pomoct?","Můžu vám pomoct?","Můžete pomoct?"]],
+  ["Which one is \"I'd like\" (woman)?",["Chtěla bych","Chtěl bych","Chci bych"]]
+ ]
+},
+{
+ d:32,
+ t:"Past tense: byl / byla jsem · dělal / dělala jste?",
+ what:"The past tense uses the -l form of the verb plus být: byl jsem (man), byla jsem (woman). Question: Co jste dělal? Co jste dělala? In the third person být drops: Jakub zapomněl telefon.",
+ rows:[
+  ["já jsem byl / byla","I","I was"],
+  ["ty jsi byl / byla","you","you were"],
+  ["on byl · ona byla","he · she","he was · she was"],
+  ["my jsme byli","we","we were"],
+  ["vy jste byl / byla","you (polite)","you were"],
+  ["oni byli","they","they were"],
+  ["dělat → dělal, dělala","-t → -l, -la","did"]
+ ],
+ cmp:"English past has one form for everyone; Czech changes for men and women: byl / byla.",
+ tips:[
+  "The infinitive -t becomes -l: dělat → dělal, hrát → hrál.",
+  "Women add -la: byla, dělala, vařila.",
+  "No jsem or jste in the third person: Jakub zapomněl telefon."
+ ],
+ err:"Saying \"Já byl jsem\". jsem comes second: Byl jsem doma. Já jsem byl doma.",
+ ex:[
+  [
+   "Co jste dělala o víkendu? – Byla jsem na vesnici. A vy? – Já jsem byl doma.",
+   "What did you do at the weekend? – I was in a village. And you? – I was at home."
+  ],
+  ["Řízek byl nádherný!","The schnitzel was wonderful!"],
+  ["Všichni jsme se smáli.","We all laughed."]
+ ],
+ more:[
+  {
+   h:"vlak mi ujel",
+   p:"\"I missed the train\" is \"the train ran away from me\": Vlak mi ujel.",
+   ex:[["Vlak mi ujel!","I missed the train!"],["Jakub zapomněl telefon.","Jakub forgot his phone."]]
+  }
+ ],
+ q:[
+  [
+   "Which one is \"I was in a village\" (woman)?",
+   ["Byla jsem na vesnici.","Byl jsem na vesnici.","Jsem byla na vesnici."]
+  ],
+  ["Which one is \"What did you do?\" (to a man)?",["Co jste dělal?","Co jste dělala?","Co jsi dělal?"]]
+ ]
+},
+{
+ d:33,
+ t:"Past tense 2: běžel / běžela · šel / šla · jel / jela",
+ what:"The past of verbs of movement: běžet → běžel, běžela; jít → šel, šla (irregular); jet → jel, jela. jsem and jsi come second: Běžela jsem deset kilometrů. Jak jsi jela domů?",
+ rows:[
+  ["běžet → běžel, běžela","to run","ran"],
+  ["jít → šel, šla","to go on foot (irregular)","went"],
+  ["jet → jel, jela","to go by transport","went"],
+  ["běžela jsem","woman, I","I ran"],
+  ["jel jsi?","man, you","did you go?"],
+  ["dokázala jsem to","dokázat","I made it"]
+ ],
+ cmp:"English has one \"went\"; Czech has šel (on foot) and jel (by transport).",
+ tips:[
+  "jít → šel, šla: a completely different stem.",
+  "Questions with ty: Kolik jsi běžela? Jak jsi jel?",
+  "mít radost = to be glad: Mám velkou radost."
+ ],
+ err:"Saying \"Jel jsem pěšky\". If you walked: Šel jsem pěšky.",
+ ex:[
+  [
+   "Kolik kilometrů jsi běžela? – Běžela jsem deset kilometrů. A ty?",
+   "How many kilometres did you run? – I ran ten kilometres. And you?"
+  ],
+  ["Jak jsi jela domů? – Jela jsem tramvají.","How did you get home? – I went by tram."],
+  ["Šla jsem pěšky.","I walked."]
+ ],
+ more:[
+  {
+   h:"rychle, pomalu",
+   p:"How? rychle (fast), pomalu (slowly).",
+   ex:[["Na startu jsem běžela rychle.","At the start I ran fast."],["Potom jsem běžela pomalu.","Then I ran slowly."]]
+  }
+ ],
+ q:[
+  ["Which one is \"I walked\" (woman)?",["Šla jsem pěšky.","Jela jsem pěšky.","Šel jsem pěšky."]],
+  ["Which one is \"Did you go by tram?\" (to a man)?",["Jel jsi tramvají?","Šel jsi tramvají?","Jela jsi tramvají?"]]
+ ]
+},
+{
+ d:34,
+ t:"Numbers and nouns: koruna, koruny, korun · hundreds and a thousand",
+ what:"After a number the noun takes one of three forms: 1 → koruna, 2–4 → koruny, 5 and more → korun. Hundreds: sto, dvě stě, tři sta, pět set. A thousand: tisíc.",
+ rows:[
+  ["jedna koruna","1","one crown"],
+  ["dvě koruny","2, 3, 4","two crowns"],
+  ["pět korun","5 and more","five crowns"],
+  ["sto · dvě stě","100 · 200","a hundred · two hundred"],
+  ["tři sta · čtyři sta","300 · 400","three hundred · four hundred"],
+  ["pět set · šest set","500 · 600","five hundred · six hundred"],
+  ["tisíc","1000","a thousand"]
+ ],
+ cmp:"English only has crown and crowns; Czech has three forms: koruna, koruny, korun.",
+ tips:[
+  "1: koruna, 2–4: koruny, 5 and more: korun (just like hodina, hodiny, hodin).",
+  "Hundreds: sto, dvě stě, tři sta, pět set.",
+  "Asking the price: Kolik to dělá?"
+ ],
+ err:"Saying \"pět koruny\". With 5 and more: pět korun.",
+ ex:[
+  ["Platíte zvlášť, nebo dohromady? – Zvlášť, prosím.","Are you paying separately or together? – Separately, please."],
+  ["Kolik to dělá? – Tři sta dvacet korun.","How much is it? – Three hundred and twenty crowns."],
+  ["Na zdraví!","Cheers!"]
+ ],
+ more:[
+  {
+   h:"spropitné",
+   p:"In a Czech pub the tip is usually about ten per cent: deset procent.",
+   ex:[
+    ["Spropitné je obvykle deset procent.","The tip is usually ten per cent."],
+    ["Tady máte dvě stě korun.","Here's two hundred crowns."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"five crowns\"?",["pět korun","pět koruny","pět koruna"]],
+  ["Which one is \"three hundred\"?",["tři sta","tři sto","tři set"]]
+ ]
+},
+{
+ d:35,
+ t:"Future: bude, koupím, pojedeme, upeču",
+ what:"The future works in two ways. být has its own future: bude oslava (there will be a party), bude jí šedesát (she will be sixty). Verbs for a completed action use their present form for the future: koupím (I'll buy), upeču (I'll bake), pojedeme (we'll go).",
+ rows:[
+  ["bude","být","will be"],
+  ["bude jí šedesát","","she'll be sixty"],
+  ["koupím · koupíme","koupit","I'll buy · we'll buy"],
+  ["upeču · upečeš","upéct","I'll bake · you'll bake"],
+  ["pojedeme vlakem","jet → pojedu","we'll go by train"],
+  ["přijedu","přijet","I'll come"]
+ ],
+ cmp:"English adds \"will\"; in Czech some verbs already mean the future in their present form: koupím = I'll buy.",
+ tips:[
+  "být: budu, budeš, bude, budeme.",
+  "koupit, upéct, přijet: the present form means the future.",
+  "jet → pojedu, pojedeme: I'll go, we'll go."
+ ],
+ err:"Saying \"Budu koupit\". Correct: Koupím.",
+ ex:[
+  ["Co koupíme? – Koupíme kytky.","What shall we buy? – We'll buy flowers."],
+  ["Jak tam pojedeme? – Pojedeme vlakem.","How will we get there? – We'll go by train."],
+  ["Máš chvilku? – Ano, mám chvilku.","Do you have a moment? – Yes, I do."]
+ ],
+ more:[
+  {
+   h:"to nejde",
+   p:"That's not possible: To nejde.",
+   ex:[
+    ["To nejde, v pátek je máma doma.","That won't work, Mum is at home on Friday."],
+    ["Pošlu ti zprávu.","I'll send you a message."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"We'll buy flowers\"?",["Koupíme kytky.","Budeme koupit kytky.","Koupím kytky."]],
+  ["Which one is \"We'll go by train\"?",["Pojedeme vlakem.","Jedeme vlak.","Pojedu vlakem."]]
+ ]
 }
 ];

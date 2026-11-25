@@ -710,5 +710,119 @@ const PSETS = [
   ["pokuta","","ceza"],
   ["ach ne","","eyvah"]
  ]
+},
+{
+ day:31,
+ t:"Kibar rica: Máte chvilku? Můžete mi pomoct? Chtěla bych…",
+ p:[
+  ["máte chvilku?","","bir dakikanız var mı?"],
+  ["můžete mi pomoct?","","bana yardım edebilir misiniz?"],
+  ["{g:chtěla|chtěl} bych","","isterdim"],
+  ["formulář","","form"],
+  ["úřad","","resmî daire"],
+  ["adresa","","adres"],
+  ["pas","","pasaport"],
+  ["zaměstnavatel","","işveren"],
+  ["razítko","","mühür, kaşe"],
+  ["podepsat","","imzalamak"],
+  ["datum","","tarih"],
+  ["ukažte","","gösterin"],
+  ["počkejte, prosím","","bekleyin lütfen"],
+  ["otevřeno, zavřeno","","açık, kapalı"],
+  ["od osmi do pěti","","sekizden beşe"],
+  ["přesnost","","dakiklik"],
+  ["to jsme my","","o biziz"]
+ ]
+},
+{
+ day:32,
+ t:"Geçmiş zaman: byl / byla jsem · dělal / dělala jste?",
+ p:[
+  ["{g:byla|byl} jsem","","…dım, …daydım"],
+  ["{g:dělala|dělal} jste?","","ne yaptınız?"],
+  ["o víkendu","","hafta sonu"],
+  ["vesnice","","köy"],
+  ["host","","misafir"],
+  ["řízek","","şnitzel"],
+  ["bramborový salát","","patates salatası"],
+  ["smát se","","gülmek"],
+  ["všichni","","herkes, hepimiz"],
+  ["velmi","","çok"],
+  ["nádherný","","harika, çok güzel"],
+  ["šťastný","","mutlu"],
+  ["najít","","bulmak"],
+  ["dostat","","almak (birinden)"],
+  ["zapomenout","","unutmak"],
+  ["průvodčí","","kondüktör"],
+  ["vlak mi ujel","","treni kaçırdım"]
+ ]
+},
+{
+ day:33,
+ t:"Geçmiş zaman 2: běžel / běžela · šel / šla · jel / jela",
+ p:[
+  ["běžet","","koşmak"],
+  ["závod","","yarış"],
+  ["půlmaraton","","yarı maraton"],
+  ["kilometr","","kilometre"],
+  ["start, cíl","","başlangıç, bitiş"],
+  ["rychle, pomalu","","hızlı, yavaş"],
+  ["medaile","","madalya"],
+  ["boty","","ayakkabı"],
+  ["trénovat","","antrenman yapmak"],
+  ["{g:šla|šel} jsem","","gittim (yürüyerek)"],
+  ["{g:jela|jel} jsem","","gittim (araçla)"],
+  ["poprvé","","ilk kez"],
+  ["dokázat","","başarmak"],
+  ["mám radost","","seviniyorum"],
+  ["{g:hrdá|hrdý}","","gururlu"]
+ ]
+},
+{
+ day:34,
+ t:"Sayı ve isim: koruna, koruny, korun · yüzler ve bin",
+ p:[
+  ["hospoda","","birahane"],
+  ["točené pivo","","fıçı bira"],
+  ["na zdraví!","","şerefe!"],
+  ["dražší","","daha pahalı"],
+  ["čárka","","çizgi"],
+  ["tácek","","bardak altlığı"],
+  ["spočítat","","hesaplamak, saymak"],
+  ["zaplatit","","ödemek"],
+  ["dvě stě, pět set","","iki yüz, beş yüz"],
+  ["tisíc","","bin"],
+  ["utopenec","","turşu sosis"],
+  ["nakládaný hermelín","","marine edilmiş peynir"],
+  ["ještě jedno","","bir tane daha"],
+  ["zvlášť, nebo dohromady?","","ayrı mı, birlikte mi?"],
+  ["spropitné","","bahşiş"],
+  ["procento","","yüzde"],
+  ["chytrý","","akıllı"],
+  ["podívejte!","","bakın!"]
+ ]
+},
+{
+ day:35,
+ t:"Gelecek zaman: bude, koupím, pojedeme, upeču",
+ p:[
+  ["bude jí šedesát","","altmış yaşına girecek"],
+  ["oslava","","kutlama, parti"],
+  ["pozvat","","davet etmek"],
+  ["překvapení","","sürpriz"],
+  ["nic neví","","hiçbir şey bilmiyor"],
+  ["zahrada","","bahçe"],
+  ["u nás","","bizde, bizim evde"],
+  ["přijet","","gelmek (araçla)"],
+  ["pojedeme vlakem","","trenle gideceğiz"],
+  ["koupit","","satın almak"],
+  ["kytky","","çiçekler"],
+  ["upéct","","fırında pişirmek"],
+  ["čokoládový","","çikolatalı"],
+  ["poslat zprávu","","mesaj göndermek"],
+  ["to nejde","","olmaz"],
+  ["máš chvilku?","","bir dakikan var mı?"],
+  ["v půl jedné","","on iki buçukta"]
+ ]
 }
 ];

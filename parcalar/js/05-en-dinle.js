@@ -540,6 +540,96 @@ g30:{
   ["How does he get home?",["Nočním autobusem nebo tramvají.","Autem.","Na kole."]],
   ["What does he sometimes not have?",["Klíče.","Jízdenku.","Telefon."]]
  ]
+},
+g31:{
+ ttr:"Punctuality matters",
+ scene:"Mr Dvořák talks about how the studio works.",
+ lines:[
+  "I'm the boss and I like punctuality.",
+  "The studio is open from eight to five.",
+  "I'm always here at eight.",
+  "I don't like lateness.",
+  "On Saturday and Sunday it's closed.",
+  "But sometimes I'm here on Saturday too!"
+ ],
+ words:["punctuality","open, closed","from eight to five","boss","late","always"],
+ q:[
+  ["When is the studio open?",["Od osmi do pěti.","Celý den.","Jenom ráno."]],
+  ["What time is Mr Dvořák at the studio every day?",["V osm.","V devět.","V deset."]],
+  ["What is the studio like at the weekend?",["Je zavřeno.","Je otevřeno.","Je plný."]]
+ ]
+},
+g32:{
+ ttr:"I missed the train",
+ scene:"Paní Věra talks about her weekend.",
+ lines:[
+  "On Saturday I was in a village at my sister's.",
+  "In the morning I missed the train!",
+  "I waited an hour at the station.",
+  "My sister made schnitzel and potato salad.",
+  "We were all there and we laughed.",
+  "I was very happy."
+ ],
+ words:["I missed the train","village","schnitzel","potato salad","to laugh","happy"],
+ q:[
+  ["Where was Paní Věra on Saturday?",["Na vesnici.","V Praze.","Doma."]],
+  ["What happened in the morning?",["Vlak jí ujel.","Zapomněla telefon.","Byla nemocná."]],
+  ["What did her sister cook?",["Řízek a bramborový salát.","Svíčkovou.","Knedlíky."]]
+ ]
+},
+g33:{
+ ttr:"My first half marathon",
+ scene:"Klára talks about her first half marathon.",
+ lines:[
+  "Yesterday I ran a half marathon for the first time.",
+  "In the morning I walked to the start.",
+  "I had new shoes.",
+  "At the start I ran fast.",
+  "Now my legs hurt, but I made it.",
+  "I've got a medal and I'm proud!"
+ ],
+ words:["to run","for the first time","shoes","start, finish","to make it","medal"],
+ q:[
+  ["When did Klára run?",["Včera.","Dnes.","V neděli."]],
+  ["How did she get to the start?",["Pěšky.","Tramvají.","Na kole."]],
+  ["What was new?",["Boty.","Medaile.","Bunda."]]
+ ]
+},
+g34:{
+ ttr:"My pub",
+ scene:"Petr talks about his favourite pub.",
+ lines:[
+  "On Fridays I go to the pub with friends.",
+  "Draught beer costs fifty crowns there.",
+  "I always have two beers and a pickled sausage.",
+  "I go to the pub by bike.",
+  "In a café beer is more expensive.",
+  "On Saturday I paid five hundred crowns there!"
+ ],
+ words:["pub","draught beer","tally mark","beer mat","more expensive","to pay"],
+ q:[
+  ["Where does Petr go on Fridays?",["Do hospody.","Do kina.","Do posilovny."]],
+  ["How much is a beer?",["Padesát korun.","Sto korun.","Dvacet korun."]],
+  ["How much did he pay on Saturday?",["Pět set korun.","Dvě stě korun.","Tisíc korun."]]
+ ]
+},
+g35:{
+ ttr:"A party for Mum",
+ scene:"Klára talks about her mum's party.",
+ lines:[
+  "My mum's birthday is on Saturday.",
+  "She'll be sixty and there'll be a party.",
+  "I'll invite the family and friends.",
+  "I'll bake a chocolate cake.",
+  "Jakub will buy flowers.",
+  "Mum doesn't know anything; it's a surprise!"
+ ],
+ words:["party","to invite","to bake","chocolate","surprise","doesn't know anything"],
+ q:[
+  ["When is her mum's birthday?",["V sobotu.","V neděli.","V pátek."]],
+  ["What will Klára do?",["Upeče dort.","Koupí kytky.","Pošle zprávu."]],
+  ["What will Jakub buy?",["Kytky.","Dort.","Čokoládu."]]
+ ]
 }
 };
 CEVIRI.en.KADRO={
