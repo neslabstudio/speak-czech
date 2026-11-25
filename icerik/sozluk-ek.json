@@ -774,6 +774,7 @@
     "dobrý": {"tr":"iyi (dobrý den: iyi günler)","en":"good (dobrý den: hello)","lemma":null,"durum":"taslak"},
     "kde": {"tr":"nerede","en":"where","lemma":null,"durum":"taslak"},
     "kdo": {"tr":"kim","en":"who","lemma":null,"durum":"taslak"},
-    "v": {"tr":"-de, -da; içinde (v parku: parkta)","en":"in, at (v parku: in the park)","lemma":null,"durum":"taslak"}
+    "v": {"tr":"-de, -da; içinde (v parku: parkta)","en":"in, at (v parku: in the park)","lemma":null,"durum":"taslak"},
+    "hezké": {"tr":"güzel (nötr; to je hezké: bu güzel)","en":"nice (neuter; to je hezké: that's nice)","lemma":"hezký","durum":"taslak"}
   }
 }

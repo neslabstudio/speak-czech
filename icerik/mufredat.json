@@ -655,22 +655,22 @@
      "en": "Mrs Nováková"
     },
     "scene": {
-     "tr": "Nováková Hanım kendini ve yeni komşusunu anlatıyor.",
-     "en": "Mrs Nováková talks about herself and her new neighbour."
+     "tr": "Nováková Hanım kendini, köpeğini ve yeni komşusunu anlatıyor.",
+     "en": "Mrs Nováková talks about herself, her dog and her new neighbour."
     },
     "seconds": 30,
     "lines": [
      {
       "speaker": "N",
-      "cs": "Jmenuji se Nováková. Jsem z Prahy.",
-      "tr": "Benim adım Nováková. Praglıyım.",
-      "en": "My name is Nováková. I'm from Prague."
+      "cs": "Dobrý den! Jmenuji se Nováková.",
+      "tr": "İyi günler! Benim adım Nováková.",
+      "en": "Hello! My name is Nováková."
      },
      {
       "speaker": "N",
-      "cs": "Já bydlím dole.",
-      "tr": "Ben aşağıda oturuyorum.",
-      "en": "I live downstairs."
+      "cs": "Jsem z Prahy a bydlím dole.",
+      "tr": "Praglıyım ve aşağıda oturuyorum.",
+      "en": "I'm from Prague and I live downstairs."
      },
      {
       "speaker": "N",
@@ -680,15 +680,15 @@
      },
      {
       "speaker": "N",
-      "cs": "Nahoře bydlí {nová sousedka|nový soused}.",
-      "tr": "Yukarıda yeni bir komşu oturuyor.",
-      "en": "A new neighbour lives upstairs."
+      "cs": "Nahoře bydlí {moje nová sousedka|můj nový soused}.",
+      "tr": "Yukarıda yeni komşum oturuyor.",
+      "en": "My new neighbour lives upstairs."
      },
      {
       "speaker": "N",
-      "cs": "Jmenuje se {A}. Je z Kanady.",
-      "tr": "Adı {A}. Kanadalı.",
-      "en": "The name is {A}. From Canada."
+      "cs": "Jmenuje se {A} a je z Kanady.",
+      "tr": "Adı {A}, Kanadalı.",
+      "en": "{Her|His} name is {A}, and {she|he} is from Canada."
      },
      {
       "speaker": "N",
@@ -724,9 +724,9 @@
       "en": "dog"
      },
      {
-      "cs": "trochu",
-      "tr": "biraz",
-      "en": "a little"
+      "cs": "můj / moje",
+      "tr": "benim",
+      "en": "my"
      }
     ],
     "questions": [
@@ -1401,46 +1401,46 @@
      "en": "My name is Tomáš"
     },
     "scene": {
-     "tr": "Tomáš kendini ve ofisi anlatıyor.",
-     "en": "Tomáš talks about himself and the studio."
+     "tr": "Tomáš kendini, işini ve yeni iş arkadaşını anlatıyor.",
+     "en": "Tomáš talks about himself, his work and his new colleague."
     },
     "seconds": 30,
     "lines": [
      {
       "speaker": "T",
-      "cs": "Jmenuji se Tomáš a jsem architekt.",
-      "tr": "Benim adım Tomáš, mimarım.",
-      "en": "My name is Tomáš and I'm an architect."
+      "cs": "Jmenuji se Tomáš a jsem z Prahy.",
+      "tr": "Benim adım Tomáš, Praglıyım.",
+      "en": "My name is Tomáš and I'm from Prague."
      },
      {
       "speaker": "T",
-      "cs": "Pracuji v ateliéru a dělám makety.",
-      "tr": "Ofiste çalışıyorum ve maket yapıyorum.",
-      "en": "I work at the studio and I make models."
+      "cs": "Jsem architekt, ale dělám makety.",
+      "tr": "Mimarım ama maket yapıyorum.",
+      "en": "I'm an architect, but I make models."
      },
      {
       "speaker": "T",
-      "cs": "Pan Dvořák je šéf.",
-      "tr": "Dvořák Bey şef.",
-      "en": "Mr Dvořák is the boss."
+      "cs": "Pracuji v ateliéru. Pan Dvořák je můj šéf.",
+      "tr": "Ofiste çalışıyorum. Dvořák Bey benim şefim.",
+      "en": "I work at the studio. Mr Dvořák is my boss."
      },
      {
       "speaker": "T",
-      "cs": "{A} je {nová kolegyně|nový kolega}.",
-      "tr": "{A} yeni iş arkadaşımız.",
-      "en": "{A} is our new colleague."
+      "cs": "V ateliéru je {nová kolegyně|nový kolega}.",
+      "tr": "Ofiste yeni bir iş arkadaşı var.",
+      "en": "There is a new colleague at the studio."
      },
      {
       "speaker": "T",
-      "cs": "{Ona|On} je taky {architektka|architekt}.",
-      "tr": "O da mimar.",
-      "en": "{She|He} is an architect too."
+      "cs": "Jmenuje se {A} a je z Kanady.",
+      "tr": "Adı {A}, Kanadalı.",
+      "en": "{Her|His} name is {A}, and {she|he} is from Canada."
      },
      {
       "speaker": "T",
-      "cs": "My jsme kolegové.",
-      "tr": "Biz iş arkadaşıyız.",
-      "en": "We are colleagues."
+      "cs": "{Ona|On} je taky {architektka|architekt}. My jsme kolegové.",
+      "tr": "O da mimar. Biz iş arkadaşıyız.",
+      "en": "{She|He} is an architect too. We are colleagues."
      }
     ],
     "words": [
@@ -1497,12 +1497,12 @@
       "answer": 0
      },
      {
-      "tr": "Tomáš ve {A}…",
-      "en": "Tomáš and {A} are…",
+      "tr": "Tomáš nereli?",
+      "en": "Where is Tomáš from?",
       "options": [
-       "kolegové.",
-       "sousedé.",
-       "šéf."
+       "Z Prahy.",
+       "Z Kanady.",
+       "Z ateliéru."
       ],
       "answer": 0
      }
@@ -2127,46 +2127,46 @@
      "en": "My name is Jakub"
     },
     "scene": {
-     "tr": "Jakub daireyi anlatıyor.",
-     "en": "Jakub talks about the flat."
+     "tr": "Jakub evini ve yeni ev arkadaşını anlatıyor.",
+     "en": "Jakub talks about his flat and his new flatmate."
     },
-    "seconds": 25,
+    "seconds": 30,
     "lines": [
      {
       "speaker": "J",
-      "cs": "Jmenuji se Jakub a bydlím tady.",
-      "tr": "Benim adım Jakub, burada oturuyorum.",
-      "en": "My name is Jakub and I live here."
+      "cs": "Ahoj! Jmenuji se Jakub a bydlím tady.",
+      "tr": "Merhaba! Benim adım Jakub, burada oturuyorum.",
+      "en": "Hi! My name is Jakub and I live here."
      },
      {
       "speaker": "J",
-      "cs": "Byt je velký a hezký.",
-      "tr": "Daire büyük ve güzel.",
-      "en": "The flat is big and nice."
+      "cs": "Můj byt je velký a hezký.",
+      "tr": "Dairem büyük ve güzel.",
+      "en": "My flat is big and nice."
      },
      {
       "speaker": "J",
-      "cs": "Kuchyně je malá.",
-      "tr": "Mutfak küçük.",
-      "en": "The kitchen is small."
+      "cs": "Kuchyně je malá, ale hezká.",
+      "tr": "Mutfak küçük ama güzel.",
+      "en": "The kitchen is small, but nice."
      },
      {
       "speaker": "J",
-      "cs": "Ložnice je tam. Postel je nová.",
-      "tr": "Yatak odası orada. Yatak yeni.",
-      "en": "The bedroom is there. The bed is new."
+      "cs": "Můj pokoj je malý, ale okno je velké.",
+      "tr": "Odam küçük ama penceresi büyük.",
+      "en": "My room is small, but the window is big."
      },
      {
       "speaker": "J",
-      "cs": "Ten pokoj je velký.",
-      "tr": "Bu oda büyük.",
-      "en": "This room is big."
+      "cs": "Ložnice je velká a postel je nová.",
+      "tr": "Yatak odası büyük, yatak da yeni.",
+      "en": "The bedroom is big and the bed is new."
      },
      {
       "speaker": "J",
-      "cs": "Tady bydlí taky {A}.",
-      "tr": "{A} da burada oturuyor.",
-      "en": "{A} lives here too."
+      "cs": "Tady bydlí taky {A}. {Ona|On} je z Kanady.",
+      "tr": "{A} da burada oturuyor. O Kanadalı.",
+      "en": "{A} lives here too. {She|He} is from Canada."
      }
     ],
     "words": [
@@ -2179,6 +2179,11 @@
       "cs": "kuchyně",
       "tr": "mutfak",
       "en": "kitchen"
+     },
+     {
+      "cs": "pokoj",
+      "tr": "oda",
+      "en": "room"
      },
      {
       "cs": "ložnice",
@@ -2194,11 +2199,6 @@
       "cs": "velký, malý",
       "tr": "büyük, küçük",
       "en": "big, small"
-     },
-     {
-      "cs": "tady, tam",
-      "tr": "burada, orada",
-      "en": "here, there"
      }
     ],
     "questions": [
@@ -2206,28 +2206,28 @@
       "tr": "Mutfak nasıl?",
       "en": "What is the kitchen like?",
       "options": [
-       "Malá.",
+       "Malá, ale hezká.",
        "Velká.",
        "Nová."
       ],
       "answer": 0
      },
      {
-      "tr": "Ne yeni?",
-      "en": "What is new?",
+      "tr": "Jakub'un odası nasıl?",
+      "en": "What is Jakub's room like?",
       "options": [
-       "Postel.",
-       "Kuchyně.",
-       "Byt."
+       "Malý, ale okno je velké.",
+       "Velký a hezký.",
+       "Nový."
       ],
       "answer": 0
      },
      {
-      "tr": "Burada kim oturuyor?",
-      "en": "Who lives here?",
+      "tr": "Burada başka kim oturuyor?",
+      "en": "Who else lives here?",
       "options": [
-       "Jakub a {A}.",
-       "Jakub a paní Nováková.",
+       "{A}.",
+       "Paní Nováková.",
        "Tomáš."
       ],
       "answer": 0
@@ -2846,46 +2846,46 @@
      "en": "My name is Petr"
     },
     "scene": {
-     "tr": "Öğretmen Petr kursu ve yeni öğrenciyi anlatıyor.",
-     "en": "Petr, the teacher, talks about the course and a new student."
+     "tr": "Öğretmen Petr kendi gününü ve yeni öğrencisini anlatıyor.",
+     "en": "Petr, the teacher, talks about his day and his new student."
     },
-    "seconds": 30,
+    "seconds": 35,
     "lines": [
      {
       "speaker": "P",
-      "cs": "Jmenuji se Petr a jsem učitel.",
-      "tr": "Benim adım Petr, öğretmenim.",
-      "en": "My name is Petr and I'm a teacher."
+      "cs": "Dobré ráno! Jmenuji se Petr a jsem učitel.",
+      "tr": "Günaydın! Benim adım Petr, öğretmenim.",
+      "en": "Good morning! My name is Petr and I'm a teacher."
      },
      {
       "speaker": "P",
-      "cs": "Kurz je každý den ráno.",
-      "tr": "Kurs her gün sabah.",
-      "en": "The course is every morning."
+      "cs": "Můj kurz je každý den ráno.",
+      "tr": "Kursum her gün sabah.",
+      "en": "My course is every morning."
      },
      {
       "speaker": "P",
-      "cs": "{A} je {studentka|student}.",
-      "tr": "{A} öğrenci.",
-      "en": "{A} is a student."
-     },
-     {
-      "speaker": "P",
-      "cs": "Ráno běhá v parku.",
-      "tr": "Sabah parkta koşuyor.",
-      "en": "In the morning, {A} runs in the park."
-     },
-     {
-      "speaker": "P",
-      "cs": "Večer cvičí doma.",
-      "tr": "Akşam evde spor yapıyor.",
-      "en": "In the evening, {A} exercises at home."
-     },
-     {
-      "speaker": "P",
-      "cs": "Já ráno čtu a večer poslouchám hudbu.",
-      "tr": "Ben sabah okuyorum, akşam müzik dinliyorum.",
+      "cs": "Ráno čtu a večer poslouchám hudbu.",
+      "tr": "Sabah okuyorum, akşam müzik dinliyorum.",
       "en": "I read in the morning and listen to music in the evening."
+     },
+     {
+      "speaker": "P",
+      "cs": "{A} je {moje studentka|můj student}.",
+      "tr": "{A} benim öğrencim.",
+      "en": "{A} is my student."
+     },
+     {
+      "speaker": "P",
+      "cs": "{Ona|On} ráno běhá v parku. Večer cvičí doma.",
+      "tr": "Sabah parkta koşuyor. Akşam evde spor yapıyor.",
+      "en": "{She|He} runs in the park in the morning. In the evening {she|he} exercises at home."
+     },
+     {
+      "speaker": "P",
+      "cs": "{A} mluví česky každý den. To je hezké!",
+      "tr": "{A} her gün Çekçe konuşuyor. Bu güzel!",
+      "en": "{A} speaks Czech every day. That's nice!"
      }
     ],
     "words": [
@@ -3588,46 +3588,46 @@
      "en": "My name is Věra"
     },
     "scene": {
-     "tr": "Kasiyer Věra dükkânı ve fiyatları anlatıyor.",
-     "en": "Věra, the cashier, talks about the shop and the prices."
+     "tr": "Kasiyer Věra dükkânını ve bir müşterisini anlatıyor.",
+     "en": "Věra, the cashier, talks about her shop and a customer."
     },
-    "seconds": 30,
+    "seconds": 35,
     "lines": [
      {
       "speaker": "V",
-      "cs": "Dobrý den. Jmenuji se Věra.",
-      "tr": "İyi günler. Benim adım Věra.",
-      "en": "Hello. My name is Věra."
+      "cs": "Dobrý den! Jmenuji se Věra.",
+      "tr": "İyi günler! Benim adım Věra.",
+      "en": "Hello! My name is Věra."
      },
      {
       "speaker": "V",
-      "cs": "Máme chleba, rohlíky a vejce.",
-      "tr": "Ekmek, rohlík ve yumurta var.",
-      "en": "We have bread, rohlíky and eggs."
+      "cs": "Máme chleba, rohlíky, vejce a jablka.",
+      "tr": "Ekmek, rohlík, yumurta ve elma var.",
+      "en": "We have bread, rohlíky, eggs and apples."
      },
      {
       "speaker": "V",
-      "cs": "Ale sýr nemáme.",
-      "tr": "Ama peynir yok.",
-      "en": "But we don't have cheese."
+      "cs": "Ale sýr nemáme. Promiňte!",
+      "tr": "Ama peynirimiz yok. Kusura bakmayın!",
+      "en": "But we don't have cheese. Sorry!"
      },
      {
       "speaker": "V",
-      "cs": "Rohlík stojí tři koruny.",
-      "tr": "Rohlík üç kron.",
-      "en": "A rohlík costs three crowns."
-     },
-     {
-      "speaker": "V",
-      "cs": "Jablko stojí pět korun.",
-      "tr": "Elma beş kron.",
-      "en": "An apple costs five crowns."
+      "cs": "Rohlík stojí tři koruny a jablko pět korun.",
+      "tr": "Rohlík üç kron, elma beş kron.",
+      "en": "A rohlík costs three crowns and an apple five."
      },
      {
       "speaker": "V",
       "cs": "Jedno vejce stojí šest korun.",
       "tr": "Bir yumurta altı kron.",
       "en": "One egg costs six crowns."
+     },
+     {
+      "speaker": "V",
+      "cs": "Večer tady je {A}. Je z Kanady a mluví trochu česky.",
+      "tr": "Akşam {A} geliyor. Kanadalı, biraz Çekçe konuşuyor.",
+      "en": "In the evening {A} comes in. {She|He} is from Canada and speaks a little Czech."
      }
     ],
     "words": [

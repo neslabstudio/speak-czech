@@ -1843,13 +1843,13 @@ const DINLE=[
  sec:30,
  title:"Paní Nováková",
  ttr:"Nováková Hanım",
- scene:"Nováková Hanım kendini ve yeni komşusunu anlatıyor.",
+ scene:"Nováková Hanım kendini, köpeğini ve yeni komşusunu anlatıyor.",
  lines:[
-  ["novakova","Jmenuji se Nováková. Jsem z Prahy.","Benim adım Nováková. Praglıyım."],
-  ["novakova","Já bydlím dole.","Ben aşağıda oturuyorum."],
+  ["novakova","Dobrý den! Jmenuji se Nováková.","İyi günler! Benim adım Nováková."],
+  ["novakova","Jsem z Prahy a bydlím dole.","Praglıyım ve aşağıda oturuyorum."],
   ["novakova","Můj pes se jmenuje Bobík.","Köpeğimin adı Bobík."],
-  ["novakova","Nahoře bydlí {g:nová sousedka|nový soused}.","Yukarıda yeni bir komşu oturuyor."],
-  ["novakova","Jmenuje se {A}. Je z Kanady.","Adı {A}. Kanadalı."],
+  ["novakova","Nahoře bydlí {g:moje nová sousedka|můj nový soused}.","Yukarıda yeni komşum oturuyor."],
+  ["novakova","Jmenuje se {A} a je z Kanady.","Adı {A}, Kanadalı."],
   ["novakova","{A} mluví trochu česky.","{A} biraz Çekçe konuşuyor."]
  ],
  words:[
@@ -1858,7 +1858,7 @@ const DINLE=[
   ["nahoře, dole","yukarıda, aşağıda"],
   ["soused / sousedka","komşu"],
   ["pes","köpek"],
-  ["trochu","biraz"]
+  ["můj / moje","benim"]
  ],
  q:[
   ["Nováková Hanım nerede oturuyor?",["Dole.","Nahoře.","Z Kanady."]],
@@ -1872,14 +1872,14 @@ const DINLE=[
  sec:30,
  title:"Jmenuji se Tomáš",
  ttr:"Benim adım Tomáš",
- scene:"Tomáš kendini ve ofisi anlatıyor.",
+ scene:"Tomáš kendini, işini ve yeni iş arkadaşını anlatıyor.",
  lines:[
-  ["tomas","Jmenuji se Tomáš a jsem architekt.","Benim adım Tomáš, mimarım."],
-  ["tomas","Pracuji v ateliéru a dělám makety.","Ofiste çalışıyorum ve maket yapıyorum."],
-  ["tomas","Pan Dvořák je šéf.","Dvořák Bey şef."],
-  ["tomas","{A} je {g:nová kolegyně|nový kolega}.","{A} yeni iş arkadaşımız."],
-  ["tomas","{g:Ona|On} je taky {g:architektka|architekt}.","O da mimar."],
-  ["tomas","My jsme kolegové.","Biz iş arkadaşıyız."]
+  ["tomas","Jmenuji se Tomáš a jsem z Prahy.","Benim adım Tomáš, Praglıyım."],
+  ["tomas","Jsem architekt, ale dělám makety.","Mimarım ama maket yapıyorum."],
+  ["tomas","Pracuji v ateliéru. Pan Dvořák je můj šéf.","Ofiste çalışıyorum. Dvořák Bey benim şefim."],
+  ["tomas","V ateliéru je {g:nová kolegyně|nový kolega}.","Ofiste yeni bir iş arkadaşı var."],
+  ["tomas","Jmenuje se {A} a je z Kanady.","Adı {A}, Kanadalı."],
+  ["tomas","{g:Ona|On} je taky {g:architektka|architekt}. My jsme kolegové.","O da mimar. Biz iş arkadaşıyız."]
  ],
  words:[
   ["architekt / architektka","mimar"],
@@ -1892,52 +1892,52 @@ const DINLE=[
  q:[
   ["Tomáš ne yapıyor?",["Dělá makety.","Je šéf.","Bydlí nahoře."]],
   ["Şef kim?",["Pan Dvořák.","Tomáš.","{A}."]],
-  ["Tomáš ve {A}…",["kolegové.","sousedé.","šéf."]]
+  ["Tomáš nereli?",["Z Prahy.","Z Kanady.","Z ateliéru."]]
  ]
 },
 {
  id:"g3",
  day:3,
- sec:25,
+ sec:30,
  title:"Jmenuji se Jakub",
  ttr:"Benim adım Jakub",
- scene:"Jakub daireyi anlatıyor.",
+ scene:"Jakub evini ve yeni ev arkadaşını anlatıyor.",
  lines:[
-  ["jakub","Jmenuji se Jakub a bydlím tady.","Benim adım Jakub, burada oturuyorum."],
-  ["jakub","Byt je velký a hezký.","Daire büyük ve güzel."],
-  ["jakub","Kuchyně je malá.","Mutfak küçük."],
-  ["jakub","Ložnice je tam. Postel je nová.","Yatak odası orada. Yatak yeni."],
-  ["jakub","Ten pokoj je velký.","Bu oda büyük."],
-  ["jakub","Tady bydlí taky {A}.","{A} da burada oturuyor."]
+  ["jakub","Ahoj! Jmenuji se Jakub a bydlím tady.","Merhaba! Benim adım Jakub, burada oturuyorum."],
+  ["jakub","Můj byt je velký a hezký.","Dairem büyük ve güzel."],
+  ["jakub","Kuchyně je malá, ale hezká.","Mutfak küçük ama güzel."],
+  ["jakub","Můj pokoj je malý, ale okno je velké.","Odam küçük ama penceresi büyük."],
+  ["jakub","Ložnice je velká a postel je nová.","Yatak odası büyük, yatak da yeni."],
+  ["jakub","Tady bydlí taky {A}. {g:Ona|On} je z Kanady.","{A} da burada oturuyor. O Kanadalı."]
  ],
  words:[
   ["byt","daire"],
   ["kuchyně","mutfak"],
+  ["pokoj","oda"],
   ["ložnice","yatak odası"],
   ["postel","yatak"],
-  ["velký, malý","büyük, küçük"],
-  ["tady, tam","burada, orada"]
+  ["velký, malý","büyük, küçük"]
  ],
  q:[
-  ["Mutfak nasıl?",["Malá.","Velká.","Nová."]],
-  ["Ne yeni?",["Postel.","Kuchyně.","Byt."]],
-  ["Burada kim oturuyor?",["Jakub a {A}.","Jakub a paní Nováková.","Tomáš."]]
+  ["Mutfak nasıl?",["Malá, ale hezká.","Velká.","Nová."]],
+  ["Jakub'un odası nasıl?",["Malý, ale okno je velké.","Velký a hezký.","Nový."]],
+  ["Burada başka kim oturuyor?",["{A}.","Paní Nováková.","Tomáš."]]
  ]
 },
 {
  id:"g4",
  day:4,
- sec:30,
+ sec:35,
  title:"Jmenuji se Petr",
  ttr:"Benim adım Petr",
- scene:"Öğretmen Petr kursu ve yeni öğrenciyi anlatıyor.",
+ scene:"Öğretmen Petr kendi gününü ve yeni öğrencisini anlatıyor.",
  lines:[
-  ["petr","Jmenuji se Petr a jsem učitel.","Benim adım Petr, öğretmenim."],
-  ["petr","Kurz je každý den ráno.","Kurs her gün sabah."],
-  ["petr","{A} je {g:studentka|student}.","{A} öğrenci."],
-  ["petr","Ráno běhá v parku.","Sabah parkta koşuyor."],
-  ["petr","Večer cvičí doma.","Akşam evde spor yapıyor."],
-  ["petr","Já ráno čtu a večer poslouchám hudbu.","Ben sabah okuyorum, akşam müzik dinliyorum."]
+  ["petr","Dobré ráno! Jmenuji se Petr a jsem učitel.","Günaydın! Benim adım Petr, öğretmenim."],
+  ["petr","Můj kurz je každý den ráno.","Kursum her gün sabah."],
+  ["petr","Ráno čtu a večer poslouchám hudbu.","Sabah okuyorum, akşam müzik dinliyorum."],
+  ["petr","{A} je {g:moje studentka|můj student}.","{A} benim öğrencim."],
+  ["petr","{g:Ona|On} ráno běhá v parku. Večer cvičí doma.","Sabah parkta koşuyor. Akşam evde spor yapıyor."],
+  ["petr","{A} mluví česky každý den. To je hezké!","{A} her gün Çekçe konuşuyor. Bu güzel!"]
  ],
  words:[
   ["učitel / učitelka","öğretmen"],
@@ -1956,17 +1956,21 @@ const DINLE=[
 {
  id:"g5",
  day:5,
- sec:30,
+ sec:35,
  title:"Jmenuji se Věra",
  ttr:"Benim adım Věra",
- scene:"Kasiyer Věra dükkânı ve fiyatları anlatıyor.",
+ scene:"Kasiyer Věra dükkânını ve bir müşterisini anlatıyor.",
  lines:[
-  ["vera","Dobrý den. Jmenuji se Věra.","İyi günler. Benim adım Věra."],
-  ["vera","Máme chleba, rohlíky a vejce.","Ekmek, rohlík ve yumurta var."],
-  ["vera","Ale sýr nemáme.","Ama peynir yok."],
-  ["vera","Rohlík stojí tři koruny.","Rohlík üç kron."],
-  ["vera","Jablko stojí pět korun.","Elma beş kron."],
-  ["vera","Jedno vejce stojí šest korun.","Bir yumurta altı kron."]
+  ["vera","Dobrý den! Jmenuji se Věra.","İyi günler! Benim adım Věra."],
+  ["vera","Máme chleba, rohlíky, vejce a jablka.","Ekmek, rohlík, yumurta ve elma var."],
+  ["vera","Ale sýr nemáme. Promiňte!","Ama peynirimiz yok. Kusura bakmayın!"],
+  ["vera","Rohlík stojí tři koruny a jablko pět korun.","Rohlík üç kron, elma beş kron."],
+  ["vera","Jedno vejce stojí šest korun.","Bir yumurta altı kron."],
+  [
+   "vera",
+   "Večer tady je {A}. Je z Kanady a mluví trochu česky.",
+   "Akşam {A} geliyor. Kanadalı, biraz Çekçe konuşuyor."
+  ]
  ],
  words:[["koruna","kron"],["chleba","ekmek"],["rohlík","rohlík"],["sýr","peynir"],["vejce","yumurta"],["jablko","elma"]],
  q:[
@@ -2147,16 +2151,16 @@ CEVIRI.en=CEVIRI.en||{};
 CEVIRI.en.D={
 g1:{
  ttr:"Mrs Nováková",
- scene:"Mrs Nováková talks about herself and her new neighbour.",
+ scene:"Mrs Nováková talks about herself, her dog and her new neighbour.",
  lines:[
-  "My name is Nováková. I'm from Prague.",
-  "I live downstairs.",
+  "Hello! My name is Nováková.",
+  "I'm from Prague and I live downstairs.",
   "My dog's name is Bobík.",
-  "A new neighbour lives upstairs.",
-  "The name is {A}. From Canada.",
+  "My new neighbour lives upstairs.",
+  "{g:Her|His} name is {A}, and {g:she|he} is from Canada.",
   "{A} speaks a little Czech."
  ],
- words:["my name is …","I'm from …","upstairs, downstairs","neighbour","dog","a little"],
+ words:["my name is …","I'm from …","upstairs, downstairs","neighbour","dog","my"],
  q:[
   ["Where does Mrs Nováková live?",["Dole.","Nahoře.","Z Kanady."]],
   ["What's the dog's name?",["Bobík","Nováková","{A}"]],
@@ -2165,50 +2169,50 @@ g1:{
 },
 g2:{
  ttr:"My name is Tomáš",
- scene:"Tomáš talks about himself and the studio.",
+ scene:"Tomáš talks about himself, his work and his new colleague.",
  lines:[
-  "My name is Tomáš and I'm an architect.",
-  "I work at the studio and I make models.",
-  "Mr Dvořák is the boss.",
-  "{A} is our new colleague.",
-  "{g:She|He} is an architect too.",
-  "We are colleagues."
+  "My name is Tomáš and I'm from Prague.",
+  "I'm an architect, but I make models.",
+  "I work at the studio. Mr Dvořák is my boss.",
+  "There is a new colleague at the studio.",
+  "{g:Her|His} name is {A}, and {g:she|he} is from Canada.",
+  "{g:She|He} is an architect too. We are colleagues."
  ],
  words:["architect","I work in …","model","boss","colleague","too"],
  q:[
   ["What does Tomáš do?",["Dělá makety.","Je šéf.","Bydlí nahoře."]],
   ["Who is the boss?",["Pan Dvořák.","Tomáš.","{A}."]],
-  ["Tomáš and {A} are…",["kolegové.","sousedé.","šéf."]]
+  ["Where is Tomáš from?",["Z Prahy.","Z Kanady.","Z ateliéru."]]
  ]
 },
 g3:{
  ttr:"My name is Jakub",
- scene:"Jakub talks about the flat.",
+ scene:"Jakub talks about his flat and his new flatmate.",
  lines:[
-  "My name is Jakub and I live here.",
-  "The flat is big and nice.",
-  "The kitchen is small.",
-  "The bedroom is there. The bed is new.",
-  "This room is big.",
-  "{A} lives here too."
+  "Hi! My name is Jakub and I live here.",
+  "My flat is big and nice.",
+  "The kitchen is small, but nice.",
+  "My room is small, but the window is big.",
+  "The bedroom is big and the bed is new.",
+  "{A} lives here too. {g:She|He} is from Canada."
  ],
- words:["flat","kitchen","bedroom","bed","big, small","here, there"],
+ words:["flat","kitchen","room","bedroom","bed","big, small"],
  q:[
-  ["What is the kitchen like?",["Malá.","Velká.","Nová."]],
-  ["What is new?",["Postel.","Kuchyně.","Byt."]],
-  ["Who lives here?",["Jakub a {A}.","Jakub a paní Nováková.","Tomáš."]]
+  ["What is the kitchen like?",["Malá, ale hezká.","Velká.","Nová."]],
+  ["What is Jakub's room like?",["Malý, ale okno je velké.","Velký a hezký.","Nový."]],
+  ["Who else lives here?",["{A}.","Paní Nováková.","Tomáš."]]
  ]
 },
 g4:{
  ttr:"My name is Petr",
- scene:"Petr, the teacher, talks about the course and a new student.",
+ scene:"Petr, the teacher, talks about his day and his new student.",
  lines:[
-  "My name is Petr and I'm a teacher.",
-  "The course is every morning.",
-  "{A} is a student.",
-  "In the morning, {A} runs in the park.",
-  "In the evening, {A} exercises at home.",
-  "I read in the morning and listen to music in the evening."
+  "Good morning! My name is Petr and I'm a teacher.",
+  "My course is every morning.",
+  "I read in the morning and listen to music in the evening.",
+  "{A} is my student.",
+  "{g:She|He} runs in the park in the morning. In the evening {g:she|he} exercises at home.",
+  "{A} speaks Czech every day. That's nice!"
  ],
  words:["teacher","course","student","in the park","at home","music"],
  q:[
@@ -2219,14 +2223,14 @@ g4:{
 },
 g5:{
  ttr:"My name is Věra",
- scene:"Věra, the cashier, talks about the shop and the prices.",
+ scene:"Věra, the cashier, talks about her shop and a customer.",
  lines:[
-  "Hello. My name is Věra.",
-  "We have bread, rohlíky and eggs.",
-  "But we don't have cheese.",
-  "A rohlík costs three crowns.",
-  "An apple costs five crowns.",
-  "One egg costs six crowns."
+  "Hello! My name is Věra.",
+  "We have bread, rohlíky, eggs and apples.",
+  "But we don't have cheese. Sorry!",
+  "A rohlík costs three crowns and an apple five.",
+  "One egg costs six crowns.",
+  "In the evening {A} comes in. {g:She|He} is from Canada and speaks a little Czech."
  ],
  words:["crown","bread","bread roll","cheese","egg","apple"],
  q:[
@@ -3391,6 +3395,7 @@ Object.assign(GLOSS,{
 "hermelín":"hermelín (Çek beyaz küflü peyniri)",
 "hermelíny":"hermelínler (Çek peyniri)",
 "hezká":"güzel (dişil)",
+"hezké":"güzel (nötr; to je hezké: bu güzel)",
 "hlad":"açlık (mám hlad: acıktım)",
 "hlavní":"ana, baş (hlavní nádraží: ana gar)",
 "hlavního":"ana (z hlavního nádraží: ana gardan)",
@@ -4054,6 +4059,7 @@ Object.assign(GLOSS_EN,{
 "hermelín":"hermelín (Czech soft white cheese)",
 "hermelíny":"hermelíny (Czech soft cheeses)",
 "hezká":"nice (feminine)",
+"hezké":"nice (neuter; to je hezké: that's nice)",
 "hlad":"hunger (mám hlad: I'm hungry)",
 "hlavní":"main (hlavní nádraží: main station)",
 "hlavního":"main (z hlavního nádraží: from the main station)",
@@ -4652,6 +4658,7 @@ Object.assign(LEMMA,{
 "fouká":["foukat","v","esmek, üflemek","to blow"],
 "hermelíny":["hermelín","n","hermelín (Çek beyaz küflü peyniri)","hermelín (Czech soft white cheese)"],
 "hezká":["hezký","n","güzel, hoş","nice, pretty"],
+"hezké":["hezký","n","güzel, hoş","nice, pretty"],
 "hlavního":["hlavní","n","ana, baş","main"],
 "hudbu":["hudba","n","müzik","music"],
 "jablek":["jablko","n","elma","apple"],

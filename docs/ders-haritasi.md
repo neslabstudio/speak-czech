@@ -41,7 +41,7 @@ Yeni müfredatın iskeleti: 29 ders → **38 ders**. Pilot (ilk 5 ders) bu harit
 - **Hitap:** *ty* yalnızca Jakub (ev arkadaşı) ve Klára (Jakub'un kız kardeşi; samimi konuşmayı ilk karşılaşmada kendisi
   başlatır). Herkesle *vy*: Nováková, garson, Věra, Tomáš, pan Dvořák, Petr (öğretmen), doktor. "Můžeme si tykat?" gibi
   cümleler hiçbir derste yok. Yaşlı birine yaş sorulmaz.
-- **Dinle:** tek kişinin 30–40 sn anlatımı; aynı kelime kuralı geçerli.
+- **Dinle:** tek kişi (kadrodan biri, ana karakter değil) 30–40 sn birinci tekil şahısla anlatır: kendini, gününü, bir yeri ya da biriyle yaşadığını anlatır, tanıtır; küçük bir hikâye olabilir. Aynı kelime kuralı geçerli.
 
 Kelime listelerinde **(yeni)** yazan kelimeler ana uygulamada yok. **↔** zıt kelimelerin tek kartta olduğunu gösterir
 (iki kelime sayılır, bir kart).

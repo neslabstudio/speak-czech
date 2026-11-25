@@ -199,7 +199,7 @@ Denetlenenler:
    kelimenin `GLOSS` ve `GLOSS_EN` karşılığı var. Bir biçimin çekimli olduğu kendiliğinden anlaşılamadığı için `LEMMA`
    şöyle denetlenir: `sozluk-ek.json`'daki her giriş sözlük hâlini bildirir (`lemma`), bildirilen hâl `lemmalar`'da
    ya da kelime listesinde vardır. Karşılığı yalnızca bir kalıptan gelen kelimeler uyarı olarak sayılır.
-4. Dinleme süresi ≤ 65 sn (`seconds`).
+4. Dinleme süresi ≤ 65 sn (`seconds`); tek kişi anlatır (kadrodan biri, ana karakter değil) ve satırların en az yarısında birinci şahıs geçer (já, jsem, můj, bydlím…).
 5. Seçmeli soruların doğru cevabı seçenekler arasında ve üretilen veride başta; seçenekler birbirinden farklı.
 
 Ayrıca: veri dosyaları müfredatla güncel, okuma etiketleri `KADRO` ile aynı, ders adları tek ve `UI_DIL.en` ile

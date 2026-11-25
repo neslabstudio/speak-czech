@@ -3,16 +3,16 @@ CEVIRI.en=CEVIRI.en||{};
 CEVIRI.en.D={
 g1:{
  ttr:"Mrs Nováková",
- scene:"Mrs Nováková talks about herself and her new neighbour.",
+ scene:"Mrs Nováková talks about herself, her dog and her new neighbour.",
  lines:[
-  "My name is Nováková. I'm from Prague.",
-  "I live downstairs.",
+  "Hello! My name is Nováková.",
+  "I'm from Prague and I live downstairs.",
   "My dog's name is Bobík.",
-  "A new neighbour lives upstairs.",
-  "The name is {A}. From Canada.",
+  "My new neighbour lives upstairs.",
+  "{g:Her|His} name is {A}, and {g:she|he} is from Canada.",
   "{A} speaks a little Czech."
  ],
- words:["my name is …","I'm from …","upstairs, downstairs","neighbour","dog","a little"],
+ words:["my name is …","I'm from …","upstairs, downstairs","neighbour","dog","my"],
  q:[
   ["Where does Mrs Nováková live?",["Dole.","Nahoře.","Z Kanady."]],
   ["What's the dog's name?",["Bobík","Nováková","{A}"]],
@@ -21,50 +21,50 @@ g1:{
 },
 g2:{
  ttr:"My name is Tomáš",
- scene:"Tomáš talks about himself and the studio.",
+ scene:"Tomáš talks about himself, his work and his new colleague.",
  lines:[
-  "My name is Tomáš and I'm an architect.",
-  "I work at the studio and I make models.",
-  "Mr Dvořák is the boss.",
-  "{A} is our new colleague.",
-  "{g:She|He} is an architect too.",
-  "We are colleagues."
+  "My name is Tomáš and I'm from Prague.",
+  "I'm an architect, but I make models.",
+  "I work at the studio. Mr Dvořák is my boss.",
+  "There is a new colleague at the studio.",
+  "{g:Her|His} name is {A}, and {g:she|he} is from Canada.",
+  "{g:She|He} is an architect too. We are colleagues."
  ],
  words:["architect","I work in …","model","boss","colleague","too"],
  q:[
   ["What does Tomáš do?",["Dělá makety.","Je šéf.","Bydlí nahoře."]],
   ["Who is the boss?",["Pan Dvořák.","Tomáš.","{A}."]],
-  ["Tomáš and {A} are…",["kolegové.","sousedé.","šéf."]]
+  ["Where is Tomáš from?",["Z Prahy.","Z Kanady.","Z ateliéru."]]
  ]
 },
 g3:{
  ttr:"My name is Jakub",
- scene:"Jakub talks about the flat.",
+ scene:"Jakub talks about his flat and his new flatmate.",
  lines:[
-  "My name is Jakub and I live here.",
-  "The flat is big and nice.",
-  "The kitchen is small.",
-  "The bedroom is there. The bed is new.",
-  "This room is big.",
-  "{A} lives here too."
+  "Hi! My name is Jakub and I live here.",
+  "My flat is big and nice.",
+  "The kitchen is small, but nice.",
+  "My room is small, but the window is big.",
+  "The bedroom is big and the bed is new.",
+  "{A} lives here too. {g:She|He} is from Canada."
  ],
- words:["flat","kitchen","bedroom","bed","big, small","here, there"],
+ words:["flat","kitchen","room","bedroom","bed","big, small"],
  q:[
-  ["What is the kitchen like?",["Malá.","Velká.","Nová."]],
-  ["What is new?",["Postel.","Kuchyně.","Byt."]],
-  ["Who lives here?",["Jakub a {A}.","Jakub a paní Nováková.","Tomáš."]]
+  ["What is the kitchen like?",["Malá, ale hezká.","Velká.","Nová."]],
+  ["What is Jakub's room like?",["Malý, ale okno je velké.","Velký a hezký.","Nový."]],
+  ["Who else lives here?",["{A}.","Paní Nováková.","Tomáš."]]
  ]
 },
 g4:{
  ttr:"My name is Petr",
- scene:"Petr, the teacher, talks about the course and a new student.",
+ scene:"Petr, the teacher, talks about his day and his new student.",
  lines:[
-  "My name is Petr and I'm a teacher.",
-  "The course is every morning.",
-  "{A} is a student.",
-  "In the morning, {A} runs in the park.",
-  "In the evening, {A} exercises at home.",
-  "I read in the morning and listen to music in the evening."
+  "Good morning! My name is Petr and I'm a teacher.",
+  "My course is every morning.",
+  "I read in the morning and listen to music in the evening.",
+  "{A} is my student.",
+  "{g:She|He} runs in the park in the morning. In the evening {g:she|he} exercises at home.",
+  "{A} speaks Czech every day. That's nice!"
  ],
  words:["teacher","course","student","in the park","at home","music"],
  q:[
@@ -75,14 +75,14 @@ g4:{
 },
 g5:{
  ttr:"My name is Věra",
- scene:"Věra, the cashier, talks about the shop and the prices.",
+ scene:"Věra, the cashier, talks about her shop and a customer.",
  lines:[
-  "Hello. My name is Věra.",
-  "We have bread, rohlíky and eggs.",
-  "But we don't have cheese.",
-  "A rohlík costs three crowns.",
-  "An apple costs five crowns.",
-  "One egg costs six crowns."
+  "Hello! My name is Věra.",
+  "We have bread, rohlíky, eggs and apples.",
+  "But we don't have cheese. Sorry!",
+  "A rohlík costs three crowns and an apple five.",
+  "One egg costs six crowns.",
+  "In the evening {A} comes in. {g:She|He} is from Canada and speaks a little Czech."
  ],
  words:["crown","bread","bread roll","cheese","egg","apple"],
  q:[
