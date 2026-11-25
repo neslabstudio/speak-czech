@@ -155,6 +155,164 @@ CEVIRI.en.L={
   "Four eggs, please.",
   "Nine crowns."
  ]
+},
+6:{
+ t:"Accusative: kávu, vodu · dám si, chci · nebo",
+ lines:[
+  "Waiter: Hello! What will you have?",
+  "{A}: Hello. I'll have a coffee, please.",
+  "Waiter: With milk or without?",
+  "{A}: I'll have a coffee with milk, but no sugar.",
+  "Waiter: Would you like some water or tea too?",
+  "{A}: I'll have water, I don't want tea.",
+  "Waiter: Would you like anything else?",
+  "{A}: Yes, I'll have a piece of cake.",
+  "Waiter: We only have one cake, but it is good.",
+  "{A}: The coffee is good and the cake is good too. The bill, please!",
+  "Waiter: Here is the bill. Are you paying by card or in cash?",
+  "{A}: I'm paying by card, please.",
+  "Waiter: Thank you. Goodbye!",
+  "{A}: Goodbye!"
+ ],
+ cq:["What does {A} order?","Does {A} want tea?","How does {A} pay?"],
+ tf:["{A} orders coffee without milk.","{A} wants water.","The café has only one cake.","{A} pays in cash."],
+ w:[
+  "I'll have a coffee, please.",
+  "With milk or without?",
+  "I want water.",
+  "I'll have a piece of cake.",
+  "Would you like anything else?",
+  "Are you paying by card or in cash?",
+  "I'm paying by card."
+ ]
+},
+7:{
+ t:"Numbers 11–30 · jet: jedu, jedeš",
+ lines:[
+  "Jakub: Hi! Where are you going, {A}?",
+  "{A}: I'm going to work. And you?",
+  "Jakub: I'm going to work too.",
+  "{A}: How many minutes does it take you to get to work?",
+  "Jakub: It takes me twenty-five minutes. And you?",
+  "{A}: It takes me only fifteen minutes. How much is a ticket?",
+  "Jakub: A ticket costs thirty crowns.",
+  "{A}: But I only have twenty crowns.",
+  "Jakub: You pay for the ticket by card, not in cash.",
+  "{A}: Thanks. And where do I change?",
+  "Jakub: You change at Můstek. It is only two stops.",
+  "{A}: And how many stops does line A have?",
+  "Jakub: Line A has seventeen stops. Here is the metro, let's go!"
+ ],
+ cq:["Where is {A} going?","How much is a ticket?","Where is the transfer?"],
+ tf:[
+  "Jakub takes twenty-five minutes to get to work.",
+  "{A} takes thirty minutes to get to work.",
+  "A ticket costs twenty crowns.",
+  "The transfer is at Můstek."
+ ],
+ w:[
+  "Where are you going?",
+  "I'm going to work.",
+  "How much is a ticket?",
+  "A ticket costs thirty crowns.",
+  "Where is the transfer?",
+  "It takes me twenty-five minutes.",
+  "I only have fifteen crowns."
+ ]
+},
+8:{
+ t:"ty and vy: jsi, jste · Kolik je ti let?",
+ lines:[
+  "Klára: Hi! Are you {A}?",
+  "{A}: Yes, I'm {A}. And you are Klára?",
+  "Klára: Yes, I'm Klára, Jakub's sister. The train from Brno is late.",
+  "{A}: How are you, Klára?",
+  "Klára: I'm fine, just a little tired. And you?",
+  "{A}: I'm fine too.",
+  "Klára: And where is my brother?",
+  "{A}: Jakub is at home, working.",
+  "Klára: Where are you from, {A}?",
+  "{A}: I'm from Canada. And you?",
+  "Klára: I'm from Brno.",
+  "{A}: How old are you, Klára?",
+  "Klára: I'm twenty-seven. And you?",
+  "{A}: I'm thirty-one. And what do you do?",
+  "Klára: I'm a graphic designer in Brno. And you?",
+  "{A}: I'm an architect in Prague.",
+  "Klára: That's nice! Here's my suitcase, let's go!"
+ ],
+ cq:["Where is Klára from?","How old is Klára?","What does Klára do?","Where is Jakub?"],
+ tf:["The train from Brno is late.","Klára is not well.","Klára is thirty-one.","Klára is Jakub's sister."],
+ w:[
+  "How are you?",
+  "I'm fine. And you?",
+  "How old are you?",
+  "I'm thirty-one.",
+  "What do you do?",
+  "Where are you from?",
+  "The train is late."
+ ]
+},
+9:{
+ t:"Kde je…? · v, na · pod, vedle, u",
+ lines:[
+  "{A}: Jakub, where is my lamp?",
+  "Jakub: Your lamp is here, in the box.",
+  "{A}: And where is my mug?",
+  "Jakub: The mug is in the kitchen, next to the fridge.",
+  "{A}: Thanks! And what is this?",
+  "Jakub: It's a picture. It's for you!",
+  "{A}: This picture is for me? Thank you!",
+  "Jakub: Just a moment, where is my phone?",
+  "{A}: Your phone is on the sofa, under the book.",
+  "Jakub: Thanks. And where are my keys?",
+  "{A}: The keys are by the door, next to the mirror.",
+  "Jakub: The keys aren't by the door.",
+  "{A}: Just a moment… Here they are, in the box!"
+ ],
+ cq:["Where is the lamp?","Where is the mug?","Where is Jakub's phone?","Where are the keys?"],
+ tf:["The picture is for Jakub.","The mug is in the kitchen.","The phone is under the table.","The keys are in the box."],
+ w:[
+  "Where is my lamp?",
+  "The lamp is in the box.",
+  "The keys are on the table.",
+  "The phone is on the sofa.",
+  "The mug is next to the fridge.",
+  "What is this?",
+  "It's for you."
+ ]
+},
+10:{
+ t:"často, každé ráno, v sedm · the body",
+ lines:[
+  "Tomáš: Good morning! Do you work out here at this gym?",
+  "{A}: Good morning, Tomáš! Yes, I have a monthly pass.",
+  "Tomáš: And do you work out often?",
+  "{A}: Yes, I work out often. And you?",
+  "Tomáš: I do yoga every morning at seven.",
+  "{A}: Really? And is it hard?",
+  "Tomáš: No, it's easy. It's relaxing.",
+  "{A}: Is yoga good for the back?",
+  "Tomáš: Yes, it is good for the back and the belly.",
+  "{A}: And is it good for the head too?",
+  "Tomáš: Yes, it relaxes the head.",
+  "{A}: And what do you do in the evening?",
+  "Tomáš: In the evening I have a workout with weights. And you?",
+  "{A}: I run in the morning and work out at home in the evening.",
+  "Tomáš: Yoga is at seven. The entrance is here!",
+  "{A}: Thanks! I'll do yoga too."
+ ],
+ cq:["What time does Tomáš do yoga?","Is yoga hard?","What is yoga good for?","What does Tomáš do in the evening?"],
+ tf:["Tomáš does yoga every morning.","Yoga is hard.","{A} has a monthly pass.","Tomáš runs in the park in the evening."],
+ w:[
+  "Do you work out often?",
+  "I do yoga every morning.",
+  "Is it hard?",
+  "No, it's easy.",
+  "Yoga is good for the back.",
+  "Yoga is at seven.",
+  "I have a monthly pass."
+ ]
 }
 };
 Object.assign(UI_DIL.en,{
@@ -162,5 +320,10 @@ Object.assign(UI_DIL.en,{
 "Ofiste ilk gün":"First day at the studio",
 "Yeni ev":"The new flat",
 "Çekçe kursu":"Czech class",
-"Bakkalda: 1–10":"At the shop: 1–10"
+"Bakkalda: 1–10":"At the shop: 1–10",
+Kafede:"At the café",
+Metroda:"On the metro",
+"Garda: Klára":"At the station: Klára",
+Kutular:"The boxes",
+"Spor salonunda: yoga":"At the gym: yoga"
 });

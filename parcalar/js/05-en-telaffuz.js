@@ -122,5 +122,118 @@ CEVIRI.en.P={
   "apple",
   "please; here you are"
  ]
+},
+6:{
+ t:"Accusative: kávu, vodu · dám si, chci · nebo",
+ p:[
+  "café",
+  "coffee",
+  "tea",
+  "water",
+  "milk",
+  "sugar",
+  "what will you have?",
+  "I'll have …",
+  "I want",
+  "or",
+  "with, without",
+  "good, tasty",
+  "cake",
+  "a piece",
+  "only",
+  "anything else?",
+  "bill",
+  "to pay",
+  "by card, in cash"
+ ]
+},
+7:{
+ t:"Numbers 11–30 · jet: jedu, jedeš",
+ p:[
+  "metro, underground",
+  "station, stop",
+  "line",
+  "ticket",
+  "transfer, change",
+  "where are you going?",
+  "to work",
+  "minute",
+  "eleven",
+  "twelve",
+  "thirteen",
+  "fourteen",
+  "fifteen",
+  "sixteen",
+  "seventeen",
+  "eighteen",
+  "nineteen",
+  "twenty",
+  "thirty"
+ ]
+},
+8:{
+ t:"ty and vy: jsi, jste · Kolik je ti let?",
+ p:[
+  "how are you?",
+  "well, badly",
+  "how old are you?",
+  "I'm … years old",
+  "and you? (for age)",
+  "and you?",
+  "what do you do?",
+  "graphic designer",
+  "where are you from?",
+  "sister",
+  "brother",
+  "train",
+  "railway station",
+  "delay",
+  "suitcase",
+  "tired"
+ ]
+},
+9:{
+ t:"Kde je…? · v, na · pod, vedle, u",
+ p:[
+  "where is …?",
+  "in",
+  "on, at",
+  "under",
+  "next to",
+  "by, at",
+  "box",
+  "lamp",
+  "mug",
+  "picture",
+  "mirror",
+  "keys",
+  "book",
+  "phone",
+  "this",
+  "just a moment",
+  "your",
+  "for you"
+ ]
+},
+10:{
+ t:"často, každé ráno, v sedm · the body",
+ p:[
+  "gym",
+  "yoga",
+  "workout, training",
+  "often",
+  "monthly pass",
+  "entrance; admission",
+  "weights, dumbbells",
+  "head",
+  "arm, hand",
+  "leg, foot",
+  "back",
+  "belly",
+  "hard, easy; heavy, light",
+  "really?",
+  "at seven",
+  "relaxation"
+ ]
 }
 };

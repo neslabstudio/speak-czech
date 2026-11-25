@@ -1,6 +1,6 @@
 {
  "name": "Çekçe Pratik – müfredat",
- "version": "2026-11-24 yeni müfredat (öğrenci yolu; 1–5. dersler)",
+ "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–10. dersler)",
  "format": [
   "Her ders: reading (iki kişilik okuma), words, listening (tek kişinin anlattığı dinleme), writing, questions. Metinler cs (Çekçe), tr (Türkçe), en (İngilizce).",
   "{A} = ana karakterin adı. {A5} = Çekçe seslenme hâli (Terezo / Martine). {A'in}, {A'i}, {A'e}, {A'le}, {A'den}, {A'lerin} = Türkçe ekli ad (Tereza'nın / Martin'in…).",
@@ -3695,6 +3695,3580 @@
      }
     ]
    }
+  },
+  {
+   "no": 6,
+   "title": {
+    "cs": "Co si dáte?",
+    "tr": "Kafede",
+    "en": "At the café"
+   },
+   "topic": {
+    "tr": "-i hâli: kávu, vodu · dám si, chci · nebo",
+    "en": "Accusative: kávu, vodu · dám si, chci · nebo"
+   },
+   "place": {
+    "tr": "Vinohrady'de küçük bir kafe · öğleden sonra",
+    "en": "A small café in Vinohrady · afternoon"
+   },
+   "scene": {
+    "tr": "{A} işten sonra küçük bir kafeye giriyor; garson siparişi alıyor.",
+    "en": "{A} goes into a small café after work; the waiter takes the order."
+   },
+   "note": {
+    "tr": "Sipariş: Dám si…; istek: Chci…; seçenek: … nebo …?",
+    "en": "Ordering: Dám si…; wanting: Chci…; choosing: … nebo …?"
+   },
+   "speak": [
+    {
+     "cs": "kavárna",
+     "tr": "kafe",
+     "en": "café"
+    },
+    {
+     "cs": "káva",
+     "tr": "kahve",
+     "en": "coffee"
+    },
+    {
+     "cs": "čaj",
+     "tr": "çay",
+     "en": "tea"
+    },
+    {
+     "cs": "voda",
+     "tr": "su",
+     "en": "water"
+    },
+    {
+     "cs": "mléko",
+     "tr": "süt",
+     "en": "milk"
+    },
+    {
+     "cs": "cukr",
+     "tr": "şeker",
+     "en": "sugar"
+    },
+    {
+     "cs": "co si dáte?",
+     "tr": "ne alırsınız?",
+     "en": "what will you have?"
+    },
+    {
+     "cs": "dám si",
+     "tr": "… alacağım (sipariş)",
+     "en": "I'll have …"
+    },
+    {
+     "cs": "chci",
+     "tr": "istiyorum",
+     "en": "I want"
+    },
+    {
+     "cs": "nebo",
+     "tr": "ya da, yoksa",
+     "en": "or"
+    },
+    {
+     "cs": "s, bez",
+     "tr": "-li, -siz (s mlékem: sütlü, bez mléka: sütsüz)",
+     "en": "with, without"
+    },
+    {
+     "cs": "dobrý",
+     "tr": "iyi, güzel, lezzetli",
+     "en": "good, tasty"
+    },
+    {
+     "cs": "dort",
+     "tr": "pasta",
+     "en": "cake"
+    },
+    {
+     "cs": "kousek",
+     "tr": "parça, dilim",
+     "en": "a piece"
+    },
+    {
+     "cs": "jenom",
+     "tr": "sadece",
+     "en": "only"
+    },
+    {
+     "cs": "ještě něco?",
+     "tr": "başka bir şey?",
+     "en": "anything else?"
+    },
+    {
+     "cs": "účet",
+     "tr": "hesap",
+     "en": "bill"
+    },
+    {
+     "cs": "platit",
+     "tr": "ödemek",
+     "en": "to pay"
+    },
+    {
+     "cs": "kartou, hotově",
+     "tr": "kartla, nakit",
+     "en": "by card, in cash"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "C",
+     "cs": "Dobrý den! Co si dáte?",
+     "tr": "İyi günler! Ne alırsınız?",
+     "en": "Hello! What will you have?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobrý den. Dám si kávu, prosím.",
+     "tr": "İyi günler. Kahve alacağım, lütfen.",
+     "en": "Hello. I'll have a coffee, please."
+    },
+    {
+     "speaker": "C",
+     "cs": "S mlékem, nebo bez mléka?",
+     "tr": "Sütlü mü, sütsüz mü?",
+     "en": "With milk or without?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Dám si kávu s mlékem, ale bez cukru.",
+     "tr": "Sütlü kahve alacağım ama şekersiz.",
+     "en": "I'll have a coffee with milk, but no sugar."
+    },
+    {
+     "speaker": "C",
+     "cs": "Chcete taky vodu, nebo čaj?",
+     "tr": "Su ya da çay da ister misiniz?",
+     "en": "Would you like some water or tea too?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Dám si vodu, čaj nechci.",
+     "tr": "Su alacağım, çay istemiyorum.",
+     "en": "I'll have water, I don't want tea."
+    },
+    {
+     "speaker": "C",
+     "cs": "Dáte si ještě něco?",
+     "tr": "Başka bir şey alır mısınız?",
+     "en": "Would you like anything else?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, dám si kousek dortu.",
+     "tr": "Evet, bir dilim pasta alacağım.",
+     "en": "Yes, I'll have a piece of cake."
+    },
+    {
+     "speaker": "C",
+     "cs": "Máme jenom jeden dort, ale je dobrý.",
+     "tr": "Sadece bir çeşit pastamız var ama lezzetli.",
+     "en": "We only have one cake, but it is good."
+    },
+    {
+     "speaker": "S",
+     "cs": "Káva je dobrá a dort je taky dobrý. Platit, prosím!",
+     "tr": "Kahve güzel, pasta da güzel. Hesap, lütfen!",
+     "en": "The coffee is good and the cake is good too. The bill, please!"
+    },
+    {
+     "speaker": "C",
+     "cs": "Tady je účet. Platíte kartou, nebo hotově?",
+     "tr": "Buyurun hesap. Kartla mı, nakit mi ödüyorsunuz?",
+     "en": "Here is the bill. Are you paying by card or in cash?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Platím kartou, prosím.",
+     "tr": "Kartla ödüyorum, lütfen.",
+     "en": "I'm paying by card, please."
+    },
+    {
+     "speaker": "C",
+     "cs": "Děkuji. Na shledanou!",
+     "tr": "Teşekkürler. Hoşça kalın!",
+     "en": "Thank you. Goodbye!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Na shledanou!",
+     "tr": "Hoşça kalın!",
+     "en": "Goodbye!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "kavárna",
+     "tr": "kafe",
+     "en": "café"
+    },
+    {
+     "cs": "káva",
+     "tr": "kahve",
+     "en": "coffee"
+    },
+    {
+     "cs": "čaj",
+     "tr": "çay",
+     "en": "tea"
+    },
+    {
+     "cs": "voda",
+     "tr": "su",
+     "en": "water"
+    },
+    {
+     "cs": "mléko",
+     "tr": "süt",
+     "en": "milk"
+    },
+    {
+     "cs": "cukr",
+     "tr": "şeker",
+     "en": "sugar"
+    },
+    {
+     "cs": "co si dáte?",
+     "tr": "ne alırsınız?",
+     "en": "what will you have?"
+    },
+    {
+     "cs": "dám si",
+     "tr": "… alacağım (sipariş)",
+     "en": "I'll have …"
+    },
+    {
+     "cs": "chci",
+     "tr": "istiyorum",
+     "en": "I want"
+    },
+    {
+     "cs": "nebo",
+     "tr": "ya da, yoksa",
+     "en": "or"
+    },
+    {
+     "cs": "s, bez",
+     "tr": "-li, -siz (s mlékem: sütlü, bez mléka: sütsüz)",
+     "en": "with, without"
+    },
+    {
+     "cs": "dobrý",
+     "tr": "iyi, güzel, lezzetli",
+     "en": "good, tasty"
+    },
+    {
+     "cs": "dort",
+     "tr": "pasta",
+     "en": "cake"
+    },
+    {
+     "cs": "kousek",
+     "tr": "parça, dilim",
+     "en": "a piece"
+    },
+    {
+     "cs": "jenom",
+     "tr": "sadece",
+     "en": "only"
+    },
+    {
+     "cs": "ještě něco?",
+     "tr": "başka bir şey?",
+     "en": "anything else?"
+    },
+    {
+     "cs": "účet",
+     "tr": "hesap",
+     "en": "bill"
+    },
+    {
+     "cs": "platit",
+     "tr": "ödemek",
+     "en": "to pay"
+    },
+    {
+     "cs": "kartou, hotově",
+     "tr": "kartla, nakit",
+     "en": "by card, in cash"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Co si dá {A}?",
+     "tr": "{A} ne alıyor?",
+     "en": "What does {A} order?",
+     "answers": [
+      "{A} si dá kávu s mlékem.",
+      "Dá si kávu s mlékem.",
+      "Kávu s mlékem."
+     ]
+    },
+    {
+     "cs": "Chce {A} čaj?",
+     "tr": "{A} çay istiyor mu?",
+     "en": "Does {A} want tea?",
+     "answers": [
+      "Ne, {A} nechce čaj.",
+      "Ne, nechce čaj.",
+      "Ne, nechce."
+     ]
+    },
+    {
+     "cs": "Jak platí {A}?",
+     "tr": "{A} nasıl ödüyor?",
+     "en": "How does {A} pay?",
+     "answers": [
+      "{A} platí kartou.",
+      "Platí kartou.",
+      "Kartou."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "{A} si dá kávu bez mléka.",
+     "tr": "{A} sütsüz kahve alıyor.",
+     "en": "{A} orders coffee without milk.",
+     "answer": false
+    },
+    {
+     "cs": "{A} chce vodu.",
+     "tr": "{A} su istiyor.",
+     "en": "{A} wants water.",
+     "answer": true
+    },
+    {
+     "cs": "V kavárně mají jenom jeden dort.",
+     "tr": "Kafede sadece bir çeşit pasta var.",
+     "en": "The café has only one cake.",
+     "answer": true
+    },
+    {
+     "cs": "{A} platí hotově.",
+     "tr": "{A} nakit ödüyor.",
+     "en": "{A} pays in cash.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "-i hâli: kávu, vodu · dám si, chci",
+     "what": "Sipariş verirken ya da bir şey isterken isim -i hâline girer. -a ile biten dişil isim -u olur: káva → kávu, voda → vodu. Eril ve nötr isimlerin çoğu değişmez: čaj, dort, mléko.",
+     "rows": [
+      [
+       "káva → kávu",
+       "-a → -u",
+       "kahve → kahveyi"
+      ],
+      [
+       "voda → vodu",
+       "-a → -u",
+       "su → suyu"
+      ],
+      [
+       "čaj, dort",
+       "değişmez",
+       "çay, pasta"
+      ],
+      [
+       "mléko",
+       "değişmez",
+       "süt"
+      ],
+      [
+       "dám si …",
+       "sipariş",
+       "… alacağım"
+      ],
+      [
+       "chci … · nechci …",
+       "chtít",
+       "… istiyorum · … istemiyorum"
+      ]
+     ],
+     "cmp": "Türkçede de \"kahve\" → \"kahveyi\" olur. Çekçede bu değişim en çok -a ile biten dişil isimlerde görünür: kávu, vodu.",
+     "tips": [
+      "Garson Co si dáte? diye sorar; cevap Dám si … ile başlar.",
+      "nebo = ya da: S mlékem, nebo bez mléka?",
+      "s ve bez ismi değiştirir: s mlékem, bez mléka, bez cukru. Şimdilik kalıp olarak ezberle."
+     ],
+     "err": "\"Dám si káva\" demek. káva -i hâlinde kávu olur: Dám si kávu.",
+     "ex": [
+      [
+       "Dám si kávu s mlékem.",
+       "Sütlü kahve alacağım."
+      ],
+      [
+       "Dám si vodu, čaj nechci.",
+       "Su alacağım, çay istemiyorum."
+      ],
+      [
+       "Platíte kartou, nebo hotově?",
+       "Kartla mı, nakit mi ödüyorsunuz?"
+      ]
+     ],
+     "more": [
+      {
+       "h": "Platit, prosím!",
+       "p": "Çek kafelerinde hesabı böyle istersin. Garson Platíte kartou, nebo hotově? diye sorar; cevap Platím kartou. ya da Platím hotově.",
+       "ex": [
+        [
+         "Platit, prosím!",
+         "Hesap, lütfen!"
+        ],
+        [
+         "Platím hotově.",
+         "Nakit ödüyorum."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Kahve alacağım.\" hangisi?",
+       [
+        "Dám si kávu.",
+        "Dám si káva.",
+        "Dám si kávy."
+       ]
+      ],
+      [
+       "\"Sütsüz\" hangisi?",
+       [
+        "bez mléka",
+        "s mlékem",
+        "bez mléko"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Accusative: kávu, vodu · dám si, chci",
+     "what": "When you order or ask for something, the noun takes the accusative. A feminine noun in -a changes to -u: káva → kávu, voda → vodu. Most masculine and neuter nouns stay the same: čaj, dort, mléko.",
+     "rows": [
+      [
+       "káva → kávu",
+       "-a → -u",
+       "coffee"
+      ],
+      [
+       "voda → vodu",
+       "-a → -u",
+       "water"
+      ],
+      [
+       "čaj, dort",
+       "no change",
+       "tea, cake"
+      ],
+      [
+       "mléko",
+       "no change",
+       "milk"
+      ],
+      [
+       "dám si …",
+       "ordering",
+       "I'll have …"
+      ],
+      [
+       "chci … · nechci …",
+       "chtít",
+       "I want … · I don't want …"
+      ]
+     ],
+     "cmp": "English nouns do not change when they are the object. In Czech, feminine nouns in -a do: Dám si kávu.",
+     "tips": [
+      "The waiter asks Co si dáte?; your answer starts with Dám si …",
+      "nebo = or: S mlékem, nebo bez mléka?",
+      "s and bez change the noun too: s mlékem, bez mléka, bez cukru. Learn them as set phrases for now."
+     ],
+     "err": "Saying \"Dám si káva\". In the accusative káva becomes kávu: Dám si kávu.",
+     "ex": [
+      [
+       "Dám si kávu s mlékem.",
+       "I'll have a coffee with milk."
+      ],
+      [
+       "Dám si vodu, čaj nechci.",
+       "I'll have water, I don't want tea."
+      ],
+      [
+       "Platíte kartou, nebo hotově?",
+       "Are you paying by card or in cash?"
+      ]
+     ],
+     "more": [
+      {
+       "h": "Platit, prosím!",
+       "p": "This is how you ask for the bill in a Czech café. The waiter asks Platíte kartou, nebo hotově?; you answer Platím kartou. or Platím hotově.",
+       "ex": [
+        [
+         "Platit, prosím!",
+         "The bill, please!"
+        ],
+        [
+         "Platím hotově.",
+         "I'm paying in cash."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"I'll have a coffee.\"?",
+       [
+        "Dám si kávu.",
+        "Dám si káva.",
+        "Dám si kávy."
+       ]
+      ],
+      [
+       "Which one is \"without milk\"?",
+       [
+        "bez mléka",
+        "s mlékem",
+        "bez mléko"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Kahve alacağım, lütfen.",
+     "en": "I'll have a coffee, please.",
+     "cs": "Dám si kávu, prosím.",
+     "answers": [
+      "Dám si kávu, prosím."
+     ]
+    },
+    {
+     "tr": "Sütlü mü, sütsüz mü?",
+     "en": "With milk or without?",
+     "cs": "S mlékem, nebo bez mléka?",
+     "answers": [
+      "S mlékem, nebo bez mléka?"
+     ]
+    },
+    {
+     "tr": "Su istiyorum.",
+     "en": "I want water.",
+     "cs": "Chci vodu.",
+     "answers": [
+      "Chci vodu."
+     ]
+    },
+    {
+     "tr": "Bir dilim pasta alacağım.",
+     "en": "I'll have a piece of cake.",
+     "cs": "Dám si kousek dortu.",
+     "answers": [
+      "Dám si kousek dortu."
+     ]
+    },
+    {
+     "tr": "Başka bir şey alır mısınız?",
+     "en": "Would you like anything else?",
+     "cs": "Dáte si ještě něco?",
+     "answers": [
+      "Dáte si ještě něco?",
+      "Ještě něco?"
+     ]
+    },
+    {
+     "tr": "Kartla mı, nakit mi ödüyorsunuz?",
+     "en": "Are you paying by card or in cash?",
+     "cs": "Platíte kartou, nebo hotově?",
+     "answers": [
+      "Platíte kartou, nebo hotově?"
+     ]
+    },
+    {
+     "tr": "Kartla ödüyorum.",
+     "en": "I'm paying by card.",
+     "cs": "Platím kartou.",
+     "answers": [
+      "Platím kartou."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "V kavárně",
+     "tr": "Kafede",
+     "en": "At the café"
+    },
+    "scene": {
+     "tr": "Garson kafeyi ve her gün gelen bir müşteriyi anlatıyor.",
+     "en": "The waiter talks about the café and a customer who comes every day."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "C",
+      "cs": "Dobrý den! Pracuji tady v kavárně.",
+      "tr": "İyi günler! Burada, kafede çalışıyorum.",
+      "en": "Hello! I work here at the café."
+     },
+     {
+      "speaker": "C",
+      "cs": "Máme kávu, čaj, vodu a dort.",
+      "tr": "Kahve, çay, su ve pasta var.",
+      "en": "We have coffee, tea, water and cake."
+     },
+     {
+      "speaker": "C",
+      "cs": "Dort máme jenom jeden, ale je dobrý.",
+      "tr": "Sadece bir çeşit pastamız var ama lezzetli.",
+      "en": "We have only one cake, but it is good."
+     },
+     {
+      "speaker": "C",
+      "cs": "{A} je tady každý den.",
+      "tr": "{A} her gün burada.",
+      "en": "{A} is here every day."
+     },
+     {
+      "speaker": "C",
+      "cs": "{Ona|On} si dá kávu s mlékem, ale bez cukru.",
+      "tr": "Sütlü ama şekersiz kahve alıyor.",
+      "en": "{She|He} has coffee with milk, but without sugar."
+     },
+     {
+      "speaker": "C",
+      "cs": "{A} platí kartou a mluví trochu česky.",
+      "tr": "{A} kartla ödüyor ve biraz Çekçe konuşuyor.",
+      "en": "{A} pays by card and speaks a little Czech."
+     }
+    ],
+    "words": [
+     {
+      "cs": "kavárna",
+      "tr": "kafe",
+      "en": "café"
+     },
+     {
+      "cs": "káva",
+      "tr": "kahve",
+      "en": "coffee"
+     },
+     {
+      "cs": "čaj",
+      "tr": "çay",
+      "en": "tea"
+     },
+     {
+      "cs": "dort",
+      "tr": "pasta",
+      "en": "cake"
+     },
+     {
+      "cs": "s, bez",
+      "tr": "-li, -siz",
+      "en": "with, without"
+     },
+     {
+      "cs": "kartou, hotově",
+      "tr": "kartla, nakit",
+      "en": "by card, in cash"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Kafede ne var?",
+      "en": "What does the café have?",
+      "options": [
+       "Kávu, čaj, vodu a dort.",
+       "Jenom kávu.",
+       "Sýr a chleba."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "{A} kahveyi nasıl içiyor?",
+      "en": "How does {A} take the coffee?",
+      "options": [
+       "S mlékem.",
+       "Bez mléka.",
+       "Jenom čaj."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Kafede kaç çeşit pasta var?",
+      "en": "How many cakes does the café have?",
+      "options": [
+       "Jenom jeden.",
+       "Dva.",
+       "Deset."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 7,
+   "title": {
+    "cs": "Kam jedeš?",
+    "tr": "Metroda",
+    "en": "On the metro"
+   },
+   "topic": {
+    "tr": "Sayılar 11–30 · jet: jedu, jedeš",
+    "en": "Numbers 11–30 · jet: jedu, jedeš"
+   },
+   "place": {
+    "tr": "Náměstí Míru metro istasyonu · sabah",
+    "en": "Náměstí Míru metro station · morning"
+   },
+   "scene": {
+    "tr": "{A} sabah metro istasyonunda Jakub'u görüyor. İkisi de bir yere gidiyor.",
+    "en": "{A} sees Jakub at the metro station in the morning. They are both going somewhere."
+   },
+   "note": {
+    "tr": "jet = araçla gitmek: jedu, jedeš, jedeme.",
+    "en": "jet = to go by vehicle: jedu, jedeš, jedeme."
+   },
+   "speak": [
+    {
+     "cs": "metro",
+     "tr": "metro",
+     "en": "metro, underground"
+    },
+    {
+     "cs": "stanice",
+     "tr": "istasyon, durak",
+     "en": "station, stop"
+    },
+    {
+     "cs": "linka",
+     "tr": "hat",
+     "en": "line"
+    },
+    {
+     "cs": "jízdenka",
+     "tr": "bilet",
+     "en": "ticket"
+    },
+    {
+     "cs": "přestup",
+     "tr": "aktarma",
+     "en": "transfer, change"
+    },
+    {
+     "cs": "kam jedeš?",
+     "tr": "nereye gidiyorsun?",
+     "en": "where are you going?"
+    },
+    {
+     "cs": "do práce",
+     "tr": "işe",
+     "en": "to work"
+    },
+    {
+     "cs": "minuta",
+     "tr": "dakika",
+     "en": "minute"
+    },
+    {
+     "cs": "jedenáct",
+     "tr": "on bir",
+     "en": "eleven"
+    },
+    {
+     "cs": "dvanáct",
+     "tr": "on iki",
+     "en": "twelve"
+    },
+    {
+     "cs": "třináct",
+     "tr": "on üç",
+     "en": "thirteen"
+    },
+    {
+     "cs": "čtrnáct",
+     "tr": "on dört",
+     "en": "fourteen"
+    },
+    {
+     "cs": "patnáct",
+     "tr": "on beş",
+     "en": "fifteen"
+    },
+    {
+     "cs": "šestnáct",
+     "tr": "on altı",
+     "en": "sixteen"
+    },
+    {
+     "cs": "sedmnáct",
+     "tr": "on yedi",
+     "en": "seventeen"
+    },
+    {
+     "cs": "osmnáct",
+     "tr": "on sekiz",
+     "en": "eighteen"
+    },
+    {
+     "cs": "devatenáct",
+     "tr": "on dokuz",
+     "en": "nineteen"
+    },
+    {
+     "cs": "dvacet",
+     "tr": "yirmi",
+     "en": "twenty"
+    },
+    {
+     "cs": "třicet",
+     "tr": "otuz",
+     "en": "thirty"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "J",
+     "cs": "Ahoj! Kam jedeš, {A5}?",
+     "tr": "Merhaba! Nereye gidiyorsun, {A}?",
+     "en": "Hi! Where are you going, {A}?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Jedu do práce. A ty?",
+     "tr": "İşe gidiyorum. Ya sen?",
+     "en": "I'm going to work. And you?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Já jedu taky do práce.",
+     "tr": "Ben de işe gidiyorum.",
+     "en": "I'm going to work too."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kolik minut jedeš do práce?",
+     "tr": "İşe kaç dakikada gidiyorsun?",
+     "en": "How many minutes does it take you to get to work?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Jedu dvacet pět minut. A ty?",
+     "tr": "Yirmi beş dakika gidiyorum. Ya sen?",
+     "en": "It takes me twenty-five minutes. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já jedu jenom patnáct minut. Kolik stojí jízdenka?",
+     "tr": "Ben sadece on beş dakika gidiyorum. Bilet ne kadar?",
+     "en": "It takes me only fifteen minutes. How much is a ticket?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Jízdenka stojí třicet korun.",
+     "tr": "Bilet otuz kron.",
+     "en": "A ticket costs thirty crowns."
+    },
+    {
+     "speaker": "S",
+     "cs": "Ale já mám jenom dvacet korun.",
+     "tr": "Ama bende sadece yirmi kron var.",
+     "en": "But I only have twenty crowns."
+    },
+    {
+     "speaker": "J",
+     "cs": "Jízdenku platíš kartou, ne hotově.",
+     "tr": "Bileti kartla ödüyorsun, nakit değil.",
+     "en": "You pay for the ticket by card, not in cash."
+    },
+    {
+     "speaker": "S",
+     "cs": "Děkuji. A kde je přestup?",
+     "tr": "Teşekkürler. Peki aktarma nerede?",
+     "en": "Thanks. And where do I change?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Přestup je na Můstku. To jsou jenom dvě stanice.",
+     "tr": "Aktarma Můstek'te. Sadece iki durak.",
+     "en": "You change at Můstek. It is only two stops."
+    },
+    {
+     "speaker": "S",
+     "cs": "A kolik stanic má linka A?",
+     "tr": "Peki A hattında kaç durak var?",
+     "en": "And how many stops does line A have?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Linka A má sedmnáct stanic. Tady je metro, jedeme!",
+     "tr": "A hattında on yedi durak var. İşte metro, gidelim!",
+     "en": "Line A has seventeen stops. Here is the metro, let's go!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "metro",
+     "tr": "metro",
+     "en": "metro, underground"
+    },
+    {
+     "cs": "stanice",
+     "tr": "istasyon, durak",
+     "en": "station, stop"
+    },
+    {
+     "cs": "linka",
+     "tr": "hat",
+     "en": "line"
+    },
+    {
+     "cs": "jízdenka",
+     "tr": "bilet",
+     "en": "ticket"
+    },
+    {
+     "cs": "přestup",
+     "tr": "aktarma",
+     "en": "transfer, change"
+    },
+    {
+     "cs": "kam jedeš?",
+     "tr": "nereye gidiyorsun?",
+     "en": "where are you going?"
+    },
+    {
+     "cs": "do práce",
+     "tr": "işe",
+     "en": "to work"
+    },
+    {
+     "cs": "minuta",
+     "tr": "dakika",
+     "en": "minute"
+    },
+    {
+     "cs": "jedenáct",
+     "tr": "on bir",
+     "en": "eleven"
+    },
+    {
+     "cs": "dvanáct",
+     "tr": "on iki",
+     "en": "twelve"
+    },
+    {
+     "cs": "třináct",
+     "tr": "on üç",
+     "en": "thirteen"
+    },
+    {
+     "cs": "čtrnáct",
+     "tr": "on dört",
+     "en": "fourteen"
+    },
+    {
+     "cs": "patnáct",
+     "tr": "on beş",
+     "en": "fifteen"
+    },
+    {
+     "cs": "šestnáct",
+     "tr": "on altı",
+     "en": "sixteen"
+    },
+    {
+     "cs": "sedmnáct",
+     "tr": "on yedi",
+     "en": "seventeen"
+    },
+    {
+     "cs": "osmnáct",
+     "tr": "on sekiz",
+     "en": "eighteen"
+    },
+    {
+     "cs": "devatenáct",
+     "tr": "on dokuz",
+     "en": "nineteen"
+    },
+    {
+     "cs": "dvacet",
+     "tr": "yirmi",
+     "en": "twenty"
+    },
+    {
+     "cs": "třicet",
+     "tr": "otuz",
+     "en": "thirty"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kam jede {A}?",
+     "tr": "{A} nereye gidiyor?",
+     "en": "Where is {A} going?",
+     "answers": [
+      "{A} jede do práce.",
+      "Jede do práce.",
+      "Do práce."
+     ]
+    },
+    {
+     "cs": "Kolik stojí jízdenka?",
+     "tr": "Bilet ne kadar?",
+     "en": "How much is a ticket?",
+     "answers": [
+      "Jízdenka stojí třicet korun.",
+      "Stojí třicet korun.",
+      "Třicet korun."
+     ]
+    },
+    {
+     "cs": "Kde je přestup?",
+     "tr": "Aktarma nerede?",
+     "en": "Where is the transfer?",
+     "answers": [
+      "Přestup je na Můstku.",
+      "Je na Můstku.",
+      "Na Můstku."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Jakub jede do práce dvacet pět minut.",
+     "tr": "Jakub işe yirmi beş dakikada gidiyor.",
+     "en": "Jakub takes twenty-five minutes to get to work.",
+     "answer": true
+    },
+    {
+     "cs": "{A} jede do práce třicet minut.",
+     "tr": "{A} işe otuz dakikada gidiyor.",
+     "en": "{A} takes thirty minutes to get to work.",
+     "answer": false
+    },
+    {
+     "cs": "Jízdenka stojí dvacet korun.",
+     "tr": "Bilet yirmi kron.",
+     "en": "A ticket costs twenty crowns.",
+     "answer": false
+    },
+    {
+     "cs": "Přestup je na Můstku.",
+     "tr": "Aktarma Můstek'te.",
+     "en": "The transfer is at Můstek.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Sayılar 11–30 · jet: jedu, jedeš",
+     "what": "11–19 arası sayılar -náct ile biter. 20 ve 30'dan sonra birler, Türkçedeki gibi arkadan gelir: dvacet pět = yirmi beş. jet araçla gitmek demek; kişiye göre çekimi düzensiz.",
+     "rows": [
+      [
+       "jedenáct, dvanáct",
+       "11, 12",
+       "on bir, on iki"
+      ],
+      [
+       "třináct … devatenáct",
+       "-náct",
+       "on üç … on dokuz"
+      ],
+      [
+       "dvacet, třicet",
+       "20, 30",
+       "yirmi, otuz"
+      ],
+      [
+       "dvacet pět",
+       "20 + 5",
+       "yirmi beş"
+      ],
+      [
+       "já jedu · ty jedeš",
+       "jet",
+       "gidiyorum · gidiyorsun"
+      ],
+      [
+       "my jedeme · vy jedete",
+       "jet",
+       "gidiyoruz · gidiyorsunuz"
+      ]
+     ],
+     "cmp": "Türkçedeki gibi büyük sayı önce gelir: dvacet pět = yirmi beş. 11–19 ise tek kelime: sonundaki -náct \"on\" demek.",
+     "tips": [
+      "jet = araçla gitmek: metro, tramvay, araba.",
+      "5 ve üstü sayılardan sonra: korun, minut, stanic (dvacet pět minut).",
+      "Prag metrosunda üç hat var: A, B, C. Hatlar değişirken přestup (aktarma) yaparsın."
+     ],
+     "err": "\"dvacet pět koruny\" demek. 5 ile biten sayıdan sonra: dvacet pět korun.",
+     "ex": [
+      [
+       "Kam jedeš? – Jedu do práce.",
+       "Nereye gidiyorsun? – İşe gidiyorum."
+      ],
+      [
+       "Jízdenka stojí třicet korun.",
+       "Bilet otuz kron."
+      ],
+      [
+       "Jedu dvacet pět minut.",
+       "Yirmi beş dakika gidiyorum."
+      ]
+     ],
+     "more": [
+      {
+       "h": "jedenáct … devatenáct",
+       "p": "Bazı sayılar -náct'tan önce kısalır: čtyři → čtrnáct, pět → patnáct, devět → devatenáct. Vurgu yine ilk hecede: PAT-náct.",
+       "ex": [
+        [
+         "patnáct minut",
+         "on beş dakika"
+        ],
+        [
+         "devatenáct korun",
+         "on dokuz kron"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"On beş\" hangisi?",
+       [
+        "patnáct",
+        "pět",
+        "dvacet pět"
+       ]
+      ],
+      [
+       "\"Gidiyorsun\" hangisi?",
+       [
+        "jedeš",
+        "jedu",
+        "jedeme"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Numbers 11–30 · jet: jedu, jedeš",
+     "what": "Numbers 11–19 end in -náct. After 20 and 30 the units follow, as in English: dvacet pět = twenty-five. jet means to go by vehicle; its forms are irregular.",
+     "rows": [
+      [
+       "jedenáct, dvanáct",
+       "11, 12",
+       "eleven, twelve"
+      ],
+      [
+       "třináct … devatenáct",
+       "-náct",
+       "thirteen … nineteen"
+      ],
+      [
+       "dvacet, třicet",
+       "20, 30",
+       "twenty, thirty"
+      ],
+      [
+       "dvacet pět",
+       "20 + 5",
+       "twenty-five"
+      ],
+      [
+       "já jedu · ty jedeš",
+       "jet",
+       "I'm going · you're going"
+      ],
+      [
+       "my jedeme · vy jedete",
+       "jet",
+       "we're going · you're going"
+      ]
+     ],
+     "cmp": "Like English -teen, Czech -náct makes 11–19: patnáct = fifteen.",
+     "tips": [
+      "jet = to go by vehicle: metro, tram, car.",
+      "After 5 and more use korun, minut, stanic (dvacet pět minut).",
+      "The Prague metro has three lines: A, B, C. To switch lines you make a přestup (transfer)."
+     ],
+     "err": "Saying \"dvacet pět koruny\". After a number ending in 5: dvacet pět korun.",
+     "ex": [
+      [
+       "Kam jedeš? – Jedu do práce.",
+       "Where are you going? – I'm going to work."
+      ],
+      [
+       "Jízdenka stojí třicet korun.",
+       "A ticket costs thirty crowns."
+      ],
+      [
+       "Jedu dvacet pět minut.",
+       "It takes me twenty-five minutes."
+      ]
+     ],
+     "more": [
+      {
+       "h": "jedenáct … devatenáct",
+       "p": "Some numbers get shorter before -náct: čtyři → čtrnáct, pět → patnáct, devět → devatenáct. The stress stays on the first syllable: PAT-náct.",
+       "ex": [
+        [
+         "patnáct minut",
+         "fifteen minutes"
+        ],
+        [
+         "devatenáct korun",
+         "nineteen crowns"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"fifteen\"?",
+       [
+        "patnáct",
+        "pět",
+        "dvacet pět"
+       ]
+      ],
+      [
+       "Which one is \"you are going\"?",
+       [
+        "jedeš",
+        "jedu",
+        "jedeme"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Nereye gidiyorsun?",
+     "en": "Where are you going?",
+     "cs": "Kam jedeš?",
+     "answers": [
+      "Kam jedeš?"
+     ]
+    },
+    {
+     "tr": "İşe gidiyorum.",
+     "en": "I'm going to work.",
+     "cs": "Jedu do práce.",
+     "answers": [
+      "Jedu do práce."
+     ]
+    },
+    {
+     "tr": "Bilet ne kadar?",
+     "en": "How much is a ticket?",
+     "cs": "Kolik stojí jízdenka?",
+     "answers": [
+      "Kolik stojí jízdenka?"
+     ]
+    },
+    {
+     "tr": "Bilet otuz kron.",
+     "en": "A ticket costs thirty crowns.",
+     "cs": "Jízdenka stojí třicet korun.",
+     "answers": [
+      "Jízdenka stojí třicet korun."
+     ]
+    },
+    {
+     "tr": "Aktarma nerede?",
+     "en": "Where is the transfer?",
+     "cs": "Kde je přestup?",
+     "answers": [
+      "Kde je přestup?"
+     ]
+    },
+    {
+     "tr": "Yirmi beş dakika gidiyorum.",
+     "en": "It takes me twenty-five minutes.",
+     "cs": "Jedu dvacet pět minut.",
+     "answers": [
+      "Jedu dvacet pět minut."
+     ]
+    },
+    {
+     "tr": "Sadece on beş kronum var.",
+     "en": "I only have fifteen crowns.",
+     "cs": "Mám jenom patnáct korun.",
+     "answers": [
+      "Mám jenom patnáct korun."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Jedu do práce",
+     "tr": "İşe gidiyorum",
+     "en": "I'm going to work"
+    },
+    "scene": {
+     "tr": "{A} her sabah işe nasıl gittiğini anlatıyor.",
+     "en": "{A} talks about getting to work every morning."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "S",
+      "cs": "Bydlím na Vinohradech a pracuji na Andělu.",
+      "tr": "Vinohrady'de oturuyorum, Anděl'de çalışıyorum.",
+      "en": "I live in Vinohrady and I work at Anděl."
+     },
+     {
+      "speaker": "S",
+      "cs": "Každý den jedu do práce metrem.",
+      "tr": "Her gün işe metroyla gidiyorum.",
+      "en": "Every day I go to work by metro."
+     },
+     {
+      "speaker": "S",
+      "cs": "Jízdenka stojí třicet korun.",
+      "tr": "Bilet otuz kron.",
+      "en": "A ticket costs thirty crowns."
+     },
+     {
+      "speaker": "S",
+      "cs": "Na Můstku mám přestup, linka B.",
+      "tr": "Můstek'te aktarma yapıyorum, B hattına.",
+      "en": "At Můstek I change to line B."
+     },
+     {
+      "speaker": "S",
+      "cs": "Jedu jenom patnáct minut.",
+      "tr": "Sadece on beş dakika gidiyorum.",
+      "en": "It takes me only fifteen minutes."
+     },
+     {
+      "speaker": "S",
+      "cs": "V metru čtu nebo poslouchám hudbu.",
+      "tr": "Metroda kitap okuyorum ya da müzik dinliyorum.",
+      "en": "On the metro I read or listen to music."
+     }
+    ],
+    "words": [
+     {
+      "cs": "metro",
+      "tr": "metro",
+      "en": "metro"
+     },
+     {
+      "cs": "jízdenka",
+      "tr": "bilet",
+      "en": "ticket"
+     },
+     {
+      "cs": "přestup",
+      "tr": "aktarma",
+      "en": "transfer"
+     },
+     {
+      "cs": "linka",
+      "tr": "hat",
+      "en": "line"
+     },
+     {
+      "cs": "patnáct",
+      "tr": "on beş",
+      "en": "fifteen"
+     },
+     {
+      "cs": "třicet",
+      "tr": "otuz",
+      "en": "thirty"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "{A} kaç dakika gidiyor?",
+      "en": "How long does it take {A}?",
+      "options": [
+       "Patnáct minut.",
+       "Dvacet pět minut.",
+       "Třicet minut."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Aktarma nerede?",
+      "en": "Where does {A} change?",
+      "options": [
+       "Na Můstku.",
+       "Na Andělu.",
+       "Na Vinohradech."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "{A} metroda ne yapıyor?",
+      "en": "What does {A} do on the metro?",
+      "options": [
+       "Čte nebo poslouchá hudbu.",
+       "Běhá.",
+       "Kreslí."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 8,
+   "title": {
+    "cs": "Ahoj, Kláro!",
+    "tr": "Garda: Klára",
+    "en": "At the station: Klára"
+   },
+   "topic": {
+    "tr": "ty ve vy: jsi, jste · Kolik je ti let?",
+    "en": "ty and vy: jsi, jste · Kolik je ti let?"
+   },
+   "place": {
+    "tr": "Hlavní nádraží, Prag garı · öğleden sonra",
+    "en": "Prague main station · afternoon"
+   },
+   "scene": {
+    "tr": "Jakub'un kız kardeşi Klára Brno'dan geliyor. Jakub evde çalışıyor; {A} onu garda karşılıyor.",
+    "en": "Jakub's sister Klára is coming from Brno. Jakub is working at home, so {A} meets her at the station."
+   },
+   "note": {
+    "tr": "Klára samimi konuşuyor (ty). Soruları A ty? ya da A tobě? ile geri sor.",
+    "en": "Klára speaks informally (ty). Ask back with A ty? or A tobě?"
+   },
+   "speak": [
+    {
+     "cs": "jak se máš?",
+     "tr": "nasılsın?",
+     "en": "how are you?"
+    },
+    {
+     "cs": "dobře, špatně",
+     "tr": "iyi, kötü",
+     "en": "well, badly"
+    },
+    {
+     "cs": "kolik je ti let?",
+     "tr": "kaç yaşındasın?",
+     "en": "how old are you?"
+    },
+    {
+     "cs": "je mi … let",
+     "tr": "… yaşındayım",
+     "en": "I'm … years old"
+    },
+    {
+     "cs": "a tobě?",
+     "tr": "ya sen? (yaş için)",
+     "en": "and you? (for age)"
+    },
+    {
+     "cs": "a ty?",
+     "tr": "ya sen?",
+     "en": "and you?"
+    },
+    {
+     "cs": "co děláš?",
+     "tr": "ne iş yapıyorsun?; ne yapıyorsun?",
+     "en": "what do you do?"
+    },
+    {
+     "cs": "{grafička|grafik}",
+     "tr": "grafik tasarımcı",
+     "en": "graphic designer"
+    },
+    {
+     "cs": "odkud jsi?",
+     "tr": "nerelisin?",
+     "en": "where are you from?"
+    },
+    {
+     "cs": "sestra",
+     "tr": "kız kardeş, abla",
+     "en": "sister"
+    },
+    {
+     "cs": "bratr",
+     "tr": "erkek kardeş, ağabey",
+     "en": "brother"
+    },
+    {
+     "cs": "vlak",
+     "tr": "tren",
+     "en": "train"
+    },
+    {
+     "cs": "nádraží",
+     "tr": "gar, istasyon",
+     "en": "railway station"
+    },
+    {
+     "cs": "zpoždění",
+     "tr": "rötar, gecikme",
+     "en": "delay"
+    },
+    {
+     "cs": "kufr",
+     "tr": "bavul",
+     "en": "suitcase"
+    },
+    {
+     "cs": "{unavená|unavený}",
+     "tr": "yorgun",
+     "en": "tired"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "K",
+     "cs": "Ahoj! Ty jsi {A}?",
+     "tr": "Merhaba! Sen {A} misin?",
+     "en": "Hi! Are you {A}?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, já jsem {A}. A ty jsi Klára?",
+     "tr": "Evet, ben {A}. Sen de Klára mısın?",
+     "en": "Yes, I'm {A}. And you are Klára?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, já jsem Klára, Jakubova sestra. Vlak z Brna má zpoždění.",
+     "tr": "Evet, ben Klára, Jakub'un kız kardeşi. Brno treni rötarlı.",
+     "en": "Yes, I'm Klára, Jakub's sister. The train from Brno is late."
+    },
+    {
+     "speaker": "S",
+     "cs": "Jak se máš, Kláro?",
+     "tr": "Nasılsın, Klára?",
+     "en": "How are you, Klára?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Mám se dobře, jenom jsem trochu unavená. A ty?",
+     "tr": "İyiyim, sadece biraz yorgunum. Ya sen?",
+     "en": "I'm fine, just a little tired. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já se mám taky dobře.",
+     "tr": "Ben de iyiyim.",
+     "en": "I'm fine too."
+    },
+    {
+     "speaker": "K",
+     "cs": "A kde je můj bratr?",
+     "tr": "Peki ağabeyim nerede?",
+     "en": "And where is my brother?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Jakub je doma a pracuje.",
+     "tr": "Jakub evde, çalışıyor.",
+     "en": "Jakub is at home, working."
+    },
+    {
+     "speaker": "K",
+     "cs": "Odkud jsi, {A5}?",
+     "tr": "Nerelisin, {A}?",
+     "en": "Where are you from, {A}?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Jsem z Kanady. A ty?",
+     "tr": "Kanadalıyım. Ya sen?",
+     "en": "I'm from Canada. And you?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Já jsem z Brna.",
+     "tr": "Ben Brno'luyum.",
+     "en": "I'm from Brno."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kolik je ti let, Kláro?",
+     "tr": "Kaç yaşındasın, Klára?",
+     "en": "How old are you, Klára?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Je mi dvacet sedm let. A tobě?",
+     "tr": "Yirmi yedi yaşındayım. Ya sen?",
+     "en": "I'm twenty-seven. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Je mi třicet jedna let. A co děláš?",
+     "tr": "Otuz bir yaşındayım. Peki ne iş yapıyorsun?",
+     "en": "I'm thirty-one. And what do you do?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Já jsem grafička v Brně. A ty?",
+     "tr": "Brno'da grafik tasarımcıyım. Ya sen?",
+     "en": "I'm a graphic designer in Brno. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já jsem {architektka|architekt} v Praze.",
+     "tr": "Ben Prag'da mimarım.",
+     "en": "I'm an architect in Prague."
+    },
+    {
+     "speaker": "K",
+     "cs": "To je hezké! Tady je můj kufr, jedeme!",
+     "tr": "Ne güzel! İşte bavulum, gidelim!",
+     "en": "That's nice! Here's my suitcase, let's go!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "jak se máš?",
+     "tr": "nasılsın?",
+     "en": "how are you?"
+    },
+    {
+     "cs": "dobře, špatně",
+     "tr": "iyi, kötü",
+     "en": "well, badly"
+    },
+    {
+     "cs": "kolik je ti let?",
+     "tr": "kaç yaşındasın?",
+     "en": "how old are you?"
+    },
+    {
+     "cs": "je mi … let",
+     "tr": "… yaşındayım",
+     "en": "I'm … years old"
+    },
+    {
+     "cs": "a tobě?",
+     "tr": "ya sen? (yaş için)",
+     "en": "and you? (for age)"
+    },
+    {
+     "cs": "a ty?",
+     "tr": "ya sen?",
+     "en": "and you?"
+    },
+    {
+     "cs": "co děláš?",
+     "tr": "ne iş yapıyorsun?; ne yapıyorsun?",
+     "en": "what do you do?"
+    },
+    {
+     "cs": "grafik / grafička",
+     "tr": "grafik tasarımcı",
+     "en": "graphic designer"
+    },
+    {
+     "cs": "odkud jsi?",
+     "tr": "nerelisin?",
+     "en": "where are you from?"
+    },
+    {
+     "cs": "sestra",
+     "tr": "kız kardeş, abla",
+     "en": "sister"
+    },
+    {
+     "cs": "bratr",
+     "tr": "erkek kardeş, ağabey",
+     "en": "brother"
+    },
+    {
+     "cs": "vlak",
+     "tr": "tren",
+     "en": "train"
+    },
+    {
+     "cs": "nádraží",
+     "tr": "gar, istasyon",
+     "en": "railway station"
+    },
+    {
+     "cs": "zpoždění",
+     "tr": "rötar, gecikme",
+     "en": "delay"
+    },
+    {
+     "cs": "kufr",
+     "tr": "bavul",
+     "en": "suitcase"
+    },
+    {
+     "cs": "unavený / unavená",
+     "tr": "yorgun",
+     "en": "tired"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Odkud je Klára?",
+     "tr": "Klára nereli?",
+     "en": "Where is Klára from?",
+     "answers": [
+      "Klára je z Brna.",
+      "Je z Brna.",
+      "Z Brna."
+     ]
+    },
+    {
+     "cs": "Kolik let je Kláře?",
+     "tr": "Klára kaç yaşında?",
+     "en": "How old is Klára?",
+     "answers": [
+      "Kláře je dvacet sedm let.",
+      "Dvacet sedm let.",
+      "Dvacet sedm."
+     ]
+    },
+    {
+     "cs": "Co dělá Klára?",
+     "tr": "Klára ne iş yapıyor?",
+     "en": "What does Klára do?",
+     "answers": [
+      "Klára je grafička.",
+      "Je grafička.",
+      "Je grafička v Brně."
+     ]
+    },
+    {
+     "cs": "Kde je Jakub?",
+     "tr": "Jakub nerede?",
+     "en": "Where is Jakub?",
+     "answers": [
+      "Jakub je doma.",
+      "Je doma.",
+      "Doma."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Vlak z Brna má zpoždění.",
+     "tr": "Brno treni rötarlı.",
+     "en": "The train from Brno is late.",
+     "answer": true
+    },
+    {
+     "cs": "Klára se má špatně.",
+     "tr": "Klára kötü.",
+     "en": "Klára is not well.",
+     "answer": false
+    },
+    {
+     "cs": "Kláře je třicet jedna let.",
+     "tr": "Klára otuz bir yaşında.",
+     "en": "Klára is thirty-one.",
+     "answer": false
+    },
+    {
+     "cs": "Klára je Jakubova sestra.",
+     "tr": "Klára Jakub'un kız kardeşi.",
+     "en": "Klára is Jakub's sister.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "ty ve vy: jsi, jste · Kolik je ti let?",
+     "what": "Arkadaşa ve aileye ty (sen), tanımadığına ve iş yerinde vy (siz) dersin. Fiil de değişir: jsi / jste, děláš / děláte. Yaşı Çekçede \"bana … yıl\" diye söylersin: Je mi … let.",
+     "rows": [
+      [
+       "odkud jsi?",
+       "ty",
+       "nerelisin?"
+      ],
+      [
+       "odkud jste?",
+       "vy",
+       "nerelisiniz?"
+      ],
+      [
+       "co děláš?",
+       "ty",
+       "ne iş yapıyorsun?"
+      ],
+      [
+       "co děláte?",
+       "vy",
+       "ne iş yapıyorsunuz?"
+      ],
+      [
+       "jak se máš?",
+       "ty",
+       "nasılsın?"
+      ],
+      [
+       "kolik je ti let? · je mi … let",
+       "ty",
+       "kaç yaşındasın? · … yaşındayım"
+      ]
+     ],
+     "cmp": "Türkçedeki sen / siz farkının aynısı. Çekçede fiilin sonu da değişir: ty ile çoğu zaman -š (děláš, máš), vy ile -te (děláte).",
+     "tips": [
+      "ty ile fiil çoğu zaman -š ile biter: děláš, máš, jedeš. jsi istisna.",
+      "Yaş: Je mi dvacet sedm let. 1–4'ten sonra roky gelir; sonra öğreneceksin.",
+      "Soruyu geri sormak için A ty?, yaş sorusunda A tobě?"
+     ],
+     "err": "\"Jsem třicet jedna let\" demek. Doğrusu: Je mi třicet jedna let.",
+     "ex": [
+      [
+       "Jak se máš? – Mám se dobře. A ty?",
+       "Nasılsın? – İyiyim. Ya sen?"
+      ],
+      [
+       "Kolik je ti let? – Je mi dvacet sedm let.",
+       "Kaç yaşındasın? – Yirmi yedi yaşındayım."
+      ],
+      [
+       "Co děláš? – Jsem grafička.",
+       "Ne iş yapıyorsun? – Grafik tasarımcıyım."
+      ]
+     ],
+     "more": [
+      {
+       "h": "A ty? ve A tobě?",
+       "p": "Çoğu soruyu A ty? ile geri sorarsın. Yaş sorusu \"sana\" ile kurulduğu için (je ti) geri sorarken A tobě? dersin.",
+       "ex": [
+        [
+         "Je mi dvacet sedm let. A tobě?",
+         "Yirmi yedi yaşındayım. Ya sen?"
+        ],
+        [
+         "Mám se dobře. A ty?",
+         "İyiyim. Ya sen?"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Nerelisin?\" (samimi) hangisi?",
+       [
+        "Odkud jsi?",
+        "Odkud jste?",
+        "Kde bydlíte?"
+       ]
+      ],
+      [
+       "\"Otuz bir yaşındayım.\" hangisi?",
+       [
+        "Je mi třicet jedna let.",
+        "Jsem třicet jedna let.",
+        "Mám třicet jedna let."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "ty and vy: jsi, jste · Kolik je ti let?",
+     "what": "Use ty with friends and family, vy with people you don't know and at work. The verb changes too: jsi / jste, děláš / děláte. Age is said as \"to me are … years\": Je mi … let.",
+     "rows": [
+      [
+       "odkud jsi?",
+       "ty",
+       "where are you from?"
+      ],
+      [
+       "odkud jste?",
+       "vy",
+       "where are you from? (formal)"
+      ],
+      [
+       "co děláš?",
+       "ty",
+       "what do you do?"
+      ],
+      [
+       "co děláte?",
+       "vy",
+       "what do you do? (formal)"
+      ],
+      [
+       "jak se máš?",
+       "ty",
+       "how are you?"
+      ],
+      [
+       "kolik je ti let? · je mi … let",
+       "ty",
+       "how old are you? · I'm … years old"
+      ]
+     ],
+     "cmp": "English has one \"you\"; Czech has two, and the verb ending changes: with ty usually -š (děláš, máš), with vy -te (děláte).",
+     "tips": [
+      "With ty the verb usually ends in -š: děláš, máš, jedeš. jsi is the exception.",
+      "Age: Je mi dvacet sedm let. After 1–4 you say roky; that comes later.",
+      "To ask back, say A ty?; for age, say A tobě?"
+     ],
+     "err": "Saying \"Jsem třicet jedna let\". The right way: Je mi třicet jedna let.",
+     "ex": [
+      [
+       "Jak se máš? – Mám se dobře. A ty?",
+       "How are you? – I'm fine. And you?"
+      ],
+      [
+       "Kolik je ti let? – Je mi dvacet sedm let.",
+       "How old are you? – I'm twenty-seven."
+      ],
+      [
+       "Co děláš? – Jsem grafička.",
+       "What do you do? – I'm a graphic designer."
+      ]
+     ],
+     "more": [
+      {
+       "h": "A ty? and A tobě?",
+       "p": "You ask most questions back with A ty? The age question uses \"to you\" (je ti), so you ask it back with A tobě?",
+       "ex": [
+        [
+         "Je mi dvacet sedm let. A tobě?",
+         "I'm twenty-seven. And you?"
+        ],
+        [
+         "Mám se dobře. A ty?",
+         "I'm fine. And you?"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"Where are you from?\" (informal)",
+       [
+        "Odkud jsi?",
+        "Odkud jste?",
+        "Kde bydlíte?"
+       ]
+      ],
+      [
+       "Which one is \"I'm thirty-one.\"?",
+       [
+        "Je mi třicet jedna let.",
+        "Jsem třicet jedna let.",
+        "Mám třicet jedna let."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Nasılsın?",
+     "en": "How are you?",
+     "cs": "Jak se máš?",
+     "answers": [
+      "Jak se máš?"
+     ]
+    },
+    {
+     "tr": "İyiyim. Ya sen?",
+     "en": "I'm fine. And you?",
+     "cs": "Mám se dobře. A ty?",
+     "answers": [
+      "Mám se dobře. A ty?",
+      "Mám se dobře, a ty?"
+     ]
+    },
+    {
+     "tr": "Kaç yaşındasın?",
+     "en": "How old are you?",
+     "cs": "Kolik je ti let?",
+     "answers": [
+      "Kolik je ti let?"
+     ]
+    },
+    {
+     "tr": "Otuz bir yaşındayım.",
+     "en": "I'm thirty-one.",
+     "cs": "Je mi třicet jedna let.",
+     "answers": [
+      "Je mi třicet jedna let.",
+      "Je mi třicet jedna."
+     ]
+    },
+    {
+     "tr": "Ne iş yapıyorsun?",
+     "en": "What do you do?",
+     "cs": "Co děláš?",
+     "answers": [
+      "Co děláš?"
+     ]
+    },
+    {
+     "tr": "Nerelisin?",
+     "en": "Where are you from?",
+     "cs": "Odkud jsi?",
+     "answers": [
+      "Odkud jsi?"
+     ]
+    },
+    {
+     "tr": "Tren rötarlı.",
+     "en": "The train is late.",
+     "cs": "Vlak má zpoždění.",
+     "answers": [
+      "Vlak má zpoždění."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Jmenuji se Klára",
+     "tr": "Benim adım Klára",
+     "en": "My name is Klára"
+    },
+    "scene": {
+     "tr": "Klára kendini ve Prag'a yolculuğunu anlatıyor.",
+     "en": "Klára talks about herself and her trip to Prague."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "K",
+      "cs": "Ahoj! Jsem Klára a je mi dvacet sedm let.",
+      "tr": "Merhaba! Ben Klára, yirmi yedi yaşındayım.",
+      "en": "Hi! I'm Klára and I'm twenty-seven."
+     },
+     {
+      "speaker": "K",
+      "cs": "Jsem z Brna a jsem grafička.",
+      "tr": "Brno'luyum ve grafik tasarımcıyım.",
+      "en": "I'm from Brno and I'm a graphic designer."
+     },
+     {
+      "speaker": "K",
+      "cs": "Jakub je můj bratr. Bydlí v Praze.",
+      "tr": "Jakub ağabeyim. Prag'da oturuyor.",
+      "en": "Jakub is my brother. He lives in Prague."
+     },
+     {
+      "speaker": "K",
+      "cs": "Vlak z Brna má zpoždění.",
+      "tr": "Brno treni rötarlı.",
+      "en": "The train from Brno is late."
+     },
+     {
+      "speaker": "K",
+      "cs": "Na nádraží je {A}. Je z Kanady.",
+      "tr": "Garda {A} var. Kanadalı.",
+      "en": "{A} is at the station. {She|He} is from Canada."
+     },
+     {
+      "speaker": "K",
+      "cs": "Jsem trochu unavená, ale mám se dobře.",
+      "tr": "Biraz yorgunum ama iyiyim.",
+      "en": "I'm a little tired, but I'm fine."
+     }
+    ],
+    "words": [
+     {
+      "cs": "sestra",
+      "tr": "kız kardeş",
+      "en": "sister"
+     },
+     {
+      "cs": "bratr",
+      "tr": "erkek kardeş",
+      "en": "brother"
+     },
+     {
+      "cs": "vlak",
+      "tr": "tren",
+      "en": "train"
+     },
+     {
+      "cs": "nádraží",
+      "tr": "gar",
+      "en": "station"
+     },
+     {
+      "cs": "zpoždění",
+      "tr": "rötar",
+      "en": "delay"
+     },
+     {
+      "cs": "unavený / unavená",
+      "tr": "yorgun",
+      "en": "tired"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Klára kaç yaşında?",
+      "en": "How old is Klára?",
+      "options": [
+       "Dvacet sedm.",
+       "Třicet jedna.",
+       "Dvacet."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Klára ne iş yapıyor?",
+      "en": "What does Klára do?",
+      "options": [
+       "Je grafička.",
+       "Je architektka.",
+       "Je učitelka."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Klára nasıl?",
+      "en": "How is Klára?",
+      "options": [
+       "Je trochu unavená.",
+       "Má se špatně.",
+       "Je doma."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 9,
+   "title": {
+    "cs": "Kde je to?",
+    "tr": "Kutular",
+    "en": "The boxes"
+   },
+   "topic": {
+    "tr": "Kde je…? · v, na · pod, vedle, u",
+    "en": "Kde je…? · v, na · pod, vedle, u"
+   },
+   "place": {
+    "tr": "Vinohrady'deki daire · cumartesi",
+    "en": "The flat in Vinohrady · Saturday"
+   },
+   "scene": {
+    "tr": "Kanada'dan gelen kutular açılıyor. {A} eşyalarını arıyor, Jakub da her zamanki gibi anahtarlarını.",
+    "en": "The boxes from Canada are being unpacked. {A} is looking for {her|his} things, and Jakub, as always, for his keys."
+   },
+   "note": {
+    "tr": "v = içinde, na = üstünde; isim -de hâline girer: v krabici, na stole.",
+    "en": "v = in, na = on; the noun changes: v krabici, na stole."
+   },
+   "speak": [
+    {
+     "cs": "kde je…?",
+     "tr": "… nerede?",
+     "en": "where is …?"
+    },
+    {
+     "cs": "v",
+     "tr": "içinde, -de",
+     "en": "in"
+    },
+    {
+     "cs": "na",
+     "tr": "üstünde, -de",
+     "en": "on, at"
+    },
+    {
+     "cs": "pod",
+     "tr": "altında",
+     "en": "under"
+    },
+    {
+     "cs": "vedle",
+     "tr": "yanında",
+     "en": "next to"
+    },
+    {
+     "cs": "u",
+     "tr": "yanında, -in yanında",
+     "en": "by, at"
+    },
+    {
+     "cs": "krabice",
+     "tr": "kutu",
+     "en": "box"
+    },
+    {
+     "cs": "lampa",
+     "tr": "lamba",
+     "en": "lamp"
+    },
+    {
+     "cs": "hrnek",
+     "tr": "kupa",
+     "en": "mug"
+    },
+    {
+     "cs": "obraz",
+     "tr": "tablo, resim",
+     "en": "picture"
+    },
+    {
+     "cs": "zrcadlo",
+     "tr": "ayna",
+     "en": "mirror"
+    },
+    {
+     "cs": "klíče",
+     "tr": "anahtarlar",
+     "en": "keys"
+    },
+    {
+     "cs": "kniha",
+     "tr": "kitap",
+     "en": "book"
+    },
+    {
+     "cs": "telefon",
+     "tr": "telefon",
+     "en": "phone"
+    },
+    {
+     "cs": "tohle",
+     "tr": "bu",
+     "en": "this"
+    },
+    {
+     "cs": "moment",
+     "tr": "bir dakika, dur",
+     "en": "just a moment"
+    },
+    {
+     "cs": "tvůj, tvoje",
+     "tr": "senin",
+     "en": "your"
+    },
+    {
+     "cs": "pro tebe",
+     "tr": "senin için",
+     "en": "for you"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "S",
+     "cs": "Jakube, kde je moje lampa?",
+     "tr": "Jakub, lambam nerede?",
+     "en": "Jakub, where is my lamp?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Tvoje lampa je tady, v krabici.",
+     "tr": "Lamban burada, kutunun içinde.",
+     "en": "Your lamp is here, in the box."
+    },
+    {
+     "speaker": "S",
+     "cs": "A kde je můj hrnek?",
+     "tr": "Peki kupam nerede?",
+     "en": "And where is my mug?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Hrnek je v kuchyni, vedle lednice.",
+     "tr": "Kupa mutfakta, buzdolabının yanında.",
+     "en": "The mug is in the kitchen, next to the fridge."
+    },
+    {
+     "speaker": "S",
+     "cs": "Děkuji! A co je tohle?",
+     "tr": "Teşekkürler! Peki bu ne?",
+     "en": "Thanks! And what is this?"
+    },
+    {
+     "speaker": "J",
+     "cs": "To je obraz. Je to pro tebe!",
+     "tr": "Bu bir tablo. Senin için!",
+     "en": "It's a picture. It's for you!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ten obraz je pro mě? Děkuji!",
+     "tr": "Bu tablo benim için mi? Teşekkürler!",
+     "en": "This picture is for me? Thank you!"
+    },
+    {
+     "speaker": "J",
+     "cs": "Moment, kde je můj telefon?",
+     "tr": "Dur bir dakika, telefonum nerede?",
+     "en": "Just a moment, where is my phone?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Tvůj telefon je na gauči, pod knihou.",
+     "tr": "Telefonun kanepede, kitabın altında.",
+     "en": "Your phone is on the sofa, under the book."
+    },
+    {
+     "speaker": "J",
+     "cs": "Děkuji. A kde jsou moje klíče?",
+     "tr": "Teşekkürler. Peki anahtarlarım nerede?",
+     "en": "Thanks. And where are my keys?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Klíče jsou u dveří, vedle zrcadla.",
+     "tr": "Anahtarlar kapının yanında, aynanın yanında.",
+     "en": "The keys are by the door, next to the mirror."
+    },
+    {
+     "speaker": "J",
+     "cs": "U dveří klíče nejsou.",
+     "tr": "Kapının yanında anahtar yok.",
+     "en": "The keys aren't by the door."
+    },
+    {
+     "speaker": "S",
+     "cs": "Moment… Tady jsou, v krabici!",
+     "tr": "Dur bir dakika… İşte burada, kutunun içinde!",
+     "en": "Just a moment… Here they are, in the box!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "kde je…?",
+     "tr": "… nerede?",
+     "en": "where is …?"
+    },
+    {
+     "cs": "v",
+     "tr": "içinde, -de",
+     "en": "in"
+    },
+    {
+     "cs": "na",
+     "tr": "üstünde, -de",
+     "en": "on, at"
+    },
+    {
+     "cs": "pod",
+     "tr": "altında",
+     "en": "under"
+    },
+    {
+     "cs": "vedle",
+     "tr": "yanında",
+     "en": "next to"
+    },
+    {
+     "cs": "u",
+     "tr": "yanında, -in yanında",
+     "en": "by, at"
+    },
+    {
+     "cs": "krabice",
+     "tr": "kutu",
+     "en": "box"
+    },
+    {
+     "cs": "lampa",
+     "tr": "lamba",
+     "en": "lamp"
+    },
+    {
+     "cs": "hrnek",
+     "tr": "kupa",
+     "en": "mug"
+    },
+    {
+     "cs": "obraz",
+     "tr": "tablo, resim",
+     "en": "picture"
+    },
+    {
+     "cs": "zrcadlo",
+     "tr": "ayna",
+     "en": "mirror"
+    },
+    {
+     "cs": "klíče",
+     "tr": "anahtarlar",
+     "en": "keys"
+    },
+    {
+     "cs": "kniha",
+     "tr": "kitap",
+     "en": "book"
+    },
+    {
+     "cs": "telefon",
+     "tr": "telefon",
+     "en": "phone"
+    },
+    {
+     "cs": "tohle",
+     "tr": "bu",
+     "en": "this"
+    },
+    {
+     "cs": "moment",
+     "tr": "bir dakika, dur",
+     "en": "just a moment"
+    },
+    {
+     "cs": "tvůj / tvoje",
+     "tr": "senin",
+     "en": "your (informal)"
+    },
+    {
+     "cs": "pro tebe",
+     "tr": "senin için",
+     "en": "for you"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kde je lampa?",
+     "tr": "Lamba nerede?",
+     "en": "Where is the lamp?",
+     "answers": [
+      "Lampa je v krabici.",
+      "Je v krabici.",
+      "V krabici."
+     ]
+    },
+    {
+     "cs": "Kde je hrnek?",
+     "tr": "Kupa nerede?",
+     "en": "Where is the mug?",
+     "answers": [
+      "Hrnek je v kuchyni, vedle lednice.",
+      "Hrnek je v kuchyni.",
+      "V kuchyni."
+     ]
+    },
+    {
+     "cs": "Kde je Jakubův telefon?",
+     "tr": "Jakub'un telefonu nerede?",
+     "en": "Where is Jakub's phone?",
+     "answers": [
+      "Telefon je na gauči, pod knihou.",
+      "Telefon je na gauči.",
+      "Na gauči."
+     ]
+    },
+    {
+     "cs": "Kde jsou klíče?",
+     "tr": "Anahtarlar nerede?",
+     "en": "Where are the keys?",
+     "answers": [
+      "Klíče jsou v krabici.",
+      "Jsou v krabici.",
+      "V krabici."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Ten obraz je pro Jakuba.",
+     "tr": "Tablo Jakub için.",
+     "en": "The picture is for Jakub.",
+     "answer": false
+    },
+    {
+     "cs": "Hrnek je v kuchyni.",
+     "tr": "Kupa mutfakta.",
+     "en": "The mug is in the kitchen.",
+     "answer": true
+    },
+    {
+     "cs": "Telefon je pod stolem.",
+     "tr": "Telefon masanın altında.",
+     "en": "The phone is under the table.",
+     "answer": false
+    },
+    {
+     "cs": "Klíče jsou v krabici.",
+     "tr": "Anahtarlar kutunun içinde.",
+     "en": "The keys are in the box.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Kde je…? · v, na · pod, vedle, u",
+     "what": "Bir şeyin yerini sorarken Kde je…?, çoğulda Kde jsou…? dersin. v (içinde) ve na (üstünde) ile isim -de hâline girer: krabice → v krabici, stůl → na stole. pod, vedle ve u da ismi değiştirir.",
+     "rows": [
+      [
+       "v krabici",
+       "krabice → krabici",
+       "kutuda"
+      ],
+      [
+       "v kuchyni",
+       "kuchyně → kuchyni",
+       "mutfakta"
+      ],
+      [
+       "na stole",
+       "stůl → stole",
+       "masada"
+      ],
+      [
+       "na gauči",
+       "gauč → gauči",
+       "kanepede"
+      ],
+      [
+       "pod knihou",
+       "pod + -ou, -em",
+       "kitabın altında"
+      ],
+      [
+       "vedle lednice · u dveří",
+       "vedle, u + -e, -í",
+       "buzdolabının yanında · kapının yanında"
+      ]
+     ],
+     "cmp": "Türkçede -de eki ismin sonuna gelir (kutuda). Çekçede önce v ya da na gelir, isim de biraz değişir: v krabici.",
+     "tips": [
+      "v = içinde (v krabici), na = üstünde (na stole).",
+      "pod (altında), vedle ve u (yanında) da ismi değiştirir. Şimdilik kalıp olarak ezberle.",
+      "Tek şey için Kde je…?, çoğul için Kde jsou…? (klíče, dveře)."
+     ],
+     "err": "\"v stůl\" demek. Üstünde için na, isim de değişir: na stole.",
+     "ex": [
+      [
+       "Kde je lampa? – Lampa je v krabici.",
+       "Lamba nerede? – Lamba kutuda."
+      ],
+      [
+       "Klíče jsou na stole.",
+       "Anahtarlar masada."
+      ],
+      [
+       "Telefon je na gauči, pod knihou.",
+       "Telefon kanepede, kitabın altında."
+      ]
+     ],
+     "more": [
+      {
+       "h": "tvůj, tvoje",
+       "p": "Samimi konuşmada \"senin\": tvůj (eril), tvoje (dişil, nötr, çoğul). Kendi eşyan için můj, moje.",
+       "ex": [
+        [
+         "Tvoje lampa je v krabici.",
+         "Lamban kutuda."
+        ],
+        [
+         "Kde je můj telefon?",
+         "Telefonum nerede?"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Masada\" hangisi?",
+       [
+        "na stole",
+        "v stole",
+        "na stůl"
+       ]
+      ],
+      [
+       "\"Lamba kutuda.\" hangisi?",
+       [
+        "Lampa je v krabici.",
+        "Lampa je na krabice.",
+        "Lampa je v krabice."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Kde je…? · v, na · pod, vedle, u",
+     "what": "To ask where something is, say Kde je…?; for plurals Kde jsou…? After v (in) and na (on) the noun changes: krabice → v krabici, stůl → na stole. pod, vedle and u change the noun too.",
+     "rows": [
+      [
+       "v krabici",
+       "krabice → krabici",
+       "in the box"
+      ],
+      [
+       "v kuchyni",
+       "kuchyně → kuchyni",
+       "in the kitchen"
+      ],
+      [
+       "na stole",
+       "stůl → stole",
+       "on the table"
+      ],
+      [
+       "na gauči",
+       "gauč → gauči",
+       "on the sofa"
+      ],
+      [
+       "pod knihou",
+       "pod + -ou, -em",
+       "under the book"
+      ],
+      [
+       "vedle lednice · u dveří",
+       "vedle, u + -e, -í",
+       "next to the fridge · by the door"
+      ]
+     ],
+     "cmp": "In English only the preposition shows the place. In Czech the noun changes too: v krabici, na stole.",
+     "tips": [
+      "v = in (v krabici), na = on (na stole).",
+      "pod (under), vedle and u (next to, by) change the noun too. Learn them as set phrases for now.",
+      "For one thing say Kde je…?, for plurals Kde jsou…? (klíče, dveře)."
+     ],
+     "err": "Saying \"v stůl\". For \"on\" use na, and the noun changes: na stole.",
+     "ex": [
+      [
+       "Kde je lampa? – Lampa je v krabici.",
+       "Where's the lamp? – The lamp is in the box."
+      ],
+      [
+       "Klíče jsou na stole.",
+       "The keys are on the table."
+      ],
+      [
+       "Telefon je na gauči, pod knihou.",
+       "The phone is on the sofa, under the book."
+      ]
+     ],
+     "more": [
+      {
+       "h": "tvůj, tvoje",
+       "p": "Informal \"your\": tvůj (masculine), tvoje (feminine, neuter, plural). For your own things: můj, moje.",
+       "ex": [
+        [
+         "Tvoje lampa je v krabici.",
+         "Your lamp is in the box."
+        ],
+        [
+         "Kde je můj telefon?",
+         "Where is my phone?"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"on the table\"?",
+       [
+        "na stole",
+        "v stole",
+        "na stůl"
+       ]
+      ],
+      [
+       "Which one is \"The lamp is in the box.\"?",
+       [
+        "Lampa je v krabici.",
+        "Lampa je na krabice.",
+        "Lampa je v krabice."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Lambam nerede?",
+     "en": "Where is my lamp?",
+     "cs": "Kde je moje lampa?",
+     "answers": [
+      "Kde je moje lampa?"
+     ]
+    },
+    {
+     "tr": "Lamba kutuda.",
+     "en": "The lamp is in the box.",
+     "cs": "Lampa je v krabici.",
+     "answers": [
+      "Lampa je v krabici."
+     ]
+    },
+    {
+     "tr": "Anahtarlar masada.",
+     "en": "The keys are on the table.",
+     "cs": "Klíče jsou na stole.",
+     "answers": [
+      "Klíče jsou na stole."
+     ]
+    },
+    {
+     "tr": "Telefon kanepede.",
+     "en": "The phone is on the sofa.",
+     "cs": "Telefon je na gauči.",
+     "answers": [
+      "Telefon je na gauči."
+     ]
+    },
+    {
+     "tr": "Kupa buzdolabının yanında.",
+     "en": "The mug is next to the fridge.",
+     "cs": "Hrnek je vedle lednice.",
+     "answers": [
+      "Hrnek je vedle lednice."
+     ]
+    },
+    {
+     "tr": "Bu ne?",
+     "en": "What is this?",
+     "cs": "Co je tohle?",
+     "answers": [
+      "Co je tohle?",
+      "Co je to?"
+     ]
+    },
+    {
+     "tr": "Bu senin için.",
+     "en": "It's for you.",
+     "cs": "To je pro tebe.",
+     "answers": [
+      "To je pro tebe.",
+      "Je to pro tebe."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Můj pokoj",
+     "tr": "Odam",
+     "en": "My room"
+    },
+    "scene": {
+     "tr": "Jakub odasını ve yine kaybolan anahtarlarını anlatıyor.",
+     "en": "Jakub talks about his room and his keys, which are lost again."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "J",
+      "cs": "Ahoj! Jsem Jakub a tohle je můj pokoj.",
+      "tr": "Merhaba! Ben Jakub, burası da benim odam.",
+      "en": "Hi! I'm Jakub and this is my room."
+     },
+     {
+      "speaker": "J",
+      "cs": "Můj stůl je u okna. Postel je vedle skříně.",
+      "tr": "Masam pencerenin yanında. Yatak dolabın yanında.",
+      "en": "My desk is by the window. The bed is next to the wardrobe."
+     },
+     {
+      "speaker": "J",
+      "cs": "Na stole je můj telefon a lampa.",
+      "tr": "Masada telefonum ve bir lamba var.",
+      "en": "On the desk there is my phone and a lamp."
+     },
+     {
+      "speaker": "J",
+      "cs": "Pod postelí je krabice. V krabici jsou knihy.",
+      "tr": "Yatağın altında bir kutu var. Kutuda kitaplar var.",
+      "en": "There is a box under the bed. There are books in the box."
+     },
+     {
+      "speaker": "J",
+      "cs": "Ale kde jsou moje klíče?",
+      "tr": "Ama anahtarlarım nerede?",
+      "en": "But where are my keys?"
+     },
+     {
+      "speaker": "J",
+      "cs": "Moment… Jsou v kuchyni, v lednici!",
+      "tr": "Dur bir dakika… Mutfakta, buzdolabının içinde!",
+      "en": "Just a moment… They are in the kitchen, in the fridge!"
+     }
+    ],
+    "words": [
+     {
+      "cs": "u",
+      "tr": "yanında",
+      "en": "by"
+     },
+     {
+      "cs": "vedle",
+      "tr": "yanında",
+      "en": "next to"
+     },
+     {
+      "cs": "pod",
+      "tr": "altında",
+      "en": "under"
+     },
+     {
+      "cs": "krabice",
+      "tr": "kutu",
+      "en": "box"
+     },
+     {
+      "cs": "klíče",
+      "tr": "anahtarlar",
+      "en": "keys"
+     },
+     {
+      "cs": "telefon",
+      "tr": "telefon",
+      "en": "phone"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Jakub'un masası nerede?",
+      "en": "Where is Jakub's desk?",
+      "options": [
+       "U okna.",
+       "Vedle skříně.",
+       "V kuchyni."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Kitaplar nerede?",
+      "en": "Where are the books?",
+      "options": [
+       "V krabici pod postelí.",
+       "Na stole.",
+       "U okna."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Anahtarlar nerede?",
+      "en": "Where are the keys?",
+      "options": [
+       "V lednici.",
+       "Na stole.",
+       "Pod postelí."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 10,
+   "title": {
+    "cs": "Cvičíte často?",
+    "tr": "Spor salonunda: yoga",
+    "en": "At the gym: yoga"
+   },
+   "topic": {
+    "tr": "často, každé ráno, v sedm · vücut",
+    "en": "často, každé ráno, v sedm · the body"
+   },
+   "place": {
+    "tr": "Anděl'de, ofisin yanındaki spor salonu · sabah",
+    "en": "The gym next to the studio, Anděl · morning"
+   },
+   "scene": {
+    "tr": "{A} sabah ofisin yanındaki spor salonunda Tomáš'la karşılaşıyor.",
+    "en": "In the morning, {A} meets Tomáš at the gym next to the studio."
+   },
+   "note": {
+    "tr": "Ne sıklıkla? často, každé ráno, v sedm.",
+    "en": "How often? často, každé ráno, v sedm."
+   },
+   "speak": [
+    {
+     "cs": "posilovna",
+     "tr": "spor salonu",
+     "en": "gym"
+    },
+    {
+     "cs": "jóga",
+     "tr": "yoga",
+     "en": "yoga"
+    },
+    {
+     "cs": "trénink",
+     "tr": "antrenman",
+     "en": "workout, training"
+    },
+    {
+     "cs": "často",
+     "tr": "sık sık",
+     "en": "often"
+    },
+    {
+     "cs": "měsíční permanentka",
+     "tr": "aylık üyelik kartı",
+     "en": "monthly pass"
+    },
+    {
+     "cs": "vstup",
+     "tr": "giriş",
+     "en": "entrance; admission"
+    },
+    {
+     "cs": "činky",
+     "tr": "dambıl, ağırlık",
+     "en": "weights, dumbbells"
+    },
+    {
+     "cs": "hlava",
+     "tr": "baş, kafa",
+     "en": "head"
+    },
+    {
+     "cs": "ruka",
+     "tr": "kol, el",
+     "en": "arm, hand"
+    },
+    {
+     "cs": "noha",
+     "tr": "bacak, ayak",
+     "en": "leg, foot"
+    },
+    {
+     "cs": "záda",
+     "tr": "sırt",
+     "en": "back"
+    },
+    {
+     "cs": "břicho",
+     "tr": "karın",
+     "en": "belly"
+    },
+    {
+     "cs": "těžký, lehký",
+     "tr": "zor, kolay; ağır, hafif",
+     "en": "hard, easy; heavy, light"
+    },
+    {
+     "cs": "opravdu?",
+     "tr": "gerçekten mi?",
+     "en": "really?"
+    },
+    {
+     "cs": "v sedm",
+     "tr": "saat yedide",
+     "en": "at seven"
+    },
+    {
+     "cs": "relax",
+     "tr": "rahatlama",
+     "en": "relaxation"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "T",
+     "cs": "Dobré ráno! Vy cvičíte tady v posilovně?",
+     "tr": "Günaydın! Siz burada, bu salonda mı spor yapıyorsunuz?",
+     "en": "Good morning! Do you work out here at this gym?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobré ráno, Tomáši! Ano, mám měsíční permanentku.",
+     "tr": "Günaydın Tomáš! Evet, aylık üyeliğim var.",
+     "en": "Good morning, Tomáš! Yes, I have a monthly pass."
+    },
+    {
+     "speaker": "T",
+     "cs": "A cvičíte často?",
+     "tr": "Peki sık spor yapıyor musunuz?",
+     "en": "And do you work out often?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, cvičím často. A vy?",
+     "tr": "Evet, sık yapıyorum. Ya siz?",
+     "en": "Yes, I work out often. And you?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Já cvičím jógu každé ráno v sedm.",
+     "tr": "Ben her sabah yedide yoga yapıyorum.",
+     "en": "I do yoga every morning at seven."
+    },
+    {
+     "speaker": "S",
+     "cs": "Opravdu? A je to těžké?",
+     "tr": "Gerçekten mi? Peki zor mu?",
+     "en": "Really? And is it hard?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Ne, je to lehké. Je to relax.",
+     "tr": "Hayır, kolay. Rahatlatıcı.",
+     "en": "No, it's easy. It's relaxing."
+    },
+    {
+     "speaker": "S",
+     "cs": "Je jóga dobrá pro záda?",
+     "tr": "Yoga sırt için iyi mi?",
+     "en": "Is yoga good for the back?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Ano, je dobrá pro záda a břicho.",
+     "tr": "Evet, sırt ve karın için iyi.",
+     "en": "Yes, it is good for the back and the belly."
+    },
+    {
+     "speaker": "S",
+     "cs": "A je dobrá taky pro hlavu?",
+     "tr": "Peki kafa için de iyi mi?",
+     "en": "And is it good for the head too?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Ano, pro hlavu je to relax.",
+     "tr": "Evet, kafayı rahatlatıyor.",
+     "en": "Yes, it relaxes the head."
+    },
+    {
+     "speaker": "S",
+     "cs": "A co děláte večer?",
+     "tr": "Peki akşam ne yapıyorsunuz?",
+     "en": "And what do you do in the evening?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Večer mám trénink s činkami. A vy?",
+     "tr": "Akşam dambıllarla antrenmanım var. Ya siz?",
+     "en": "In the evening I have a workout with weights. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já ráno běhám a večer cvičím doma.",
+     "tr": "Ben sabah koşuyorum, akşam evde spor yapıyorum.",
+     "en": "I run in the morning and work out at home in the evening."
+    },
+    {
+     "speaker": "T",
+     "cs": "Jóga je v sedm. Vstup je tady!",
+     "tr": "Yoga saat yedide. Giriş burada!",
+     "en": "Yoga is at seven. The entrance is here!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Děkuji! Cvičím jógu taky.",
+     "tr": "Teşekkürler! Ben de yoga yapıyorum.",
+     "en": "Thanks! I'll do yoga too."
+    }
+   ],
+   "words": [
+    {
+     "cs": "posilovna",
+     "tr": "spor salonu",
+     "en": "gym"
+    },
+    {
+     "cs": "jóga",
+     "tr": "yoga",
+     "en": "yoga"
+    },
+    {
+     "cs": "trénink",
+     "tr": "antrenman",
+     "en": "workout, training"
+    },
+    {
+     "cs": "často",
+     "tr": "sık sık",
+     "en": "often"
+    },
+    {
+     "cs": "měsíční permanentka",
+     "tr": "aylık üyelik kartı",
+     "en": "monthly pass"
+    },
+    {
+     "cs": "vstup",
+     "tr": "giriş",
+     "en": "entrance; admission"
+    },
+    {
+     "cs": "činky",
+     "tr": "dambıl, ağırlık",
+     "en": "weights, dumbbells"
+    },
+    {
+     "cs": "hlava",
+     "tr": "baş, kafa",
+     "en": "head"
+    },
+    {
+     "cs": "ruka",
+     "tr": "kol, el",
+     "en": "arm, hand"
+    },
+    {
+     "cs": "noha",
+     "tr": "bacak, ayak",
+     "en": "leg, foot"
+    },
+    {
+     "cs": "záda",
+     "tr": "sırt",
+     "en": "back"
+    },
+    {
+     "cs": "břicho",
+     "tr": "karın",
+     "en": "belly"
+    },
+    {
+     "cs": "těžký, lehký",
+     "tr": "zor, kolay; ağır, hafif",
+     "en": "hard, easy; heavy, light"
+    },
+    {
+     "cs": "opravdu?",
+     "tr": "gerçekten mi?",
+     "en": "really?"
+    },
+    {
+     "cs": "v sedm",
+     "tr": "saat yedide",
+     "en": "at seven"
+    },
+    {
+     "cs": "relax",
+     "tr": "rahatlama",
+     "en": "relaxation"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "V kolik cvičí Tomáš jógu?",
+     "tr": "Tomáš saat kaçta yoga yapıyor?",
+     "en": "What time does Tomáš do yoga?",
+     "answers": [
+      "Tomáš cvičí jógu v sedm.",
+      "Cvičí jógu v sedm.",
+      "V sedm."
+     ]
+    },
+    {
+     "cs": "Je jóga těžká?",
+     "tr": "Yoga zor mu?",
+     "en": "Is yoga hard?",
+     "answers": [
+      "Ne, jóga je lehká.",
+      "Ne, je to lehké.",
+      "Ne."
+     ]
+    },
+    {
+     "cs": "Pro co je jóga dobrá?",
+     "tr": "Yoga ne için iyi?",
+     "en": "What is yoga good for?",
+     "answers": [
+      "Jóga je dobrá pro záda a břicho.",
+      "Je dobrá pro záda a břicho.",
+      "Pro záda a břicho."
+     ]
+    },
+    {
+     "cs": "Co dělá Tomáš večer?",
+     "tr": "Tomáš akşam ne yapıyor?",
+     "en": "What does Tomáš do in the evening?",
+     "answers": [
+      "Tomáš má večer trénink s činkami.",
+      "Má trénink s činkami.",
+      "Má trénink."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Tomáš cvičí jógu každé ráno.",
+     "tr": "Tomáš her sabah yoga yapıyor.",
+     "en": "Tomáš does yoga every morning.",
+     "answer": true
+    },
+    {
+     "cs": "Jóga je těžká.",
+     "tr": "Yoga zor.",
+     "en": "Yoga is hard.",
+     "answer": false
+    },
+    {
+     "cs": "{A} má měsíční permanentku.",
+     "tr": "{A} aylık üyelik kartına sahip.",
+     "en": "{A} has a monthly pass.",
+     "answer": true
+    },
+    {
+     "cs": "Tomáš večer běhá v parku.",
+     "tr": "Tomáš akşam parkta koşuyor.",
+     "en": "Tomáš runs in the park in the evening.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "často, každé ráno, v sedm · vücut",
+     "what": "Ne sıklıkla yaptığını často (sık sık), každý den, každé ráno ile söylersin. Saat için v + sayı: v sedm = saat yedide. Vücut kelimeleri: hlava, ruka, noha, záda, břicho.",
+     "rows": [
+      [
+       "často",
+       "sıklık",
+       "sık sık"
+      ],
+      [
+       "každý den · každé ráno",
+       "každý, každé",
+       "her gün · her sabah"
+      ],
+      [
+       "v sedm",
+       "v + sayı",
+       "saat yedide"
+      ],
+      [
+       "hlava · ruka · noha",
+       "dişil",
+       "baş · kol, el · bacak, ayak"
+      ],
+      [
+       "záda",
+       "hep çoğul",
+       "sırt"
+      ],
+      [
+       "břicho",
+       "nötr",
+       "karın"
+      ]
+     ],
+     "cmp": "Türkçede \"saat yedide\", Çekçede v sedm. \"Her\" için každý; nötr isimle každé: každé ráno.",
+     "tips": [
+      "často = sık sık: Cvičíte často? – Ano, cvičím často.",
+      "záda (sırt) hep çoğul: Záda jsou…",
+      "ruka hem kol hem el, noha hem bacak hem ayak demek."
+     ],
+     "err": "\"každý ráno\" demek. ráno nötr: každé ráno.",
+     "ex": [
+      [
+       "Cvičíte často? – Ano, cvičím často.",
+       "Sık spor yapıyor musunuz? – Evet, sık yapıyorum."
+      ],
+      [
+       "Cvičím jógu každé ráno v sedm.",
+       "Her sabah yedide yoga yapıyorum."
+      ],
+      [
+       "Jóga je dobrá pro záda.",
+       "Yoga sırt için iyi."
+      ]
+     ],
+     "more": [
+      {
+       "h": "těžký, lehký",
+       "p": "těžký hem \"zor\" hem \"ağır\", lehký hem \"kolay\" hem \"hafif\" demek. Bir iş için: Je to těžké? Bir eşya için: Činky jsou těžké.",
+       "ex": [
+        [
+         "Je to těžké? – Ne, je to lehké.",
+         "Zor mu? – Hayır, kolay."
+        ],
+        [
+         "Činky jsou těžké.",
+         "Dambıllar ağır."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Her sabah\" hangisi?",
+       [
+        "každé ráno",
+        "každý ráno",
+        "každá ráno"
+       ]
+      ],
+      [
+       "\"Saat yedide\" hangisi?",
+       [
+        "v sedm",
+        "na sedm",
+        "sedm"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "často, každé ráno, v sedm · the body",
+     "what": "Say how often you do something with často (often), každý den, každé ráno. For the time use v + number: v sedm = at seven. Body words: hlava, ruka, noha, záda, břicho.",
+     "rows": [
+      [
+       "často",
+       "how often",
+       "often"
+      ],
+      [
+       "každý den · každé ráno",
+       "každý, každé",
+       "every day · every morning"
+      ],
+      [
+       "v sedm",
+       "v + number",
+       "at seven"
+      ],
+      [
+       "hlava · ruka · noha",
+       "feminine",
+       "head · arm, hand · leg, foot"
+      ],
+      [
+       "záda",
+       "always plural",
+       "back"
+      ],
+      [
+       "břicho",
+       "neuter",
+       "belly"
+      ]
+     ],
+     "cmp": "English says \"at seven\", Czech v sedm. \"Every\" is každý; with a neuter noun každé: každé ráno.",
+     "tips": [
+      "často = often: Cvičíte často? – Ano, cvičím často.",
+      "záda (back) is always plural: Záda jsou…",
+      "ruka means both arm and hand, noha both leg and foot."
+     ],
+     "err": "Saying \"každý ráno\". ráno is neuter: každé ráno.",
+     "ex": [
+      [
+       "Cvičíte často? – Ano, cvičím často.",
+       "Do you work out often? – Yes, I do."
+      ],
+      [
+       "Cvičím jógu každé ráno v sedm.",
+       "I do yoga every morning at seven."
+      ],
+      [
+       "Jóga je dobrá pro záda.",
+       "Yoga is good for the back."
+      ]
+     ],
+     "more": [
+      {
+       "h": "těžký, lehký",
+       "p": "těžký means both \"hard\" and \"heavy\", lehký both \"easy\" and \"light\". For a task: Je to těžké? For a thing: Činky jsou těžké.",
+       "ex": [
+        [
+         "Je to těžké? – Ne, je to lehké.",
+         "Is it hard? – No, it's easy."
+        ],
+        [
+         "Činky jsou těžké.",
+         "The weights are heavy."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"every morning\"?",
+       [
+        "každé ráno",
+        "každý ráno",
+        "každá ráno"
+       ]
+      ],
+      [
+       "Which one is \"at seven\"?",
+       [
+        "v sedm",
+        "na sedm",
+        "sedm"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Sık spor yapıyor musunuz?",
+     "en": "Do you work out often?",
+     "cs": "Cvičíte často?",
+     "answers": [
+      "Cvičíte často?"
+     ]
+    },
+    {
+     "tr": "Her sabah yoga yapıyorum.",
+     "en": "I do yoga every morning.",
+     "cs": "Cvičím jógu každé ráno.",
+     "answers": [
+      "Cvičím jógu každé ráno.",
+      "Každé ráno cvičím jógu."
+     ]
+    },
+    {
+     "tr": "Zor mu?",
+     "en": "Is it hard?",
+     "cs": "Je to těžké?",
+     "answers": [
+      "Je to těžké?"
+     ]
+    },
+    {
+     "tr": "Hayır, kolay.",
+     "en": "No, it's easy.",
+     "cs": "Ne, je to lehké.",
+     "answers": [
+      "Ne, je to lehké."
+     ]
+    },
+    {
+     "tr": "Yoga sırt için iyi.",
+     "en": "Yoga is good for the back.",
+     "cs": "Jóga je dobrá pro záda.",
+     "answers": [
+      "Jóga je dobrá pro záda."
+     ]
+    },
+    {
+     "tr": "Yoga saat yedide.",
+     "en": "Yoga is at seven.",
+     "cs": "Jóga je v sedm.",
+     "answers": [
+      "Jóga je v sedm."
+     ]
+    },
+    {
+     "tr": "Aylık üyeliğim var.",
+     "en": "I have a monthly pass.",
+     "cs": "Mám měsíční permanentku.",
+     "answers": [
+      "Mám měsíční permanentku."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Můj trénink",
+     "tr": "Antrenmanım",
+     "en": "My workout"
+    },
+    "scene": {
+     "tr": "Tomáš her gün nasıl spor yaptığını anlatıyor.",
+     "en": "Tomáš talks about how he works out every day."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "T",
+      "cs": "Jmenuji se Tomáš a cvičím každý den.",
+      "tr": "Benim adım Tomáš, her gün spor yapıyorum.",
+      "en": "My name is Tomáš and I work out every day."
+     },
+     {
+      "speaker": "T",
+      "cs": "Ráno v sedm cvičím jógu.",
+      "tr": "Sabah yedide yoga yapıyorum.",
+      "en": "At seven in the morning I do yoga."
+     },
+     {
+      "speaker": "T",
+      "cs": "Jóga je lehká a je dobrá pro záda.",
+      "tr": "Yoga kolay ve sırt için iyi.",
+      "en": "Yoga is easy and good for the back."
+     },
+     {
+      "speaker": "T",
+      "cs": "Večer mám trénink s činkami.",
+      "tr": "Akşam dambıllarla antrenmanım var.",
+      "en": "In the evening I have a workout with weights."
+     },
+     {
+      "speaker": "T",
+      "cs": "Činky jsou dobré pro ruce.",
+      "tr": "Dambıllar kollar için iyi.",
+      "en": "Weights are good for the arms."
+     },
+     {
+      "speaker": "T",
+      "cs": "Běhám taky, to je dobré pro nohy.",
+      "tr": "Koşuyorum da, bu bacaklar için iyi.",
+      "en": "I run too; that is good for the legs."
+     }
+    ],
+    "words": [
+     {
+      "cs": "jóga",
+      "tr": "yoga",
+      "en": "yoga"
+     },
+     {
+      "cs": "trénink",
+      "tr": "antrenman",
+      "en": "workout"
+     },
+     {
+      "cs": "činky",
+      "tr": "dambıl",
+      "en": "weights"
+     },
+     {
+      "cs": "záda",
+      "tr": "sırt",
+      "en": "back"
+     },
+     {
+      "cs": "ruka",
+      "tr": "kol, el",
+      "en": "arm, hand"
+     },
+     {
+      "cs": "noha",
+      "tr": "bacak, ayak",
+      "en": "leg, foot"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Tomáš sabah yedide ne yapıyor?",
+      "en": "What does Tomáš do at seven in the morning?",
+      "options": [
+       "Cvičí jógu.",
+       "Běhá.",
+       "Má trénink s činkami."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Dambıllar ne için iyi?",
+      "en": "What are weights good for?",
+      "options": [
+       "Pro ruce.",
+       "Pro záda.",
+       "Pro hlavu."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Tomáš akşam ne yapıyor?",
+      "en": "What does Tomáš do in the evening?",
+      "options": [
+       "Má trénink s činkami.",
+       "Cvičí jógu.",
+       "Je doma."
+      ],
+      "answer": 0
+     }
+    ]
+   }
   }
  ],
  "characters": [
@@ -3786,9 +7360,9 @@
     "en": "Galleries, cats, surprises"
    },
    "style": {
-    "cs": "Rychle a vesele; od 13. lekce říká „ty“.",
-    "tr": "Hızlı ve neşeli; 13. dersten sonra \"ty\" der.",
-    "en": "Fast and cheerful; says \"ty\" from lesson 13."
+    "cs": "Rychle a vesele; říká „ty“.",
+    "tr": "Hızlı ve neşeli; \"ty\" der.",
+    "en": "Fast and cheerful; says \"ty\"."
    }
   },
   {
@@ -3879,9 +7453,9 @@
     "en": "Coffee, models, the pub on Friday"
    },
    "style": {
-    "cs": "Vesele a s vtipem; od 14. lekce říká „ty“.",
-    "tr": "Neşeli ve esprili; 14. dersten sonra \"ty\" der.",
-    "en": "Cheerful and joking; says \"ty\" from lesson 14."
+    "cs": "Vesele a s vtipem; říká „vy“.",
+    "tr": "Neşeli ve esprili; \"vy\" der.",
+    "en": "Cheerful and joking; says \"vy\"."
    }
   },
   {

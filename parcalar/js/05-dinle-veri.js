@@ -27,12 +27,12 @@ klara:{
  job:"Brno'da grafik tasarımcı",
  about:"Çok hızlı konuşur ve modern sanatı sever. Vejetaryen. Kedisi Micka şişman ve tembel, ama Klára onu çok sever.",
  likes:"Galeriler, kediler, sürprizler",
- style:"Hızlı ve neşeli; 13. dersten sonra \"ty\" der.",
+ style:"Hızlı ve neşeli; \"ty\" der.",
  cz:{
   job:"Grafička v Brně",
   about:"Mluví velmi rychle a má ráda moderní umění. Je vegetariánka. Její kočka Micka je tlustá a líná, ale Klára ji má moc ráda.",
   likes:"Galerie, kočky, překvapení",
-  style:"Rychle a vesele; od 13. lekce říká „ty“."
+  style:"Rychle a vesele; říká „ty“."
  },
  v:{p:1.35,r:1.12,vi:1}
 },
@@ -80,12 +80,12 @@ tomas:{
  job:"Mimar, maket yapar",
  about:"Ostravalı ve Ostrava birasının en iyisi olduğunu düşünür. Çok kahve içer, spor salonunda bile. Konser bileti bulur ama bölümler arasında alkışlar.",
  likes:"Kahve, maketler, cuma akşamı birahane",
- style:"Neşeli ve esprili; 14. dersten sonra \"ty\" der.",
+ style:"Neşeli ve esprili; \"vy\" der.",
  cz:{
   job:"Architekt, dělá makety",
   about:"Je z Ostravy a myslí si, že ostravské pivo je nejlepší. Pije moc kafe, i ve fitku. Sežene lístky na koncert, ale tleská mezi větami.",
   likes:"Kafe, makety, hospoda v pátek",
-  style:"Vesele a s vtipem; od 14. lekce říká „ty“."
+  style:"Vesele a s vtipem; říká „vy“."
  },
  v:{m:true,p:0.64,r:1.08,mp:1.12}
 },
@@ -319,6 +319,144 @@ const DINLE=[
   ["Rohlík kaç kron?",["Tři koruny.","Pět korun.","Šest korun."]],
   ["Ne yok?",["Sýr.","Chleba.","Vejce."]],
   ["Bir yumurta kaç kron?",["Šest korun.","Tři koruny.","Deset korun."]]
+ ]
+},
+{
+ id:"g6",
+ day:6,
+ sec:30,
+ title:"V kavárně",
+ ttr:"Kafede",
+ scene:"Garson kafeyi ve her gün gelen bir müşteriyi anlatıyor.",
+ lines:[
+  ["cisnik","Dobrý den! Pracuji tady v kavárně.","İyi günler! Burada, kafede çalışıyorum."],
+  ["cisnik","Máme kávu, čaj, vodu a dort.","Kahve, çay, su ve pasta var."],
+  ["cisnik","Dort máme jenom jeden, ale je dobrý.","Sadece bir çeşit pastamız var ama lezzetli."],
+  ["cisnik","{A} je tady každý den.","{A} her gün burada."],
+  ["cisnik","{g:Ona|On} si dá kávu s mlékem, ale bez cukru.","Sütlü ama şekersiz kahve alıyor."],
+  ["cisnik","{A} platí kartou a mluví trochu česky.","{A} kartla ödüyor ve biraz Çekçe konuşuyor."]
+ ],
+ words:[
+  ["kavárna","kafe"],
+  ["káva","kahve"],
+  ["čaj","çay"],
+  ["dort","pasta"],
+  ["s, bez","-li, -siz"],
+  ["kartou, hotově","kartla, nakit"]
+ ],
+ q:[
+  ["Kafede ne var?",["Kávu, čaj, vodu a dort.","Jenom kávu.","Sýr a chleba."]],
+  ["{A} kahveyi nasıl içiyor?",["S mlékem.","Bez mléka.","Jenom čaj."]],
+  ["Kafede kaç çeşit pasta var?",["Jenom jeden.","Dva.","Deset."]]
+ ]
+},
+{
+ id:"g7",
+ day:7,
+ sec:30,
+ title:"Jedu do práce",
+ ttr:"İşe gidiyorum",
+ scene:"{A} her sabah işe nasıl gittiğini anlatıyor.",
+ lines:[
+  [0,"Bydlím na Vinohradech a pracuji na Andělu.","Vinohrady'de oturuyorum, Anděl'de çalışıyorum."],
+  [0,"Každý den jedu do práce metrem.","Her gün işe metroyla gidiyorum."],
+  [0,"Jízdenka stojí třicet korun.","Bilet otuz kron."],
+  [0,"Na Můstku mám přestup, linka B.","Můstek'te aktarma yapıyorum, B hattına."],
+  [0,"Jedu jenom patnáct minut.","Sadece on beş dakika gidiyorum."],
+  [0,"V metru čtu nebo poslouchám hudbu.","Metroda kitap okuyorum ya da müzik dinliyorum."]
+ ],
+ words:[["metro","metro"],["jízdenka","bilet"],["přestup","aktarma"],["linka","hat"],["patnáct","on beş"],["třicet","otuz"]],
+ q:[
+  ["{A} kaç dakika gidiyor?",["Patnáct minut.","Dvacet pět minut.","Třicet minut."]],
+  ["Aktarma nerede?",["Na Můstku.","Na Andělu.","Na Vinohradech."]],
+  ["{A} metroda ne yapıyor?",["Čte nebo poslouchá hudbu.","Běhá.","Kreslí."]]
+ ]
+},
+{
+ id:"g8",
+ day:8,
+ sec:30,
+ title:"Jmenuji se Klára",
+ ttr:"Benim adım Klára",
+ scene:"Klára kendini ve Prag'a yolculuğunu anlatıyor.",
+ lines:[
+  ["klara","Ahoj! Jsem Klára a je mi dvacet sedm let.","Merhaba! Ben Klára, yirmi yedi yaşındayım."],
+  ["klara","Jsem z Brna a jsem grafička.","Brnoluyum ve grafik tasarımcıyım."],
+  ["klara","Jakub je můj bratr. Bydlí v Praze.","Jakub ağabeyim. Prag'da oturuyor."],
+  ["klara","Vlak z Brna má zpoždění.","Brno treni rötarlı."],
+  ["klara","Na nádraží je {A}. Je z Kanady.","Garda {A} var. Kanadalı."],
+  ["klara","Jsem trochu unavená, ale mám se dobře.","Biraz yorgunum ama iyiyim."]
+ ],
+ words:[
+  ["sestra","kız kardeş"],
+  ["bratr","erkek kardeş"],
+  ["vlak","tren"],
+  ["nádraží","gar"],
+  ["zpoždění","rötar"],
+  ["unavený / unavená","yorgun"]
+ ],
+ q:[
+  ["Klára kaç yaşında?",["Dvacet sedm.","Třicet jedna.","Dvacet."]],
+  ["Klára ne iş yapıyor?",["Je grafička.","Je architektka.","Je učitelka."]],
+  ["Klára nasıl?",["Je trochu unavená.","Má se špatně.","Je doma."]]
+ ]
+},
+{
+ id:"g9",
+ day:9,
+ sec:30,
+ title:"Můj pokoj",
+ ttr:"Odam",
+ scene:"Jakub odasını ve yine kaybolan anahtarlarını anlatıyor.",
+ lines:[
+  ["jakub","Ahoj! Jsem Jakub a tohle je můj pokoj.","Merhaba! Ben Jakub, burası da benim odam."],
+  ["jakub","Můj stůl je u okna. Postel je vedle skříně.","Masam pencerenin yanında. Yatak dolabın yanında."],
+  ["jakub","Na stole je můj telefon a lampa.","Masada telefonum ve bir lamba var."],
+  ["jakub","Pod postelí je krabice. V krabici jsou knihy.","Yatağın altında bir kutu var. Kutuda kitaplar var."],
+  ["jakub","Ale kde jsou moje klíče?","Ama anahtarlarım nerede?"],
+  ["jakub","Moment… Jsou v kuchyni, v lednici!","Dur bir dakika… Mutfakta, buzdolabının içinde!"]
+ ],
+ words:[
+  ["u","yanında"],
+  ["vedle","yanında"],
+  ["pod","altında"],
+  ["krabice","kutu"],
+  ["klíče","anahtarlar"],
+  ["telefon","telefon"]
+ ],
+ q:[
+  ["Jakub'un masası nerede?",["U okna.","Vedle skříně.","V kuchyni."]],
+  ["Kitaplar nerede?",["V krabici pod postelí.","Na stole.","U okna."]],
+  ["Anahtarlar nerede?",["V lednici.","Na stole.","Pod postelí."]]
+ ]
+},
+{
+ id:"g10",
+ day:10,
+ sec:30,
+ title:"Můj trénink",
+ ttr:"Antrenmanım",
+ scene:"Tomáš her gün nasıl spor yaptığını anlatıyor.",
+ lines:[
+  ["tomas","Jmenuji se Tomáš a cvičím každý den.","Benim adım Tomáš, her gün spor yapıyorum."],
+  ["tomas","Ráno v sedm cvičím jógu.","Sabah yedide yoga yapıyorum."],
+  ["tomas","Jóga je lehká a je dobrá pro záda.","Yoga kolay ve sırt için iyi."],
+  ["tomas","Večer mám trénink s činkami.","Akşam dambıllarla antrenmanım var."],
+  ["tomas","Činky jsou dobré pro ruce.","Dambıllar kollar için iyi."],
+  ["tomas","Běhám taky, to je dobré pro nohy.","Koşuyorum da, bu bacaklar için iyi."]
+ ],
+ words:[
+  ["jóga","yoga"],
+  ["trénink","antrenman"],
+  ["činky","dambıl"],
+  ["záda","sırt"],
+  ["ruka","kol, el"],
+  ["noha","bacak, ayak"]
+ ],
+ q:[
+  ["Tomáš sabah yedide ne yapıyor?",["Cvičí jógu.","Běhá.","Má trénink s činkami."]],
+  ["Dambıllar ne için iyi?",["Pro ruce.","Pro záda.","Pro hlavu."]],
+  ["Tomáš akşam ne yapıyor?",["Má trénink s činkami.","Cvičí jógu.","Je doma."]]
  ]
 }
 ];

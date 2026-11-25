@@ -90,6 +90,96 @@ g5:{
   ["What don't they have?",["Sýr.","Chleba.","Vejce."]],
   ["How much is one egg?",["Šest korun.","Tři koruny.","Deset korun."]]
  ]
+},
+g6:{
+ ttr:"At the café",
+ scene:"The waiter talks about the café and a customer who comes every day.",
+ lines:[
+  "Hello! I work here at the café.",
+  "We have coffee, tea, water and cake.",
+  "We have only one cake, but it is good.",
+  "{A} is here every day.",
+  "{g:She|He} has coffee with milk, but without sugar.",
+  "{A} pays by card and speaks a little Czech."
+ ],
+ words:["café","coffee","tea","cake","with, without","by card, in cash"],
+ q:[
+  ["What does the café have?",["Kávu, čaj, vodu a dort.","Jenom kávu.","Sýr a chleba."]],
+  ["How does {A} take the coffee?",["S mlékem.","Bez mléka.","Jenom čaj."]],
+  ["How many cakes does the café have?",["Jenom jeden.","Dva.","Deset."]]
+ ]
+},
+g7:{
+ ttr:"I'm going to work",
+ scene:"{A} talks about getting to work every morning.",
+ lines:[
+  "I live in Vinohrady and I work at Anděl.",
+  "Every day I go to work by metro.",
+  "A ticket costs thirty crowns.",
+  "At Můstek I change to line B.",
+  "It takes me only fifteen minutes.",
+  "On the metro I read or listen to music."
+ ],
+ words:["metro","ticket","transfer","line","fifteen","thirty"],
+ q:[
+  ["How long does it take {A}?",["Patnáct minut.","Dvacet pět minut.","Třicet minut."]],
+  ["Where does {A} change?",["Na Můstku.","Na Andělu.","Na Vinohradech."]],
+  ["What does {A} do on the metro?",["Čte nebo poslouchá hudbu.","Běhá.","Kreslí."]]
+ ]
+},
+g8:{
+ ttr:"My name is Klára",
+ scene:"Klára talks about herself and her trip to Prague.",
+ lines:[
+  "Hi! I'm Klára and I'm twenty-seven.",
+  "I'm from Brno and I'm a graphic designer.",
+  "Jakub is my brother. He lives in Prague.",
+  "The train from Brno is late.",
+  "{A} is at the station. {g:She|He} is from Canada.",
+  "I'm a little tired, but I'm fine."
+ ],
+ words:["sister","brother","train","station","delay","tired"],
+ q:[
+  ["How old is Klára?",["Dvacet sedm.","Třicet jedna.","Dvacet."]],
+  ["What does Klára do?",["Je grafička.","Je architektka.","Je učitelka."]],
+  ["How is Klára?",["Je trochu unavená.","Má se špatně.","Je doma."]]
+ ]
+},
+g9:{
+ ttr:"My room",
+ scene:"Jakub talks about his room and his keys, which are lost again.",
+ lines:[
+  "Hi! I'm Jakub and this is my room.",
+  "My desk is by the window. The bed is next to the wardrobe.",
+  "On the desk there is my phone and a lamp.",
+  "There is a box under the bed. There are books in the box.",
+  "But where are my keys?",
+  "Just a moment… They are in the kitchen, in the fridge!"
+ ],
+ words:["by","next to","under","box","keys","phone"],
+ q:[
+  ["Where is Jakub's desk?",["U okna.","Vedle skříně.","V kuchyni."]],
+  ["Where are the books?",["V krabici pod postelí.","Na stole.","U okna."]],
+  ["Where are the keys?",["V lednici.","Na stole.","Pod postelí."]]
+ ]
+},
+g10:{
+ ttr:"My workout",
+ scene:"Tomáš talks about how he works out every day.",
+ lines:[
+  "My name is Tomáš and I work out every day.",
+  "At seven in the morning I do yoga.",
+  "Yoga is easy and good for the back.",
+  "In the evening I have a workout with weights.",
+  "Weights are good for the arms.",
+  "I run too; that is good for the legs."
+ ],
+ words:["yoga","workout","weights","back","arm, hand","leg, foot"],
+ q:[
+  ["What does Tomáš do at seven in the morning?",["Cvičí jógu.","Běhá.","Má trénink s činkami."]],
+  ["What are weights good for?",["Pro ruce.","Pro záda.","Pro hlavu."]],
+  ["What does Tomáš do in the evening?",["Má trénink s činkami.","Cvičí jógu.","Je doma."]]
+ ]
 }
 };
 CEVIRI.en.KADRO={
@@ -105,7 +195,7 @@ klara:{
  job:"Graphic designer in Brno",
  about:"She talks very fast and loves modern art. She's a vegetarian. Her cat Micka is fat and lazy, but Klára loves her.",
  likes:"Galleries, cats, surprises",
- style:"Fast and cheerful; says \"ty\" from lesson 13."
+ style:"Fast and cheerful; says \"ty\"."
 },
 novakova:{
  role:"Downstairs neighbour",
@@ -126,7 +216,7 @@ tomas:{
  job:"Architect who makes models",
  about:"He's from Ostrava and thinks Ostrava beer is the best. He drinks a lot of coffee, even at the gym. He finds concert tickets, but claps between the movements.",
  likes:"Coffee, models, the pub on Friday",
- style:"Cheerful and joking; says \"ty\" from lesson 14."
+ style:"Cheerful and joking; says \"vy\"."
 },
 petr:{
  role:"Czech teacher",

@@ -88,7 +88,7 @@ Kelime listelerinde **(yeni)** yazan kelimeler ana uygulamada yok. **↔** zıt 
 - Sahne: Náměstí Míru istasyonu, bilet makinesi.
 - Konu: Sayılar 11–30, bileşik sayılar (dvacet jedna) · *jet*: jedu, jedeš
 - Sohbet: Kam jedeš? → Jedu do práce. A ty? · Kolik stojí jízdenka? → Jízdenka stojí třicet korun.
-- Kelimeler (18): metro · stanice · linka · jízdenka · přestup · kam jedeš? (yeni) · do práce · jedenáct · dvanáct · třináct · čtrnáct · patnáct · šestnáct · sedmnáct · osmnáct · devatenáct · dvacet · třicet
+- Kelimeler (19): metro · stanice · linka · jízdenka · přestup · kam jedeš? (yeni) · minuta (yeni) · do práce · jedenáct · dvanáct · třináct · čtrnáct · patnáct · šestnáct · sedmnáct · osmnáct · devatenáct · dvacet · třicet
 
 ### 8. Garda: Klára ile tanışma · Klára (ty)
 - Sahne: Hlavní nádraží; Klára Brno'dan geliyor, tren gecikmiş. Samimi konuşmayı Klára başlatır ("Ahoj! Já jsem Klára.").

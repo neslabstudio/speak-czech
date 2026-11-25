@@ -126,5 +126,123 @@ const PSETS = [
   ["jablko","","elma"],
   ["prosím","","lütfen; buyurun"]
  ]
+},
+{
+ day:6,
+ t:"-i hâli: kávu, vodu · dám si, chci · nebo",
+ p:[
+  ["kavárna","","kafe"],
+  ["káva","","kahve"],
+  ["čaj","","çay"],
+  ["voda","","su"],
+  ["mléko","","süt"],
+  ["cukr","","şeker"],
+  ["co si dáte?","","ne alırsınız?"],
+  ["dám si","","… alacağım (sipariş)"],
+  ["chci","","istiyorum"],
+  ["nebo","","ya da, yoksa"],
+  ["s, bez","","-li, -siz (s mlékem: sütlü, bez mléka: sütsüz)"],
+  ["dobrý","","iyi, güzel, lezzetli"],
+  ["dort","","pasta"],
+  ["kousek","","parça, dilim"],
+  ["jenom","","sadece"],
+  ["ještě něco?","","başka bir şey?"],
+  ["účet","","hesap"],
+  ["platit","","ödemek"],
+  ["kartou, hotově","","kartla, nakit"]
+ ]
+},
+{
+ day:7,
+ t:"Sayılar 11–30 · jet: jedu, jedeš",
+ p:[
+  ["metro","","metro"],
+  ["stanice","","istasyon, durak"],
+  ["linka","","hat"],
+  ["jízdenka","","bilet"],
+  ["přestup","","aktarma"],
+  ["kam jedeš?","","nereye gidiyorsun?"],
+  ["do práce","","işe"],
+  ["minuta","","dakika"],
+  ["jedenáct","","on bir"],
+  ["dvanáct","","on iki"],
+  ["třináct","","on üç"],
+  ["čtrnáct","","on dört"],
+  ["patnáct","","on beş"],
+  ["šestnáct","","on altı"],
+  ["sedmnáct","","on yedi"],
+  ["osmnáct","","on sekiz"],
+  ["devatenáct","","on dokuz"],
+  ["dvacet","","yirmi"],
+  ["třicet","","otuz"]
+ ]
+},
+{
+ day:8,
+ t:"ty ve vy: jsi, jste · Kolik je ti let?",
+ p:[
+  ["jak se máš?","","nasılsın?"],
+  ["dobře, špatně","","iyi, kötü"],
+  ["kolik je ti let?","","kaç yaşındasın?"],
+  ["je mi … let","","… yaşındayım"],
+  ["a tobě?","","ya sen? (yaş için)"],
+  ["a ty?","","ya sen?"],
+  ["co děláš?","","ne iş yapıyorsun?; ne yapıyorsun?"],
+  ["{g:grafička|grafik}","","grafik tasarımcı"],
+  ["odkud jsi?","","nerelisin?"],
+  ["sestra","","kız kardeş, abla"],
+  ["bratr","","erkek kardeş, ağabey"],
+  ["vlak","","tren"],
+  ["nádraží","","gar, istasyon"],
+  ["zpoždění","","rötar, gecikme"],
+  ["kufr","","bavul"],
+  ["{g:unavená|unavený}","","yorgun"]
+ ]
+},
+{
+ day:9,
+ t:"Kde je…? · v, na · pod, vedle, u",
+ p:[
+  ["kde je…?","","… nerede?"],
+  ["v","","içinde, -de"],
+  ["na","","üstünde, -de"],
+  ["pod","","altında"],
+  ["vedle","","yanında"],
+  ["u","","yanında, -in yanında"],
+  ["krabice","","kutu"],
+  ["lampa","","lamba"],
+  ["hrnek","","kupa"],
+  ["obraz","","tablo, resim"],
+  ["zrcadlo","","ayna"],
+  ["klíče","","anahtarlar"],
+  ["kniha","","kitap"],
+  ["telefon","","telefon"],
+  ["tohle","","bu"],
+  ["moment","","bir dakika, dur"],
+  ["tvůj, tvoje","","senin"],
+  ["pro tebe","","senin için"]
+ ]
+},
+{
+ day:10,
+ t:"často, každé ráno, v sedm · vücut",
+ p:[
+  ["posilovna","","spor salonu"],
+  ["jóga","","yoga"],
+  ["trénink","","antrenman"],
+  ["často","","sık sık"],
+  ["měsíční permanentka","","aylık üyelik kartı"],
+  ["vstup","","giriş"],
+  ["činky","","dambıl, ağırlık"],
+  ["hlava","","baş, kafa"],
+  ["ruka","","kol, el"],
+  ["noha","","bacak, ayak"],
+  ["záda","","sırt"],
+  ["břicho","","karın"],
+  ["těžký, lehký","","zor, kolay; ağır, hafif"],
+  ["opravdu?","","gerçekten mi?"],
+  ["v sedm","","saat yedide"],
+  ["relax","","rahatlama"]
+ ]
 }
 ];

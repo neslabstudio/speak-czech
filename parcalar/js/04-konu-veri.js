@@ -182,5 +182,182 @@ const KONU=[
   ["\"Ne kadar?\" hangisi?",["Kolik stojí?","Máte…?","Prosím?"]],
   ["\"Altı kron\" hangisi?",["šest korun","šest koruny","šest koruna"]]
  ]
+},
+{
+ d:6,
+ t:"-i hâli: kávu, vodu · dám si, chci",
+ what:"Sipariş verirken ya da bir şey isterken isim -i hâline girer. -a ile biten dişil isim -u olur: káva → kávu, voda → vodu. Eril ve nötr isimlerin çoğu değişmez: čaj, dort, mléko.",
+ rows:[
+  ["káva → kávu","-a → -u","kahve → kahveyi"],
+  ["voda → vodu","-a → -u","su → suyu"],
+  ["čaj, dort","değişmez","çay, pasta"],
+  ["mléko","değişmez","süt"],
+  ["dám si …","sipariş","… alacağım"],
+  ["chci … · nechci …","chtít","… istiyorum · … istemiyorum"]
+ ],
+ cmp:"Türkçede de \"kahve\" → \"kahveyi\" olur. Çekçede bu değişim en çok -a ile biten dişil isimlerde görünür: kávu, vodu.",
+ tips:[
+  "Garson Co si dáte? diye sorar; cevap Dám si … ile başlar.",
+  "nebo = ya da: S mlékem, nebo bez mléka?",
+  "s ve bez ismi değiştirir: s mlékem, bez mléka, bez cukru. Şimdilik kalıp olarak ezberle."
+ ],
+ err:"\"Dám si káva\" demek. káva -i hâlinde kávu olur: Dám si kávu.",
+ ex:[
+  ["Dám si kávu s mlékem.","Sütlü kahve alacağım."],
+  ["Dám si vodu, čaj nechci.","Su alacağım, çay istemiyorum."],
+  ["Platíte kartou, nebo hotově?","Kartla mı, nakit mi ödüyorsunuz?"]
+ ],
+ more:[
+  {
+   h:"Platit, prosím!",
+   p:"Çek kafelerinde hesabı böyle istersin. Garson Platíte kartou, nebo hotově? diye sorar; cevap Platím kartou. ya da Platím hotově.",
+   ex:[["Platit, prosím!","Hesap, lütfen!"],["Platím hotově.","Nakit ödüyorum."]]
+  }
+ ],
+ q:[
+  ["\"Kahve alacağım.\" hangisi?",["Dám si kávu.","Dám si káva.","Dám si kávy."]],
+  ["\"Sütsüz\" hangisi?",["bez mléka","s mlékem","bez mléko"]]
+ ]
+},
+{
+ d:7,
+ t:"Sayılar 11–30 · jet: jedu, jedeš",
+ what:"11–19 arası sayılar -náct ile biter. 20 ve 30'dan sonra birler, Türkçedeki gibi arkadan gelir: dvacet pět = yirmi beş. jet araçla gitmek demek; kişiye göre çekimi düzensiz.",
+ rows:[
+  ["jedenáct, dvanáct","11, 12","on bir, on iki"],
+  ["třináct … devatenáct","-náct","on üç … on dokuz"],
+  ["dvacet, třicet","20, 30","yirmi, otuz"],
+  ["dvacet pět","20 + 5","yirmi beş"],
+  ["já jedu · ty jedeš","jet","gidiyorum · gidiyorsun"],
+  ["my jedeme · vy jedete","jet","gidiyoruz · gidiyorsunuz"]
+ ],
+ cmp:"Türkçedeki gibi büyük sayı önce gelir: dvacet pět = yirmi beş. 11–19 ise tek kelime: sonundaki -náct \"on\" demek.",
+ tips:[
+  "jet = araçla gitmek: metro, tramvay, araba.",
+  "5 ve üstü sayılardan sonra: korun, minut, stanic (dvacet pět minut).",
+  "Prag metrosunda üç hat var: A, B, C. Hatlar değişirken přestup (aktarma) yaparsın."
+ ],
+ err:"\"dvacet pět koruny\" demek. 5 ile biten sayıdan sonra: dvacet pět korun.",
+ ex:[
+  ["Kam jedeš? – Jedu do práce.","Nereye gidiyorsun? – İşe gidiyorum."],
+  ["Jízdenka stojí třicet korun.","Bilet otuz kron."],
+  ["Jedu dvacet pět minut.","Yirmi beş dakika gidiyorum."]
+ ],
+ more:[
+  {
+   h:"jedenáct … devatenáct",
+   p:"Bazı sayılar -náct'tan önce kısalır: čtyři → čtrnáct, pět → patnáct, devět → devatenáct. Vurgu yine ilk hecede: PAT-náct.",
+   ex:[["patnáct minut","on beş dakika"],["devatenáct korun","on dokuz kron"]]
+  }
+ ],
+ q:[["\"On beş\" hangisi?",["patnáct","pět","dvacet pět"]],["\"Gidiyorsun\" hangisi?",["jedeš","jedu","jedeme"]]]
+},
+{
+ d:8,
+ t:"ty ve vy: jsi, jste · Kolik je ti let?",
+ what:"Arkadaşa ve aileye ty (sen), tanımadığına ve iş yerinde vy (siz) dersin. Fiil de değişir: jsi / jste, děláš / děláte. Yaşı Çekçede \"bana … yıl\" diye söylersin: Je mi … let.",
+ rows:[
+  ["odkud jsi?","ty","nerelisin?"],
+  ["odkud jste?","vy","nerelisiniz?"],
+  ["co děláš?","ty","ne iş yapıyorsun?"],
+  ["co děláte?","vy","ne iş yapıyorsunuz?"],
+  ["jak se máš?","ty","nasılsın?"],
+  ["kolik je ti let? · je mi … let","ty","kaç yaşındasın? · … yaşındayım"]
+ ],
+ cmp:"Türkçedeki sen / siz farkının aynısı. Çekçede fiilin sonu da değişir: ty ile çoğu zaman -š (děláš, máš), vy ile -te (děláte).",
+ tips:[
+  "ty ile fiil çoğu zaman -š ile biter: děláš, máš, jedeš. jsi istisna.",
+  "Yaş: Je mi dvacet sedm let. 1–4'ten sonra roky gelir; sonra öğreneceksin.",
+  "Soruyu geri sormak için A ty?, yaş sorusunda A tobě?"
+ ],
+ err:"\"Jsem třicet jedna let\" demek. Doğrusu: Je mi třicet jedna let.",
+ ex:[
+  ["Jak se máš? – Mám se dobře. A ty?","Nasılsın? – İyiyim. Ya sen?"],
+  ["Kolik je ti let? – Je mi dvacet sedm let.","Kaç yaşındasın? – Yirmi yedi yaşındayım."],
+  ["Co děláš? – Jsem grafička.","Ne iş yapıyorsun? – Grafik tasarımcıyım."]
+ ],
+ more:[
+  {
+   h:"A ty? ve A tobě?",
+   p:"Çoğu soruyu A ty? ile geri sorarsın. Yaş sorusu \"sana\" ile kurulduğu için (je ti) geri sorarken A tobě? dersin.",
+   ex:[["Je mi dvacet sedm let. A tobě?","Yirmi yedi yaşındayım. Ya sen?"],["Mám se dobře. A ty?","İyiyim. Ya sen?"]]
+  }
+ ],
+ q:[
+  ["\"Nerelisin?\" (samimi) hangisi?",["Odkud jsi?","Odkud jste?","Kde bydlíte?"]],
+  ["\"Otuz bir yaşındayım.\" hangisi?",["Je mi třicet jedna let.","Jsem třicet jedna let.","Mám třicet jedna let."]]
+ ]
+},
+{
+ d:9,
+ t:"Kde je…? · v, na · pod, vedle, u",
+ what:"Bir şeyin yerini sorarken Kde je…?, çoğulda Kde jsou…? dersin. v (içinde) ve na (üstünde) ile isim -de hâline girer: krabice → v krabici, stůl → na stole. pod, vedle ve u da ismi değiştirir.",
+ rows:[
+  ["v krabici","krabice → krabici","kutuda"],
+  ["v kuchyni","kuchyně → kuchyni","mutfakta"],
+  ["na stole","stůl → stole","masada"],
+  ["na gauči","gauč → gauči","kanepede"],
+  ["pod knihou","pod + -ou, -em","kitabın altında"],
+  ["vedle lednice · u dveří","vedle, u + -e, -í","buzdolabının yanında · kapının yanında"]
+ ],
+ cmp:"Türkçede -de eki ismin sonuna gelir (kutuda). Çekçede önce v ya da na gelir, isim de biraz değişir: v krabici.",
+ tips:[
+  "v = içinde (v krabici), na = üstünde (na stole).",
+  "pod (altında), vedle ve u (yanında) da ismi değiştirir. Şimdilik kalıp olarak ezberle.",
+  "Tek şey için Kde je…?, çoğul için Kde jsou…? (klíče, dveře)."
+ ],
+ err:"\"v stůl\" demek. Üstünde için na, isim de değişir: na stole.",
+ ex:[
+  ["Kde je lampa? – Lampa je v krabici.","Lamba nerede? – Lamba kutuda."],
+  ["Klíče jsou na stole.","Anahtarlar masada."],
+  ["Telefon je na gauči, pod knihou.","Telefon kanepede, kitabın altında."]
+ ],
+ more:[
+  {
+   h:"tvůj, tvoje",
+   p:"Samimi konuşmada \"senin\": tvůj (eril), tvoje (dişil, nötr, çoğul). Kendi eşyan için můj, moje.",
+   ex:[["Tvoje lampa je v krabici.","Lamban kutuda."],["Kde je můj telefon?","Telefonum nerede?"]]
+  }
+ ],
+ q:[
+  ["\"Masada\" hangisi?",["na stole","v stole","na stůl"]],
+  ["\"Lamba kutuda.\" hangisi?",["Lampa je v krabici.","Lampa je na krabice.","Lampa je v krabice."]]
+ ]
+},
+{
+ d:10,
+ t:"často, každé ráno, v sedm · vücut",
+ what:"Ne sıklıkla yaptığını často (sık sık), každý den, každé ráno ile söylersin. Saat için v + sayı: v sedm = saat yedide. Vücut kelimeleri: hlava, ruka, noha, záda, břicho.",
+ rows:[
+  ["často","sıklık","sık sık"],
+  ["každý den · každé ráno","každý, každé","her gün · her sabah"],
+  ["v sedm","v + sayı","saat yedide"],
+  ["hlava · ruka · noha","dişil","baş · kol, el · bacak, ayak"],
+  ["záda","hep çoğul","sırt"],
+  ["břicho","nötr","karın"]
+ ],
+ cmp:"Türkçede \"saat yedide\", Çekçede v sedm. \"Her\" için každý; nötr isimle každé: každé ráno.",
+ tips:[
+  "často = sık sık: Cvičíte často? – Ano, cvičím často.",
+  "záda (sırt) hep çoğul: Záda jsou…",
+  "ruka hem kol hem el, noha hem bacak hem ayak demek."
+ ],
+ err:"\"každý ráno\" demek. ráno nötr: každé ráno.",
+ ex:[
+  ["Cvičíte často? – Ano, cvičím často.","Sık spor yapıyor musunuz? – Evet, sık yapıyorum."],
+  ["Cvičím jógu každé ráno v sedm.","Her sabah yedide yoga yapıyorum."],
+  ["Jóga je dobrá pro záda.","Yoga sırt için iyi."]
+ ],
+ more:[
+  {
+   h:"těžký, lehký",
+   p:"těžký hem \"zor\" hem \"ağır\", lehký hem \"kolay\" hem \"hafif\" demek. Bir iş için: Je to těžké? Bir eşya için: Činky jsou těžké.",
+   ex:[["Je to těžké? – Ne, je to lehké.","Zor mu? – Hayır, kolay."],["Činky jsou těžké.","Dambıllar ağır."]]
+  }
+ ],
+ q:[
+  ["\"Her sabah\" hangisi?",["každé ráno","každý ráno","každá ráno"]],
+  ["\"Saat yedide\" hangisi?",["v sedm","na sedm","sedm"]]
+ ]
 }
 ];

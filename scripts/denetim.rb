@@ -194,7 +194,7 @@ ozel = Set.new
 ls.each do |l|
   (l['reading'] + l['listening']['lines'] + l['readingQuestions'] + l['trueFalse']).each do |x|
     t = x['cs'].sub(/\A[^:„]{2,20}:\s*/, '').gsub(/\{[^{}]*\}/, ' ')
-    t.scan(/(?<=[^.!?…„“"–:\s] )(\p{Lu}\p{L}+)/) { ozel << $1.downcase }
+    t.scan(/(?<=[^.!?…„“"–:\s] )(\p{Lu}\p{L}*)/) { ozel << $1.downcase }
   end
 end
 ozel.delete('češi')
@@ -241,7 +241,7 @@ end
 # kalıplaşmış ifadelerde ("Dobrý den!", "Děkuji!", "Těší mě.", "A vy?"); seslenilen ad (Jakube, Terezo) kalıba eklenebilir.
 KISA_SERBEST = ['děkuji', 'prosím', 'ahoj', 'promiňte', 'vítejte', 'pozor', 'pšt', 'pojď', 'moment', 'ano',
                 'dobrý den', 'dobré ráno', 'dobrý večer', 'dobrou noc', 'na shledanou', 'těší mě', 'a vy', 'a ty',
-                'děkuji moc', 'moc děkuji', 'promiňte nerozumím'].freeze
+                'děkuji moc', 'moc děkuji', 'promiňte nerozumím', 'a tobě', 'opravdu', 'platit prosím'].freeze
 kisa_mi = lambda do |cu|
   ws = cu.scan(/\p{L}+/)
   next false if ws.size >= 3
