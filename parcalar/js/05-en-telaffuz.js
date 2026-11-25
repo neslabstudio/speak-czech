@@ -350,5 +350,116 @@ CEVIRI.en.P={
   "friend",
   "idea"
  ]
+},
+16:{
+ t:"Time: Kolik je hodin? V kolik? · dopoledne, odpoledne",
+ p:[
+  "what time is it?",
+  "it's nine o'clock",
+  "at what time?",
+  "at ten",
+  "at two",
+  "now",
+  "in the morning, in the afternoon",
+  "meeting",
+  "exactly, sharp",
+  "I have time",
+  "client",
+  "project",
+  "important",
+  "presentation",
+  "meeting room",
+  "budget"
+ ]
+},
+17:{
+ t:"Colours and adjective agreement: modrý, modrá, modré · Jaký? Jaká?",
+ p:[
+  "ceramics",
+  "workshop",
+  "every Saturday",
+  "colour",
+  "what … like? which?",
+  "blue",
+  "green",
+  "yellow",
+  "white",
+  "red",
+  "black",
+  "clay",
+  "bowl",
+  "vase",
+  "kiln",
+  "first",
+  "then, after that",
+  "in two weeks"
+ ]
+},
+18:{
+ t:"líbí se mi, nelíbí se mi · starý, moderní, zajímavý",
+ p:[
+  "gallery",
+  "exhibition",
+  "art",
+  "painter",
+  "sculpture",
+  "modern",
+  "old",
+  "abstract",
+  "interesting",
+  "beautiful",
+  "favourite",
+  "do you like it?",
+  "I like it",
+  "building",
+  "ticket",
+  "present",
+  "next time"
+ ]
+},
+19:{
+ t:"Possessives: váš, jeho, její, náš · Máte sourozence?",
+ p:[
+  "family",
+  "photo",
+  "mum",
+  "dad",
+  "grandma",
+  "grandpa",
+  "child, children",
+  "boy",
+  "girl",
+  "name",
+  "his",
+  "her",
+  "our",
+  "your",
+  "do you have brothers or sisters?",
+  "older, younger",
+  "in 1968"
+ ]
+},
+20:{
+ t:"Kam? jít, jet + do, na · jít and chodit",
+ p:[
+  "good evening",
+  "where to?",
+  "to go (on foot)",
+  "to go (regularly)",
+  "to, into",
+  "cinema",
+  "theatre",
+  "concert",
+  "culture",
+  "on a trip",
+  "cottage",
+  "shop",
+  "library",
+  "walk",
+  "with whom?",
+  "together",
+  "alone",
+  "home (direction)"
+ ]
 }
 };

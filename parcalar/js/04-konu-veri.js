@@ -542,5 +542,197 @@ const KONU=[
   ["\"Yetmiş\" hangisi?",["sedmdesát","sedmnáct","sedmset"]],
   ["\"Bu ucuz.\" hangisi?",["To je levné.","To je levný.","To je levná."]]
  ]
+},
+{
+ d:16,
+ t:"Saat: Kolik je hodin? V kolik? · dopoledne, odpoledne",
+ what:"Saati Kolik je hodin? ile sorarsın. Cevap sayıya göre değişir: je jedna hodina, jsou dvě (tři, čtyři) hodiny, je pět hodin. Bir şeyin saatini V kolik? ile sorarsın: v deset, ve dvě.",
+ rows:[
+  ["je jedna hodina","1","saat bir"],
+  ["jsou dvě hodiny","2, 3, 4","saat iki"],
+  ["je devět hodin","5 ve üstü","saat dokuz"],
+  ["v kolik? · v deset","v + sayı","saat kaçta? · onda"],
+  ["ve dvě · ve tři · ve čtyři","ve + 2, 3, 4","ikide · üçte · dörtte"],
+  ["dopoledne · odpoledne","öğleden önce · sonra","öğleden önce · öğleden sonra"]
+ ],
+ cmp:"Türkçedeki \"saat kaç?\" ve \"saat kaçta?\" farkı Çekçede de var: Kolik je hodin? – V kolik?",
+ tips:[
+  "1: hodina, 2–4: hodiny, 5 ve üstü: hodin.",
+  "ve dvě, ve tři, ve čtyři; ötekiler v ile: v pět, v deset.",
+  "přesně v deset = tam onda."
+ ],
+ err:"\"Je devět hodina\" demek. 5 ve üstünde: Je devět hodin.",
+ ex:[
+  ["Kolik je hodin? – Je devět hodin.","Saat kaç? – Saat dokuz."],
+  ["V kolik je schůzka? – Schůzka je v deset.","Toplantı saat kaçta? – Toplantı onda."],
+  ["Máte čas ve čtyři? – Ano, ve čtyři mám čas.","Dörtte vaktiniz var mı? – Evet, dörtte vaktim var."]
+ ],
+ more:[
+  {
+   h:"mít čas",
+   p:"Türkçede \"vaktim var\", Çekçede \"zamanım var\": mám čas. Olumsuzu: nemám čas.",
+   ex:[["Máte čas odpoledne?","Öğleden sonra vaktiniz var mı?"],["Dopoledne nemám čas.","Öğleden önce vaktim yok."]]
+  }
+ ],
+ q:[
+  ["\"Saat dokuz.\" hangisi?",["Je devět hodin.","Je devět hodina.","Jsou devět hodiny."]],
+  ["\"Saat ikide\" hangisi?",["ve dvě","v dvě","na dvě"]]
+ ]
+},
+{
+ d:17,
+ t:"Renkler ve sıfat uyumu: modrý, modrá, modré · Jaký? Jaká?",
+ what:"Sıfat ismin cinsine uyar: modrý hrnek (eril), modrá miska (dişil), modré okno (nötr). -i hâlinde dişil sıfat -ou alır: Chci modrou barvu. Soru sözcüğü de uyar: jaký hrnek?, jaká miska?, jakou barvu?",
+ rows:[
+  ["modrý hrnek","eril: -ý","mavi kupa"],
+  ["modrá miska","dişil: -á","mavi kase"],
+  ["modré okno","nötr: -é","mavi pencere"],
+  ["chci modrou barvu","-i hâli, dişil: -ou","mavi istiyorum"],
+  ["jaký? · jaká? · jakou?","eril · dişil · -i hâli","nasıl? hangi?"],
+  ["bílý · černý · červený · zelený · žlutý","renkler","beyaz · siyah · kırmızı · yeşil · sarı"]
+ ],
+ cmp:"Türkçede sıfat hiç değişmez (mavi kase, mavi kupa). Çekçede ismin cinsine göre sonu değişir.",
+ tips:[
+  "Sözlükte sıfat eril biçimde durur: modrý. Dişil isimle -á, nötr isimle -é.",
+  "-i hâlinde dişil sıfat -ou alır: Jakou barvu chcete? – Chci modrou barvu.",
+  "barva dişil: Jaká je ta barva?"
+ ],
+ err:"\"modrý miska\" demek. miska dişil: modrá miska.",
+ ex:[
+  ["Jakou barvu chcete? – Chci modrou barvu.","Hangi rengi istersiniz? – Mavi istiyorum."],
+  ["Jaká je ta váza? – Ta váza je bílá a červená.","O vazo nasıl? – Beyaz ve kırmızı."],
+  ["Ten hrnek je černý.","O kupa siyah."]
+ ],
+ more:[
+  {
+   h:"nejdřív, potom",
+   p:"Sırayı nejdřív (önce) ve potom (sonra) ile anlatırsın.",
+   ex:[
+    ["Nejdřív děláme misku, potom vázu.","Önce kase, sonra vazo yapıyoruz."],
+    ["Potom je miska v peci.","Sonra kase fırında."]
+   ]
+  }
+ ],
+ q:[
+  ["\"Mavi kase\" hangisi?",["modrá miska","modrý miska","modré miska"]],
+  ["\"Hangi rengi istersiniz?\" hangisi?",["Jakou barvu chcete?","Jaká barva chcete?","Jaký barvu chcete?"]]
+ ]
+},
+{
+ d:18,
+ t:"líbí se mi, nelíbí se mi · starý, moderní, zajímavý",
+ what:"Çekçede \"beğenmek\" Türkçedeki \"hoşuma gitmek\" gibi kurulur: beğenilen şey özne olur. Líbí se mi = hoşuma gidiyor. Kime hoş geldiğini mi (bana), ti (sana), vám (size) söyler. Olumsuzu: nelíbí se mi.",
+ rows:[
+  ["líbí se mi","mi = bana","hoşuma gidiyor"],
+  ["líbí se ti?","ti = sana","hoşuna gidiyor mu?"],
+  ["líbí se vám?","vám = size","hoşunuza gidiyor mu?"],
+  ["nelíbí se mi","ne-","hoşuma gitmiyor"],
+  ["ten obraz se mi líbí","şey + se mi líbí","o resim hoşuma gidiyor"],
+  ["moderní · starý · zajímavý","-í değişmez · -ý değişir","modern · eski · ilginç"]
+ ],
+ cmp:"Türkçedeki \"hoşuma gidiyor\" kalıbının aynısı: beğenilen şey özne, sen \"bana\" olursun: Ten obraz se mi líbí.",
+ tips:[
+  "Cevapta soru kalıbını tekrarla: Líbí se ti? – Ano, líbí se mi.",
+  "Geri sorarken A tobě? (samimi) ya da A vám? (resmî).",
+  "-í ile biten sıfatlar (moderní, abstraktní) hiç değişmez: moderní obraz, moderní socha."
+ ],
+ err:"\"Já líbím ten obraz\" demek. Doğrusu: Ten obraz se mi líbí.",
+ ex:[
+  ["Líbí se ti ten obraz? – Ano, líbí se mi.","Bu resim hoşuna gidiyor mu? – Evet, hoşuma gidiyor."],
+  ["Ta socha se mi nelíbí.","O heykel hoşuma gitmiyor."],
+  ["Budova je stará, ale umění je moderní.","Bina eski ama sanat modern."]
+ ],
+ more:[
+  {
+   h:"oblíbený",
+   p:"oblíbený = en sevdiğin, gözde: můj oblíbený malíř (en sevdiğim ressam).",
+   ex:[
+    ["Je to můj oblíbený malíř.","O benim en sevdiğim ressam."],
+    ["Moje oblíbená barva je modrá.","En sevdiğim renk mavi."]
+   ]
+  }
+ ],
+ q:[
+  ["\"Bu resim hoşuma gidiyor.\" hangisi?",["Ten obraz se mi líbí.","Já líbím ten obraz.","Ten obraz mi se líbí."]],
+  ["\"Hoşuna gidiyor mu?\" (samimi) hangisi?",["Líbí se ti?","Líbí se vám?","Líbíš se?"]]
+ ]
+},
+{
+ d:19,
+ t:"İyelik: můj, váš, jeho, její, náš · Máte sourozence?",
+ what:"Kimin olduğunu iyelik sözcükleri söyler: můj (benim), váš (sizin), jeho (onun, erkeğin), její (onun, kadının), náš (bizim). můj, váš ve náš ismin cinsine göre değişir: můj táta, moje máma; náš děda, naše babička. jeho ve její değişmez.",
+ rows:[
+  ["můj táta · moje máma","benim","babam · annem"],
+  ["váš táta · vaše babička","sizin","babanız · büyükanneniz"],
+  ["náš děda · naše rodina","bizim","dedemiz · ailemiz"],
+  ["jeho jméno","onun (erkeğin)","onun adı"],
+  ["její jméno","onun (kadının)","onun adı"],
+  ["starší · mladší","karşılaştırma","daha büyük · daha küçük"]
+ ],
+ cmp:"Türkçede \"onun\" tek; Çekçede erkek için jeho, kadın için její.",
+ tips:[
+  "jeho ve její hiç değişmez: jeho máma, jeho táta.",
+  "Kardeş sorusu: Máte sourozence? – Mám bratra. Mám sestru.",
+  "mám + -i hâli: bratr → bratra, sestra → sestru."
+ ],
+ err:"\"Mám bratr\" demek. Doğrusu: Mám bratra.",
+ ex:[
+  ["Máte sourozence? – Mám starší sestru. A vy?","Kardeşiniz var mı? – Bir ablam var. Ya siz?"],
+  ["Jak se jmenuje váš táta? – Jeho jméno je Karel.","Babanızın adı ne? – Onun adı Karel."],
+  ["To je naše babička.","Bu bizim büyükannemiz."]
+ ],
+ more:[
+  {
+   h:"v roce šedesát osm",
+   p:"Yıl için v roce + sayı: v roce šedesát osm = 1968'de. jela geçmiş zaman (gitti); geçmiş zamanı ileride göreceksin.",
+   ex:[
+    ["Babička jela do Kanady v roce šedesát osm.","Büyükanne 1968'de Kanada'ya gitti."],
+    ["Babička je z Prahy.","Büyükanne Praglı."]
+   ]
+  }
+ ],
+ q:[
+  ["\"Onun adı\" (kadının) hangisi?",["její jméno","jeho jméno","jejího jméno"]],
+  ["\"Bir erkek kardeşim var.\" hangisi?",["Mám bratra.","Mám bratr.","Jsem bratra."]]
+ ]
+},
+{
+ d:20,
+ t:"Kam? jít, jet + do, na · jít ve chodit",
+ what:"Yürüyerek gitmek jít (jdu, jdete), araçla gitmek jet (jedu, jedete). Nereye? do + -in hâli: do kina, do divadla, do knihovny. Bazı yerlerle na: na výlet, na chatu, na koncert, na procházku. Sık sık gidiyorsan chodit: Do kina chodím často.",
+ rows:[
+  ["jdu · jdete","jít","gidiyorum · gidiyorsunuz (yürüyerek)"],
+  ["jedu · jedete","jet","gidiyorum · gidiyorsunuz (araçla)"],
+  ["chodím · chodíte","chodit","giderim · gidersiniz (alışkanlık)"],
+  ["do kina · do divadla","kino, divadlo → -a","sinemaya · tiyatroya"],
+  ["do knihovny · do obchodu","knihovna → -y · obchod → -u","kütüphaneye · dükkâna"],
+  ["na výlet · na chatu · na procházku","na + -i hâli","geziye · kulübeye · yürüyüşe"]
+ ],
+ cmp:"Türkçede \"gitmek\" tek fiil; Çekçede yürüyerek jít, araçla jet, alışkanlık için chodit.",
+ tips:[
+  "jít şimdi ya da bir kez: V sobotu jdu do divadla.",
+  "chodit sık sık ya da her zaman: Do kina chodím často.",
+  "domů = eve (yön), doma = evde (yer)."
+ ],
+ err:"\"Jdu na kino\" demek. Doğrusu: Jdu do kina.",
+ ex:[
+  ["Kam jdete v sobotu? – Jdu do divadla. A vy?","Cumartesi nereye gidiyorsunuz? – Tiyatroya gidiyorum. Ya siz?"],
+  ["Jedu na výlet na chatu.","Kulübeye geziye gidiyorum."],
+  ["S kým jdete? – Jdu s Jakubem. Jdeme spolu.","Kiminle gidiyorsunuz? – Jakub'la gidiyorum. Birlikte gidiyoruz."]
+ ],
+ more:[
+  {
+   h:"sám, sama",
+   p:"\"Yalnız, tek başına\": erkek sám, kadın sama.",
+   ex:[
+    ["Petr jede na výlet sám.","Petr geziye yalnız gidiyor."],
+    ["Klára jde do kina sama.","Klára sinemaya yalnız gidiyor."]
+   ]
+  }
+ ],
+ q:[
+  ["\"Sinemaya gidiyorum.\" hangisi?",["Jdu do kina.","Jdu na kino.","Jdu v kino."]],
+  ["\"Sinemaya sık giderim.\" hangisi?",["Do kina chodím často.","Do kina jdu často.","Do kina jedu často."]]
+ ]
 }
 ];

@@ -364,5 +364,121 @@ const PSETS = [
   ["{g:kamarádka|kamarád}","","arkadaş"],
   ["nápad","","fikir"]
  ]
+},
+{
+ day:16,
+ t:"Saat: Kolik je hodin? V kolik? · dopoledne, odpoledne",
+ p:[
+  ["kolik je hodin?","","saat kaç?"],
+  ["je devět hodin","","saat dokuz"],
+  ["v kolik?","","saat kaçta?"],
+  ["v deset","","saat onda"],
+  ["ve dvě","","saat ikide"],
+  ["teď","","şimdi"],
+  ["dopoledne, odpoledne","","öğleden önce, öğleden sonra"],
+  ["schůzka","","toplantı"],
+  ["přesně","","tam, tam olarak"],
+  ["mám čas","","vaktim var"],
+  ["klient","","müşteri"],
+  ["projekt","","proje"],
+  ["důležitý","","önemli"],
+  ["prezentace","","sunum"],
+  ["zasedačka","","toplantı odası"],
+  ["rozpočet","","bütçe"]
+ ]
+},
+{
+ day:17,
+ t:"Renkler ve sıfat uyumu: modrý, modrá, modré · Jaký? Jaká?",
+ p:[
+  ["keramika","","seramik"],
+  ["dílna","","atölye"],
+  ["každou sobotu","","her cumartesi"],
+  ["barva","","renk"],
+  ["jaký, jaká?","","nasıl? hangi?"],
+  ["modrý","","mavi"],
+  ["zelený","","yeşil"],
+  ["žlutý","","sarı"],
+  ["bílý","","beyaz"],
+  ["červený","","kırmızı"],
+  ["černý","","siyah"],
+  ["hlína","","kil"],
+  ["miska","","kase"],
+  ["váza","","vazo"],
+  ["pec","","fırın (seramik)"],
+  ["nejdřív","","önce, ilk önce"],
+  ["potom","","sonra"],
+  ["za dva týdny","","iki hafta sonra"]
+ ]
+},
+{
+ day:18,
+ t:"líbí se mi, nelíbí se mi · starý, moderní, zajímavý",
+ p:[
+  ["galerie","","galeri"],
+  ["výstava","","sergi"],
+  ["umění","","sanat"],
+  ["{g:malířka|malíř}","","ressam"],
+  ["socha","","heykel"],
+  ["moderní","","modern"],
+  ["starý","","eski, yaşlı"],
+  ["abstraktní","","soyut"],
+  ["zajímavý","","ilginç"],
+  ["krásný","","güzel"],
+  ["oblíbený","","en sevilen, gözde"],
+  ["líbí se ti?","","hoşuna gidiyor mu?"],
+  ["líbí se mi","","hoşuma gidiyor"],
+  ["budova","","bina"],
+  ["vstupenka","","giriş bileti"],
+  ["dárek","","hediye"],
+  ["příště","","gelecek sefer"]
+ ]
+},
+{
+ day:19,
+ t:"İyelik: váš, jeho, její, náš · Máte sourozence?",
+ p:[
+  ["rodina","","aile"],
+  ["fotka","","fotoğraf"],
+  ["máma","","anne"],
+  ["táta","","baba"],
+  ["babička","","büyükanne, nine"],
+  ["děda","","büyükbaba, dede"],
+  ["dítě, děti","","çocuk, çocuklar"],
+  ["kluk","","oğlan"],
+  ["holka","","kız"],
+  ["jméno","","ad, isim"],
+  ["jeho","","onun (erkek)"],
+  ["její","","onun (kadın)"],
+  ["náš, naše","","bizim"],
+  ["váš, vaše","","sizin"],
+  ["máte sourozence?","","kardeşiniz var mı?"],
+  ["starší, mladší","","daha büyük, daha küçük"],
+  ["v roce šedesát osm","","1968'de"]
+ ]
+},
+{
+ day:20,
+ t:"Kam? jít, jet + do, na · jít ve chodit",
+ p:[
+  ["dobrý večer","","iyi akşamlar"],
+  ["kam?","","nereye?"],
+  ["jít","","gitmek (yürüyerek)"],
+  ["chodit","","gitmek (alışkanlık), gidip gelmek"],
+  ["do","","-e, -a (do kina: sinemaya)"],
+  ["kino","","sinema"],
+  ["divadlo","","tiyatro"],
+  ["koncert","","konser"],
+  ["kultura","","kültür"],
+  ["na výlet","","geziye"],
+  ["chata","","kulübe, yazlık"],
+  ["obchod","","dükkân, mağaza"],
+  ["knihovna","","kütüphane"],
+  ["procházka","","yürüyüş"],
+  ["s kým?","","kiminle?"],
+  ["spolu","","birlikte"],
+  ["{g:sama|sám}","","yalnız, tek başına"],
+  ["domů","","eve"]
+ ]
 }
 ];

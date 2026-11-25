@@ -189,7 +189,7 @@ g11:{
   "Svíčková is meat with cream sauce and dumplings.",
   "My sister Klára doesn't eat meat.",
   "Klára is a vegetarian, but she likes dumplings.",
-  "My cat Micka only eats meat.",
+  "Klára has a cat called Micka. She only eats meat.",
   "I drink water and Klára drinks tea."
  ],
  words:["to cook","svíčková","meat","dumpling","vegetarian","cat"],
@@ -269,6 +269,96 @@ g15:{
   ["What does Věra make?",["Dělá hrnky.","Dělá sýr.","Dělá dorty."]],
   ["How much is a big mug?",["Osmdesát korun.","Sedmdesát korun.","Devadesát korun."]],
   ["How much is the mug with a cat?",["Devadesát korun.","Sto korun.","Padesát korun."]]
+ ]
+},
+g16:{
+ ttr:"I'm here at eight",
+ scene:"Mr Dvořák talks about his working day.",
+ lines:[
+  "My name is Dvořák and I'm the boss at the studio.",
+  "I'm at work at eight sharp every day.",
+  "In the morning I have meetings with clients.",
+  "At twelve I have a coffee.",
+  "In the afternoon I do budgets and projects.",
+  "At six o'clock I'm at home."
+ ],
+ words:["sharp","in the morning, in the afternoon","meeting","client","budget","project"],
+ q:[
+  ["What time is Mr Dvořák at work?",["V osm.","V devět.","V deset."]],
+  ["What does he do in the morning?",["Má schůzky s klienty.","Dělá rozpočty.","Pije kávu."]],
+  ["Where is he at six?",["Doma.","V práci.","V zasedačce."]]
+ ]
+},
+g17:{
+ ttr:"I like colours",
+ scene:"Petr talks about his colourful things.",
+ lines:[
+  "I'm Petr and I like colours.",
+  "My bike is red.",
+  "My jacket is yellow because it often rains.",
+  "My umbrella is blue and green.",
+  "At home I have a white kitchen and a black table.",
+  "But I don't like the colour black."
+ ],
+ words:["colour","red","yellow","blue","white","black"],
+ q:[
+  ["What colour is Petr's bike?",["Červené.","Modré.","Žluté."]],
+  ["What colour is his jacket?",["Žlutá.","Zelená.","Černá."]],
+  ["Which colour doesn't Petr like?",["Černou.","Bílou.","Červenou."]]
+ ]
+},
+g18:{
+ ttr:"My favourite gallery",
+ scene:"Klára talks about her favourite gallery.",
+ lines:[
+  "Hi, I'm Klára and I like modern art.",
+  "My favourite gallery is in Prague.",
+  "The building is old and big.",
+  "I like abstract pictures and modern sculptures.",
+  "A ticket is a hundred and fifty crowns.",
+  "I am often there with Jakub."
+ ],
+ words:["gallery","art","modern","abstract","sculpture","favourite"],
+ q:[
+  ["What does Klára like?",["Moderní umění.","Staré obrazy.","Keramiku."]],
+  ["What does Klára like at the gallery?",["Abstraktní obrazy a moderní sochy.","Staré obrazy.","Velké budovy."]],
+  ["Who does Klára go to the gallery with?",["S Jakubem.","S kamarádkou.","S kolegou."]]
+ ]
+},
+g19:{
+ ttr:"My grandma",
+ scene:"{A} talks about {g:her|his} grandma and family.",
+ lines:[
+  "My grandma is from Prague.",
+  "In 1968 she went to Canada.",
+  "Grandma is my Czech teacher.",
+  "I speak a little Czech, but grandma speaks it well.",
+  "My brother is younger and lives in Toronto.",
+  "We have a lot of photos from Prague."
+ ],
+ words:["grandma","family","in 1968","younger","photo","name"],
+ q:[
+  ["Where is grandma from?",["Z Prahy.","Z Kanady.","Z Ostravy."]],
+  ["When did grandma go to Canada?",["V roce šedesát osm.","V roce osmdesát.","V září."]],
+  ["Where does the brother live?",["V Torontu.","V Praze.","V Brně."]]
+ ]
+},
+g20:{
+ ttr:"My weekend",
+ scene:"Klára talks about her weekends.",
+ lines:[
+  "On Friday evening I go to the cinema.",
+  "I usually go alone.",
+  "On Saturday I go to Prague. Jakub lives there.",
+  "Sometimes we go to a concert together.",
+  "On Sunday I go for a walk in the park.",
+  "In the evening I go home and read."
+ ],
+ words:["cinema","to go (regularly)","alone","together","concert","walk"],
+ q:[
+  ["Where does Klára go on Friday evening?",["Do kina.","Do divadla.","Do knihovny."]],
+  ["Where does she go on Saturday?",["Do Prahy.","Do Brna.","Na chatu."]],
+  ["What does she do on Sunday?",["Chodí na procházku.","Jde do obchodu.","Jde na koncert."]]
  ]
 }
 };

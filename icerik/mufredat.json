@@ -1,6 +1,6 @@
 {
  "name": "Çekçe Pratik – müfredat",
- "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–15. dersler)",
+ "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–20. dersler)",
  "format": [
   "Her ders: reading (iki kişilik okuma), words, listening (tek kişinin anlattığı dinleme), writing, questions. Metinler cs (Çekçe), tr (Türkçe), en (İngilizce).",
   "{A} = ana karakterin adı. {A5} = Çekçe seslenme hâli (Terezo / Martine). {A'in}, {A'i}, {A'e}, {A'le}, {A'den}, {A'lerin} = Türkçe ekli ad (Tereza'nın / Martin'in…).",
@@ -7286,8 +7286,8 @@
     "en": "The flat in Vinohrady, the kitchen · evening"
    },
    "scene": {
-    "tr": "Jakub akşam yemeği pişiriyor. Klára da evde; kedi Micka masanın yanında bekliyor.",
-    "en": "Jakub is cooking dinner. Klára is at home too, and Micka the cat is waiting by the table."
+    "tr": "Jakub akşam yemeği pişiriyor. Klára kedisi Micka'yla gelmiş; Micka masanın yanında bekliyor.",
+    "en": "Jakub is cooking dinner. Klára has come with her cat Micka, who is waiting by the table."
    },
    "note": {
     "tr": "Olumsuz için fiilin başına ne- eklersin: jím → nejím. \"Severim\" erkek için mám rád, kadın için mám ráda.",
@@ -7923,9 +7923,9 @@
      },
      {
       "speaker": "J",
-      "cs": "Moje kočka Micka jí jenom maso.",
-      "tr": "Kedim Micka sadece et yer.",
-      "en": "My cat Micka only eats meat."
+      "cs": "Klára má kočku, jmenuje se Micka. Jí jenom maso.",
+      "tr": "Klára'nın bir kedisi var, adı Micka. Sadece et yer.",
+      "en": "Klára has a cat called Micka. She only eats meat."
      },
      {
       "speaker": "J",
@@ -10938,6 +10938,3643 @@
        "Devadesát korun.",
        "Sto korun.",
        "Padesát korun."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 16,
+   "title": {
+    "cs": "Kolik je hodin?",
+    "tr": "Saat onda toplantı",
+    "en": "A meeting at ten"
+   },
+   "topic": {
+    "tr": "Saat: Kolik je hodin? V kolik? · dopoledne, odpoledne",
+    "en": "Time: Kolik je hodin? V kolik? · dopoledne, odpoledne"
+   },
+   "place": {
+    "tr": "Anděl'deki ofis · pazartesi sabahı",
+    "en": "The studio at Anděl · Monday morning"
+   },
+   "scene": {
+    "tr": "{A} işe saat dokuzda geliyor. Şef Dvořák Bey her gün tam sekizde işte; haftanın önemli toplantılarını anlatıyor.",
+    "en": "{A} arrives at work at nine. The boss, pan Dvořák, is always there at eight sharp; he goes through the important meetings of the week."
+   },
+   "note": {
+    "tr": "Saat kaç? Kolik je hodin? Saat kaçta? V kolik? – v deset, ve dvě.",
+    "en": "What time is it? Kolik je hodin? At what time? V kolik? – v deset, ve dvě."
+   },
+   "speak": [
+    {
+     "cs": "kolik je hodin?",
+     "tr": "saat kaç?",
+     "en": "what time is it?"
+    },
+    {
+     "cs": "je devět hodin",
+     "tr": "saat dokuz",
+     "en": "it's nine o'clock"
+    },
+    {
+     "cs": "v kolik?",
+     "tr": "saat kaçta?",
+     "en": "at what time?"
+    },
+    {
+     "cs": "v deset",
+     "tr": "saat onda",
+     "en": "at ten"
+    },
+    {
+     "cs": "ve dvě",
+     "tr": "saat ikide",
+     "en": "at two"
+    },
+    {
+     "cs": "teď",
+     "tr": "şimdi",
+     "en": "now"
+    },
+    {
+     "cs": "dopoledne, odpoledne",
+     "tr": "öğleden önce, öğleden sonra",
+     "en": "in the morning, in the afternoon"
+    },
+    {
+     "cs": "schůzka",
+     "tr": "toplantı",
+     "en": "meeting"
+    },
+    {
+     "cs": "přesně",
+     "tr": "tam, tam olarak",
+     "en": "exactly, sharp"
+    },
+    {
+     "cs": "mám čas",
+     "tr": "vaktim var",
+     "en": "I have time"
+    },
+    {
+     "cs": "klient",
+     "tr": "müşteri",
+     "en": "client"
+    },
+    {
+     "cs": "projekt",
+     "tr": "proje",
+     "en": "project"
+    },
+    {
+     "cs": "důležitý",
+     "tr": "önemli",
+     "en": "important"
+    },
+    {
+     "cs": "prezentace",
+     "tr": "sunum",
+     "en": "presentation"
+    },
+    {
+     "cs": "zasedačka",
+     "tr": "toplantı odası",
+     "en": "meeting room"
+    },
+    {
+     "cs": "rozpočet",
+     "tr": "bütçe",
+     "en": "budget"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "D",
+     "cs": "Dobré ráno! Víte, kolik je hodin?",
+     "tr": "Günaydın! Saatin kaç olduğunu biliyor musunuz?",
+     "en": "Good morning! Do you know what time it is?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobré ráno, pane Dvořáku! Je devět hodin.",
+     "tr": "Günaydın Dvořák Bey! Saat dokuz.",
+     "en": "Good morning, Mr Dvořák! It's nine o'clock."
+    },
+    {
+     "speaker": "D",
+     "cs": "Já jsem tady vždycky přesně v osm.",
+     "tr": "Ben burada her zaman tam sekizde olurum.",
+     "en": "I'm always here at eight sharp."
+    },
+    {
+     "speaker": "S",
+     "cs": "Promiňte, metro má dnes zpoždění.",
+     "tr": "Özür dilerim, metro bugün rötarlı.",
+     "en": "I'm sorry, the metro is late today."
+    },
+    {
+     "speaker": "D",
+     "cs": "Dobře, teď máme důležitý projekt.",
+     "tr": "Peki, şimdi önemli bir projemiz var.",
+     "en": "All right, now we have an important project."
+    },
+    {
+     "speaker": "S",
+     "cs": "V kolik je schůzka?",
+     "tr": "Toplantı saat kaçta?",
+     "en": "What time is the meeting?"
+    },
+    {
+     "speaker": "D",
+     "cs": "Schůzka je v deset, v zasedačce.",
+     "tr": "Toplantı onda, toplantı odasında.",
+     "en": "The meeting is at ten, in the meeting room."
+    },
+    {
+     "speaker": "S",
+     "cs": "Je na schůzce taky klient?",
+     "tr": "Toplantıda müşteri de var mı?",
+     "en": "Is the client at the meeting too?"
+    },
+    {
+     "speaker": "D",
+     "cs": "Ano, klientka je tady přesně v deset.",
+     "tr": "Evet, müşteri hanım tam onda burada.",
+     "en": "Yes, the client will be here at ten sharp."
+    },
+    {
+     "speaker": "S",
+     "cs": "A kdy je moje prezentace?",
+     "tr": "Peki benim sunumum ne zaman?",
+     "en": "And when is my presentation?"
+    },
+    {
+     "speaker": "D",
+     "cs": "Prezentace je odpoledne, ve dvě.",
+     "tr": "Sunum öğleden sonra, saat ikide.",
+     "en": "The presentation is in the afternoon, at two."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je dobře. Dopoledne mám hodně práce.",
+     "tr": "İyi. Öğleden önce çok işim var.",
+     "en": "That's good. I have a lot of work in the morning."
+    },
+    {
+     "speaker": "D",
+     "cs": "Máte čas taky ve čtyři?",
+     "tr": "Saat dörtte de vaktiniz var mı?",
+     "en": "Do you have time at four too?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, ve čtyři mám čas.",
+     "tr": "Evet, dörtte vaktim var.",
+     "en": "Yes, I have time at four."
+    },
+    {
+     "speaker": "D",
+     "cs": "Ve čtyři děláme rozpočet. Je to důležité.",
+     "tr": "Dörtte bütçeyi yapıyoruz. Bu önemli.",
+     "en": "At four we're doing the budget. It's important."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobře, pane Dvořáku. Kolik je teď hodin?",
+     "tr": "Tamam, Dvořák Bey. Şimdi saat kaç?",
+     "en": "All right, Mr Dvořák. What time is it now?"
+    },
+    {
+     "speaker": "D",
+     "cs": "Teď je devět hodin a deset minut.",
+     "tr": "Şimdi saat dokuzu on geçiyor.",
+     "en": "It's now ten past nine."
+    }
+   ],
+   "words": [
+    {
+     "cs": "kolik je hodin?",
+     "tr": "saat kaç?",
+     "en": "what time is it?"
+    },
+    {
+     "cs": "je devět hodin",
+     "tr": "saat dokuz",
+     "en": "it's nine o'clock"
+    },
+    {
+     "cs": "v kolik?",
+     "tr": "saat kaçta?",
+     "en": "at what time?"
+    },
+    {
+     "cs": "v deset",
+     "tr": "saat onda",
+     "en": "at ten"
+    },
+    {
+     "cs": "ve dvě",
+     "tr": "saat ikide",
+     "en": "at two"
+    },
+    {
+     "cs": "teď",
+     "tr": "şimdi",
+     "en": "now"
+    },
+    {
+     "cs": "dopoledne, odpoledne",
+     "tr": "öğleden önce, öğleden sonra",
+     "en": "in the morning, in the afternoon"
+    },
+    {
+     "cs": "schůzka",
+     "tr": "toplantı",
+     "en": "meeting"
+    },
+    {
+     "cs": "přesně",
+     "tr": "tam, tam olarak",
+     "en": "exactly, sharp"
+    },
+    {
+     "cs": "mít čas",
+     "tr": "vakti olmak",
+     "en": "to have time"
+    },
+    {
+     "cs": "klient",
+     "tr": "müşteri",
+     "en": "client"
+    },
+    {
+     "cs": "projekt",
+     "tr": "proje",
+     "en": "project"
+    },
+    {
+     "cs": "důležitý",
+     "tr": "önemli",
+     "en": "important"
+    },
+    {
+     "cs": "prezentace",
+     "tr": "sunum",
+     "en": "presentation"
+    },
+    {
+     "cs": "zasedačka",
+     "tr": "toplantı odası",
+     "en": "meeting room"
+    },
+    {
+     "cs": "rozpočet",
+     "tr": "bütçe",
+     "en": "budget"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "V kolik je schůzka?",
+     "tr": "Toplantı saat kaçta?",
+     "en": "What time is the meeting?",
+     "answers": [
+      "Schůzka je v deset.",
+      "Je v deset.",
+      "V deset."
+     ]
+    },
+    {
+     "cs": "Kde je schůzka?",
+     "tr": "Toplantı nerede?",
+     "en": "Where is the meeting?",
+     "answers": [
+      "Schůzka je v zasedačce.",
+      "Je v zasedačce.",
+      "V zasedačce."
+     ]
+    },
+    {
+     "cs": "Kdy je prezentace?",
+     "tr": "Sunum ne zaman?",
+     "en": "When is the presentation?",
+     "answers": [
+      "Prezentace je odpoledne ve dvě.",
+      "Prezentace je ve dvě.",
+      "Ve dvě."
+     ]
+    },
+    {
+     "cs": "V kolik je pan Dvořák v práci?",
+     "tr": "Dvořák Bey saat kaçta işte?",
+     "en": "What time is Mr Dvořák at work?",
+     "answers": [
+      "Pan Dvořák je v práci přesně v osm.",
+      "Je v práci v osm.",
+      "V osm."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Pan Dvořák je v práci vždycky v osm.",
+     "tr": "Dvořák Bey her zaman sekizde işte.",
+     "en": "Mr Dvořák is always at work at eight.",
+     "answer": true
+    },
+    {
+     "cs": "Schůzka je odpoledne.",
+     "tr": "Toplantı öğleden sonra.",
+     "en": "The meeting is in the afternoon.",
+     "answer": false
+    },
+    {
+     "cs": "Prezentace je ve dvě.",
+     "tr": "Sunum ikide.",
+     "en": "The presentation is at two.",
+     "answer": true
+    },
+    {
+     "cs": "Ve čtyři {A} nemá čas.",
+     "tr": "{A} dörtte boş değil.",
+     "en": "{A} doesn't have time at four.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Saat: Kolik je hodin? V kolik? · dopoledne, odpoledne",
+     "what": "Saati Kolik je hodin? ile sorarsın. Cevap sayıya göre değişir: je jedna hodina, jsou dvě (tři, čtyři) hodiny, je pět hodin. Bir şeyin saatini V kolik? ile sorarsın: v deset, ve dvě.",
+     "rows": [
+      [
+       "je jedna hodina",
+       "1",
+       "saat bir"
+      ],
+      [
+       "jsou dvě hodiny",
+       "2, 3, 4",
+       "saat iki"
+      ],
+      [
+       "je devět hodin",
+       "5 ve üstü",
+       "saat dokuz"
+      ],
+      [
+       "v kolik? · v deset",
+       "v + sayı",
+       "saat kaçta? · onda"
+      ],
+      [
+       "ve dvě · ve tři · ve čtyři",
+       "ve + 2, 3, 4",
+       "ikide · üçte · dörtte"
+      ],
+      [
+       "dopoledne · odpoledne",
+       "öğleden önce · sonra",
+       "öğleden önce · öğleden sonra"
+      ]
+     ],
+     "cmp": "Türkçedeki \"saat kaç?\" ve \"saat kaçta?\" farkı Çekçede de var: Kolik je hodin? – V kolik?",
+     "tips": [
+      "1: hodina, 2–4: hodiny, 5 ve üstü: hodin.",
+      "ve dvě, ve tři, ve čtyři; ötekiler v ile: v pět, v deset.",
+      "přesně v deset = tam onda."
+     ],
+     "err": "\"Je devět hodina\" demek. 5 ve üstünde: Je devět hodin.",
+     "ex": [
+      [
+       "Kolik je hodin? – Je devět hodin.",
+       "Saat kaç? – Saat dokuz."
+      ],
+      [
+       "V kolik je schůzka? – Schůzka je v deset.",
+       "Toplantı saat kaçta? – Toplantı onda."
+      ],
+      [
+       "Máte čas ve čtyři? – Ano, ve čtyři mám čas.",
+       "Dörtte vaktiniz var mı? – Evet, dörtte vaktim var."
+      ]
+     ],
+     "more": [
+      {
+       "h": "mít čas",
+       "p": "Türkçede \"vaktim var\", Çekçede \"zamanım var\": mám čas. Olumsuzu: nemám čas.",
+       "ex": [
+        [
+         "Máte čas odpoledne?",
+         "Öğleden sonra vaktiniz var mı?"
+        ],
+        [
+         "Dopoledne nemám čas.",
+         "Öğleden önce vaktim yok."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Saat dokuz.\" hangisi?",
+       [
+        "Je devět hodin.",
+        "Je devět hodina.",
+        "Jsou devět hodiny."
+       ]
+      ],
+      [
+       "\"Saat ikide\" hangisi?",
+       [
+        "ve dvě",
+        "v dvě",
+        "na dvě"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Time: Kolik je hodin? V kolik? · dopoledne, odpoledne",
+     "what": "Ask the time with Kolik je hodin? The answer depends on the number: je jedna hodina, jsou dvě (tři, čtyři) hodiny, je pět hodin. Ask when something is with V kolik?: v deset, ve dvě.",
+     "rows": [
+      [
+       "je jedna hodina",
+       "1",
+       "it's one o'clock"
+      ],
+      [
+       "jsou dvě hodiny",
+       "2, 3, 4",
+       "it's two o'clock"
+      ],
+      [
+       "je devět hodin",
+       "5 and more",
+       "it's nine o'clock"
+      ],
+      [
+       "v kolik? · v deset",
+       "v + number",
+       "at what time? · at ten"
+      ],
+      [
+       "ve dvě · ve tři · ve čtyři",
+       "ve + 2, 3, 4",
+       "at two · three · four"
+      ],
+      [
+       "dopoledne · odpoledne",
+       "before · after noon",
+       "in the morning · in the afternoon"
+      ]
+     ],
+     "cmp": "As in English, \"what time is it?\" and \"at what time?\" are different: Kolik je hodin? – V kolik?",
+     "tips": [
+      "1: hodina, 2–4: hodiny, 5 and more: hodin.",
+      "ve dvě, ve tři, ve čtyři; the others with v: v pět, v deset.",
+      "přesně v deset = at ten sharp."
+     ],
+     "err": "Saying \"Je devět hodina\". With 5 and more: Je devět hodin.",
+     "ex": [
+      [
+       "Kolik je hodin? – Je devět hodin.",
+       "What time is it? – It's nine o'clock."
+      ],
+      [
+       "V kolik je schůzka? – Schůzka je v deset.",
+       "What time is the meeting? – The meeting is at ten."
+      ],
+      [
+       "Máte čas ve čtyři? – Ano, ve čtyři mám čas.",
+       "Do you have time at four? – Yes, I have time at four."
+      ]
+     ],
+     "more": [
+      {
+       "h": "mít čas",
+       "p": "To have time: mám čas. The negative: nemám čas.",
+       "ex": [
+        [
+         "Máte čas odpoledne?",
+         "Do you have time in the afternoon?"
+        ],
+        [
+         "Dopoledne nemám čas.",
+         "I don't have time in the morning."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"It's nine o'clock.\"?",
+       [
+        "Je devět hodin.",
+        "Je devět hodina.",
+        "Jsou devět hodiny."
+       ]
+      ],
+      [
+       "Which one is \"at two\"?",
+       [
+        "ve dvě",
+        "v dvě",
+        "na dvě"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Saat kaç?",
+     "en": "What time is it?",
+     "cs": "Kolik je hodin?",
+     "answers": [
+      "Kolik je hodin?",
+      "Kolik je teď hodin?"
+     ]
+    },
+    {
+     "tr": "Saat dokuz.",
+     "en": "It's nine o'clock.",
+     "cs": "Je devět hodin.",
+     "answers": [
+      "Je devět hodin."
+     ]
+    },
+    {
+     "tr": "Toplantı saat kaçta?",
+     "en": "What time is the meeting?",
+     "cs": "V kolik je schůzka?",
+     "answers": [
+      "V kolik je schůzka?"
+     ]
+    },
+    {
+     "tr": "Toplantı onda.",
+     "en": "The meeting is at ten.",
+     "cs": "Schůzka je v deset.",
+     "answers": [
+      "Schůzka je v deset."
+     ]
+    },
+    {
+     "tr": "Sunum öğleden sonra ikide.",
+     "en": "The presentation is at two in the afternoon.",
+     "cs": "Prezentace je odpoledne ve dvě.",
+     "answers": [
+      "Prezentace je odpoledne ve dvě.",
+      "Prezentace je ve dvě odpoledne."
+     ]
+    },
+    {
+     "tr": "Öğleden sonra vaktiniz var mı?",
+     "en": "Do you have time in the afternoon?",
+     "cs": "Máte čas odpoledne?",
+     "answers": [
+      "Máte čas odpoledne?",
+      "Máte odpoledne čas?"
+     ]
+    },
+    {
+     "tr": "Bu proje önemli.",
+     "en": "This project is important.",
+     "cs": "Ten projekt je důležitý.",
+     "answers": [
+      "Ten projekt je důležitý.",
+      "Projekt je důležitý."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Jsem tady v osm",
+     "tr": "Sekizde buradayım",
+     "en": "I'm here at eight"
+    },
+    "scene": {
+     "tr": "Dvořák Bey iş gününü anlatıyor.",
+     "en": "Mr Dvořák talks about his working day."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "D",
+      "cs": "Jmenuji se Dvořák a jsem šéf v ateliéru.",
+      "tr": "Benim adım Dvořák, ofisin şefiyim.",
+      "en": "My name is Dvořák and I'm the boss at the studio."
+     },
+     {
+      "speaker": "D",
+      "cs": "V práci jsem každý den přesně v osm.",
+      "tr": "Her gün tam sekizde işteyim.",
+      "en": "I'm at work at eight sharp every day."
+     },
+     {
+      "speaker": "D",
+      "cs": "Dopoledne mám schůzky s klienty.",
+      "tr": "Öğleden önce müşterilerle toplantılarım var.",
+      "en": "In the morning I have meetings with clients."
+     },
+     {
+      "speaker": "D",
+      "cs": "Ve dvanáct piji kávu.",
+      "tr": "On ikide kahve içerim.",
+      "en": "At twelve I have a coffee."
+     },
+     {
+      "speaker": "D",
+      "cs": "Odpoledne dělám rozpočty a projekty.",
+      "tr": "Öğleden sonra bütçeler ve projeler yaparım.",
+      "en": "In the afternoon I do budgets and projects."
+     },
+     {
+      "speaker": "D",
+      "cs": "V šest hodin jsem doma.",
+      "tr": "Saat altıda evdeyim.",
+      "en": "At six o'clock I'm at home."
+     }
+    ],
+    "words": [
+     {
+      "cs": "přesně",
+      "tr": "tam",
+      "en": "sharp"
+     },
+     {
+      "cs": "dopoledne, odpoledne",
+      "tr": "öğleden önce, öğleden sonra",
+      "en": "in the morning, in the afternoon"
+     },
+     {
+      "cs": "schůzka",
+      "tr": "toplantı",
+      "en": "meeting"
+     },
+     {
+      "cs": "klient",
+      "tr": "müşteri",
+      "en": "client"
+     },
+     {
+      "cs": "rozpočet",
+      "tr": "bütçe",
+      "en": "budget"
+     },
+     {
+      "cs": "projekt",
+      "tr": "proje",
+      "en": "project"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Dvořák Bey saat kaçta işte?",
+      "en": "What time is Mr Dvořák at work?",
+      "options": [
+       "V osm.",
+       "V devět.",
+       "V deset."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Öğleden önce ne yapıyor?",
+      "en": "What does he do in the morning?",
+      "options": [
+       "Má schůzky s klienty.",
+       "Dělá rozpočty.",
+       "Pije kávu."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Saat altıda nerede?",
+      "en": "Where is he at six?",
+      "options": [
+       "Doma.",
+       "V práci.",
+       "V zasedačce."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 17,
+   "title": {
+    "cs": "Jakou barvu chcete?",
+    "tr": "Seramik atölyesi",
+    "en": "The ceramics workshop"
+   },
+   "topic": {
+    "tr": "Renkler ve sıfat uyumu: modrý, modrá, modré · Jaký? Jaká?",
+    "en": "Colours and adjective agreement: modrý, modrá, modré · Jaký? Jaká?"
+   },
+   "place": {
+    "tr": "Věra'nın seramik atölyesi · cumartesi",
+    "en": "Věra's ceramics workshop · Saturday"
+   },
+   "scene": {
+    "tr": "Bakkalın kasiyeri Věra her cumartesi seramik yapıyor. Bugün {A} de onun atölyesinde.",
+    "en": "Věra from the corner shop does ceramics every Saturday. Today {A} is in her workshop too."
+   },
+   "note": {
+    "tr": "Sıfat ismin cinsine uyar: modrý hrnek, modrá miska. \"Hangi rengi?\" Jakou barvu?",
+    "en": "The adjective follows the noun: modrý hrnek, modrá miska. \"Which colour?\" Jakou barvu?"
+   },
+   "speak": [
+    {
+     "cs": "keramika",
+     "tr": "seramik",
+     "en": "ceramics"
+    },
+    {
+     "cs": "dílna",
+     "tr": "atölye",
+     "en": "workshop"
+    },
+    {
+     "cs": "každou sobotu",
+     "tr": "her cumartesi",
+     "en": "every Saturday"
+    },
+    {
+     "cs": "barva",
+     "tr": "renk",
+     "en": "colour"
+    },
+    {
+     "cs": "jaký, jaká?",
+     "tr": "nasıl? hangi?",
+     "en": "what … like? which?"
+    },
+    {
+     "cs": "modrý",
+     "tr": "mavi",
+     "en": "blue"
+    },
+    {
+     "cs": "zelený",
+     "tr": "yeşil",
+     "en": "green"
+    },
+    {
+     "cs": "žlutý",
+     "tr": "sarı",
+     "en": "yellow"
+    },
+    {
+     "cs": "bílý",
+     "tr": "beyaz",
+     "en": "white"
+    },
+    {
+     "cs": "červený",
+     "tr": "kırmızı",
+     "en": "red"
+    },
+    {
+     "cs": "černý",
+     "tr": "siyah",
+     "en": "black"
+    },
+    {
+     "cs": "hlína",
+     "tr": "kil",
+     "en": "clay"
+    },
+    {
+     "cs": "miska",
+     "tr": "kase",
+     "en": "bowl"
+    },
+    {
+     "cs": "váza",
+     "tr": "vazo",
+     "en": "vase"
+    },
+    {
+     "cs": "pec",
+     "tr": "fırın (seramik)",
+     "en": "kiln"
+    },
+    {
+     "cs": "nejdřív",
+     "tr": "önce, ilk önce",
+     "en": "first"
+    },
+    {
+     "cs": "potom",
+     "tr": "sonra",
+     "en": "then, after that"
+    },
+    {
+     "cs": "za dva týdny",
+     "tr": "iki hafta sonra",
+     "en": "in two weeks"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "V",
+     "cs": "Dobrý den! Vítejte v dílně.",
+     "tr": "İyi günler! Atölyeye hoş geldiniz.",
+     "en": "Hello! Welcome to the workshop."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobrý den! Vy tady děláte keramiku?",
+     "tr": "İyi günler! Burada seramik mi yapıyorsunuz?",
+     "en": "Hello! Do you make ceramics here?"
+    },
+    {
+     "speaker": "V",
+     "cs": "Ano, dělám keramiku každou sobotu.",
+     "tr": "Evet, her cumartesi seramik yapıyorum.",
+     "en": "Yes, I make ceramics every Saturday."
+    },
+    {
+     "speaker": "S",
+     "cs": "A co děláme dnes?",
+     "tr": "Peki bugün ne yapıyoruz?",
+     "en": "And what are we making today?"
+    },
+    {
+     "speaker": "V",
+     "cs": "Dnes děláme misku nebo vázu.",
+     "tr": "Bugün bir kase ya da vazo yapıyoruz.",
+     "en": "Today we're making a bowl or a vase."
+    },
+    {
+     "speaker": "S",
+     "cs": "Děláme nejdřív misku, potom vázu?",
+     "tr": "Önce kase, sonra vazo mu yapıyoruz?",
+     "en": "Do we make the bowl first and then the vase?"
+    },
+    {
+     "speaker": "V",
+     "cs": "Ano, nejdřív děláme misku z hlíny. Potom je miska v peci.",
+     "tr": "Evet, önce kilden bir kase yapıyoruz. Sonra kase fırında.",
+     "en": "Yes, first we make a bowl out of clay. Then the bowl goes in the kiln."
+    },
+    {
+     "speaker": "S",
+     "cs": "A kdy mám misku doma?",
+     "tr": "Peki kase ne zaman evimde olur?",
+     "en": "And when do I have the bowl at home?"
+    },
+    {
+     "speaker": "V",
+     "cs": "Misku máte doma za dva týdny. Jakou barvu chcete?",
+     "tr": "Kase iki hafta sonra evinizde. Hangi rengi istersiniz?",
+     "en": "You'll have the bowl at home in two weeks. Which colour would you like?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já chci modrou barvu. A vy?",
+     "tr": "Ben mavi istiyorum. Ya siz?",
+     "en": "I want blue. And you?"
+    },
+    {
+     "speaker": "V",
+     "cs": "Já mám ráda zelenou a žlutou.",
+     "tr": "Ben yeşil ve sarıyı severim.",
+     "en": "I like green and yellow."
+    },
+    {
+     "speaker": "S",
+     "cs": "Jaká je ta váza?",
+     "tr": "O vazo nasıl?",
+     "en": "What is that vase like?"
+    },
+    {
+     "speaker": "V",
+     "cs": "Ta váza je bílá a červená.",
+     "tr": "O vazo beyaz ve kırmızı.",
+     "en": "That vase is white and red."
+    },
+    {
+     "speaker": "S",
+     "cs": "A jaký je ten hrnek?",
+     "tr": "Peki o kupa nasıl?",
+     "en": "And what is that mug like?"
+    },
+    {
+     "speaker": "V",
+     "cs": "Ten hrnek je černý. Je pro vás!",
+     "tr": "O kupa siyah. Sizin için!",
+     "en": "That mug is black. It's for you!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ten hrnek je pro mě? Děkuji!",
+     "tr": "O kupa benim için mi? Teşekkürler!",
+     "en": "That mug is for me? Thank you!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "keramika",
+     "tr": "seramik",
+     "en": "ceramics"
+    },
+    {
+     "cs": "dílna",
+     "tr": "atölye",
+     "en": "workshop"
+    },
+    {
+     "cs": "každou sobotu",
+     "tr": "her cumartesi",
+     "en": "every Saturday"
+    },
+    {
+     "cs": "barva",
+     "tr": "renk",
+     "en": "colour"
+    },
+    {
+     "cs": "jaký / jaká?",
+     "tr": "nasıl? hangi?",
+     "en": "what … like? which?"
+    },
+    {
+     "cs": "modrý",
+     "tr": "mavi",
+     "en": "blue"
+    },
+    {
+     "cs": "zelený",
+     "tr": "yeşil",
+     "en": "green"
+    },
+    {
+     "cs": "žlutý",
+     "tr": "sarı",
+     "en": "yellow"
+    },
+    {
+     "cs": "bílý",
+     "tr": "beyaz",
+     "en": "white"
+    },
+    {
+     "cs": "červený",
+     "tr": "kırmızı",
+     "en": "red"
+    },
+    {
+     "cs": "černý",
+     "tr": "siyah",
+     "en": "black"
+    },
+    {
+     "cs": "hlína",
+     "tr": "kil",
+     "en": "clay"
+    },
+    {
+     "cs": "miska",
+     "tr": "kase",
+     "en": "bowl"
+    },
+    {
+     "cs": "váza",
+     "tr": "vazo",
+     "en": "vase"
+    },
+    {
+     "cs": "pec",
+     "tr": "fırın (seramik)",
+     "en": "kiln"
+    },
+    {
+     "cs": "nejdřív",
+     "tr": "önce, ilk önce",
+     "en": "first"
+    },
+    {
+     "cs": "potom",
+     "tr": "sonra",
+     "en": "then, after that"
+    },
+    {
+     "cs": "za dva týdny",
+     "tr": "iki hafta sonra",
+     "en": "in two weeks"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kdy dělá Věra keramiku?",
+     "tr": "Věra ne zaman seramik yapıyor?",
+     "en": "When does Věra make ceramics?",
+     "answers": [
+      "Věra dělá keramiku každou sobotu.",
+      "Dělá keramiku každou sobotu.",
+      "Každou sobotu."
+     ]
+    },
+    {
+     "cs": "Kdy má {A} misku doma?",
+     "tr": "{A} kaseyi ne zaman evinde olacak?",
+     "en": "When will {A} have the bowl at home?",
+     "answers": [
+      "{A} má misku doma za dva týdny.",
+      "Za dva týdny."
+     ]
+    },
+    {
+     "cs": "Jakou barvu chce {A}?",
+     "tr": "{A} hangi rengi istiyor?",
+     "en": "Which colour does {A} want?",
+     "answers": [
+      "{A} chce modrou barvu.",
+      "Chce modrou barvu.",
+      "Modrou."
+     ]
+    },
+    {
+     "cs": "Jaká je ta váza?",
+     "tr": "O vazo nasıl?",
+     "en": "What is that vase like?",
+     "answers": [
+      "Ta váza je bílá a červená.",
+      "Je bílá a červená.",
+      "Bílá a červená."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Věra dělá keramiku každou neděli.",
+     "tr": "Věra her pazar seramik yapıyor.",
+     "en": "Věra makes ceramics every Sunday.",
+     "answer": false
+    },
+    {
+     "cs": "Miska je potom v peci.",
+     "tr": "Kase sonra fırında.",
+     "en": "The bowl then goes in the kiln.",
+     "answer": true
+    },
+    {
+     "cs": "Věra má ráda modrou barvu.",
+     "tr": "Věra mavi rengi seviyor.",
+     "en": "Věra likes blue.",
+     "answer": false
+    },
+    {
+     "cs": "Ten hrnek je černý.",
+     "tr": "O kupa siyah.",
+     "en": "That mug is black.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Renkler ve sıfat uyumu: modrý, modrá, modré · Jaký? Jaká?",
+     "what": "Sıfat ismin cinsine uyar: modrý hrnek (eril), modrá miska (dişil), modré okno (nötr). -i hâlinde dişil sıfat -ou alır: Chci modrou barvu. Soru sözcüğü de uyar: jaký hrnek?, jaká miska?, jakou barvu?",
+     "rows": [
+      [
+       "modrý hrnek",
+       "eril: -ý",
+       "mavi kupa"
+      ],
+      [
+       "modrá miska",
+       "dişil: -á",
+       "mavi kase"
+      ],
+      [
+       "modré okno",
+       "nötr: -é",
+       "mavi pencere"
+      ],
+      [
+       "chci modrou barvu",
+       "-i hâli, dişil: -ou",
+       "mavi istiyorum"
+      ],
+      [
+       "jaký? · jaká? · jakou?",
+       "eril · dişil · -i hâli",
+       "nasıl? hangi?"
+      ],
+      [
+       "bílý · černý · červený · zelený · žlutý",
+       "renkler",
+       "beyaz · siyah · kırmızı · yeşil · sarı"
+      ]
+     ],
+     "cmp": "Türkçede sıfat hiç değişmez (mavi kase, mavi kupa). Çekçede ismin cinsine göre sonu değişir.",
+     "tips": [
+      "Sözlükte sıfat eril biçimde durur: modrý. Dişil isimle -á, nötr isimle -é.",
+      "-i hâlinde dişil sıfat -ou alır: Jakou barvu chcete? – Chci modrou barvu.",
+      "barva dişil: Jaká je ta barva?"
+     ],
+     "err": "\"modrý miska\" demek. miska dişil: modrá miska.",
+     "ex": [
+      [
+       "Jakou barvu chcete? – Chci modrou barvu.",
+       "Hangi rengi istersiniz? – Mavi istiyorum."
+      ],
+      [
+       "Jaká je ta váza? – Ta váza je bílá a červená.",
+       "O vazo nasıl? – Beyaz ve kırmızı."
+      ],
+      [
+       "Ten hrnek je černý.",
+       "O kupa siyah."
+      ]
+     ],
+     "more": [
+      {
+       "h": "nejdřív, potom",
+       "p": "Sırayı nejdřív (önce) ve potom (sonra) ile anlatırsın.",
+       "ex": [
+        [
+         "Nejdřív děláme misku, potom vázu.",
+         "Önce kase, sonra vazo yapıyoruz."
+        ],
+        [
+         "Potom je miska v peci.",
+         "Sonra kase fırında."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Mavi kase\" hangisi?",
+       [
+        "modrá miska",
+        "modrý miska",
+        "modré miska"
+       ]
+      ],
+      [
+       "\"Hangi rengi istersiniz?\" hangisi?",
+       [
+        "Jakou barvu chcete?",
+        "Jaká barva chcete?",
+        "Jaký barvu chcete?"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Colours and adjective agreement: modrý, modrá, modré · Jaký? Jaká?",
+     "what": "The adjective follows the gender of the noun: modrý hrnek (masculine), modrá miska (feminine), modré okno (neuter). As an object, a feminine adjective ends in -ou: Chci modrou barvu. The question word follows too: jaký hrnek?, jaká miska?, jakou barvu?",
+     "rows": [
+      [
+       "modrý hrnek",
+       "masculine: -ý",
+       "a blue mug"
+      ],
+      [
+       "modrá miska",
+       "feminine: -á",
+       "a blue bowl"
+      ],
+      [
+       "modré okno",
+       "neuter: -é",
+       "a blue window"
+      ],
+      [
+       "chci modrou barvu",
+       "object, feminine: -ou",
+       "I want blue"
+      ],
+      [
+       "jaký? · jaká? · jakou?",
+       "masculine · feminine · object",
+       "what … like? which?"
+      ],
+      [
+       "bílý · černý · červený · zelený · žlutý",
+       "colours",
+       "white · black · red · green · yellow"
+      ]
+     ],
+     "cmp": "English adjectives never change (a blue bowl, a blue mug). Czech adjectives change their ending with the noun.",
+     "tips": [
+      "Dictionaries list the masculine form: modrý. With a feminine noun -á, with a neuter noun -é.",
+      "As an object, a feminine adjective takes -ou: Jakou barvu chcete? – Chci modrou barvu.",
+      "barva is feminine: Jaká je ta barva?"
+     ],
+     "err": "Saying \"modrý miska\". miska is feminine: modrá miska.",
+     "ex": [
+      [
+       "Jakou barvu chcete? – Chci modrou barvu.",
+       "Which colour would you like? – I want blue."
+      ],
+      [
+       "Jaká je ta váza? – Ta váza je bílá a červená.",
+       "What's that vase like? – It's white and red."
+      ],
+      [
+       "Ten hrnek je černý.",
+       "That mug is black."
+      ]
+     ],
+     "more": [
+      {
+       "h": "nejdřív, potom",
+       "p": "Tell the order with nejdřív (first) and potom (then).",
+       "ex": [
+        [
+         "Nejdřív děláme misku, potom vázu.",
+         "First we make the bowl, then the vase."
+        ],
+        [
+         "Potom je miska v peci.",
+         "Then the bowl goes in the kiln."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"a blue bowl\"?",
+       [
+        "modrá miska",
+        "modrý miska",
+        "modré miska"
+       ]
+      ],
+      [
+       "Which one is \"Which colour would you like?\"",
+       [
+        "Jakou barvu chcete?",
+        "Jaká barva chcete?",
+        "Jaký barvu chcete?"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Hangi rengi istersiniz?",
+     "en": "Which colour would you like?",
+     "cs": "Jakou barvu chcete?",
+     "answers": [
+      "Jakou barvu chcete?"
+     ]
+    },
+    {
+     "tr": "Mavi istiyorum.",
+     "en": "I want blue.",
+     "cs": "Chci modrou barvu.",
+     "answers": [
+      "Chci modrou barvu.",
+      "Chci modrou.",
+      "Já chci modrou barvu."
+     ]
+    },
+    {
+     "tr": "O kase yeşil.",
+     "en": "That bowl is green.",
+     "cs": "Ta miska je zelená.",
+     "answers": [
+      "Ta miska je zelená."
+     ]
+    },
+    {
+     "tr": "O vazo beyaz.",
+     "en": "That vase is white.",
+     "cs": "Ta váza je bílá.",
+     "answers": [
+      "Ta váza je bílá."
+     ]
+    },
+    {
+     "tr": "O kupa siyah.",
+     "en": "That mug is black.",
+     "cs": "Ten hrnek je černý.",
+     "answers": [
+      "Ten hrnek je černý."
+     ]
+    },
+    {
+     "tr": "Önce kase yapıyoruz.",
+     "en": "First we make a bowl.",
+     "cs": "Nejdřív děláme misku.",
+     "answers": [
+      "Nejdřív děláme misku."
+     ]
+    },
+    {
+     "tr": "Her cumartesi seramik yapıyorum.",
+     "en": "I make ceramics every Saturday.",
+     "cs": "Každou sobotu dělám keramiku.",
+     "answers": [
+      "Každou sobotu dělám keramiku.",
+      "Dělám keramiku každou sobotu."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Mám rád barvy",
+     "tr": "Renkleri severim",
+     "en": "I like colours"
+    },
+    "scene": {
+     "tr": "Petr rengârenk eşyalarını anlatıyor.",
+     "en": "Petr talks about his colourful things."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "P",
+      "cs": "Jsem Petr a mám rád barvy.",
+      "tr": "Ben Petr, renkleri severim.",
+      "en": "I'm Petr and I like colours."
+     },
+     {
+      "speaker": "P",
+      "cs": "Moje kolo je červené.",
+      "tr": "Bisikletim kırmızı.",
+      "en": "My bike is red."
+     },
+     {
+      "speaker": "P",
+      "cs": "Moje bunda je žlutá, protože často prší.",
+      "tr": "Montum sarı, çünkü sık sık yağmur yağıyor.",
+      "en": "My jacket is yellow because it often rains."
+     },
+     {
+      "speaker": "P",
+      "cs": "Můj deštník je modrý a zelený.",
+      "tr": "Şemsiyem mavi ve yeşil.",
+      "en": "My umbrella is blue and green."
+     },
+     {
+      "speaker": "P",
+      "cs": "Doma mám bílou kuchyni a černý stůl.",
+      "tr": "Evde beyaz bir mutfağım ve siyah bir masam var.",
+      "en": "At home I have a white kitchen and a black table."
+     },
+     {
+      "speaker": "P",
+      "cs": "Ale černou barvu nemám rád.",
+      "tr": "Ama siyah rengi sevmem.",
+      "en": "But I don't like the colour black."
+     }
+    ],
+    "words": [
+     {
+      "cs": "barva",
+      "tr": "renk",
+      "en": "colour"
+     },
+     {
+      "cs": "červený",
+      "tr": "kırmızı",
+      "en": "red"
+     },
+     {
+      "cs": "žlutý",
+      "tr": "sarı",
+      "en": "yellow"
+     },
+     {
+      "cs": "modrý",
+      "tr": "mavi",
+      "en": "blue"
+     },
+     {
+      "cs": "bílý",
+      "tr": "beyaz",
+      "en": "white"
+     },
+     {
+      "cs": "černý",
+      "tr": "siyah",
+      "en": "black"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Petr'in bisikleti ne renk?",
+      "en": "What colour is Petr's bike?",
+      "options": [
+       "Červené.",
+       "Modré.",
+       "Žluté."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Montu ne renk?",
+      "en": "What colour is his jacket?",
+      "options": [
+       "Žlutá.",
+       "Zelená.",
+       "Černá."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Petr hangi rengi sevmiyor?",
+      "en": "Which colour doesn't Petr like?",
+      "options": [
+       "Černou.",
+       "Bílou.",
+       "Červenou."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 18,
+   "title": {
+    "cs": "Líbí se ti ten obraz?",
+    "tr": "Galeride",
+    "en": "At the gallery"
+   },
+   "topic": {
+    "tr": "líbí se mi, nelíbí se mi · starý, moderní, zajímavý",
+    "en": "líbí se mi, nelíbí se mi · starý, moderní, zajímavý"
+   },
+   "place": {
+    "tr": "Národní galerie, Veletržní palác · pazar öğleden sonra",
+    "en": "The National Gallery, Trade Fair Palace · Sunday afternoon"
+   },
+   "scene": {
+    "tr": "Modern sanatı seven Klára, {A}'i Ulusal Galeri'ye götürüyor.",
+    "en": "Klára, who loves modern art, takes {A} to the National Gallery."
+   },
+   "note": {
+    "tr": "\"Hoşuma gidiyor\": líbí se mi. Soru: Líbí se ti? Olumsuzu: nelíbí se mi.",
+    "en": "\"I like it\": líbí se mi. Question: Líbí se ti? Negative: nelíbí se mi."
+   },
+   "speak": [
+    {
+     "cs": "galerie",
+     "tr": "galeri",
+     "en": "gallery"
+    },
+    {
+     "cs": "výstava",
+     "tr": "sergi",
+     "en": "exhibition"
+    },
+    {
+     "cs": "umění",
+     "tr": "sanat",
+     "en": "art"
+    },
+    {
+     "cs": "{malířka|malíř}",
+     "tr": "ressam",
+     "en": "painter"
+    },
+    {
+     "cs": "socha",
+     "tr": "heykel",
+     "en": "sculpture"
+    },
+    {
+     "cs": "moderní",
+     "tr": "modern",
+     "en": "modern"
+    },
+    {
+     "cs": "starý",
+     "tr": "eski, yaşlı",
+     "en": "old"
+    },
+    {
+     "cs": "abstraktní",
+     "tr": "soyut",
+     "en": "abstract"
+    },
+    {
+     "cs": "zajímavý",
+     "tr": "ilginç",
+     "en": "interesting"
+    },
+    {
+     "cs": "krásný",
+     "tr": "güzel",
+     "en": "beautiful"
+    },
+    {
+     "cs": "oblíbený",
+     "tr": "en sevilen, gözde",
+     "en": "favourite"
+    },
+    {
+     "cs": "líbí se ti?",
+     "tr": "hoşuna gidiyor mu?",
+     "en": "do you like it?"
+    },
+    {
+     "cs": "líbí se mi",
+     "tr": "hoşuma gidiyor",
+     "en": "I like it"
+    },
+    {
+     "cs": "budova",
+     "tr": "bina",
+     "en": "building"
+    },
+    {
+     "cs": "vstupenka",
+     "tr": "giriş bileti",
+     "en": "ticket"
+    },
+    {
+     "cs": "dárek",
+     "tr": "hediye",
+     "en": "present"
+    },
+    {
+     "cs": "příště",
+     "tr": "gelecek sefer",
+     "en": "next time"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "K",
+     "cs": "Ahoj, {A5}! Tohle je Národní galerie.",
+     "tr": "Selam {A}! Burası Ulusal Galeri.",
+     "en": "Hi, {A}! This is the National Gallery."
+    },
+    {
+     "speaker": "S",
+     "cs": "Ahoj, Kláro! To je velká budova.",
+     "tr": "Selam Klára! Ne büyük bir bina.",
+     "en": "Hi, Klára! That's a big building."
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, budova je stará, ale umění je moderní.",
+     "tr": "Evet, bina eski ama sanat modern.",
+     "en": "Yes, the building is old, but the art is modern."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kolik stojí vstupenka?",
+     "tr": "Giriş bileti kaç para?",
+     "en": "How much is a ticket?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Vstupenka stojí sto padesát korun.",
+     "tr": "Bilet yüz elli kron.",
+     "en": "A ticket is a hundred and fifty crowns."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je drahé! Ale vstupenka je dárek pro tebe.",
+     "tr": "Pahalı! Ama bilet sana hediye.",
+     "en": "That's expensive! But the ticket is a present for you."
+    },
+    {
+     "speaker": "K",
+     "cs": "Děkuji! Tady je výstava.",
+     "tr": "Teşekkürler! İşte sergi burada.",
+     "en": "Thanks! Here's the exhibition."
+    },
+    {
+     "speaker": "S",
+     "cs": "Ten obraz je abstraktní a zajímavý.",
+     "tr": "Bu resim soyut ve ilginç.",
+     "en": "This picture is abstract and interesting."
+    },
+    {
+     "speaker": "K",
+     "cs": "Líbí se ti ten obraz?",
+     "tr": "Bu resim hoşuna gidiyor mu?",
+     "en": "Do you like this picture?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, ten obraz se mi líbí. A tobě?",
+     "tr": "Evet, bu resim hoşuma gidiyor. Ya senin?",
+     "en": "Yes, I like this picture. And you?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, líbí se mi. Je to můj oblíbený malíř.",
+     "tr": "Evet, hoşuma gidiyor. En sevdiğim ressam.",
+     "en": "Yes, I like it. He's my favourite painter."
+    },
+    {
+     "speaker": "S",
+     "cs": "A líbí se ti ta socha?",
+     "tr": "Peki o heykel hoşuna gidiyor mu?",
+     "en": "And do you like that sculpture?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, ta socha je moderní a krásná. A tobě?",
+     "tr": "Evet, o heykel modern ve güzel. Ya senin?",
+     "en": "Yes, that sculpture is modern and beautiful. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ne, ta socha se mi nelíbí. Mám {ráda|rád} staré obrazy.",
+     "tr": "Hayır, o heykel hoşuma gitmiyor. Eski resimleri severim.",
+     "en": "No, I don't like that sculpture. I like old pictures."
+    },
+    {
+     "speaker": "K",
+     "cs": "Dobře, staré umění je příště.",
+     "tr": "Tamam, eski sanat gelecek sefere.",
+     "en": "All right, old art is for next time."
+    },
+    {
+     "speaker": "S",
+     "cs": "Děkuji, Kláro! Ta galerie je zajímavá.",
+     "tr": "Teşekkürler Klára! Bu galeri çok ilginç.",
+     "en": "Thank you, Klára! This gallery is interesting."
+    }
+   ],
+   "words": [
+    {
+     "cs": "galerie",
+     "tr": "galeri",
+     "en": "gallery"
+    },
+    {
+     "cs": "výstava",
+     "tr": "sergi",
+     "en": "exhibition"
+    },
+    {
+     "cs": "umění",
+     "tr": "sanat",
+     "en": "art"
+    },
+    {
+     "cs": "malíř / malířka",
+     "tr": "ressam",
+     "en": "painter"
+    },
+    {
+     "cs": "socha",
+     "tr": "heykel",
+     "en": "sculpture"
+    },
+    {
+     "cs": "moderní",
+     "tr": "modern",
+     "en": "modern"
+    },
+    {
+     "cs": "starý",
+     "tr": "eski, yaşlı",
+     "en": "old"
+    },
+    {
+     "cs": "abstraktní",
+     "tr": "soyut",
+     "en": "abstract"
+    },
+    {
+     "cs": "zajímavý",
+     "tr": "ilginç",
+     "en": "interesting"
+    },
+    {
+     "cs": "krásný",
+     "tr": "güzel",
+     "en": "beautiful"
+    },
+    {
+     "cs": "oblíbený",
+     "tr": "en sevilen, gözde",
+     "en": "favourite"
+    },
+    {
+     "cs": "líbí se ti?",
+     "tr": "hoşuna gidiyor mu?",
+     "en": "do you like it?"
+    },
+    {
+     "cs": "líbí se mi",
+     "tr": "hoşuma gidiyor",
+     "en": "I like it"
+    },
+    {
+     "cs": "budova",
+     "tr": "bina",
+     "en": "building"
+    },
+    {
+     "cs": "vstupenka",
+     "tr": "giriş bileti",
+     "en": "ticket"
+    },
+    {
+     "cs": "dárek",
+     "tr": "hediye",
+     "en": "present"
+    },
+    {
+     "cs": "příště",
+     "tr": "gelecek sefer",
+     "en": "next time"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Jaká je budova galerie?",
+     "tr": "Galerinin binası nasıl?",
+     "en": "What is the gallery's building like?",
+     "answers": [
+      "Budova galerie je velká a stará.",
+      "Je velká a stará.",
+      "Velká a stará."
+     ]
+    },
+    {
+     "cs": "Kolik stojí vstupenka?",
+     "tr": "Giriş bileti kaç para?",
+     "en": "How much is a ticket?",
+     "answers": [
+      "Vstupenka stojí sto padesát korun.",
+      "Stojí sto padesát korun.",
+      "Sto padesát korun."
+     ]
+    },
+    {
+     "cs": "Líbí se Kláře ta socha?",
+     "tr": "Heykel Klára'nın hoşuna gidiyor mu?",
+     "en": "Does Klára like the sculpture?",
+     "answers": [
+      "Ano, Kláře se ta socha líbí.",
+      "Ano, líbí."
+     ]
+    },
+    {
+     "cs": "Co má {A} {ráda|rád}?",
+     "tr": "{A} neyi seviyor?",
+     "en": "What does {A} like?",
+     "answers": [
+      "{A} má {ráda|rád} staré obrazy.",
+      "Staré obrazy."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Budova galerie je moderní.",
+     "tr": "Galerinin binası modern.",
+     "en": "The gallery's building is modern.",
+     "answer": false
+    },
+    {
+     "cs": "Vstupenka je dárek pro Kláru.",
+     "tr": "Bilet Klára için hediye.",
+     "en": "The ticket is a present for Klára.",
+     "answer": true
+    },
+    {
+     "cs": "Ta socha se líbí Kláře.",
+     "tr": "O heykel Klára'nın hoşuna gidiyor.",
+     "en": "Klára likes the sculpture.",
+     "answer": true
+    },
+    {
+     "cs": "Klára má ráda staré obrazy.",
+     "tr": "Klára eski resimleri seviyor.",
+     "en": "Klára likes old pictures.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "líbí se mi, nelíbí se mi · starý, moderní, zajímavý",
+     "what": "Çekçede \"beğenmek\" Türkçedeki \"hoşuma gitmek\" gibi kurulur: beğenilen şey özne olur. Líbí se mi = hoşuma gidiyor. Kime hoş geldiğini mi (bana), ti (sana), vám (size) söyler. Olumsuzu: nelíbí se mi.",
+     "rows": [
+      [
+       "líbí se mi",
+       "mi = bana",
+       "hoşuma gidiyor"
+      ],
+      [
+       "líbí se ti?",
+       "ti = sana",
+       "hoşuna gidiyor mu?"
+      ],
+      [
+       "líbí se vám?",
+       "vám = size",
+       "hoşunuza gidiyor mu?"
+      ],
+      [
+       "nelíbí se mi",
+       "ne-",
+       "hoşuma gitmiyor"
+      ],
+      [
+       "ten obraz se mi líbí",
+       "şey + se mi líbí",
+       "o resim hoşuma gidiyor"
+      ],
+      [
+       "moderní · starý · zajímavý",
+       "-í değişmez · -ý değişir",
+       "modern · eski · ilginç"
+      ]
+     ],
+     "cmp": "Türkçedeki \"hoşuma gidiyor\" kalıbının aynısı: beğenilen şey özne, sen \"bana\" olursun: Ten obraz se mi líbí.",
+     "tips": [
+      "Cevapta soru kalıbını tekrarla: Líbí se ti? – Ano, líbí se mi.",
+      "Geri sorarken A tobě? (samimi) ya da A vám? (resmî).",
+      "-í ile biten sıfatlar (moderní, abstraktní) hiç değişmez: moderní obraz, moderní socha."
+     ],
+     "err": "\"Já líbím ten obraz\" demek. Doğrusu: Ten obraz se mi líbí.",
+     "ex": [
+      [
+       "Líbí se ti ten obraz? – Ano, líbí se mi.",
+       "Bu resim hoşuna gidiyor mu? – Evet, hoşuma gidiyor."
+      ],
+      [
+       "Ta socha se mi nelíbí.",
+       "O heykel hoşuma gitmiyor."
+      ],
+      [
+       "Budova je stará, ale umění je moderní.",
+       "Bina eski ama sanat modern."
+      ]
+     ],
+     "more": [
+      {
+       "h": "oblíbený",
+       "p": "oblíbený = en sevdiğin, gözde: můj oblíbený malíř (en sevdiğim ressam).",
+       "ex": [
+        [
+         "Je to můj oblíbený malíř.",
+         "O benim en sevdiğim ressam."
+        ],
+        [
+         "Moje oblíbená barva je modrá.",
+         "En sevdiğim renk mavi."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Bu resim hoşuma gidiyor.\" hangisi?",
+       [
+        "Ten obraz se mi líbí.",
+        "Já líbím ten obraz.",
+        "Ten obraz mi se líbí."
+       ]
+      ],
+      [
+       "\"Hoşuna gidiyor mu?\" (samimi) hangisi?",
+       [
+        "Líbí se ti?",
+        "Líbí se vám?",
+        "Líbíš se?"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "líbí se mi, nelíbí se mi · starý, moderní, zajímavý",
+     "what": "Czech says \"it pleases me\": the thing you like is the subject. Líbí se mi = I like it. mi (to me), ti (to you), vám (to you, formal) show who likes it. The negative: nelíbí se mi.",
+     "rows": [
+      [
+       "líbí se mi",
+       "mi = to me",
+       "I like it"
+      ],
+      [
+       "líbí se ti?",
+       "ti = to you",
+       "do you like it?"
+      ],
+      [
+       "líbí se vám?",
+       "vám = to you (formal)",
+       "do you like it?"
+      ],
+      [
+       "nelíbí se mi",
+       "ne-",
+       "I don't like it"
+      ],
+      [
+       "ten obraz se mi líbí",
+       "thing + se mi líbí",
+       "I like that picture"
+      ],
+      [
+       "moderní · starý · zajímavý",
+       "-í never changes · -ý changes",
+       "modern · old · interesting"
+      ]
+     ],
+     "cmp": "English says \"I like the picture\"; Czech says \"the picture pleases me\": Ten obraz se mi líbí.",
+     "tips": [
+      "Answer with the same pattern: Líbí se ti? – Ano, líbí se mi.",
+      "To ask back: A tobě? (informal) or A vám? (formal).",
+      "Adjectives ending in -í (moderní, abstraktní) never change: moderní obraz, moderní socha."
+     ],
+     "err": "Saying \"Já líbím ten obraz\". The right way: Ten obraz se mi líbí.",
+     "ex": [
+      [
+       "Líbí se ti ten obraz? – Ano, líbí se mi.",
+       "Do you like this picture? – Yes, I like it."
+      ],
+      [
+       "Ta socha se mi nelíbí.",
+       "I don't like that sculpture."
+      ],
+      [
+       "Budova je stará, ale umění je moderní.",
+       "The building is old, but the art is modern."
+      ]
+     ],
+     "more": [
+      {
+       "h": "oblíbený",
+       "p": "oblíbený = favourite: můj oblíbený malíř (my favourite painter).",
+       "ex": [
+        [
+         "Je to můj oblíbený malíř.",
+         "He's my favourite painter."
+        ],
+        [
+         "Moje oblíbená barva je modrá.",
+         "My favourite colour is blue."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"I like this picture.\"?",
+       [
+        "Ten obraz se mi líbí.",
+        "Já líbím ten obraz.",
+        "Ten obraz mi se líbí."
+       ]
+      ],
+      [
+       "Which one is \"Do you like it?\" (informal)",
+       [
+        "Líbí se ti?",
+        "Líbí se vám?",
+        "Líbíš se?"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Bu resim hoşuna gidiyor mu?",
+     "en": "Do you like this picture?",
+     "cs": "Líbí se ti ten obraz?",
+     "answers": [
+      "Líbí se ti ten obraz?"
+     ]
+    },
+    {
+     "tr": "Evet, hoşuma gidiyor.",
+     "en": "Yes, I like it.",
+     "cs": "Ano, líbí se mi.",
+     "answers": [
+      "Ano, líbí se mi.",
+      "Ano, ten obraz se mi líbí."
+     ]
+    },
+    {
+     "tr": "O heykel hoşuma gitmiyor.",
+     "en": "I don't like that sculpture.",
+     "cs": "Ta socha se mi nelíbí.",
+     "answers": [
+      "Ta socha se mi nelíbí."
+     ]
+    },
+    {
+     "tr": "Bina eski.",
+     "en": "The building is old.",
+     "cs": "Ta budova je stará.",
+     "answers": [
+      "Ta budova je stará.",
+      "Budova je stará."
+     ]
+    },
+    {
+     "tr": "Bu resim ilginç.",
+     "en": "This picture is interesting.",
+     "cs": "Ten obraz je zajímavý.",
+     "answers": [
+      "Ten obraz je zajímavý."
+     ]
+    },
+    {
+     "tr": "Bilet bir hediye.",
+     "en": "The ticket is a present.",
+     "cs": "Vstupenka je dárek.",
+     "answers": [
+      "Vstupenka je dárek."
+     ]
+    },
+    {
+     "tr": "O benim en sevdiğim ressam.",
+     "en": "He's my favourite painter.",
+     "cs": "Je to můj oblíbený malíř.",
+     "answers": [
+      "Je to můj oblíbený malíř.",
+      "To je můj oblíbený malíř."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Moje oblíbená galerie",
+     "tr": "En sevdiğim galeri",
+     "en": "My favourite gallery"
+    },
+    "scene": {
+     "tr": "Klára en sevdiği galeriyi anlatıyor.",
+     "en": "Klára talks about her favourite gallery."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "K",
+      "cs": "Ahoj, jsem Klára a mám ráda moderní umění.",
+      "tr": "Selam, ben Klára, modern sanatı severim.",
+      "en": "Hi, I'm Klára and I like modern art."
+     },
+     {
+      "speaker": "K",
+      "cs": "Moje oblíbená galerie je v Praze.",
+      "tr": "En sevdiğim galeri Prag'da.",
+      "en": "My favourite gallery is in Prague."
+     },
+     {
+      "speaker": "K",
+      "cs": "Ta budova je stará a velká.",
+      "tr": "Bina eski ve büyük.",
+      "en": "The building is old and big."
+     },
+     {
+      "speaker": "K",
+      "cs": "Líbí se mi abstraktní obrazy a moderní sochy.",
+      "tr": "Soyut resimler ve modern heykeller hoşuma gidiyor.",
+      "en": "I like abstract pictures and modern sculptures."
+     },
+     {
+      "speaker": "K",
+      "cs": "Vstupenka stojí sto padesát korun.",
+      "tr": "Bilet yüz elli kron.",
+      "en": "A ticket is a hundred and fifty crowns."
+     },
+     {
+      "speaker": "K",
+      "cs": "Často tam jsem s Jakubem.",
+      "tr": "Oraya sık sık Jakub'la giderim.",
+      "en": "I am often there with Jakub."
+     }
+    ],
+    "words": [
+     {
+      "cs": "galerie",
+      "tr": "galeri",
+      "en": "gallery"
+     },
+     {
+      "cs": "umění",
+      "tr": "sanat",
+      "en": "art"
+     },
+     {
+      "cs": "moderní",
+      "tr": "modern",
+      "en": "modern"
+     },
+     {
+      "cs": "abstraktní",
+      "tr": "soyut",
+      "en": "abstract"
+     },
+     {
+      "cs": "socha",
+      "tr": "heykel",
+      "en": "sculpture"
+     },
+     {
+      "cs": "oblíbený",
+      "tr": "en sevilen",
+      "en": "favourite"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Klára neyi sever?",
+      "en": "What does Klára like?",
+      "options": [
+       "Moderní umění.",
+       "Staré obrazy.",
+       "Keramiku."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Klára'nın hoşuna ne gidiyor?",
+      "en": "What does Klára like at the gallery?",
+      "options": [
+       "Abstraktní obrazy a moderní sochy.",
+       "Staré obrazy.",
+       "Velké budovy."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Klára galeriye kiminle gidiyor?",
+      "en": "Who does Klára go to the gallery with?",
+      "options": [
+       "S Jakubem.",
+       "S kamarádkou.",
+       "S kolegou."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 19,
+   "title": {
+    "cs": "Máte sourozence?",
+    "tr": "Aile fotoğrafları",
+    "en": "Family photos"
+   },
+   "topic": {
+    "tr": "İyelik: váš, jeho, její, náš · Máte sourozence?",
+    "en": "Possessives: váš, jeho, její, náš · Máte sourozence?"
+   },
+   "place": {
+    "tr": "Anděl'deki ofis, Tomáš'ın masası · öğle arası",
+    "en": "The studio at Anděl, Tomáš's desk · lunch break"
+   },
+   "scene": {
+    "tr": "Tomáš'ın masasında aile fotoğrafları var. {A} soruyor, Tomáš ailesini anlatıyor.",
+    "en": "There are family photos on Tomáš's desk. {A} asks about them, and Tomáš talks about his family."
+   },
+   "note": {
+    "tr": "Kimin? můj, váš, jeho, její, náš. Kardeş: Máte sourozence? – Mám bratra.",
+    "en": "Whose? můj, váš, jeho, její, náš. Siblings: Máte sourozence? – Mám bratra."
+   },
+   "speak": [
+    {
+     "cs": "rodina",
+     "tr": "aile",
+     "en": "family"
+    },
+    {
+     "cs": "fotka",
+     "tr": "fotoğraf",
+     "en": "photo"
+    },
+    {
+     "cs": "máma",
+     "tr": "anne",
+     "en": "mum"
+    },
+    {
+     "cs": "táta",
+     "tr": "baba",
+     "en": "dad"
+    },
+    {
+     "cs": "babička",
+     "tr": "büyükanne, nine",
+     "en": "grandma"
+    },
+    {
+     "cs": "děda",
+     "tr": "büyükbaba, dede",
+     "en": "grandpa"
+    },
+    {
+     "cs": "dítě, děti",
+     "tr": "çocuk, çocuklar",
+     "en": "child, children"
+    },
+    {
+     "cs": "kluk",
+     "tr": "oğlan",
+     "en": "boy"
+    },
+    {
+     "cs": "holka",
+     "tr": "kız",
+     "en": "girl"
+    },
+    {
+     "cs": "jméno",
+     "tr": "ad, isim",
+     "en": "name"
+    },
+    {
+     "cs": "jeho",
+     "tr": "onun (erkek)",
+     "en": "his"
+    },
+    {
+     "cs": "její",
+     "tr": "onun (kadın)",
+     "en": "her"
+    },
+    {
+     "cs": "náš, naše",
+     "tr": "bizim",
+     "en": "our"
+    },
+    {
+     "cs": "váš, vaše",
+     "tr": "sizin",
+     "en": "your"
+    },
+    {
+     "cs": "máte sourozence?",
+     "tr": "kardeşiniz var mı?",
+     "en": "do you have brothers or sisters?"
+    },
+    {
+     "cs": "starší, mladší",
+     "tr": "daha büyük, daha küçük",
+     "en": "older, younger"
+    },
+    {
+     "cs": "v roce šedesát osm",
+     "tr": "1968'de",
+     "en": "in 1968"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "S",
+     "cs": "Tomáši, kdo je to na fotce?",
+     "tr": "Tomáš, fotoğraftaki kim?",
+     "en": "Tomáš, who's that in the photo?"
+    },
+    {
+     "speaker": "T",
+     "cs": "To je moje rodina v Ostravě.",
+     "tr": "Bu benim ailem, Ostrava'da.",
+     "en": "That is my family in Ostrava."
+    },
+    {
+     "speaker": "S",
+     "cs": "A kdo je tohle?",
+     "tr": "Peki bu kim?",
+     "en": "And who is this?"
+    },
+    {
+     "speaker": "T",
+     "cs": "To je moje máma, můj táta a děda.",
+     "tr": "Bu annem, babam ve dedem.",
+     "en": "That is my mum, my dad and my grandpa."
+    },
+    {
+     "speaker": "S",
+     "cs": "Jak se jmenuje váš táta?",
+     "tr": "Babanızın adı ne?",
+     "en": "What's your dad's name?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Jeho jméno je Karel. Její jméno je Jana.",
+     "tr": "Onun adı Karel. Annemin adı da Jana.",
+     "en": "His name is Karel. Her name is Jana."
+    },
+    {
+     "speaker": "S",
+     "cs": "A máte sourozence, Tomáši?",
+     "tr": "Peki kardeşiniz var mı, Tomáš?",
+     "en": "And do you have brothers or sisters, Tomáš?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Ano, mám starší sestru. A vy?",
+     "tr": "Evet, bir ablam var. Ya siz?",
+     "en": "Yes, I have an older sister. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já mám bratra. Je mladší a bydlí v Torontu.",
+     "tr": "Benim bir erkek kardeşim var. Benden küçük ve Toronto'da oturuyor.",
+     "en": "I have a brother. He is younger and lives in Toronto."
+    },
+    {
+     "speaker": "T",
+     "cs": "Máte fotku vašeho bratra?",
+     "tr": "Kardeşinizin fotoğrafı var mı?",
+     "en": "Do you have a photo of your brother?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, tady je. To je můj bratr a naše babička.",
+     "tr": "Evet, işte burada. Bu kardeşim ve büyükannemiz.",
+     "en": "Yes, here it is. That's my brother and our grandma."
+    },
+    {
+     "speaker": "T",
+     "cs": "Odkud je vaše babička?",
+     "tr": "Büyükanneniz nereli?",
+     "en": "Where is your grandma from?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Babička je z Prahy. V roce šedesát osm jela do Kanady.",
+     "tr": "Büyükannem Prag'lı. 1968'de Kanada'ya gitti.",
+     "en": "Grandma is from Prague. In 1968 she went to Canada."
+    },
+    {
+     "speaker": "T",
+     "cs": "Moje sestra má dvě děti, kluka a holku.",
+     "tr": "Ablamın iki çocuğu var, bir oğlan ve bir kız.",
+     "en": "My sister has two children, a boy and a girl."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je hezké! Jak se jmenují?",
+     "tr": "Ne güzel! Adları ne?",
+     "en": "That's nice! What are their names?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Kluk je Adam a holka je Ema.",
+     "tr": "Oğlan Adam, kız Ema.",
+     "en": "The boy is Adam and the girl is Ema."
+    },
+    {
+     "speaker": "S",
+     "cs": "Vaše rodina je krásná, Tomáši!",
+     "tr": "Aileniz çok güzel, Tomáš!",
+     "en": "You have a lovely family, Tomáš!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "rodina",
+     "tr": "aile",
+     "en": "family"
+    },
+    {
+     "cs": "fotka",
+     "tr": "fotoğraf",
+     "en": "photo"
+    },
+    {
+     "cs": "máma",
+     "tr": "anne",
+     "en": "mum"
+    },
+    {
+     "cs": "táta",
+     "tr": "baba",
+     "en": "dad"
+    },
+    {
+     "cs": "babička",
+     "tr": "büyükanne, nine",
+     "en": "grandma"
+    },
+    {
+     "cs": "děda",
+     "tr": "büyükbaba, dede",
+     "en": "grandpa"
+    },
+    {
+     "cs": "dítě / děti",
+     "tr": "çocuk, çocuklar",
+     "en": "child, children"
+    },
+    {
+     "cs": "kluk",
+     "tr": "oğlan",
+     "en": "boy"
+    },
+    {
+     "cs": "holka",
+     "tr": "kız",
+     "en": "girl"
+    },
+    {
+     "cs": "jméno",
+     "tr": "ad, isim",
+     "en": "name"
+    },
+    {
+     "cs": "jeho",
+     "tr": "onun (erkek)",
+     "en": "his"
+    },
+    {
+     "cs": "její",
+     "tr": "onun (kadın)",
+     "en": "her"
+    },
+    {
+     "cs": "náš / naše",
+     "tr": "bizim",
+     "en": "our"
+    },
+    {
+     "cs": "váš / vaše",
+     "tr": "sizin",
+     "en": "your (formal)"
+    },
+    {
+     "cs": "máte sourozence?",
+     "tr": "kardeşiniz var mı?",
+     "en": "do you have brothers or sisters?"
+    },
+    {
+     "cs": "starší, mladší",
+     "tr": "daha büyük, daha küçük",
+     "en": "older, younger"
+    },
+    {
+     "cs": "v roce šedesát osm",
+     "tr": "1968'de",
+     "en": "in 1968"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kde je Tomášova rodina?",
+     "tr": "Tomáš'ın ailesi nerede?",
+     "en": "Where is Tomáš's family?",
+     "answers": [
+      "Tomášova rodina je v Ostravě.",
+      "Je v Ostravě.",
+      "V Ostravě."
+     ]
+    },
+    {
+     "cs": "Jak se jmenuje Tomášův táta?",
+     "tr": "Tomáš'ın babasının adı ne?",
+     "en": "What is Tomáš's dad's name?",
+     "answers": [
+      "Tomášův táta se jmenuje Karel.",
+      "Jmenuje se Karel.",
+      "Karel."
+     ]
+    },
+    {
+     "cs": "Má {A} sourozence?",
+     "tr": "{A}'in kardeşi var mı?",
+     "en": "Does {A} have brothers or sisters?",
+     "answers": [
+      "Ano, {A} má mladšího bratra.",
+      "Ano, má mladšího bratra.",
+      "Ano, má bratra."
+     ]
+    },
+    {
+     "cs": "Kdy jela babička do Kanady?",
+     "tr": "Büyükanne Kanada'ya ne zaman gitti?",
+     "en": "When did grandma go to Canada?",
+     "answers": [
+      "Babička jela do Kanady v roce šedesát osm.",
+      "V roce šedesát osm."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Tomáš má mladší sestru.",
+     "tr": "Tomáš'ın küçük bir kız kardeşi var.",
+     "en": "Tomáš has a younger sister.",
+     "answer": false
+    },
+    {
+     "cs": "{A} má bratra v Torontu.",
+     "tr": "{A}'in Toronto'da bir erkek kardeşi var.",
+     "en": "{A} has a brother in Toronto.",
+     "answer": true
+    },
+    {
+     "cs": "Tomášova sestra má dvě děti.",
+     "tr": "Tomáš'ın ablasının iki çocuğu var.",
+     "en": "Tomáš's sister has two children.",
+     "answer": true
+    },
+    {
+     "cs": "Babička je z Ostravy.",
+     "tr": "Büyükanne Ostrava'lı.",
+     "en": "Grandma is from Ostrava.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "İyelik: můj, váš, jeho, její, náš · Máte sourozence?",
+     "what": "Kimin olduğunu iyelik sözcükleri söyler: můj (benim), váš (sizin), jeho (onun, erkeğin), její (onun, kadının), náš (bizim). můj, váš ve náš ismin cinsine göre değişir: můj táta, moje máma; náš děda, naše babička. jeho ve její değişmez.",
+     "rows": [
+      [
+       "můj táta · moje máma",
+       "benim",
+       "babam · annem"
+      ],
+      [
+       "váš táta · vaše babička",
+       "sizin",
+       "babanız · büyükanneniz"
+      ],
+      [
+       "náš děda · naše rodina",
+       "bizim",
+       "dedemiz · ailemiz"
+      ],
+      [
+       "jeho jméno",
+       "onun (erkeğin)",
+       "onun adı"
+      ],
+      [
+       "její jméno",
+       "onun (kadının)",
+       "onun adı"
+      ],
+      [
+       "starší · mladší",
+       "karşılaştırma",
+       "daha büyük · daha küçük"
+      ]
+     ],
+     "cmp": "Türkçede \"onun\" tek; Çekçede erkek için jeho, kadın için její.",
+     "tips": [
+      "jeho ve její hiç değişmez: jeho máma, jeho táta.",
+      "Kardeş sorusu: Máte sourozence? – Mám bratra. Mám sestru.",
+      "mám + -i hâli: bratr → bratra, sestra → sestru."
+     ],
+     "err": "\"Mám bratr\" demek. Doğrusu: Mám bratra.",
+     "ex": [
+      [
+       "Máte sourozence? – Mám starší sestru. A vy?",
+       "Kardeşiniz var mı? – Bir ablam var. Ya siz?"
+      ],
+      [
+       "Jak se jmenuje váš táta? – Jeho jméno je Karel.",
+       "Babanızın adı ne? – Onun adı Karel."
+      ],
+      [
+       "To je naše babička.",
+       "Bu bizim büyükannemiz."
+      ]
+     ],
+     "more": [
+      {
+       "h": "v roce šedesát osm",
+       "p": "Yıl için v roce + sayı: v roce šedesát osm = 1968'de. jela geçmiş zaman (gitti); geçmiş zamanı ileride göreceksin.",
+       "ex": [
+        [
+         "Babička jela do Kanady v roce šedesát osm.",
+         "Büyükanne 1968'de Kanada'ya gitti."
+        ],
+        [
+         "Babička je z Prahy.",
+         "Büyükanne Prag'lı."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Onun adı\" (kadının) hangisi?",
+       [
+        "její jméno",
+        "jeho jméno",
+        "jejího jméno"
+       ]
+      ],
+      [
+       "\"Bir erkek kardeşim var.\" hangisi?",
+       [
+        "Mám bratra.",
+        "Mám bratr.",
+        "Jsem bratra."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Possessives: můj, váš, jeho, její, náš · Máte sourozence?",
+     "what": "Possessives tell whose something is: můj (my), váš (your, formal), jeho (his), její (her), náš (our). můj, váš and náš change with the noun: můj táta, moje máma; náš děda, naše babička. jeho and její never change.",
+     "rows": [
+      [
+       "můj táta · moje máma",
+       "my",
+       "my dad · my mum"
+      ],
+      [
+       "váš táta · vaše babička",
+       "your",
+       "your dad · your grandma"
+      ],
+      [
+       "náš děda · naše rodina",
+       "our",
+       "our grandpa · our family"
+      ],
+      [
+       "jeho jméno",
+       "his",
+       "his name"
+      ],
+      [
+       "její jméno",
+       "her",
+       "her name"
+      ],
+      [
+       "starší · mladší",
+       "comparison",
+       "older · younger"
+      ]
+     ],
+     "cmp": "Like English his / her: jeho for a man, její for a woman.",
+     "tips": [
+      "jeho and její never change: jeho máma, jeho táta.",
+      "Siblings: Máte sourozence? – Mám bratra. Mám sestru.",
+      "mám + object: bratr → bratra, sestra → sestru."
+     ],
+     "err": "Saying \"Mám bratr\". The right way: Mám bratra.",
+     "ex": [
+      [
+       "Máte sourozence? – Mám starší sestru. A vy?",
+       "Do you have siblings? – I have an older sister. And you?"
+      ],
+      [
+       "Jak se jmenuje váš táta? – Jeho jméno je Karel.",
+       "What's your dad's name? – His name is Karel."
+      ],
+      [
+       "To je naše babička.",
+       "That's our grandma."
+      ]
+     ],
+     "more": [
+      {
+       "h": "v roce šedesát osm",
+       "p": "For a year: v roce + number: v roce šedesát osm = in 1968. jela is the past tense (she went); the past tense comes later.",
+       "ex": [
+        [
+         "Babička jela do Kanady v roce šedesát osm.",
+         "Grandma went to Canada in 1968."
+        ],
+        [
+         "Babička je z Prahy.",
+         "Grandma is from Prague."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"her name\"?",
+       [
+        "její jméno",
+        "jeho jméno",
+        "jejího jméno"
+       ]
+      ],
+      [
+       "Which one is \"I have a brother.\"?",
+       [
+        "Mám bratra.",
+        "Mám bratr.",
+        "Jsem bratra."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Kardeşiniz var mı?",
+     "en": "Do you have brothers or sisters?",
+     "cs": "Máte sourozence?",
+     "answers": [
+      "Máte sourozence?"
+     ]
+    },
+    {
+     "tr": "Bir erkek kardeşim var.",
+     "en": "I have a brother.",
+     "cs": "Mám bratra.",
+     "answers": [
+      "Mám bratra.",
+      "Já mám bratra."
+     ]
+    },
+    {
+     "tr": "Babanızın adı ne?",
+     "en": "What's your dad's name?",
+     "cs": "Jak se jmenuje váš táta?",
+     "answers": [
+      "Jak se jmenuje váš táta?"
+     ]
+    },
+    {
+     "tr": "Bu benim annem.",
+     "en": "This is my mum.",
+     "cs": "To je moje máma.",
+     "answers": [
+      "To je moje máma."
+     ]
+    },
+    {
+     "tr": "Bu bizim büyükannemiz.",
+     "en": "This is our grandma.",
+     "cs": "To je naše babička.",
+     "answers": [
+      "To je naše babička."
+     ]
+    },
+    {
+     "tr": "Ablam benden büyük.",
+     "en": "My sister is older.",
+     "cs": "Moje sestra je starší.",
+     "answers": [
+      "Moje sestra je starší."
+     ]
+    },
+    {
+     "tr": "Onun adı Karel.",
+     "en": "His name is Karel.",
+     "cs": "Jeho jméno je Karel.",
+     "answers": [
+      "Jeho jméno je Karel.",
+      "Jmenuje se Karel."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Moje babička",
+     "tr": "Büyükannem",
+     "en": "My grandma"
+    },
+    "scene": {
+     "tr": "{A} büyükannesini ve ailesini anlatıyor.",
+     "en": "{A} talks about {her|his} grandma and family."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "S",
+      "cs": "Moje babička je z Prahy.",
+      "tr": "Büyükannem Prag'lı.",
+      "en": "My grandma is from Prague."
+     },
+     {
+      "speaker": "S",
+      "cs": "V roce šedesát osm jela do Kanady.",
+      "tr": "1968'de Kanada'ya gitti.",
+      "en": "In 1968 she went to Canada."
+     },
+     {
+      "speaker": "S",
+      "cs": "Babička je moje učitelka češtiny.",
+      "tr": "Büyükannem benim Çekçe öğretmenim.",
+      "en": "Grandma is my Czech teacher."
+     },
+     {
+      "speaker": "S",
+      "cs": "Já mluvím česky trochu, ale babička dobře.",
+      "tr": "Ben biraz Çekçe konuşuyorum, büyükannem ise iyi konuşuyor.",
+      "en": "I speak a little Czech, but grandma speaks it well."
+     },
+     {
+      "speaker": "S",
+      "cs": "Můj bratr je mladší a bydlí v Torontu.",
+      "tr": "Erkek kardeşim benden küçük ve Toronto'da oturuyor.",
+      "en": "My brother is younger and lives in Toronto."
+     },
+     {
+      "speaker": "S",
+      "cs": "Máme hodně fotek z Prahy.",
+      "tr": "Prag'dan çok fotoğrafımız var.",
+      "en": "We have a lot of photos from Prague."
+     }
+    ],
+    "words": [
+     {
+      "cs": "babička",
+      "tr": "büyükanne",
+      "en": "grandma"
+     },
+     {
+      "cs": "rodina",
+      "tr": "aile",
+      "en": "family"
+     },
+     {
+      "cs": "v roce šedesát osm",
+      "tr": "1968'de",
+      "en": "in 1968"
+     },
+     {
+      "cs": "mladší",
+      "tr": "daha küçük",
+      "en": "younger"
+     },
+     {
+      "cs": "fotka",
+      "tr": "fotoğraf",
+      "en": "photo"
+     },
+     {
+      "cs": "jméno",
+      "tr": "ad",
+      "en": "name"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Büyükanne nereli?",
+      "en": "Where is grandma from?",
+      "options": [
+       "Z Prahy.",
+       "Z Kanady.",
+       "Z Ostravy."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Büyükanne Kanada'ya ne zaman gitti?",
+      "en": "When did grandma go to Canada?",
+      "options": [
+       "V roce šedesát osm.",
+       "V roce osmdesát.",
+       "V září."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Kardeşi nerede oturuyor?",
+      "en": "Where does the brother live?",
+      "options": [
+       "V Torontu.",
+       "V Praze.",
+       "V Brně."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 20,
+   "title": {
+    "cs": "Kam jdete v sobotu?",
+    "tr": "Hafta sonu planı",
+    "en": "Weekend plans"
+   },
+   "topic": {
+    "tr": "Kam? jít, jet + do, na · jít ve chodit",
+    "en": "Kam? jít, jet + do, na · jít and chodit"
+   },
+   "place": {
+    "tr": "Çekçe kursu · cuma akşamı",
+    "en": "The Czech course · Friday evening"
+   },
+   "scene": {
+    "tr": "Cuma akşamı kursta Petr herkese hafta sonu nereye gittiğini soruyor.",
+    "en": "On Friday evening at the course, Petr asks everyone where they are going at the weekend."
+   },
+   "note": {
+    "tr": "Yürüyerek jít (jdu), araçla jet (jedu), alışkanlık chodit (chodím). Nereye? do kina, na výlet.",
+    "en": "On foot jít (jdu), by vehicle jet (jedu), regularly chodit (chodím). Where to? do kina, na výlet."
+   },
+   "speak": [
+    {
+     "cs": "dobrý večer",
+     "tr": "iyi akşamlar",
+     "en": "good evening"
+    },
+    {
+     "cs": "kam?",
+     "tr": "nereye?",
+     "en": "where to?"
+    },
+    {
+     "cs": "jít",
+     "tr": "gitmek (yürüyerek)",
+     "en": "to go (on foot)"
+    },
+    {
+     "cs": "chodit",
+     "tr": "gitmek (alışkanlık), gidip gelmek",
+     "en": "to go (regularly)"
+    },
+    {
+     "cs": "do",
+     "tr": "-e, -a (do kina: sinemaya)",
+     "en": "to, into"
+    },
+    {
+     "cs": "kino",
+     "tr": "sinema",
+     "en": "cinema"
+    },
+    {
+     "cs": "divadlo",
+     "tr": "tiyatro",
+     "en": "theatre"
+    },
+    {
+     "cs": "koncert",
+     "tr": "konser",
+     "en": "concert"
+    },
+    {
+     "cs": "kultura",
+     "tr": "kültür",
+     "en": "culture"
+    },
+    {
+     "cs": "na výlet",
+     "tr": "geziye",
+     "en": "on a trip"
+    },
+    {
+     "cs": "chata",
+     "tr": "kulübe, yazlık",
+     "en": "cottage"
+    },
+    {
+     "cs": "obchod",
+     "tr": "dükkân, mağaza",
+     "en": "shop"
+    },
+    {
+     "cs": "knihovna",
+     "tr": "kütüphane",
+     "en": "library"
+    },
+    {
+     "cs": "procházka",
+     "tr": "yürüyüş",
+     "en": "walk"
+    },
+    {
+     "cs": "s kým?",
+     "tr": "kiminle?",
+     "en": "with whom?"
+    },
+    {
+     "cs": "spolu",
+     "tr": "birlikte",
+     "en": "together"
+    },
+    {
+     "cs": "{sama|sám}",
+     "tr": "yalnız, tek başına",
+     "en": "alone"
+    },
+    {
+     "cs": "domů",
+     "tr": "eve",
+     "en": "home (direction)"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "P",
+     "cs": "Dobrý večer! Kam jdete v sobotu?",
+     "tr": "İyi akşamlar! Cumartesi nereye gidiyorsunuz?",
+     "en": "Good evening! Where are you going on Saturday?"
+    },
+    {
+     "speaker": "S",
+     "cs": "V sobotu jdu do divadla. A vy?",
+     "tr": "Cumartesi tiyatroya gidiyorum. Ya siz?",
+     "en": "On Saturday I'm going to the theatre. And you?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Já jedu na výlet na chatu.",
+     "tr": "Ben kulübeye geziye gidiyorum.",
+     "en": "I'm going on a trip to the cottage."
+    },
+    {
+     "speaker": "S",
+     "cs": "Jedete na chatu na kole?",
+     "tr": "Kulübeye bisikletle mi gidiyorsunuz?",
+     "en": "Are you going to the cottage by bike?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Ano, jedu na kole. Nejdřív jedu do obchodu.",
+     "tr": "Evet, bisikletle gidiyorum. Önce dükkâna gidiyorum.",
+     "en": "Yes, I'm going by bike. First I'm going to the shop."
+    },
+    {
+     "speaker": "S",
+     "cs": "S kým jedete na výlet?",
+     "tr": "Geziye kiminle gidiyorsunuz?",
+     "en": "Who are you going on the trip with?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Jedu na výlet sám. A s kým jdete do divadla?",
+     "tr": "Geziye yalnız gidiyorum. Peki siz tiyatroya kiminle gidiyorsunuz?",
+     "en": "I'm going on the trip alone. And who are you going to the theatre with?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Jdu do divadla s Jakubem. Jdeme tam spolu.",
+     "tr": "Tiyatroya Jakub'la gidiyorum. Oraya birlikte gidiyoruz.",
+     "en": "I'm going to the theatre with Jakub. We're going there together."
+    },
+    {
+     "speaker": "P",
+     "cs": "Chodíte často do divadla nebo do kina?",
+     "tr": "Sık sık tiyatroya ya da sinemaya gider misiniz?",
+     "en": "Do you often go to the theatre or the cinema?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Do kina chodím často, do divadla někdy.",
+     "tr": "Sinemaya sık giderim, tiyatroya bazen.",
+     "en": "I often go to the cinema, sometimes to the theatre."
+    },
+    {
+     "speaker": "P",
+     "cs": "A chodíte taky na koncert?",
+     "tr": "Peki konsere de gider misiniz?",
+     "en": "And do you go to concerts too?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, chodím na koncert. V Praze je hodně kultury.",
+     "tr": "Evet, konsere giderim. Prag'da çok kültür var.",
+     "en": "Yes, I go to concerts. There's a lot of culture in Prague."
+    },
+    {
+     "speaker": "P",
+     "cs": "A co děláte v neděli?",
+     "tr": "Peki pazar günü ne yapıyorsunuz?",
+     "en": "And what do you do on Sunday?"
+    },
+    {
+     "speaker": "S",
+     "cs": "V neděli obvykle chodím do knihovny.",
+     "tr": "Pazar günü genelde kütüphaneye giderim.",
+     "en": "On Sunday I usually go to the library."
+    },
+    {
+     "speaker": "P",
+     "cs": "Vy chodíte do knihovny? To je zajímavé!",
+     "tr": "Kütüphaneye mi gidiyorsunuz? Ne ilginç!",
+     "en": "You go to the library? That's interesting!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, a potom jdu na procházku a domů.",
+     "tr": "Evet, sonra da yürüyüşe ve eve gidiyorum.",
+     "en": "Yes, and then I go for a walk and home."
+    },
+    {
+     "speaker": "P",
+     "cs": "To je perfektní! Hezký víkend!",
+     "tr": "Mükemmel! İyi hafta sonları!",
+     "en": "That's perfect! Have a nice weekend!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "dobrý večer",
+     "tr": "iyi akşamlar",
+     "en": "good evening"
+    },
+    {
+     "cs": "kam?",
+     "tr": "nereye?",
+     "en": "where to?"
+    },
+    {
+     "cs": "jít",
+     "tr": "gitmek (yürüyerek)",
+     "en": "to go (on foot)"
+    },
+    {
+     "cs": "chodit",
+     "tr": "gitmek (alışkanlık), gidip gelmek",
+     "en": "to go (regularly)"
+    },
+    {
+     "cs": "do",
+     "tr": "-e, -a (do kina: sinemaya)",
+     "en": "to, into"
+    },
+    {
+     "cs": "kino",
+     "tr": "sinema",
+     "en": "cinema"
+    },
+    {
+     "cs": "divadlo",
+     "tr": "tiyatro",
+     "en": "theatre"
+    },
+    {
+     "cs": "koncert",
+     "tr": "konser",
+     "en": "concert"
+    },
+    {
+     "cs": "kultura",
+     "tr": "kültür",
+     "en": "culture"
+    },
+    {
+     "cs": "na výlet",
+     "tr": "geziye",
+     "en": "on a trip"
+    },
+    {
+     "cs": "chata",
+     "tr": "kulübe, yazlık",
+     "en": "cottage"
+    },
+    {
+     "cs": "obchod",
+     "tr": "dükkân, mağaza",
+     "en": "shop"
+    },
+    {
+     "cs": "knihovna",
+     "tr": "kütüphane",
+     "en": "library"
+    },
+    {
+     "cs": "procházka",
+     "tr": "yürüyüş",
+     "en": "walk"
+    },
+    {
+     "cs": "s kým?",
+     "tr": "kiminle?",
+     "en": "with whom?"
+    },
+    {
+     "cs": "spolu",
+     "tr": "birlikte",
+     "en": "together"
+    },
+    {
+     "cs": "sám / sama",
+     "tr": "yalnız, tek başına",
+     "en": "alone"
+    },
+    {
+     "cs": "domů",
+     "tr": "eve",
+     "en": "home (direction)"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kam jde {A} v sobotu?",
+     "tr": "{A} cumartesi nereye gidiyor?",
+     "en": "Where is {A} going on Saturday?",
+     "answers": [
+      "{A} jde v sobotu do divadla.",
+      "Jde do divadla.",
+      "Do divadla."
+     ]
+    },
+    {
+     "cs": "Kam jede Petr?",
+     "tr": "Petr nereye gidiyor?",
+     "en": "Where is Petr going?",
+     "answers": [
+      "Petr jede na výlet na chatu.",
+      "Jede na chatu.",
+      "Na chatu."
+     ]
+    },
+    {
+     "cs": "S kým jde {A} do divadla?",
+     "tr": "{A} tiyatroya kiminle gidiyor?",
+     "en": "Who is {A} going to the theatre with?",
+     "answers": [
+      "{A} jde do divadla s Jakubem.",
+      "S Jakubem."
+     ]
+    },
+    {
+     "cs": "Kam chodí {A} v neděli?",
+     "tr": "{A} pazar günü nereye gidiyor?",
+     "en": "Where does {A} go on Sunday?",
+     "answers": [
+      "{A} chodí v neděli do knihovny.",
+      "Chodí do knihovny.",
+      "Do knihovny."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Petr jede na chatu na kole.",
+     "tr": "Petr kulübeye bisikletle gidiyor.",
+     "en": "Petr is going to the cottage by bike.",
+     "answer": true
+    },
+    {
+     "cs": "Petr jede na výlet s Jakubem.",
+     "tr": "Petr geziye Jakub'la gidiyor.",
+     "en": "Petr is going on the trip with Jakub.",
+     "answer": false
+    },
+    {
+     "cs": "{A} chodí do kina často.",
+     "tr": "{A} sinemaya sık gidiyor.",
+     "en": "{A} often goes to the cinema.",
+     "answer": true
+    },
+    {
+     "cs": "{A} chodí v neděli do posilovny.",
+     "tr": "{A} pazar günü spor salonuna gidiyor.",
+     "en": "{A} goes to the gym on Sunday.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Kam? jít, jet + do, na · jít ve chodit",
+     "what": "Yürüyerek gitmek jít (jdu, jdete), araçla gitmek jet (jedu, jedete). Nereye? do + -in hâli: do kina, do divadla, do knihovny. Bazı yerlerle na: na výlet, na chatu, na koncert, na procházku. Sık sık gidiyorsan chodit: Do kina chodím často.",
+     "rows": [
+      [
+       "jdu · jdete",
+       "jít",
+       "gidiyorum · gidiyorsunuz (yürüyerek)"
+      ],
+      [
+       "jedu · jedete",
+       "jet",
+       "gidiyorum · gidiyorsunuz (araçla)"
+      ],
+      [
+       "chodím · chodíte",
+       "chodit",
+       "giderim · gidersiniz (alışkanlık)"
+      ],
+      [
+       "do kina · do divadla",
+       "kino, divadlo → -a",
+       "sinemaya · tiyatroya"
+      ],
+      [
+       "do knihovny · do obchodu",
+       "knihovna → -y · obchod → -u",
+       "kütüphaneye · dükkâna"
+      ],
+      [
+       "na výlet · na chatu · na procházku",
+       "na + -i hâli",
+       "geziye · kulübeye · yürüyüşe"
+      ]
+     ],
+     "cmp": "Türkçede \"gitmek\" tek fiil; Çekçede yürüyerek jít, araçla jet, alışkanlık için chodit.",
+     "tips": [
+      "jít şimdi ya da bir kez: V sobotu jdu do divadla.",
+      "chodit sık sık ya da her zaman: Do kina chodím často.",
+      "domů = eve (yön), doma = evde (yer)."
+     ],
+     "err": "\"Jdu na kino\" demek. Doğrusu: Jdu do kina.",
+     "ex": [
+      [
+       "Kam jdete v sobotu? – Jdu do divadla. A vy?",
+       "Cumartesi nereye gidiyorsunuz? – Tiyatroya gidiyorum. Ya siz?"
+      ],
+      [
+       "Jedu na výlet na chatu.",
+       "Kulübeye geziye gidiyorum."
+      ],
+      [
+       "S kým jdete? – Jdu s Jakubem. Jdeme spolu.",
+       "Kiminle gidiyorsunuz? – Jakub'la gidiyorum. Birlikte gidiyoruz."
+      ]
+     ],
+     "more": [
+      {
+       "h": "sám, sama",
+       "p": "\"Yalnız, tek başına\": erkek sám, kadın sama.",
+       "ex": [
+        [
+         "Petr jede na výlet sám.",
+         "Petr geziye yalnız gidiyor."
+        ],
+        [
+         "Klára jde do kina sama.",
+         "Klára sinemaya yalnız gidiyor."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Sinemaya gidiyorum.\" hangisi?",
+       [
+        "Jdu do kina.",
+        "Jdu na kino.",
+        "Jdu v kino."
+       ]
+      ],
+      [
+       "\"Sinemaya sık giderim.\" hangisi?",
+       [
+        "Do kina chodím často.",
+        "Do kina jdu často.",
+        "Do kina jedu často."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Kam? jít, jet + do, na · jít and chodit",
+     "what": "On foot: jít (jdu, jdete); by vehicle: jet (jedu, jedete). Where to? do + genitive: do kina, do divadla, do knihovny. Some places take na: na výlet, na chatu, na koncert, na procházku. For something you do regularly: chodit: Do kina chodím často.",
+     "rows": [
+      [
+       "jdu · jdete",
+       "jít",
+       "I'm going · you're going (on foot)"
+      ],
+      [
+       "jedu · jedete",
+       "jet",
+       "I'm going · you're going (by vehicle)"
+      ],
+      [
+       "chodím · chodíte",
+       "chodit",
+       "I go · you go (regularly)"
+      ],
+      [
+       "do kina · do divadla",
+       "kino, divadlo → -a",
+       "to the cinema · to the theatre"
+      ],
+      [
+       "do knihovny · do obchodu",
+       "knihovna → -y · obchod → -u",
+       "to the library · to the shop"
+      ],
+      [
+       "na výlet · na chatu · na procházku",
+       "na + accusative",
+       "on a trip · to the cottage · for a walk"
+      ]
+     ],
+     "cmp": "English has one \"go\"; Czech has jít (on foot), jet (by vehicle) and chodit (regularly).",
+     "tips": [
+      "jít is now or once: V sobotu jdu do divadla.",
+      "chodit is often or always: Do kina chodím často.",
+      "domů = home (direction), doma = at home (place)."
+     ],
+     "err": "Saying \"Jdu na kino\". The right way: Jdu do kina.",
+     "ex": [
+      [
+       "Kam jdete v sobotu? – Jdu do divadla. A vy?",
+       "Where are you going on Saturday? – I'm going to the theatre. And you?"
+      ],
+      [
+       "Jedu na výlet na chatu.",
+       "I'm going on a trip to the cottage."
+      ],
+      [
+       "S kým jdete? – Jdu s Jakubem. Jdeme spolu.",
+       "Who are you going with? – I'm going with Jakub. We're going together."
+      ]
+     ],
+     "more": [
+      {
+       "h": "sám, sama",
+       "p": "\"Alone\": sám for a man, sama for a woman.",
+       "ex": [
+        [
+         "Petr jede na výlet sám.",
+         "Petr is going on the trip alone."
+        ],
+        [
+         "Klára jde do kina sama.",
+         "Klára is going to the cinema alone."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"I'm going to the cinema.\"?",
+       [
+        "Jdu do kina.",
+        "Jdu na kino.",
+        "Jdu v kino."
+       ]
+      ],
+      [
+       "Which one is \"I often go to the cinema.\"?",
+       [
+        "Do kina chodím často.",
+        "Do kina jdu často.",
+        "Do kina jedu často."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Cumartesi nereye gidiyorsunuz?",
+     "en": "Where are you going on Saturday?",
+     "cs": "Kam jdete v sobotu?",
+     "answers": [
+      "Kam jdete v sobotu?"
+     ]
+    },
+    {
+     "tr": "Tiyatroya gidiyorum.",
+     "en": "I'm going to the theatre.",
+     "cs": "Jdu do divadla.",
+     "answers": [
+      "Jdu do divadla."
+     ]
+    },
+    {
+     "tr": "Kiminle gidiyorsunuz?",
+     "en": "Who are you going with?",
+     "cs": "S kým jdete?",
+     "answers": [
+      "S kým jdete?"
+     ]
+    },
+    {
+     "tr": "Birlikte gidiyoruz.",
+     "en": "We're going together.",
+     "cs": "Jdeme spolu.",
+     "answers": [
+      "Jdeme spolu."
+     ]
+    },
+    {
+     "tr": "Sinemaya sık giderim.",
+     "en": "I often go to the cinema.",
+     "cs": "Do kina chodím často.",
+     "answers": [
+      "Do kina chodím často.",
+      "Chodím často do kina.",
+      "Často chodím do kina."
+     ]
+    },
+    {
+     "tr": "Geziye yalnız gidiyorum.",
+     "en": "I'm going on a trip alone.",
+     "cs": "Jedu na výlet {sama|sám}.",
+     "answers": [
+      "Jedu na výlet {sama|sám}."
+     ]
+    },
+    {
+     "tr": "İyi akşamlar!",
+     "en": "Good evening!",
+     "cs": "Dobrý večer!",
+     "answers": [
+      "Dobrý večer!"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Můj víkend",
+     "tr": "Hafta sonum",
+     "en": "My weekend"
+    },
+    "scene": {
+     "tr": "Klára hafta sonlarını anlatıyor.",
+     "en": "Klára talks about her weekends."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "K",
+      "cs": "V pátek večer chodím do kina.",
+      "tr": "Cuma akşamı sinemaya giderim.",
+      "en": "On Friday evening I go to the cinema."
+     },
+     {
+      "speaker": "K",
+      "cs": "Obvykle chodím sama.",
+      "tr": "Genelde yalnız giderim.",
+      "en": "I usually go alone."
+     },
+     {
+      "speaker": "K",
+      "cs": "V sobotu jedu do Prahy. Jakub tam bydlí.",
+      "tr": "Cumartesi Prag'a gidiyorum. Jakub orada oturuyor.",
+      "en": "On Saturday I go to Prague. Jakub lives there."
+     },
+     {
+      "speaker": "K",
+      "cs": "Někdy jdeme spolu na koncert.",
+      "tr": "Bazen birlikte konsere gidiyoruz.",
+      "en": "Sometimes we go to a concert together."
+     },
+     {
+      "speaker": "K",
+      "cs": "V neděli chodím na procházku do parku.",
+      "tr": "Pazar günü parka yürüyüşe giderim.",
+      "en": "On Sunday I go for a walk in the park."
+     },
+     {
+      "speaker": "K",
+      "cs": "Večer jdu domů a čtu.",
+      "tr": "Akşam eve gidip kitap okurum.",
+      "en": "In the evening I go home and read."
+     }
+    ],
+    "words": [
+     {
+      "cs": "kino",
+      "tr": "sinema",
+      "en": "cinema"
+     },
+     {
+      "cs": "chodit",
+      "tr": "gitmek (alışkanlık)",
+      "en": "to go (regularly)"
+     },
+     {
+      "cs": "sám / sama",
+      "tr": "yalnız",
+      "en": "alone"
+     },
+     {
+      "cs": "spolu",
+      "tr": "birlikte",
+      "en": "together"
+     },
+     {
+      "cs": "koncert",
+      "tr": "konser",
+      "en": "concert"
+     },
+     {
+      "cs": "procházka",
+      "tr": "yürüyüş",
+      "en": "walk"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Klára cuma akşamı nereye gider?",
+      "en": "Where does Klára go on Friday evening?",
+      "options": [
+       "Do kina.",
+       "Do divadla.",
+       "Do knihovny."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Cumartesi nereye gidiyor?",
+      "en": "Where does she go on Saturday?",
+      "options": [
+       "Do Prahy.",
+       "Do Brna.",
+       "Na chatu."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Pazar günü ne yapıyor?",
+      "en": "What does she do on Sunday?",
+      "options": [
+       "Chodí na procházku.",
+       "Jde do obchodu.",
+       "Jde na koncert."
       ],
       "answer": 0
      }

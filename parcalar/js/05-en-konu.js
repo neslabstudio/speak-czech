@@ -558,5 +558,206 @@ CEVIRI.en.K=[
   ["Which one is \"seventy\"?",["sedmdesát","sedmnáct","sedmset"]],
   ["Which one is \"That's cheap.\"?",["To je levné.","To je levný.","To je levná."]]
  ]
+},
+{
+ d:16,
+ t:"Time: Kolik je hodin? V kolik? · dopoledne, odpoledne",
+ what:"Ask the time with Kolik je hodin? The answer depends on the number: je jedna hodina, jsou dvě (tři, čtyři) hodiny, je pět hodin. Ask when something is with V kolik?: v deset, ve dvě.",
+ rows:[
+  ["je jedna hodina","1","it's one o'clock"],
+  ["jsou dvě hodiny","2, 3, 4","it's two o'clock"],
+  ["je devět hodin","5 and more","it's nine o'clock"],
+  ["v kolik? · v deset","v + number","at what time? · at ten"],
+  ["ve dvě · ve tři · ve čtyři","ve + 2, 3, 4","at two · three · four"],
+  ["dopoledne · odpoledne","before · after noon","in the morning · in the afternoon"]
+ ],
+ cmp:"As in English, \"what time is it?\" and \"at what time?\" are different: Kolik je hodin? – V kolik?",
+ tips:[
+  "1: hodina, 2–4: hodiny, 5 and more: hodin.",
+  "ve dvě, ve tři, ve čtyři; the others with v: v pět, v deset.",
+  "přesně v deset = at ten sharp."
+ ],
+ err:"Saying \"Je devět hodina\". With 5 and more: Je devět hodin.",
+ ex:[
+  ["Kolik je hodin? – Je devět hodin.","What time is it? – It's nine o'clock."],
+  ["V kolik je schůzka? – Schůzka je v deset.","What time is the meeting? – The meeting is at ten."],
+  ["Máte čas ve čtyři? – Ano, ve čtyři mám čas.","Do you have time at four? – Yes, I have time at four."]
+ ],
+ more:[
+  {
+   h:"mít čas",
+   p:"To have time: mám čas. The negative: nemám čas.",
+   ex:[
+    ["Máte čas odpoledne?","Do you have time in the afternoon?"],
+    ["Dopoledne nemám čas.","I don't have time in the morning."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"It's nine o'clock.\"?",["Je devět hodin.","Je devět hodina.","Jsou devět hodiny."]],
+  ["Which one is \"at two\"?",["ve dvě","v dvě","na dvě"]]
+ ]
+},
+{
+ d:17,
+ t:"Colours and adjective agreement: modrý, modrá, modré · Jaký? Jaká?",
+ what:"The adjective follows the gender of the noun: modrý hrnek (masculine), modrá miska (feminine), modré okno (neuter). As an object, a feminine adjective ends in -ou: Chci modrou barvu. The question word follows too: jaký hrnek?, jaká miska?, jakou barvu?",
+ rows:[
+  ["modrý hrnek","masculine: -ý","a blue mug"],
+  ["modrá miska","feminine: -á","a blue bowl"],
+  ["modré okno","neuter: -é","a blue window"],
+  ["chci modrou barvu","object, feminine: -ou","I want blue"],
+  ["jaký? · jaká? · jakou?","masculine · feminine · object","what … like? which?"],
+  ["bílý · černý · červený · zelený · žlutý","colours","white · black · red · green · yellow"]
+ ],
+ cmp:"English adjectives never change (a blue bowl, a blue mug). Czech adjectives change their ending with the noun.",
+ tips:[
+  "Dictionaries list the masculine form: modrý. With a feminine noun -á, with a neuter noun -é.",
+  "As an object, a feminine adjective takes -ou: Jakou barvu chcete? – Chci modrou barvu.",
+  "barva is feminine: Jaká je ta barva?"
+ ],
+ err:"Saying \"modrý miska\". miska is feminine: modrá miska.",
+ ex:[
+  ["Jakou barvu chcete? – Chci modrou barvu.","Which colour would you like? – I want blue."],
+  ["Jaká je ta váza? – Ta váza je bílá a červená.","What's that vase like? – It's white and red."],
+  ["Ten hrnek je černý.","That mug is black."]
+ ],
+ more:[
+  {
+   h:"nejdřív, potom",
+   p:"Tell the order with nejdřív (first) and potom (then).",
+   ex:[
+    ["Nejdřív děláme misku, potom vázu.","First we make the bowl, then the vase."],
+    ["Potom je miska v peci.","Then the bowl goes in the kiln."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"a blue bowl\"?",["modrá miska","modrý miska","modré miska"]],
+  ["Which one is \"Which colour would you like?\"",["Jakou barvu chcete?","Jaká barva chcete?","Jaký barvu chcete?"]]
+ ]
+},
+{
+ d:18,
+ t:"líbí se mi, nelíbí se mi · starý, moderní, zajímavý",
+ what:"Czech says \"it pleases me\": the thing you like is the subject. Líbí se mi = I like it. mi (to me), ti (to you), vám (to you, formal) show who likes it. The negative: nelíbí se mi.",
+ rows:[
+  ["líbí se mi","mi = to me","I like it"],
+  ["líbí se ti?","ti = to you","do you like it?"],
+  ["líbí se vám?","vám = to you (formal)","do you like it?"],
+  ["nelíbí se mi","ne-","I don't like it"],
+  ["ten obraz se mi líbí","thing + se mi líbí","I like that picture"],
+  ["moderní · starý · zajímavý","-í never changes · -ý changes","modern · old · interesting"]
+ ],
+ cmp:"English says \"I like the picture\"; Czech says \"the picture pleases me\": Ten obraz se mi líbí.",
+ tips:[
+  "Answer with the same pattern: Líbí se ti? – Ano, líbí se mi.",
+  "To ask back: A tobě? (informal) or A vám? (formal).",
+  "Adjectives ending in -í (moderní, abstraktní) never change: moderní obraz, moderní socha."
+ ],
+ err:"Saying \"Já líbím ten obraz\". The right way: Ten obraz se mi líbí.",
+ ex:[
+  ["Líbí se ti ten obraz? – Ano, líbí se mi.","Do you like this picture? – Yes, I like it."],
+  ["Ta socha se mi nelíbí.","I don't like that sculpture."],
+  ["Budova je stará, ale umění je moderní.","The building is old, but the art is modern."]
+ ],
+ more:[
+  {
+   h:"oblíbený",
+   p:"oblíbený = favourite: můj oblíbený malíř (my favourite painter).",
+   ex:[
+    ["Je to můj oblíbený malíř.","He's my favourite painter."],
+    ["Moje oblíbená barva je modrá.","My favourite colour is blue."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"I like this picture.\"?",["Ten obraz se mi líbí.","Já líbím ten obraz.","Ten obraz mi se líbí."]],
+  ["Which one is \"Do you like it?\" (informal)",["Líbí se ti?","Líbí se vám?","Líbíš se?"]]
+ ]
+},
+{
+ d:19,
+ t:"Possessives: můj, váš, jeho, její, náš · Máte sourozence?",
+ what:"Possessives tell whose something is: můj (my), váš (your, formal), jeho (his), její (her), náš (our). můj, váš and náš change with the noun: můj táta, moje máma; náš děda, naše babička. jeho and její never change.",
+ rows:[
+  ["můj táta · moje máma","my","my dad · my mum"],
+  ["váš táta · vaše babička","your","your dad · your grandma"],
+  ["náš děda · naše rodina","our","our grandpa · our family"],
+  ["jeho jméno","his","his name"],
+  ["její jméno","her","her name"],
+  ["starší · mladší","comparison","older · younger"]
+ ],
+ cmp:"Like English his / her: jeho for a man, její for a woman.",
+ tips:[
+  "jeho and její never change: jeho máma, jeho táta.",
+  "Siblings: Máte sourozence? – Mám bratra. Mám sestru.",
+  "mám + object: bratr → bratra, sestra → sestru."
+ ],
+ err:"Saying \"Mám bratr\". The right way: Mám bratra.",
+ ex:[
+  ["Máte sourozence? – Mám starší sestru. A vy?","Do you have siblings? – I have an older sister. And you?"],
+  ["Jak se jmenuje váš táta? – Jeho jméno je Karel.","What's your dad's name? – His name is Karel."],
+  ["To je naše babička.","That's our grandma."]
+ ],
+ more:[
+  {
+   h:"v roce šedesát osm",
+   p:"For a year: v roce + number: v roce šedesát osm = in 1968. jela is the past tense (she went); the past tense comes later.",
+   ex:[
+    ["Babička jela do Kanady v roce šedesát osm.","Grandma went to Canada in 1968."],
+    ["Babička je z Prahy.","Grandma is from Prague."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"her name\"?",["její jméno","jeho jméno","jejího jméno"]],
+  ["Which one is \"I have a brother.\"?",["Mám bratra.","Mám bratr.","Jsem bratra."]]
+ ]
+},
+{
+ d:20,
+ t:"Kam? jít, jet + do, na · jít and chodit",
+ what:"On foot: jít (jdu, jdete); by vehicle: jet (jedu, jedete). Where to? do + genitive: do kina, do divadla, do knihovny. Some places take na: na výlet, na chatu, na koncert, na procházku. For something you do regularly: chodit: Do kina chodím často.",
+ rows:[
+  ["jdu · jdete","jít","I'm going · you're going (on foot)"],
+  ["jedu · jedete","jet","I'm going · you're going (by vehicle)"],
+  ["chodím · chodíte","chodit","I go · you go (regularly)"],
+  ["do kina · do divadla","kino, divadlo → -a","to the cinema · to the theatre"],
+  ["do knihovny · do obchodu","knihovna → -y · obchod → -u","to the library · to the shop"],
+  ["na výlet · na chatu · na procházku","na + accusative","on a trip · to the cottage · for a walk"]
+ ],
+ cmp:"English has one \"go\"; Czech has jít (on foot), jet (by vehicle) and chodit (regularly).",
+ tips:[
+  "jít is now or once: V sobotu jdu do divadla.",
+  "chodit is often or always: Do kina chodím často.",
+  "domů = home (direction), doma = at home (place)."
+ ],
+ err:"Saying \"Jdu na kino\". The right way: Jdu do kina.",
+ ex:[
+  [
+   "Kam jdete v sobotu? – Jdu do divadla. A vy?",
+   "Where are you going on Saturday? – I'm going to the theatre. And you?"
+  ],
+  ["Jedu na výlet na chatu.","I'm going on a trip to the cottage."],
+  [
+   "S kým jdete? – Jdu s Jakubem. Jdeme spolu.",
+   "Who are you going with? – I'm going with Jakub. We're going together."
+  ]
+ ],
+ more:[
+  {
+   h:"sám, sama",
+   p:"\"Alone\": sám for a man, sama for a woman.",
+   ex:[
+    ["Petr jede na výlet sám.","Petr is going on the trip alone."],
+    ["Klára jde do kina sama.","Klára is going to the cinema alone."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"I'm going to the cinema.\"?",["Jdu do kina.","Jdu na kino.","Jdu v kino."]],
+  ["Which one is \"I often go to the cinema.\"?",["Do kina chodím často.","Do kina jdu často.","Do kina jedu často."]]
+ ]
 }
 ];

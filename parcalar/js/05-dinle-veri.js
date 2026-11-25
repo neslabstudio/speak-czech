@@ -471,7 +471,7 @@ const DINLE=[
   ["jakub","Svíčková je maso se smetanou a knedlíkem.","Svíčková kremalı ve knedlikli et."],
   ["jakub","Moje sestra Klára nejí maso.","Kız kardeşim Klára et yemez."],
   ["jakub","Klára je vegetariánka, ale má ráda knedlíky.","Klára vejetaryen ama knedlik sever."],
-  ["jakub","Moje kočka Micka jí jenom maso.","Kedim Micka sadece et yer."],
+  ["jakub","Klára má kočku, jmenuje se Micka. Jí jenom maso.","Klára'nın bir kedisi var, adı Micka. Sadece et yer."],
   ["jakub","Já piji vodu a Klára pije čaj.","Ben su içerim, Klára çay içer."]
  ],
  words:[
@@ -602,6 +602,144 @@ const DINLE=[
   ["Věra ne yapıyor?",["Dělá hrnky.","Dělá sýr.","Dělá dorty."]],
   ["Büyük kupa kaç kron?",["Osmdesát korun.","Sedmdesát korun.","Devadesát korun."]],
   ["Kedili kupa kaç kron?",["Devadesát korun.","Sto korun.","Padesát korun."]]
+ ]
+},
+{
+ id:"g16",
+ day:16,
+ sec:30,
+ title:"Jsem tady v osm",
+ ttr:"Sekizde buradayım",
+ scene:"Dvořák Bey iş gününü anlatıyor.",
+ lines:[
+  ["dvorak","Jmenuji se Dvořák a jsem šéf v ateliéru.","Benim adım Dvořák, ofisin şefiyim."],
+  ["dvorak","V práci jsem každý den přesně v osm.","Her gün tam sekizde işteyim."],
+  ["dvorak","Dopoledne mám schůzky s klienty.","Öğleden önce müşterilerle toplantılarım var."],
+  ["dvorak","Ve dvanáct piji kávu.","On ikide kahve içerim."],
+  ["dvorak","Odpoledne dělám rozpočty a projekty.","Öğleden sonra bütçeler ve projeler yaparım."],
+  ["dvorak","V šest hodin jsem doma.","Saat altıda evdeyim."]
+ ],
+ words:[
+  ["přesně","tam"],
+  ["dopoledne, odpoledne","öğleden önce, öğleden sonra"],
+  ["schůzka","toplantı"],
+  ["klient","müşteri"],
+  ["rozpočet","bütçe"],
+  ["projekt","proje"]
+ ],
+ q:[
+  ["Dvořák Bey saat kaçta işte?",["V osm.","V devět.","V deset."]],
+  ["Öğleden önce ne yapıyor?",["Má schůzky s klienty.","Dělá rozpočty.","Pije kávu."]],
+  ["Saat altıda nerede?",["Doma.","V práci.","V zasedačce."]]
+ ]
+},
+{
+ id:"g17",
+ day:17,
+ sec:30,
+ title:"Mám rád barvy",
+ ttr:"Renkleri severim",
+ scene:"Petr rengârenk eşyalarını anlatıyor.",
+ lines:[
+  ["petr","Jsem Petr a mám rád barvy.","Ben Petr, renkleri severim."],
+  ["petr","Moje kolo je červené.","Bisikletim kırmızı."],
+  ["petr","Moje bunda je žlutá, protože často prší.","Montum sarı, çünkü sık sık yağmur yağıyor."],
+  ["petr","Můj deštník je modrý a zelený.","Şemsiyem mavi ve yeşil."],
+  ["petr","Doma mám bílou kuchyni a černý stůl.","Evde beyaz bir mutfağım ve siyah bir masam var."],
+  ["petr","Ale černou barvu nemám rád.","Ama siyah rengi sevmem."]
+ ],
+ words:[["barva","renk"],["červený","kırmızı"],["žlutý","sarı"],["modrý","mavi"],["bílý","beyaz"],["černý","siyah"]],
+ q:[
+  ["Petr'in bisikleti ne renk?",["Červené.","Modré.","Žluté."]],
+  ["Montu ne renk?",["Žlutá.","Zelená.","Černá."]],
+  ["Petr hangi rengi sevmiyor?",["Černou.","Bílou.","Červenou."]]
+ ]
+},
+{
+ id:"g18",
+ day:18,
+ sec:30,
+ title:"Moje oblíbená galerie",
+ ttr:"En sevdiğim galeri",
+ scene:"Klára en sevdiği galeriyi anlatıyor.",
+ lines:[
+  ["klara","Ahoj, jsem Klára a mám ráda moderní umění.","Selam, ben Klára, modern sanatı severim."],
+  ["klara","Moje oblíbená galerie je v Praze.","En sevdiğim galeri Prag'da."],
+  ["klara","Ta budova je stará a velká.","Bina eski ve büyük."],
+  ["klara","Líbí se mi abstraktní obrazy a moderní sochy.","Soyut resimler ve modern heykeller hoşuma gidiyor."],
+  ["klara","Vstupenka stojí sto padesát korun.","Bilet yüz elli kron."],
+  ["klara","Často tam jsem s Jakubem.","Oraya sık sık Jakub'la giderim."]
+ ],
+ words:[
+  ["galerie","galeri"],
+  ["umění","sanat"],
+  ["moderní","modern"],
+  ["abstraktní","soyut"],
+  ["socha","heykel"],
+  ["oblíbený","en sevilen"]
+ ],
+ q:[
+  ["Klára neyi sever?",["Moderní umění.","Staré obrazy.","Keramiku."]],
+  ["Klára'nın hoşuna ne gidiyor?",["Abstraktní obrazy a moderní sochy.","Staré obrazy.","Velké budovy."]],
+  ["Klára galeriye kiminle gidiyor?",["S Jakubem.","S kamarádkou.","S kolegou."]]
+ ]
+},
+{
+ id:"g19",
+ day:19,
+ sec:30,
+ title:"Moje babička",
+ ttr:"Büyükannem",
+ scene:"{A} büyükannesini ve ailesini anlatıyor.",
+ lines:[
+  [0,"Moje babička je z Prahy.","Büyükannem Praglı."],
+  [0,"V roce šedesát osm jela do Kanady.","1968'de Kanada'ya gitti."],
+  [0,"Babička je moje učitelka češtiny.","Büyükannem benim Çekçe öğretmenim."],
+  [0,"Já mluvím česky trochu, ale babička dobře.","Ben biraz Çekçe konuşuyorum, büyükannem ise iyi konuşuyor."],
+  [0,"Můj bratr je mladší a bydlí v Torontu.","Erkek kardeşim benden küçük ve Toronto'da oturuyor."],
+  [0,"Máme hodně fotek z Prahy.","Prag'dan çok fotoğrafımız var."]
+ ],
+ words:[
+  ["babička","büyükanne"],
+  ["rodina","aile"],
+  ["v roce šedesát osm","1968'de"],
+  ["mladší","daha küçük"],
+  ["fotka","fotoğraf"],
+  ["jméno","ad"]
+ ],
+ q:[
+  ["Büyükanne nereli?",["Z Prahy.","Z Kanady.","Z Ostravy."]],
+  ["Büyükanne Kanada'ya ne zaman gitti?",["V roce šedesát osm.","V roce osmdesát.","V září."]],
+  ["Kardeşi nerede oturuyor?",["V Torontu.","V Praze.","V Brně."]]
+ ]
+},
+{
+ id:"g20",
+ day:20,
+ sec:30,
+ title:"Můj víkend",
+ ttr:"Hafta sonum",
+ scene:"Klára hafta sonlarını anlatıyor.",
+ lines:[
+  ["klara","V pátek večer chodím do kina.","Cuma akşamı sinemaya giderim."],
+  ["klara","Obvykle chodím sama.","Genelde yalnız giderim."],
+  ["klara","V sobotu jedu do Prahy. Jakub tam bydlí.","Cumartesi Prag'a gidiyorum. Jakub orada oturuyor."],
+  ["klara","Někdy jdeme spolu na koncert.","Bazen birlikte konsere gidiyoruz."],
+  ["klara","V neděli chodím na procházku do parku.","Pazar günü parka yürüyüşe giderim."],
+  ["klara","Večer jdu domů a čtu.","Akşam eve gidip kitap okurum."]
+ ],
+ words:[
+  ["kino","sinema"],
+  ["chodit","gitmek (alışkanlık)"],
+  ["sám / sama","yalnız"],
+  ["spolu","birlikte"],
+  ["koncert","konser"],
+  ["procházka","yürüyüş"]
+ ],
+ q:[
+  ["Klára cuma akşamı nereye gider?",["Do kina.","Do divadla.","Do knihovny."]],
+  ["Cumartesi nereye gidiyor?",["Do Prahy.","Do Brna.","Na chatu."]],
+  ["Pazar günü ne yapıyor?",["Chodí na procházku.","Jde do obchodu.","Jde na koncert."]]
  ]
 }
 ];

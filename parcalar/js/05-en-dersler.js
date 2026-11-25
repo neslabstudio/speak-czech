@@ -515,6 +515,209 @@ CEVIRI.en.L={
   "Watch out, a bike!",
   "I have a good idea."
  ]
+},
+16:{
+ t:"Time: Kolik je hodin? V kolik? · dopoledne, odpoledne",
+ lines:[
+  "Mr Dvořák: Good morning! Do you know what time it is?",
+  "{A}: Good morning, Mr Dvořák! It's nine o'clock.",
+  "Mr Dvořák: I'm always here at eight sharp.",
+  "{A}: I'm sorry, the metro is late today.",
+  "Mr Dvořák: All right, now we have an important project.",
+  "{A}: What time is the meeting?",
+  "Mr Dvořák: The meeting is at ten, in the meeting room.",
+  "{A}: Is the client at the meeting too?",
+  "Mr Dvořák: Yes, the client will be here at ten sharp.",
+  "{A}: And when is my presentation?",
+  "Mr Dvořák: The presentation is in the afternoon, at two.",
+  "{A}: That's good. I have a lot of work in the morning.",
+  "Mr Dvořák: Do you have time at four too?",
+  "{A}: Yes, I have time at four.",
+  "Mr Dvořák: At four we're doing the budget. It's important.",
+  "{A}: All right, Mr Dvořák. What time is it now?",
+  "Mr Dvořák: It's now ten past nine."
+ ],
+ cq:["What time is the meeting?","Where is the meeting?","When is the presentation?","What time is Mr Dvořák at work?"],
+ tf:[
+  "Mr Dvořák is always at work at eight.",
+  "The meeting is in the afternoon.",
+  "The presentation is at two.",
+  "{A} doesn't have time at four."
+ ],
+ w:[
+  "What time is it?",
+  "It's nine o'clock.",
+  "What time is the meeting?",
+  "The meeting is at ten.",
+  "The presentation is at two in the afternoon.",
+  "Do you have time in the afternoon?",
+  "This project is important."
+ ]
+},
+17:{
+ t:"Colours and adjective agreement: modrý, modrá, modré · Jaký? Jaká?",
+ lines:[
+  "Věra: Hello! Welcome to the workshop.",
+  "{A}: Hello! Do you make ceramics here?",
+  "Věra: Yes, I make ceramics every Saturday.",
+  "{A}: And what are we making today?",
+  "Věra: Today we're making a bowl or a vase.",
+  "{A}: Do we make the bowl first and then the vase?",
+  "Věra: Yes, first we make a bowl out of clay. Then the bowl goes in the kiln.",
+  "{A}: And when do I have the bowl at home?",
+  "Věra: You'll have the bowl at home in two weeks. Which colour would you like?",
+  "{A}: I want blue. And you?",
+  "Věra: I like green and yellow.",
+  "{A}: What is that vase like?",
+  "Věra: That vase is white and red.",
+  "{A}: And what is that mug like?",
+  "Věra: That mug is black. It's for you!",
+  "{A}: That mug is for me? Thank you!"
+ ],
+ cq:[
+  "When does Věra make ceramics?",
+  "When will {A} have the bowl at home?",
+  "Which colour does {A} want?",
+  "What is that vase like?"
+ ],
+ tf:["Věra makes ceramics every Sunday.","The bowl then goes in the kiln.","Věra likes blue.","That mug is black."],
+ w:[
+  "Which colour would you like?",
+  "I want blue.",
+  "That bowl is green.",
+  "That vase is white.",
+  "That mug is black.",
+  "First we make a bowl.",
+  "I make ceramics every Saturday."
+ ]
+},
+18:{
+ t:"líbí se mi, nelíbí se mi · starý, moderní, zajímavý",
+ lines:[
+  "Klára: Hi, {A}! This is the National Gallery.",
+  "{A}: Hi, Klára! That's a big building.",
+  "Klára: Yes, the building is old, but the art is modern.",
+  "{A}: How much is a ticket?",
+  "Klára: A ticket is a hundred and fifty crowns.",
+  "{A}: That's expensive! But the ticket is a present for you.",
+  "Klára: Thanks! Here's the exhibition.",
+  "{A}: This picture is abstract and interesting.",
+  "Klára: Do you like this picture?",
+  "{A}: Yes, I like this picture. And you?",
+  "Klára: Yes, I like it. He's my favourite painter.",
+  "{A}: And do you like that sculpture?",
+  "Klára: Yes, that sculpture is modern and beautiful. And you?",
+  "{A}: No, I don't like that sculpture. I like old pictures.",
+  "Klára: All right, old art is for next time.",
+  "{A}: Thank you, Klára! This gallery is interesting."
+ ],
+ cq:[
+  "What is the gallery's building like?",
+  "How much is a ticket?",
+  "Does Klára like the sculpture?",
+  "What does {A} like?"
+ ],
+ tf:[
+  "The gallery's building is modern.",
+  "The ticket is a present for Klára.",
+  "Klára likes the sculpture.",
+  "Klára likes old pictures."
+ ],
+ w:[
+  "Do you like this picture?",
+  "Yes, I like it.",
+  "I don't like that sculpture.",
+  "The building is old.",
+  "This picture is interesting.",
+  "The ticket is a present.",
+  "He's my favourite painter."
+ ]
+},
+19:{
+ t:"Possessives: váš, jeho, její, náš · Máte sourozence?",
+ lines:[
+  "{A}: Tomáš, who's that in the photo?",
+  "Tomáš: That is my family in Ostrava.",
+  "{A}: And who is this?",
+  "Tomáš: That is my mum, my dad and my grandpa.",
+  "{A}: What's your dad's name?",
+  "Tomáš: His name is Karel. Her name is Jana.",
+  "{A}: And do you have brothers or sisters, Tomáš?",
+  "Tomáš: Yes, I have an older sister. And you?",
+  "{A}: I have a brother. He is younger and lives in Toronto.",
+  "Tomáš: Do you have a photo of your brother?",
+  "{A}: Yes, here it is. That's my brother and our grandma.",
+  "Tomáš: Where is your grandma from?",
+  "{A}: Grandma is from Prague. In 1968 she went to Canada.",
+  "Tomáš: My sister has two children, a boy and a girl.",
+  "{A}: That's nice! What are their names?",
+  "Tomáš: The boy is Adam and the girl is Ema.",
+  "{A}: You have a lovely family, Tomáš!"
+ ],
+ cq:[
+  "Where is Tomáš's family?",
+  "What is Tomáš's dad's name?",
+  "Does {A} have brothers or sisters?",
+  "When did grandma go to Canada?"
+ ],
+ tf:[
+  "Tomáš has a younger sister.",
+  "{A} has a brother in Toronto.",
+  "Tomáš's sister has two children.",
+  "Grandma is from Ostrava."
+ ],
+ w:[
+  "Do you have brothers or sisters?",
+  "I have a brother.",
+  "What's your dad's name?",
+  "This is my mum.",
+  "This is our grandma.",
+  "My sister is older.",
+  "His name is Karel."
+ ]
+},
+20:{
+ t:"Kam? jít, jet + do, na · jít and chodit",
+ lines:[
+  "Petr: Good evening! Where are you going on Saturday?",
+  "{A}: On Saturday I'm going to the theatre. And you?",
+  "Petr: I'm going on a trip to the cottage.",
+  "{A}: Are you going to the cottage by bike?",
+  "Petr: Yes, I'm going by bike. First I'm going to the shop.",
+  "{A}: Who are you going on the trip with?",
+  "Petr: I'm going on the trip alone. And who are you going to the theatre with?",
+  "{A}: I'm going to the theatre with Jakub. We're going there together.",
+  "Petr: Do you often go to the theatre or the cinema?",
+  "{A}: I often go to the cinema, sometimes to the theatre.",
+  "Petr: And do you go to concerts too?",
+  "{A}: Yes, I go to concerts. There's a lot of culture in Prague.",
+  "Petr: And what do you do on Sunday?",
+  "{A}: On Sunday I usually go to the library.",
+  "Petr: You go to the library? That's interesting!",
+  "{A}: Yes, and then I go for a walk and home.",
+  "Petr: That's perfect! Have a nice weekend!"
+ ],
+ cq:[
+  "Where is {A} going on Saturday?",
+  "Where is Petr going?",
+  "Who is {A} going to the theatre with?",
+  "Where does {A} go on Sunday?"
+ ],
+ tf:[
+  "Petr is going to the cottage by bike.",
+  "Petr is going on the trip with Jakub.",
+  "{A} often goes to the cinema.",
+  "{A} goes to the gym on Sunday."
+ ],
+ w:[
+  "Where are you going on Saturday?",
+  "I'm going to the theatre.",
+  "Who are you going with?",
+  "We're going together.",
+  "I often go to the cinema.",
+  "I'm going on a trip alone.",
+  "Good evening!"
+ ]
 }
 };
 Object.assign(UI_DIL.en,{
@@ -532,5 +735,10 @@ Kutular:"The boxes",
 "Haftanın günleri":"Days of the week",
 "Hava ve koşu":"Weather and running",
 "Aylar ve mevsimler":"Months and seasons",
-"Náplavka pazarı":"The Náplavka market"
+"Náplavka pazarı":"The Náplavka market",
+"Saat onda toplantı":"A meeting at ten",
+"Seramik atölyesi":"The ceramics workshop",
+Galeride:"At the gallery",
+"Aile fotoğrafları":"Family photos",
+"Hafta sonu planı":"Weekend plans"
 });

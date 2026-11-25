@@ -241,7 +241,7 @@ end
 # kalıplaşmış ifadelerde ("Dobrý den!", "Děkuji!", "Těší mě.", "A vy?"); seslenilen ad (Jakube, Terezo) kalıba eklenebilir.
 KISA_SERBEST = ['děkuji', 'prosím', 'ahoj', 'promiňte', 'vítejte', 'pozor', 'pšt', 'pojď', 'moment', 'ano',
                 'dobrý den', 'dobré ráno', 'dobrý večer', 'dobrou noc', 'na shledanou', 'těší mě', 'a vy', 'a ty',
-                'děkuji moc', 'moc děkuji', 'promiňte nerozumím', 'a tobě', 'opravdu', 'platit prosím'].freeze
+                'děkuji moc', 'moc děkuji', 'promiňte nerozumím', 'a tobě', 'opravdu', 'platit prosím', 'hezký víkend'].freeze
 kisa_mi = lambda do |cu|
   ws = cu.scan(/\p{L}+/)
   next false if ws.size >= 3
@@ -289,7 +289,8 @@ end
 # ---------------------------------------------------------------- hitap
 # ty yalnızca Jakub (J) ve Klára (K) ile; herkesle vy. Konuşan Jakub ya da Klára ise "vy" biçimleri, değilse "ty"
 # biçimleri aranır (Oku metni).
-SAMIMI_IZ = /(?<!\p{L})(ty|tě|tebe|tobě|tvůj|tvoje|tvoji|ahoj|jsi|\p{L}+š)(?!\p{L})/i
+# váš ve náš -š ile bitse de samimi biçim değil
+SAMIMI_IZ = /(?<!\p{L})(ty|tě|tebe|tobě|tvůj|tvoje|tvoji|ahoj|jsi|(?!(?:vá|ná)š(?!\p{L}))\p{L}+š)(?!\p{L})/i
 RESMI_IZ = /(?<!\p{L})(vy|vás|vám|váš|vaše|\p{L}+te)(?!\p{L})/i
 ls.each do |l|
   diger = l['reading'].map { |x| x['speaker'] }.uniq - ['S']
