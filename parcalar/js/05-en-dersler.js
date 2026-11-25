@@ -640,7 +640,7 @@ CEVIRI.en.L={
   "Tomáš: That is my family in Ostrava.",
   "{A}: And who is this?",
   "Tomáš: That is my mum, my dad and my grandpa.",
-  "{A}: What's your dad's name?",
+  "{A}: What are your dad's and mum's names?",
   "Tomáš: His name is Karel. Her name is Jana.",
   "{A}: And do you have brothers or sisters, Tomáš?",
   "Tomáš: Yes, I have an older sister. And you?",

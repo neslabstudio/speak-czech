@@ -903,7 +903,7 @@ const L = [
   ["Tomáš: To je moje rodina v Ostravě.","Tomáš: Bu benim ailem, Ostrava'da."],
   ["{A}: A kdo je tohle?","{A}: Peki bu kim?"],
   ["Tomáš: To je moje máma, můj táta a děda.","Tomáš: Bu annem, babam ve dedem."],
-  ["{A}: Jak se jmenuje váš táta?","{A}: Babanızın adı ne?"],
+  ["{A}: Jak se jmenují váš táta a vaše máma?","{A}: Babanızın ve annenizin adı ne?"],
   ["Tomáš: Jeho jméno je Karel. Její jméno je Jana.","Tomáš: Onun adı Karel. Annemin adı da Jana."],
   ["{A}: A máte sourozence, Tomáši?","{A}: Peki kardeşiniz var mı, Tomáš?"],
   ["Tomáš: Ano, mám starší sestru. A vy?","Tomáš: Evet, bir ablam var. Ya siz?"],
