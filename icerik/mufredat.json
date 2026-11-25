@@ -1,6 +1,6 @@
 {
  "name": "Çekçe Pratik – müfredat",
- "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–10. dersler)",
+ "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–15. dersler)",
  "format": [
   "Her ders: reading (iki kişilik okuma), words, listening (tek kişinin anlattığı dinleme), writing, questions. Metinler cs (Çekçe), tr (Türkçe), en (İngilizce).",
   "{A} = ana karakterin adı. {A5} = Çekçe seslenme hâli (Terezo / Martine). {A'in}, {A'i}, {A'e}, {A'le}, {A'den}, {A'lerin} = Türkçe ekli ad (Tereza'nın / Martin'in…).",
@@ -7264,6 +7264,3680 @@
        "Má trénink s činkami.",
        "Cvičí jógu.",
        "Je doma."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 11,
+   "title": {
+    "cs": "Máš hlad?",
+    "tr": "Akşam yemeği",
+    "en": "Dinner"
+   },
+   "topic": {
+    "tr": "Olumsuzluk: nejím, není · mám rád, mám ráda",
+    "en": "Negation: nejím, není · mám rád, mám ráda"
+   },
+   "place": {
+    "tr": "Vinohrady'deki daire, mutfak · akşam",
+    "en": "The flat in Vinohrady, the kitchen · evening"
+   },
+   "scene": {
+    "tr": "Jakub akşam yemeği pişiriyor. Klára da evde; kedi Micka masanın yanında bekliyor.",
+    "en": "Jakub is cooking dinner. Klára is at home too, and Micka the cat is waiting by the table."
+   },
+   "note": {
+    "tr": "Olumsuz için fiilin başına ne- eklersin: jím → nejím. \"Severim\" erkek için mám rád, kadın için mám ráda.",
+    "en": "For the negative, put ne- before the verb: jím → nejím. \"I like\" is mám rád for a man, mám ráda for a woman."
+   },
+   "speak": [
+    {
+     "cs": "jíst",
+     "tr": "yemek (fiil)",
+     "en": "to eat"
+    },
+    {
+     "cs": "pít",
+     "tr": "içmek",
+     "en": "to drink"
+    },
+    {
+     "cs": "mám hlad",
+     "tr": "açım",
+     "en": "I'm hungry"
+    },
+    {
+     "cs": "maso",
+     "tr": "et",
+     "en": "meat"
+    },
+    {
+     "cs": "klobása",
+     "tr": "sucuk, sosis",
+     "en": "sausage"
+    },
+    {
+     "cs": "{vegetariánka|vegetarián}",
+     "tr": "vejetaryen",
+     "en": "vegetarian"
+    },
+    {
+     "cs": "vařit",
+     "tr": "yemek pişirmek",
+     "en": "to cook"
+    },
+    {
+     "cs": "knedlík",
+     "tr": "knedlik (Çek ekmek köftesi)",
+     "en": "dumpling"
+    },
+    {
+     "cs": "svíčková",
+     "tr": "svíčková (kremalı soslu dana eti)",
+     "en": "svíčková (beef in cream sauce)"
+    },
+    {
+     "cs": "smetana",
+     "tr": "krema, kaymak",
+     "en": "cream"
+    },
+    {
+     "cs": "mrkev",
+     "tr": "havuç",
+     "en": "carrot"
+    },
+    {
+     "cs": "cibule",
+     "tr": "soğan",
+     "en": "onion"
+    },
+    {
+     "cs": "hodně",
+     "tr": "çok",
+     "en": "a lot"
+    },
+    {
+     "cs": "{mám ráda|mám rád}",
+     "tr": "severim, hoşlanırım",
+     "en": "I like"
+    },
+    {
+     "cs": "to není pravda",
+     "tr": "bu doğru değil",
+     "en": "that's not true"
+    },
+    {
+     "cs": "kočka",
+     "tr": "kedi",
+     "en": "cat"
+    },
+    {
+     "cs": "dobrou noc",
+     "tr": "iyi geceler",
+     "en": "good night"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "S",
+     "cs": "Ahoj, Jakube! Co to vaříš?",
+     "tr": "Selam Jakub! Ne pişiriyorsun?",
+     "en": "Hi, Jakub! What are you cooking?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Vařím svíčkovou s knedlíkem. Máš hlad, {A5}?",
+     "tr": "Knedlikli svíčková pişiriyorum. Aç mısın, {A}?",
+     "en": "I'm cooking svíčková with dumplings. Are you hungry, {A}?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, mám hlad. Co je svíčková?",
+     "tr": "Evet, açım. Svíčková ne?",
+     "en": "Yes, I'm hungry. What is svíčková?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Je to maso se smetanou, mrkví a cibulí.",
+     "tr": "Kremalı, havuçlu ve soğanlı et.",
+     "en": "It's meat with cream, carrot and onion."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kláro, ty jíš maso?",
+     "tr": "Klára, sen et yer misin?",
+     "en": "Klára, do you eat meat?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ne, já nejím maso, jsem vegetariánka. A ty?",
+     "tr": "Hayır, et yemem, vejetaryenim. Ya sen?",
+     "en": "No, I don't eat meat, I'm a vegetarian. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já jím maso. Mám {ráda|rád} klobásy.",
+     "tr": "Ben et yerim. Sucuk severim.",
+     "en": "I eat meat. I like sausages."
+    },
+    {
+     "speaker": "K",
+     "cs": "Já mám ráda knedlíky. Knedlík není maso!",
+     "tr": "Ben knedlik severim. Knedlik et değil!",
+     "en": "I like dumplings. A dumpling isn't meat!"
+    },
+    {
+     "speaker": "J",
+     "cs": "Tady je knedlík se smetanou, Kláro.",
+     "tr": "İşte kremalı knedlik, Klára.",
+     "en": "Here is a dumpling with cream sauce, Klára."
+    },
+    {
+     "speaker": "K",
+     "cs": "Děkuji! Jakub vaří hodně a dobře.",
+     "tr": "Teşekkürler! Jakub çok yemek yapar, hem de iyi yapar.",
+     "en": "Thanks! Jakub cooks a lot, and he cooks well."
+    },
+    {
+     "speaker": "J",
+     "cs": "To není pravda! Vařím jenom svíčkovou.",
+     "tr": "Bu doğru değil! Ben sadece svíčková pişiririm.",
+     "en": "That's not true! I only cook svíčková."
+    },
+    {
+     "speaker": "S",
+     "cs": "A co piješ, Jakube?",
+     "tr": "Peki ne içiyorsun, Jakub?",
+     "en": "And what are you drinking, Jakub?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Já piji vodu. A ty?",
+     "tr": "Ben su içiyorum. Ya sen?",
+     "en": "I'm drinking water. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já piji čaj s mlékem.",
+     "tr": "Ben sütlü çay içiyorum.",
+     "en": "I'm drinking tea with milk."
+    },
+    {
+     "speaker": "K",
+     "cs": "Micka má taky hlad!",
+     "tr": "Micka da aç!",
+     "en": "Micka is hungry too!"
+    },
+    {
+     "speaker": "J",
+     "cs": "Micka je kočka, nejí knedlíky.",
+     "tr": "Micka bir kedi, knedlik yemez.",
+     "en": "Micka is a cat; she doesn't eat dumplings."
+    },
+    {
+     "speaker": "S",
+     "cs": "Svíčková je dobrá. Děkuji a dobrou noc!",
+     "tr": "Svíčková güzel. Teşekkürler, iyi geceler!",
+     "en": "The svíčková is good. Thanks, and good night!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "jíst",
+     "tr": "yemek (fiil)",
+     "en": "to eat"
+    },
+    {
+     "cs": "pít",
+     "tr": "içmek",
+     "en": "to drink"
+    },
+    {
+     "cs": "mít hlad",
+     "tr": "aç olmak",
+     "en": "to be hungry"
+    },
+    {
+     "cs": "maso",
+     "tr": "et",
+     "en": "meat"
+    },
+    {
+     "cs": "klobása",
+     "tr": "sucuk, sosis",
+     "en": "sausage"
+    },
+    {
+     "cs": "vegetarián / vegetariánka",
+     "tr": "vejetaryen",
+     "en": "vegetarian"
+    },
+    {
+     "cs": "vařit",
+     "tr": "yemek pişirmek",
+     "en": "to cook"
+    },
+    {
+     "cs": "knedlík",
+     "tr": "knedlik (Çek ekmek köftesi)",
+     "en": "dumpling"
+    },
+    {
+     "cs": "svíčková",
+     "tr": "svíčková (kremalı soslu dana eti)",
+     "en": "svíčková (beef in cream sauce)"
+    },
+    {
+     "cs": "smetana",
+     "tr": "krema, kaymak",
+     "en": "cream"
+    },
+    {
+     "cs": "mrkev",
+     "tr": "havuç",
+     "en": "carrot"
+    },
+    {
+     "cs": "cibule",
+     "tr": "soğan",
+     "en": "onion"
+    },
+    {
+     "cs": "hodně",
+     "tr": "çok",
+     "en": "a lot"
+    },
+    {
+     "cs": "mít rád / ráda",
+     "tr": "sevmek, hoşlanmak",
+     "en": "to like"
+    },
+    {
+     "cs": "to není pravda",
+     "tr": "bu doğru değil",
+     "en": "that's not true"
+    },
+    {
+     "cs": "kočka",
+     "tr": "kedi",
+     "en": "cat"
+    },
+    {
+     "cs": "dobrou noc",
+     "tr": "iyi geceler",
+     "en": "good night"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Co vaří Jakub?",
+     "tr": "Jakub ne pişiriyor?",
+     "en": "What is Jakub cooking?",
+     "answers": [
+      "Jakub vaří svíčkovou s knedlíkem.",
+      "Vaří svíčkovou s knedlíkem.",
+      "Vaří svíčkovou."
+     ]
+    },
+    {
+     "cs": "Jí Klára maso?",
+     "tr": "Klára et yer mi?",
+     "en": "Does Klára eat meat?",
+     "answers": [
+      "Ne, Klára nejí maso.",
+      "Ne, nejí maso.",
+      "Klára nejí maso."
+     ]
+    },
+    {
+     "cs": "Co má Klára ráda?",
+     "tr": "Klára neyi sever?",
+     "en": "What does Klára like?",
+     "answers": [
+      "Klára má ráda knedlíky.",
+      "Má ráda knedlíky.",
+      "Knedlíky."
+     ]
+    },
+    {
+     "cs": "Co pije Jakub?",
+     "tr": "Jakub ne içiyor?",
+     "en": "What is Jakub drinking?",
+     "answers": [
+      "Jakub pije vodu.",
+      "Pije vodu.",
+      "Vodu."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Svíčková je maso se smetanou.",
+     "tr": "Svíčková kremalı et.",
+     "en": "Svíčková is meat with cream sauce.",
+     "answer": true
+    },
+    {
+     "cs": "Klára je vegetariánka.",
+     "tr": "Klára vejetaryen.",
+     "en": "Klára is a vegetarian.",
+     "answer": true
+    },
+    {
+     "cs": "Jakub pije čaj s mlékem.",
+     "tr": "Jakub sütlü çay içiyor.",
+     "en": "Jakub is drinking tea with milk.",
+     "answer": false
+    },
+    {
+     "cs": "Micka jí knedlíky.",
+     "tr": "Micka knedlik yiyor.",
+     "en": "Micka eats dumplings.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Olumsuzluk: nejím, není · mám rád, mám ráda",
+     "what": "Olumsuz için fiilin başına ne- eklersin ve bitişik yazarsın: jím → nejím, piji → nepiji. být istisna: je → není. Bir şeyi sevdiğini mám rád (erkek) ya da mám ráda (kadın) ile söylersin.",
+     "rows": [
+      [
+       "jím → nejím",
+       "ne- + fiil",
+       "yiyorum → yemiyorum"
+      ],
+      [
+       "piji → nepiji",
+       "ne- + fiil",
+       "içiyorum → içmiyorum"
+      ],
+      [
+       "mám → nemám",
+       "ne- + fiil",
+       "var (bende) → yok"
+      ],
+      [
+       "je → není",
+       "být: istisna",
+       "-dir → değil"
+      ],
+      [
+       "mám rád · mám ráda",
+       "erkek · kadın",
+       "severim"
+      ],
+      [
+       "máš rád? · má ráda",
+       "ty · ona",
+       "sever misin? · sever"
+      ]
+     ],
+     "cmp": "Türkçede olumsuzluk fiilin içine girer (yemiyorum). Çekçede fiilin başına ne- gelir: nejím.",
+     "tips": [
+      "ne- fiile bitişik yazılır: nejím, nevařím, nepiji.",
+      "být istisna: je → není, jsem → nejsem.",
+      "rád / ráda konuşanın cinsine göre: Klára má ráda knedlíky. Jakub má rád svíčkovou."
+     ],
+     "err": "\"Já ne jím maso\" demek. ne- fiile bitişik: Já nejím maso.",
+     "ex": [
+      [
+       "Jíš maso? – Ne, nejím maso.",
+       "Et yer misin? – Hayır, et yemem."
+      ],
+      [
+       "Mám ráda knedlíky.",
+       "Knedlik severim."
+      ],
+      [
+       "Knedlík není maso.",
+       "Knedlik et değil."
+      ]
+     ],
+     "more": [
+      {
+       "h": "mám hlad",
+       "p": "Türkçede \"açım\", Çekçede \"açlığım var\": mám hlad. Olumsuzu: nemám hlad.",
+       "ex": [
+        [
+         "Máš hlad? – Ano, mám hlad.",
+         "Aç mısın? – Evet, açım."
+        ],
+        [
+         "Micka má taky hlad.",
+         "Micka da aç."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Et yemem.\" hangisi?",
+       [
+        "Nejím maso.",
+        "Ne jím maso.",
+        "Jím ne maso."
+       ]
+      ],
+      [
+       "Bir kadın \"Knedlik severim.\" nasıl der?",
+       [
+        "Mám ráda knedlíky.",
+        "Mám rád knedlíky.",
+        "Jsem ráda knedlíky."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Negation: nejím, není · mám rád, mám ráda",
+     "what": "For the negative, put ne- in front of the verb and write it as one word: jím → nejím, piji → nepiji. být is the exception: je → není. To say you like something: mám rád (man) or mám ráda (woman).",
+     "rows": [
+      [
+       "jím → nejím",
+       "ne- + verb",
+       "I eat → I don't eat"
+      ],
+      [
+       "piji → nepiji",
+       "ne- + verb",
+       "I drink → I don't drink"
+      ],
+      [
+       "mám → nemám",
+       "ne- + verb",
+       "I have → I don't have"
+      ],
+      [
+       "je → není",
+       "být: exception",
+       "is → isn't"
+      ],
+      [
+       "mám rád · mám ráda",
+       "man · woman",
+       "I like"
+      ],
+      [
+       "máš rád? · má ráda",
+       "ty · ona",
+       "do you like? · she likes"
+      ]
+     ],
+     "cmp": "English adds \"don't\". Czech just puts ne- in front of the verb: nejím.",
+     "tips": [
+      "ne- is written together with the verb: nejím, nevařím, nepiji.",
+      "být is the exception: je → není, jsem → nejsem.",
+      "rád / ráda follows the speaker: Klára má ráda knedlíky. Jakub má rád svíčkovou."
+     ],
+     "err": "Saying \"Já ne jím maso\". ne- joins the verb: Já nejím maso.",
+     "ex": [
+      [
+       "Jíš maso? – Ne, nejím maso.",
+       "Do you eat meat? – No, I don't."
+      ],
+      [
+       "Mám ráda knedlíky.",
+       "I like dumplings."
+      ],
+      [
+       "Knedlík není maso.",
+       "A dumpling isn't meat."
+      ]
+     ],
+     "more": [
+      {
+       "h": "mám hlad",
+       "p": "Czech says \"I have hunger\": mám hlad. The negative: nemám hlad.",
+       "ex": [
+        [
+         "Máš hlad? – Ano, mám hlad.",
+         "Are you hungry? – Yes, I'm hungry."
+        ],
+        [
+         "Micka má taky hlad.",
+         "Micka is hungry too."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"I don't eat meat.\"?",
+       [
+        "Nejím maso.",
+        "Ne jím maso.",
+        "Jím ne maso."
+       ]
+      ],
+      [
+       "How does a woman say \"I like dumplings.\"?",
+       [
+        "Mám ráda knedlíky.",
+        "Mám rád knedlíky.",
+        "Jsem ráda knedlíky."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Açım.",
+     "en": "I'm hungry.",
+     "cs": "Mám hlad.",
+     "answers": [
+      "Mám hlad."
+     ]
+    },
+    {
+     "tr": "Et yemem.",
+     "en": "I don't eat meat.",
+     "cs": "Nejím maso.",
+     "answers": [
+      "Nejím maso.",
+      "Já nejím maso."
+     ]
+    },
+    {
+     "tr": "Ne pişiriyorsun?",
+     "en": "What are you cooking?",
+     "cs": "Co vaříš?",
+     "answers": [
+      "Co vaříš?",
+      "Co to vaříš?"
+     ]
+    },
+    {
+     "tr": "Su içiyorum.",
+     "en": "I'm drinking water.",
+     "cs": "Piji vodu.",
+     "answers": [
+      "Piji vodu.",
+      "Já piji vodu.",
+      "Piju vodu."
+     ]
+    },
+    {
+     "tr": "Knedlik severim.",
+     "en": "I like dumplings.",
+     "cs": "Mám {ráda|rád} knedlíky.",
+     "answers": [
+      "Mám {ráda|rád} knedlíky."
+     ]
+    },
+    {
+     "tr": "Bu doğru değil!",
+     "en": "That's not true!",
+     "cs": "To není pravda!",
+     "answers": [
+      "To není pravda!"
+     ]
+    },
+    {
+     "tr": "İyi geceler!",
+     "en": "Good night!",
+     "cs": "Dobrou noc!",
+     "answers": [
+      "Dobrou noc!"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Rád vařím",
+     "tr": "Yemek yapmayı severim",
+     "en": "I like cooking"
+    },
+    "scene": {
+     "tr": "Jakub mutfağını, Klára'yı ve kedisi Micka'yı anlatıyor.",
+     "en": "Jakub talks about his cooking, Klára and his cat Micka."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "J",
+      "cs": "Večer často vařím. Mám rád svíčkovou.",
+      "tr": "Akşamları sık sık yemek yaparım. Svíčková severim.",
+      "en": "I often cook in the evening. I like svíčková."
+     },
+     {
+      "speaker": "J",
+      "cs": "Svíčková je maso se smetanou a knedlíkem.",
+      "tr": "Svíčková kremalı ve knedlikli et.",
+      "en": "Svíčková is meat with cream sauce and dumplings."
+     },
+     {
+      "speaker": "J",
+      "cs": "Moje sestra Klára nejí maso.",
+      "tr": "Kız kardeşim Klára et yemez.",
+      "en": "My sister Klára doesn't eat meat."
+     },
+     {
+      "speaker": "J",
+      "cs": "Klára je vegetariánka, ale má ráda knedlíky.",
+      "tr": "Klára vejetaryen ama knedlik sever.",
+      "en": "Klára is a vegetarian, but she likes dumplings."
+     },
+     {
+      "speaker": "J",
+      "cs": "Moje kočka Micka jí jenom maso.",
+      "tr": "Kedim Micka sadece et yer.",
+      "en": "My cat Micka only eats meat."
+     },
+     {
+      "speaker": "J",
+      "cs": "Já piji vodu a Klára pije čaj.",
+      "tr": "Ben su içerim, Klára çay içer.",
+      "en": "I drink water and Klára drinks tea."
+     }
+    ],
+    "words": [
+     {
+      "cs": "vařit",
+      "tr": "yemek pişirmek",
+      "en": "to cook"
+     },
+     {
+      "cs": "svíčková",
+      "tr": "svíčková",
+      "en": "svíčková"
+     },
+     {
+      "cs": "maso",
+      "tr": "et",
+      "en": "meat"
+     },
+     {
+      "cs": "knedlík",
+      "tr": "knedlik",
+      "en": "dumpling"
+     },
+     {
+      "cs": "vegetarián / vegetariánka",
+      "tr": "vejetaryen",
+      "en": "vegetarian"
+     },
+     {
+      "cs": "kočka",
+      "tr": "kedi",
+      "en": "cat"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Jakub neyi sever?",
+      "en": "What does Jakub like?",
+      "options": [
+       "Svíčkovou.",
+       "Klobásy.",
+       "Mrkev."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Micka ne yer?",
+      "en": "What does Micka eat?",
+      "options": [
+       "Jenom maso.",
+       "Knedlíky.",
+       "Sýr."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Klára ne içer?",
+      "en": "What does Klára drink?",
+      "options": [
+       "Čaj.",
+       "Vodu.",
+       "Kávu."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 12,
+   "title": {
+    "cs": "Co děláte v pondělí?",
+    "tr": "Haftanın günleri",
+    "en": "Days of the week"
+   },
+   "topic": {
+    "tr": "v pondělí, ve středu, o víkendu · dnes, zítra, včera",
+    "en": "v pondělí, ve středu, o víkendu · dnes, zítra, včera"
+   },
+   "place": {
+    "tr": "Vinohrady'deki apartmanın merdiveni · cumartesi sabahı",
+    "en": "The stairs of the building in Vinohrady · Saturday morning"
+   },
+   "scene": {
+    "tr": "{A} merdivende alt kat komşusu Nováková Hanım'la karşılaşıyor. Nováková Hanım günleri biraz karıştırıyor.",
+    "en": "{A} meets {her|his} downstairs neighbour, paní Nováková, on the stairs. She is a little mixed up about the days."
+   },
+   "note": {
+    "tr": "Günle \"-de\": v pondělí, ve středu, v sobotu. Hafta sonu: o víkendu.",
+    "en": "On a day: v pondělí, ve středu, v sobotu. At the weekend: o víkendu."
+   },
+   "speak": [
+    {
+     "cs": "pondělí",
+     "tr": "pazartesi",
+     "en": "Monday"
+    },
+    {
+     "cs": "úterý",
+     "tr": "salı",
+     "en": "Tuesday"
+    },
+    {
+     "cs": "středa",
+     "tr": "çarşamba",
+     "en": "Wednesday"
+    },
+    {
+     "cs": "čtvrtek",
+     "tr": "perşembe",
+     "en": "Thursday"
+    },
+    {
+     "cs": "pátek",
+     "tr": "cuma",
+     "en": "Friday"
+    },
+    {
+     "cs": "sobota",
+     "tr": "cumartesi",
+     "en": "Saturday"
+    },
+    {
+     "cs": "neděle",
+     "tr": "pazar",
+     "en": "Sunday"
+    },
+    {
+     "cs": "o víkendu",
+     "tr": "hafta sonu",
+     "en": "at the weekend"
+    },
+    {
+     "cs": "týden",
+     "tr": "hafta",
+     "en": "week"
+    },
+    {
+     "cs": "příští",
+     "tr": "gelecek, önümüzdeki",
+     "en": "next"
+    },
+    {
+     "cs": "dnes, zítra",
+     "tr": "bugün, yarın",
+     "en": "today, tomorrow"
+    },
+    {
+     "cs": "včera",
+     "tr": "dün",
+     "en": "yesterday"
+    },
+    {
+     "cs": "kdy?",
+     "tr": "ne zaman?",
+     "en": "when?"
+    },
+    {
+     "cs": "obvykle",
+     "tr": "genelde",
+     "en": "usually"
+    },
+    {
+     "cs": "vždycky",
+     "tr": "her zaman",
+     "en": "always"
+    },
+    {
+     "cs": "někdy",
+     "tr": "bazen",
+     "en": "sometimes"
+    },
+    {
+     "cs": "nikdy",
+     "tr": "asla, hiç",
+     "en": "never"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "N",
+     "cs": "Dobrý den! Je dnes pátek?",
+     "tr": "Günaydın! Bugün cuma mı?",
+     "en": "Good morning! Is it Friday today?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobrý den, paní Nováková! Ne, pátek byl včera.",
+     "tr": "Günaydın Nováková Hanım! Hayır, cuma dündü.",
+     "en": "Good morning, Mrs Nováková! No, Friday was yesterday."
+    },
+    {
+     "speaker": "N",
+     "cs": "Dnes je sobota? A zítra je neděle!",
+     "tr": "Bugün cumartesi mi? Yarın da pazar!",
+     "en": "Today is Saturday? And tomorrow is Sunday!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, dnes je sobota.",
+     "tr": "Evet, bugün cumartesi.",
+     "en": "Yes, today is Saturday."
+    },
+    {
+     "speaker": "N",
+     "cs": "Kdy jste obvykle doma?",
+     "tr": "Genelde ne zaman evdesiniz?",
+     "en": "When are you usually at home?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Obvykle jsem doma o víkendu. A vy?",
+     "tr": "Genelde hafta sonu evdeyim. Ya siz?",
+     "en": "I'm usually at home at the weekend. And you?"
+    },
+    {
+     "speaker": "N",
+     "cs": "Já jsem obvykle doma. A kdy pracujete?",
+     "tr": "Ben genelde evdeyim. Peki siz ne zaman çalışıyorsunuz?",
+     "en": "I'm usually at home. And when do you work?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Pracuji v pondělí, v úterý a ve středu.",
+     "tr": "Pazartesi, salı ve çarşamba çalışıyorum.",
+     "en": "I work on Monday, Tuesday and Wednesday."
+    },
+    {
+     "speaker": "N",
+     "cs": "A ve čtvrtek a v pátek nepracujete?",
+     "tr": "Peki perşembe ve cuma çalışmıyor musunuz?",
+     "en": "And on Thursday and Friday you don't work?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ve čtvrtek a v pátek pracuji doma. Někdy pracuji taky v sobotu.",
+     "tr": "Perşembe ve cuma evden çalışıyorum. Bazen cumartesi de çalışıyorum.",
+     "en": "On Thursday and Friday I work at home. Sometimes I work on Saturday too."
+    },
+    {
+     "speaker": "N",
+     "cs": "A v neděli taky pracujete?",
+     "tr": "Peki pazar günü de çalışıyor musunuz?",
+     "en": "And do you work on Sunday too?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ne, v neděli nikdy nepracuji. A co děláte vy?",
+     "tr": "Hayır, pazar günü asla çalışmam. Peki siz ne yapıyorsunuz?",
+     "en": "No, I never work on Sunday. And what do you do?"
+    },
+    {
+     "speaker": "N",
+     "cs": "V pondělí a ve středu vždycky kreslím.",
+     "tr": "Pazartesi ve çarşamba hep resim yaparım.",
+     "en": "On Monday and Wednesday I always draw."
+    },
+    {
+     "speaker": "S",
+     "cs": "Opravdu? Vy kreslíte obrazy?",
+     "tr": "Gerçekten mi? Resim mi yapıyorsunuz?",
+     "en": "Really? You draw pictures?"
+    },
+    {
+     "speaker": "N",
+     "cs": "Ano. Příští týden kreslím Bobíka!",
+     "tr": "Evet. Önümüzdeki hafta Bobík'i çiziyorum!",
+     "en": "Yes. Next week I'm drawing Bobík!"
+    },
+    {
+     "speaker": "S",
+     "cs": "To je hezké! Na shledanou, paní Nováková!",
+     "tr": "Ne güzel! Hoşça kalın, Nováková Hanım!",
+     "en": "That's nice! Goodbye, Mrs Nováková!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "pondělí",
+     "tr": "pazartesi",
+     "en": "Monday"
+    },
+    {
+     "cs": "úterý",
+     "tr": "salı",
+     "en": "Tuesday"
+    },
+    {
+     "cs": "středa",
+     "tr": "çarşamba",
+     "en": "Wednesday"
+    },
+    {
+     "cs": "čtvrtek",
+     "tr": "perşembe",
+     "en": "Thursday"
+    },
+    {
+     "cs": "pátek",
+     "tr": "cuma",
+     "en": "Friday"
+    },
+    {
+     "cs": "sobota",
+     "tr": "cumartesi",
+     "en": "Saturday"
+    },
+    {
+     "cs": "neděle",
+     "tr": "pazar",
+     "en": "Sunday"
+    },
+    {
+     "cs": "o víkendu",
+     "tr": "hafta sonu",
+     "en": "at the weekend"
+    },
+    {
+     "cs": "týden",
+     "tr": "hafta",
+     "en": "week"
+    },
+    {
+     "cs": "příští",
+     "tr": "gelecek, önümüzdeki",
+     "en": "next"
+    },
+    {
+     "cs": "dnes, zítra",
+     "tr": "bugün, yarın",
+     "en": "today, tomorrow"
+    },
+    {
+     "cs": "včera",
+     "tr": "dün",
+     "en": "yesterday"
+    },
+    {
+     "cs": "kdy?",
+     "tr": "ne zaman?",
+     "en": "when?"
+    },
+    {
+     "cs": "obvykle",
+     "tr": "genelde",
+     "en": "usually"
+    },
+    {
+     "cs": "vždycky",
+     "tr": "her zaman",
+     "en": "always"
+    },
+    {
+     "cs": "někdy",
+     "tr": "bazen",
+     "en": "sometimes"
+    },
+    {
+     "cs": "nikdy",
+     "tr": "asla, hiç",
+     "en": "never"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Je dnes pátek?",
+     "tr": "Bugün cuma mı?",
+     "en": "Is it Friday today?",
+     "answers": [
+      "Ne, dnes je sobota.",
+      "Dnes je sobota.",
+      "Ne, pátek byl včera."
+     ]
+    },
+    {
+     "cs": "Kdy je {A} obvykle doma?",
+     "tr": "{A} genelde ne zaman evde?",
+     "en": "When is {A} usually at home?",
+     "answers": [
+      "{A} je obvykle doma o víkendu.",
+      "Obvykle je doma o víkendu.",
+      "O víkendu."
+     ]
+    },
+    {
+     "cs": "Kdy pracuje {A} doma?",
+     "tr": "{A} ne zaman evden çalışıyor?",
+     "en": "When does {A} work at home?",
+     "answers": [
+      "{A} pracuje doma ve čtvrtek a v pátek.",
+      "Pracuje doma ve čtvrtek a v pátek.",
+      "Ve čtvrtek a v pátek."
+     ]
+    },
+    {
+     "cs": "Co dělá paní Nováková v pondělí a ve středu?",
+     "tr": "Nováková Hanım pazartesi ve çarşamba ne yapıyor?",
+     "en": "What does Mrs Nováková do on Monday and Wednesday?",
+     "answers": [
+      "Paní Nováková v pondělí a ve středu kreslí.",
+      "V pondělí a ve středu kreslí.",
+      "Kreslí."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Dnes je pátek.",
+     "tr": "Bugün cuma.",
+     "en": "Today is Friday.",
+     "answer": false
+    },
+    {
+     "cs": "{A} v neděli nikdy nepracuje.",
+     "tr": "{A} pazar günü asla çalışmaz.",
+     "en": "{A} never works on Sunday.",
+     "answer": true
+    },
+    {
+     "cs": "Paní Nováková kreslí v pondělí a ve středu.",
+     "tr": "Nováková Hanım pazartesi ve çarşamba resim yapıyor.",
+     "en": "Mrs Nováková draws on Monday and Wednesday.",
+     "answer": true
+    },
+    {
+     "cs": "Příští týden kreslí paní Nováková kočku.",
+     "tr": "Nováková Hanım önümüzdeki hafta bir kedi çiziyor.",
+     "en": "Next week Mrs Nováková is drawing a cat.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "v pondělí, ve středu, o víkendu · dnes, zítra, včera",
+     "what": "Günle \"-de\" için v + gün dersin: v pondělí, v úterý. Bazı günlerde v yerine ve gelir: ve středu, ve čtvrtek. -a ve -e ile biten günler değişir: středa → ve středu, sobota → v sobotu, neděle → v neděli. Hafta sonu: o víkendu.",
+     "rows": [
+      [
+       "v pondělí · v úterý",
+       "pondělí, úterý",
+       "pazartesi · salı günü"
+      ],
+      [
+       "ve středu",
+       "středa → středu",
+       "çarşamba günü"
+      ],
+      [
+       "ve čtvrtek · v pátek",
+       "čtvrtek, pátek",
+       "perşembe · cuma günü"
+      ],
+      [
+       "v sobotu · v neděli",
+       "sobota → sobotu · neděle → neděli",
+       "cumartesi · pazar günü"
+      ],
+      [
+       "o víkendu",
+       "víkend → víkendu",
+       "hafta sonu"
+      ],
+      [
+       "vždycky · obvykle · někdy · nikdy",
+       "ne sıklıkla?",
+       "her zaman · genelde · bazen · asla"
+      ]
+     ],
+     "cmp": "Türkçede \"pazartesi günü\" ya da \"pazartesileri\" dersin; Çekçede ikisi de v pondělí.",
+     "tips": [
+      "Söylemesi zor olunca v yerine ve gelir: ve středu, ve čtvrtek.",
+      "-a ile biten günler değişir: středa → ve středu, sobota → v sobotu.",
+      "nikdy ile fiil olumsuz olur: V neděli nikdy nepracuji."
+     ],
+     "err": "\"v středa\" demek. Doğrusu: ve středu.",
+     "ex": [
+      [
+       "Kdy pracujete? – Pracuji v pondělí.",
+       "Ne zaman çalışıyorsunuz? – Pazartesi çalışıyorum."
+      ],
+      [
+       "Dnes je sobota a zítra je neděle.",
+       "Bugün cumartesi, yarın pazar."
+      ],
+      [
+       "V neděli nikdy nepracuji.",
+       "Pazar günü asla çalışmam."
+      ]
+     ],
+     "more": [
+      {
+       "h": "Pátek byl včera.",
+       "p": "Dün için geçmiş zaman gerekir: byl (eril), byla (dişil), bylo (nötr). Şimdilik kalıp olarak öğren; geçmiş zamanı ileride göreceksin.",
+       "ex": [
+        [
+         "Včera byl pátek.",
+         "Dün cumaydı."
+        ],
+        [
+         "Pátek byl včera.",
+         "Cuma dündü."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Çarşamba günü\" hangisi?",
+       [
+        "ve středu",
+        "v středa",
+        "ve středa"
+       ]
+      ],
+      [
+       "\"Pazar günü asla çalışmam.\" hangisi?",
+       [
+        "V neděli nikdy nepracuji.",
+        "V neděli nikdy pracuji.",
+        "V neděle nikdy nepracuji."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "v pondělí, ve středu, o víkendu · dnes, zítra, včera",
+     "what": "On a day: v + day: v pondělí, v úterý. Before some days v becomes ve: ve středu, ve čtvrtek. Days ending in -a and -e change: středa → ve středu, sobota → v sobotu, neděle → v neděli. At the weekend: o víkendu.",
+     "rows": [
+      [
+       "v pondělí · v úterý",
+       "pondělí, úterý",
+       "on Monday · on Tuesday"
+      ],
+      [
+       "ve středu",
+       "středa → středu",
+       "on Wednesday"
+      ],
+      [
+       "ve čtvrtek · v pátek",
+       "čtvrtek, pátek",
+       "on Thursday · on Friday"
+      ],
+      [
+       "v sobotu · v neděli",
+       "sobota → sobotu · neděle → neděli",
+       "on Saturday · on Sunday"
+      ],
+      [
+       "o víkendu",
+       "víkend → víkendu",
+       "at the weekend"
+      ],
+      [
+       "vždycky · obvykle · někdy · nikdy",
+       "how often?",
+       "always · usually · sometimes · never"
+      ]
+     ],
+     "cmp": "English says \"on Monday\" or \"on Mondays\"; Czech says v pondělí for both.",
+     "tips": [
+      "When it is hard to say, v becomes ve: ve středu, ve čtvrtek.",
+      "Days ending in -a change: středa → ve středu, sobota → v sobotu.",
+      "With nikdy the verb is negative: V neděli nikdy nepracuji."
+     ],
+     "err": "Saying \"v středa\". The right way: ve středu.",
+     "ex": [
+      [
+       "Kdy pracujete? – Pracuji v pondělí.",
+       "When do you work? – I work on Monday."
+      ],
+      [
+       "Dnes je sobota a zítra je neděle.",
+       "Today is Saturday and tomorrow is Sunday."
+      ],
+      [
+       "V neděli nikdy nepracuji.",
+       "I never work on Sunday."
+      ]
+     ],
+     "more": [
+      {
+       "h": "Pátek byl včera.",
+       "p": "For yesterday you need the past tense: byl (masculine), byla (feminine), bylo (neuter). Learn it as a set phrase for now; the past tense comes later.",
+       "ex": [
+        [
+         "Včera byl pátek.",
+         "Yesterday was Friday."
+        ],
+        [
+         "Pátek byl včera.",
+         "Friday was yesterday."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"on Wednesday\"?",
+       [
+        "ve středu",
+        "v středa",
+        "ve středa"
+       ]
+      ],
+      [
+       "Which one is \"I never work on Sunday.\"?",
+       [
+        "V neděli nikdy nepracuji.",
+        "V neděli nikdy pracuji.",
+        "V neděle nikdy nepracuji."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Bugün cumartesi.",
+     "en": "Today is Saturday.",
+     "cs": "Dnes je sobota.",
+     "answers": [
+      "Dnes je sobota."
+     ]
+    },
+    {
+     "tr": "Yarın pazar.",
+     "en": "Tomorrow is Sunday.",
+     "cs": "Zítra je neděle.",
+     "answers": [
+      "Zítra je neděle."
+     ]
+    },
+    {
+     "tr": "Pazartesi çalışıyorum.",
+     "en": "I work on Monday.",
+     "cs": "V pondělí pracuji.",
+     "answers": [
+      "V pondělí pracuji.",
+      "Pracuji v pondělí."
+     ]
+    },
+    {
+     "tr": "Ne zaman evdesiniz?",
+     "en": "When are you at home?",
+     "cs": "Kdy jste doma?",
+     "answers": [
+      "Kdy jste doma?"
+     ]
+    },
+    {
+     "tr": "Hafta sonu genelde evdeyim.",
+     "en": "I'm usually at home at the weekend.",
+     "cs": "O víkendu jsem obvykle doma.",
+     "answers": [
+      "O víkendu jsem obvykle doma.",
+      "Obvykle jsem doma o víkendu."
+     ]
+    },
+    {
+     "tr": "Pazar günü asla çalışmam.",
+     "en": "I never work on Sunday.",
+     "cs": "V neděli nikdy nepracuji.",
+     "answers": [
+      "V neděli nikdy nepracuji."
+     ]
+    },
+    {
+     "tr": "Bazen cumartesi de çalışıyorum.",
+     "en": "Sometimes I work on Saturday too.",
+     "cs": "Někdy pracuji taky v sobotu.",
+     "answers": [
+      "Někdy pracuji taky v sobotu.",
+      "Někdy pracuji v sobotu."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Můj týden",
+     "tr": "Haftam",
+     "en": "My week"
+    },
+    "scene": {
+     "tr": "Nováková Hanım haftasını anlatıyor.",
+     "en": "Mrs Nováková talks about her week."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "N",
+      "cs": "Jmenuji se Nováková a bydlím v Praze.",
+      "tr": "Benim adım Nováková, Prag'da oturuyorum.",
+      "en": "My name is Nováková and I live in Prague."
+     },
+     {
+      "speaker": "N",
+      "cs": "V pondělí a ve středu kreslím.",
+      "tr": "Pazartesi ve çarşamba resim yaparım.",
+      "en": "On Monday and Wednesday I draw."
+     },
+     {
+      "speaker": "N",
+      "cs": "V úterý a ve čtvrtek jsem s Bobíkem v parku.",
+      "tr": "Salı ve perşembe Bobík'le parktayım.",
+      "en": "On Tuesday and Thursday I'm in the park with Bobík."
+     },
+     {
+      "speaker": "N",
+      "cs": "V pátek obvykle čtu knihy.",
+      "tr": "Cuma günü genelde kitap okurum.",
+      "en": "On Friday I usually read books."
+     },
+     {
+      "speaker": "N",
+      "cs": "V sobotu a v neděli jsem vždycky doma.",
+      "tr": "Cumartesi ve pazar hep evdeyim.",
+      "en": "On Saturday and Sunday I'm always at home."
+     },
+     {
+      "speaker": "N",
+      "cs": "Někdy piji kávu v kavárně.",
+      "tr": "Bazen kafede kahve içerim.",
+      "en": "Sometimes I have coffee in a café."
+     }
+    ],
+    "words": [
+     {
+      "cs": "pondělí",
+      "tr": "pazartesi",
+      "en": "Monday"
+     },
+     {
+      "cs": "středa",
+      "tr": "çarşamba",
+      "en": "Wednesday"
+     },
+     {
+      "cs": "pátek",
+      "tr": "cuma",
+      "en": "Friday"
+     },
+     {
+      "cs": "sobota",
+      "tr": "cumartesi",
+      "en": "Saturday"
+     },
+     {
+      "cs": "neděle",
+      "tr": "pazar",
+      "en": "Sunday"
+     },
+     {
+      "cs": "někdy",
+      "tr": "bazen",
+      "en": "sometimes"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Nováková Hanım ne zaman resim yapıyor?",
+      "en": "When does Mrs Nováková draw?",
+      "options": [
+       "V pondělí a ve středu.",
+       "V úterý a ve čtvrtek.",
+       "V sobotu a v neděli."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Cuma günü ne yapıyor?",
+      "en": "What does she do on Friday?",
+      "options": [
+       "Čte knihy.",
+       "Kreslí.",
+       "Je v parku."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Hafta sonu nerede?",
+      "en": "Where is she at the weekend?",
+      "options": [
+       "Doma.",
+       "V parku.",
+       "V kavárně."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 13,
+   "title": {
+    "cs": "Jaké je počasí?",
+    "tr": "Hava ve koşu",
+    "en": "Weather and running"
+   },
+   "topic": {
+    "tr": "Hava: prší, je zima, je teplo · proč? protože",
+    "en": "Weather: prší, je zima, je teplo · proč? protože"
+   },
+   "place": {
+    "tr": "Vinohrady'deki daire, pencere önü · sabah",
+    "en": "The flat in Vinohrady, by the window · morning"
+   },
+   "scene": {
+    "tr": "{A} sabah koşuya çıkmak istiyor ama dışarıda sis ve yağmur var.",
+    "en": "{A} wants to go for a morning run, but outside there is fog and rain."
+   },
+   "note": {
+    "tr": "Havada çoğu zaman özne yok: prší, sněží, je zima. Sebep: proč? – protože…",
+    "en": "Weather usually has no subject: prší, sněží, je zima. Reasons: proč? – protože…"
+   },
+   "speak": [
+    {
+     "cs": "jaké je počasí?",
+     "tr": "hava nasıl?",
+     "en": "what's the weather like?"
+    },
+    {
+     "cs": "prší",
+     "tr": "yağmur yağıyor",
+     "en": "it's raining"
+    },
+    {
+     "cs": "sněží",
+     "tr": "kar yağıyor",
+     "en": "it's snowing"
+    },
+    {
+     "cs": "fouká vítr",
+     "tr": "rüzgâr esiyor",
+     "en": "the wind is blowing"
+    },
+    {
+     "cs": "svítí slunce",
+     "tr": "güneş parlıyor",
+     "en": "the sun is shining"
+    },
+    {
+     "cs": "mlha",
+     "tr": "sis",
+     "en": "fog"
+    },
+    {
+     "cs": "je zima",
+     "tr": "hava soğuk",
+     "en": "it's cold"
+    },
+    {
+     "cs": "je teplo",
+     "tr": "hava sıcak",
+     "en": "it's warm"
+    },
+    {
+     "cs": "je krásně",
+     "tr": "hava çok güzel",
+     "en": "it's lovely"
+    },
+    {
+     "cs": "stupeň",
+     "tr": "derece",
+     "en": "degree"
+    },
+    {
+     "cs": "minus",
+     "tr": "eksi",
+     "en": "minus"
+    },
+    {
+     "cs": "horký",
+     "tr": "sıcak, kızgın",
+     "en": "hot"
+    },
+    {
+     "cs": "déšť",
+     "tr": "yağmur",
+     "en": "rain"
+    },
+    {
+     "cs": "sníh",
+     "tr": "kar",
+     "en": "snow"
+    },
+    {
+     "cs": "deštník",
+     "tr": "şemsiye",
+     "en": "umbrella"
+    },
+    {
+     "cs": "bunda",
+     "tr": "mont",
+     "en": "jacket"
+    },
+    {
+     "cs": "zase",
+     "tr": "yine",
+     "en": "again"
+    },
+    {
+     "cs": "proč?",
+     "tr": "neden?",
+     "en": "why?"
+    },
+    {
+     "cs": "protože",
+     "tr": "çünkü",
+     "en": "because"
+    },
+    {
+     "cs": "nevím",
+     "tr": "bilmiyorum",
+     "en": "I don't know"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "S",
+     "cs": "Dobré ráno, Jakube! Jaké je počasí?",
+     "tr": "Günaydın Jakub! Hava nasıl?",
+     "en": "Good morning, Jakub! What's the weather like?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Dobré ráno! Je mlha a prší.",
+     "tr": "Günaydın! Sis var ve yağmur yağıyor.",
+     "en": "Good morning! It's foggy and raining."
+    },
+    {
+     "speaker": "S",
+     "cs": "To zase prší? A je zima?",
+     "tr": "Yine mi yağmur yağıyor? Soğuk mu?",
+     "en": "Is it raining again? And is it cold?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Ano, je zima, jenom pět stupňů. Dnes taky běháš?",
+     "tr": "Evet, soğuk, sadece beş derece. Bugün de koşuyor musun?",
+     "en": "Yes, it's cold, only five degrees. Are you running today too?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ne, dnes neběhám.",
+     "tr": "Hayır, bugün koşmuyorum.",
+     "en": "No, I'm not running today."
+    },
+    {
+     "speaker": "J",
+     "cs": "A proč neběháš? Déšť je jenom voda!",
+     "tr": "Peki neden koşmuyorsun? Yağmur sadece su!",
+     "en": "And why aren't you running? Rain is just water!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Protože je zima a fouká vítr.",
+     "tr": "Çünkü hava soğuk ve rüzgâr esiyor.",
+     "en": "Because it's cold and the wind is blowing."
+    },
+    {
+     "speaker": "J",
+     "cs": "Jaké je počasí v Torontu?",
+     "tr": "Toronto'da hava nasıl?",
+     "en": "What's the weather like in Toronto?"
+    },
+    {
+     "speaker": "S",
+     "cs": "V Torontu sněží. Je minus deset stupňů.",
+     "tr": "Toronto'da kar yağıyor. Eksi on derece.",
+     "en": "It's snowing in Toronto. It's minus ten degrees."
+    },
+    {
+     "speaker": "J",
+     "cs": "Minus deset stupňů? Tady je teplo!",
+     "tr": "Eksi on derece mi? Burası sıcak!",
+     "en": "Minus ten degrees? It's warm here!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, ale svítí slunce. Sníh je krásný!",
+     "tr": "Evet ama güneş parlıyor. Kar çok güzel!",
+     "en": "Yes, but the sun is shining. The snow is beautiful!"
+    },
+    {
+     "speaker": "J",
+     "cs": "Dáš si horký čaj?",
+     "tr": "Sıcak çay ister misin?",
+     "en": "Would you like a hot tea?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Děkuji, dám si! A kde je můj deštník?",
+     "tr": "Teşekkürler, isterim! Peki şemsiyem nerede?",
+     "en": "Thanks, I will! And where is my umbrella?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Nevím, kde je tvůj deštník.",
+     "tr": "Şemsiyen nerede, bilmiyorum.",
+     "en": "I don't know where your umbrella is."
+    },
+    {
+     "speaker": "S",
+     "cs": "Moment… Tady je, vedle bundy!",
+     "tr": "Dur bir dakika… İşte burada, montun yanında!",
+     "en": "Just a moment… Here it is, next to the jacket!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "jaké je počasí?",
+     "tr": "hava nasıl?",
+     "en": "what's the weather like?"
+    },
+    {
+     "cs": "prší",
+     "tr": "yağmur yağıyor",
+     "en": "it's raining"
+    },
+    {
+     "cs": "sněží",
+     "tr": "kar yağıyor",
+     "en": "it's snowing"
+    },
+    {
+     "cs": "fouká vítr",
+     "tr": "rüzgâr esiyor",
+     "en": "the wind is blowing"
+    },
+    {
+     "cs": "svítí slunce",
+     "tr": "güneş parlıyor",
+     "en": "the sun is shining"
+    },
+    {
+     "cs": "mlha",
+     "tr": "sis",
+     "en": "fog"
+    },
+    {
+     "cs": "je zima",
+     "tr": "hava soğuk",
+     "en": "it's cold"
+    },
+    {
+     "cs": "je teplo",
+     "tr": "hava sıcak",
+     "en": "it's warm"
+    },
+    {
+     "cs": "je krásně",
+     "tr": "hava çok güzel",
+     "en": "it's lovely"
+    },
+    {
+     "cs": "stupeň",
+     "tr": "derece",
+     "en": "degree"
+    },
+    {
+     "cs": "minus",
+     "tr": "eksi",
+     "en": "minus"
+    },
+    {
+     "cs": "horký",
+     "tr": "sıcak, kızgın",
+     "en": "hot"
+    },
+    {
+     "cs": "déšť",
+     "tr": "yağmur",
+     "en": "rain"
+    },
+    {
+     "cs": "sníh",
+     "tr": "kar",
+     "en": "snow"
+    },
+    {
+     "cs": "deštník",
+     "tr": "şemsiye",
+     "en": "umbrella"
+    },
+    {
+     "cs": "bunda",
+     "tr": "mont",
+     "en": "jacket"
+    },
+    {
+     "cs": "zase",
+     "tr": "yine",
+     "en": "again"
+    },
+    {
+     "cs": "proč?",
+     "tr": "neden?",
+     "en": "why?"
+    },
+    {
+     "cs": "protože",
+     "tr": "çünkü",
+     "en": "because"
+    },
+    {
+     "cs": "nevím",
+     "tr": "bilmiyorum",
+     "en": "I don't know"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Jaké je počasí v Praze?",
+     "tr": "Prag'da hava nasıl?",
+     "en": "What's the weather like in Prague?",
+     "answers": [
+      "V Praze je mlha a prší.",
+      "Je mlha a prší.",
+      "Prší."
+     ]
+    },
+    {
+     "cs": "Kolik je stupňů v Praze?",
+     "tr": "Prag'da kaç derece?",
+     "en": "How many degrees is it in Prague?",
+     "answers": [
+      "V Praze je pět stupňů.",
+      "Je pět stupňů.",
+      "Pět stupňů."
+     ]
+    },
+    {
+     "cs": "Proč {A} dnes neběhá?",
+     "tr": "{A} bugün neden koşmuyor?",
+     "en": "Why isn't {A} running today?",
+     "answers": [
+      "{A} neběhá, protože je zima a fouká vítr.",
+      "Protože je zima a fouká vítr.",
+      "Protože je zima."
+     ]
+    },
+    {
+     "cs": "Jaké je počasí v Torontu?",
+     "tr": "Toronto'da hava nasıl?",
+     "en": "What's the weather like in Toronto?",
+     "answers": [
+      "V Torontu sněží.",
+      "Sněží a je minus deset stupňů.",
+      "Sněží."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "V Praze svítí slunce.",
+     "tr": "Prag'da güneş parlıyor.",
+     "en": "The sun is shining in Prague.",
+     "answer": false
+    },
+    {
+     "cs": "V Torontu je minus deset stupňů.",
+     "tr": "Toronto'da eksi on derece.",
+     "en": "It's minus ten degrees in Toronto.",
+     "answer": true
+    },
+    {
+     "cs": "Jakub neví, kde je deštník.",
+     "tr": "Jakub şemsiyenin nerede olduğunu bilmiyor.",
+     "en": "Jakub doesn't know where the umbrella is.",
+     "answer": true
+    },
+    {
+     "cs": "Deštník je u dveří.",
+     "tr": "Şemsiye kapının yanında.",
+     "en": "The umbrella is by the door.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Hava: prší, je zima, je teplo · proč? protože",
+     "what": "Havayı Jaké je počasí? ile sorarsın. Cevapta çoğu zaman özne yok: prší (yağmur yağıyor), sněží (kar yağıyor), je zima (hava soğuk), je teplo (hava sıcak). Sebep sormak için proč?, cevap için protože.",
+     "rows": [
+      [
+       "prší",
+       "pršet",
+       "yağmur yağıyor"
+      ],
+      [
+       "sněží",
+       "sněžit",
+       "kar yağıyor"
+      ],
+      [
+       "fouká vítr · svítí slunce",
+       "foukat, svítit",
+       "rüzgâr esiyor · güneş parlıyor"
+      ],
+      [
+       "je zima · je teplo",
+       "je + -o / -a",
+       "hava soğuk · hava sıcak"
+      ],
+      [
+       "je pět stupňů",
+       "5+ → stupňů",
+       "beş derece"
+      ],
+      [
+       "proč? · protože",
+       "soru · cevap",
+       "neden? · çünkü"
+      ]
+     ],
+     "cmp": "Türkçede \"yağmur yağıyor\" iki kelime, Çekçede tek kelime: prší. \"Hava soğuk\" yerine je zima dersin.",
+     "tips": [
+      "zima hem \"kış\" hem \"soğuk\" demek: je zima = hava soğuk.",
+      "Derece: jeden stupeň, dva stupně, pět stupňů.",
+      "proč? sorusunun cevabı protože ile başlar: Protože prší."
+     ],
+     "err": "\"Počasí je zima\" demek. Doğrusu: Je zima.",
+     "ex": [
+      [
+       "Jaké je počasí? – Prší a je zima.",
+       "Hava nasıl? – Yağmur yağıyor ve soğuk."
+      ],
+      [
+       "Proč neběháš? – Protože fouká vítr.",
+       "Neden koşmuyorsun? – Çünkü rüzgâr esiyor."
+      ],
+      [
+       "V Torontu je minus deset stupňů.",
+       "Toronto'da eksi on derece."
+      ]
+     ],
+     "more": [
+      {
+       "h": "déšť, sníh · prší, sněží",
+       "p": "déšť (yağmur) ve sníh (kar) isim, prší ve sněží fiil. Havayı anlatırken fiil daha yaygın: Prší. Sněží.",
+       "ex": [
+        [
+         "Déšť je jenom voda.",
+         "Yağmur sadece su."
+        ],
+        [
+         "Sníh je krásný.",
+         "Kar çok güzel."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Hava soğuk.\" hangisi?",
+       [
+        "Je zima.",
+        "Počasí je zima.",
+        "Je zimu."
+       ]
+      ],
+      [
+       "\"Neden?\" sorusunun cevabı neyle başlar?",
+       [
+        "protože",
+        "proč",
+        "kdy"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Weather: prší, je zima, je teplo · proč? protože",
+     "what": "Ask about the weather with Jaké je počasí? The answer usually has no subject: prší (it's raining), sněží (it's snowing), je zima (it's cold), je teplo (it's warm). Ask why with proč?, answer with protože.",
+     "rows": [
+      [
+       "prší",
+       "pršet",
+       "it's raining"
+      ],
+      [
+       "sněží",
+       "sněžit",
+       "it's snowing"
+      ],
+      [
+       "fouká vítr · svítí slunce",
+       "foukat, svítit",
+       "the wind blows · the sun shines"
+      ],
+      [
+       "je zima · je teplo",
+       "je + -o / -a",
+       "it's cold · it's warm"
+      ],
+      [
+       "je pět stupňů",
+       "5+ → stupňů",
+       "it's five degrees"
+      ],
+      [
+       "proč? · protože",
+       "question · answer",
+       "why? · because"
+      ]
+     ],
+     "cmp": "English needs \"it\": it's raining. Czech has no \"it\": prší, je zima.",
+     "tips": [
+      "zima means both \"winter\" and \"cold\": je zima = it's cold.",
+      "Degrees: jeden stupeň, dva stupně, pět stupňů.",
+      "The answer to proč? starts with protože: Protože prší."
+     ],
+     "err": "Saying \"Počasí je zima\". The right way: Je zima.",
+     "ex": [
+      [
+       "Jaké je počasí? – Prší a je zima.",
+       "What's the weather like? – It's raining and cold."
+      ],
+      [
+       "Proč neběháš? – Protože fouká vítr.",
+       "Why aren't you running? – Because the wind is blowing."
+      ],
+      [
+       "V Torontu je minus deset stupňů.",
+       "It's minus ten degrees in Toronto."
+      ]
+     ],
+     "more": [
+      {
+       "h": "déšť, sníh · prší, sněží",
+       "p": "déšť (rain) and sníh (snow) are nouns; prší and sněží are verbs. For the weather the verb is more common: Prší. Sněží.",
+       "ex": [
+        [
+         "Déšť je jenom voda.",
+         "Rain is just water."
+        ],
+        [
+         "Sníh je krásný.",
+         "The snow is beautiful."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"It's cold.\"?",
+       [
+        "Je zima.",
+        "Počasí je zima.",
+        "Je zimu."
+       ]
+      ],
+      [
+       "How does the answer to \"Why?\" start?",
+       [
+        "protože",
+        "proč",
+        "kdy"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Hava nasıl?",
+     "en": "What's the weather like?",
+     "cs": "Jaké je počasí?",
+     "answers": [
+      "Jaké je počasí?"
+     ]
+    },
+    {
+     "tr": "Yağmur yağıyor ve hava soğuk.",
+     "en": "It's raining and it's cold.",
+     "cs": "Prší a je zima.",
+     "answers": [
+      "Prší a je zima.",
+      "Je zima a prší."
+     ]
+    },
+    {
+     "tr": "Toronto'da kar yağıyor.",
+     "en": "It's snowing in Toronto.",
+     "cs": "V Torontu sněží.",
+     "answers": [
+      "V Torontu sněží."
+     ]
+    },
+    {
+     "tr": "Neden koşmuyorsun?",
+     "en": "Why aren't you running?",
+     "cs": "Proč neběháš?",
+     "answers": [
+      "Proč neběháš?",
+      "Proč dnes neběháš?",
+      "A proč neběháš?"
+     ]
+    },
+    {
+     "tr": "Çünkü rüzgâr esiyor.",
+     "en": "Because the wind is blowing.",
+     "cs": "Protože fouká vítr.",
+     "answers": [
+      "Protože fouká vítr."
+     ]
+    },
+    {
+     "tr": "Eksi on derece.",
+     "en": "It's minus ten degrees.",
+     "cs": "Je minus deset stupňů.",
+     "answers": [
+      "Je minus deset stupňů.",
+      "Minus deset stupňů."
+     ]
+    },
+    {
+     "tr": "Bilmiyorum.",
+     "en": "I don't know.",
+     "cs": "Nevím.",
+     "answers": [
+      "Nevím."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Běhám v každém počasí",
+     "tr": "Her havada koşarım",
+     "en": "I run in any weather"
+    },
+    "scene": {
+     "tr": "Tomáš her havada parkta koşmayı anlatıyor.",
+     "en": "Tomáš talks about running in the park in any weather."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "T",
+      "cs": "Jsem Tomáš a často běhám v parku.",
+      "tr": "Ben Tomáš, sık sık parkta koşarım.",
+      "en": "I'm Tomáš and I often run in the park."
+     },
+     {
+      "speaker": "T",
+      "cs": "Někdy je krásně a svítí slunce.",
+      "tr": "Bazen hava çok güzel ve güneş parlıyor.",
+      "en": "Sometimes it's lovely and the sun is shining."
+     },
+     {
+      "speaker": "T",
+      "cs": "Někdy prší a fouká vítr, ale běhám taky.",
+      "tr": "Bazen yağmur yağıyor ve rüzgâr esiyor ama yine koşarım.",
+      "en": "Sometimes it rains and the wind blows, but I run anyway."
+     },
+     {
+      "speaker": "T",
+      "cs": "Někdy sněží a je minus pět stupňů.",
+      "tr": "Bazen kar yağıyor ve eksi beş derece oluyor.",
+      "en": "Sometimes it snows and it's minus five degrees."
+     },
+     {
+      "speaker": "T",
+      "cs": "Mám rád déšť a nemám rád mlhu.",
+      "tr": "Yağmuru severim, sisi sevmem.",
+      "en": "I like rain and I don't like fog."
+     },
+     {
+      "speaker": "T",
+      "cs": "Doma mám vždycky horký čaj.",
+      "tr": "Evde hep sıcak çay içerim.",
+      "en": "At home I always have hot tea."
+     }
+    ],
+    "words": [
+     {
+      "cs": "prší",
+      "tr": "yağmur yağıyor",
+      "en": "it's raining"
+     },
+     {
+      "cs": "sněží",
+      "tr": "kar yağıyor",
+      "en": "it's snowing"
+     },
+     {
+      "cs": "fouká vítr",
+      "tr": "rüzgâr esiyor",
+      "en": "the wind is blowing"
+     },
+     {
+      "cs": "svítí slunce",
+      "tr": "güneş parlıyor",
+      "en": "the sun is shining"
+     },
+     {
+      "cs": "mlha",
+      "tr": "sis",
+      "en": "fog"
+     },
+     {
+      "cs": "horký",
+      "tr": "sıcak",
+      "en": "hot"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Tomáš nerede koşuyor?",
+      "en": "Where does Tomáš run?",
+      "options": [
+       "V parku.",
+       "V posilovně.",
+       "Doma."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Tomáš neyi sevmiyor?",
+      "en": "What doesn't Tomáš like?",
+      "options": [
+       "Mlhu.",
+       "Déšť.",
+       "Sníh."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Tomáš evde ne içiyor?",
+      "en": "What does Tomáš drink at home?",
+      "options": [
+       "Horký čaj.",
+       "Kávu.",
+       "Vodu."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 14,
+   "title": {
+    "cs": "Kdy máte narozeniny?",
+    "tr": "Aylar ve mevsimler",
+    "en": "Months and seasons"
+   },
+   "topic": {
+    "tr": "v březnu, v zimě, na jaře · Kdy máte narozeniny?",
+    "en": "v březnu, v zimě, na jaře · Kdy máte narozeniny?"
+   },
+   "place": {
+    "tr": "Çekçe kursu · kasım, akşam",
+    "en": "The Czech course · November, evening"
+   },
+   "scene": {
+    "tr": "Kursta Petr doğum günlerini ve mevsimleri soruyor. {A} Kanada'daki kışı anlatıyor.",
+    "en": "At the course, Petr asks about birthdays and seasons. {A} talks about winter in Canada."
+   },
+   "note": {
+    "tr": "Ayla \"-de\": v březnu, v listopadu. Mevsimle: na jaře, v létě, na podzim, v zimě.",
+    "en": "In a month: v březnu, v listopadu. In a season: na jaře, v létě, na podzim, v zimě."
+   },
+   "speak": [
+    {
+     "cs": "narozeniny",
+     "tr": "doğum günü",
+     "en": "birthday"
+    },
+    {
+     "cs": "měsíc",
+     "tr": "ay",
+     "en": "month"
+    },
+    {
+     "cs": "rok",
+     "tr": "yıl",
+     "en": "year"
+    },
+    {
+     "cs": "jaro",
+     "tr": "ilkbahar",
+     "en": "spring"
+    },
+    {
+     "cs": "léto",
+     "tr": "yaz",
+     "en": "summer"
+    },
+    {
+     "cs": "podzim",
+     "tr": "sonbahar",
+     "en": "autumn"
+    },
+    {
+     "cs": "zima",
+     "tr": "kış",
+     "en": "winter"
+    },
+    {
+     "cs": "leden",
+     "tr": "ocak",
+     "en": "January"
+    },
+    {
+     "cs": "únor",
+     "tr": "şubat",
+     "en": "February"
+    },
+    {
+     "cs": "březen",
+     "tr": "mart",
+     "en": "March"
+    },
+    {
+     "cs": "duben",
+     "tr": "nisan",
+     "en": "April"
+    },
+    {
+     "cs": "květen",
+     "tr": "mayıs",
+     "en": "May"
+    },
+    {
+     "cs": "červen",
+     "tr": "haziran",
+     "en": "June"
+    },
+    {
+     "cs": "červenec",
+     "tr": "temmuz",
+     "en": "July"
+    },
+    {
+     "cs": "srpen",
+     "tr": "ağustos",
+     "en": "August"
+    },
+    {
+     "cs": "září",
+     "tr": "eylül",
+     "en": "September"
+    },
+    {
+     "cs": "říjen",
+     "tr": "ekim",
+     "en": "October"
+    },
+    {
+     "cs": "listopad",
+     "tr": "kasım",
+     "en": "November"
+    },
+    {
+     "cs": "prosinec",
+     "tr": "aralık",
+     "en": "December"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "P",
+     "cs": "Rok má dvanáct měsíců. Kdy máte narozeniny?",
+     "tr": "Bir yıl on iki ay. Doğum gününüz ne zaman?",
+     "en": "A year has twelve months. When is your birthday?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Narozeniny mám v březnu. A vy?",
+     "tr": "Doğum günüm martta. Ya sizinki?",
+     "en": "My birthday is in March. And yours?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Já mám narozeniny v listopadu.",
+     "tr": "Benim doğum günüm kasımda.",
+     "en": "My birthday is in November."
+    },
+    {
+     "speaker": "S",
+     "cs": "Listopad je podzim, nebo zima?",
+     "tr": "Kasım sonbahar mı, kış mı?",
+     "en": "Is November autumn or winter?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Listopad je ještě podzim.",
+     "tr": "Kasım hâlâ sonbahar.",
+     "en": "November is still autumn."
+    },
+    {
+     "speaker": "S",
+     "cs": "V Kanadě v listopadu často sněží.",
+     "tr": "Kanada'da kasımda sık sık kar yağar.",
+     "en": "In Canada it often snows in November."
+    },
+    {
+     "speaker": "P",
+     "cs": "Jaká je zima v Kanadě?",
+     "tr": "Kanada'da kış nasıl?",
+     "en": "What is winter like in Canada?"
+    },
+    {
+     "speaker": "S",
+     "cs": "V zimě je v Kanadě minus dvacet stupňů.",
+     "tr": "Kışın Kanada'da eksi yirmi derece olur.",
+     "en": "In winter it's minus twenty degrees in Canada."
+    },
+    {
+     "speaker": "P",
+     "cs": "Minus dvacet stupňů? To je hodně!",
+     "tr": "Eksi yirmi derece mi? Bu çok!",
+     "en": "Minus twenty degrees? That's a lot!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Sněží v prosinci, v lednu a v únoru.",
+     "tr": "Aralıkta, ocakta ve şubatta kar yağar.",
+     "en": "It snows in December, January and February."
+    },
+    {
+     "speaker": "P",
+     "cs": "V Praze v zimě sněží jenom někdy.",
+     "tr": "Prag'da kışın sadece bazen kar yağar.",
+     "en": "In Prague it only snows sometimes in winter."
+    },
+    {
+     "speaker": "S",
+     "cs": "A kdy je v Praze krásně?",
+     "tr": "Peki Prag'da hava ne zaman güzel?",
+     "en": "And when is it lovely in Prague?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Na jaře a na podzim je krásně.",
+     "tr": "İlkbaharda ve sonbaharda hava çok güzel.",
+     "en": "It's lovely in spring and in autumn."
+    },
+    {
+     "speaker": "S",
+     "cs": "A jaké je v Praze léto?",
+     "tr": "Peki Prag'da yaz nasıl?",
+     "en": "And what is summer like in Prague?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Léto je červen, červenec a srpen. Máte {ráda|rád} léto?",
+     "tr": "Yaz haziran, temmuz ve ağustos. Yazı sever misiniz?",
+     "en": "Summer is June, July and August. Do you like summer?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ne, mám {ráda|rád} podzim, září a říjen. A vy?",
+     "tr": "Hayır, sonbaharı severim: eylül ve ekim. Ya siz?",
+     "en": "No, I like autumn: September and October. And you?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Já mám rád jaro, duben a květen.",
+     "tr": "Ben ilkbaharı severim: nisan ve mayıs.",
+     "en": "I like spring: April and May."
+    }
+   ],
+   "words": [
+    {
+     "cs": "narozeniny",
+     "tr": "doğum günü",
+     "en": "birthday"
+    },
+    {
+     "cs": "měsíc",
+     "tr": "ay",
+     "en": "month"
+    },
+    {
+     "cs": "rok",
+     "tr": "yıl",
+     "en": "year"
+    },
+    {
+     "cs": "jaro",
+     "tr": "ilkbahar",
+     "en": "spring"
+    },
+    {
+     "cs": "léto",
+     "tr": "yaz",
+     "en": "summer"
+    },
+    {
+     "cs": "podzim",
+     "tr": "sonbahar",
+     "en": "autumn"
+    },
+    {
+     "cs": "zima",
+     "tr": "kış",
+     "en": "winter"
+    },
+    {
+     "cs": "leden",
+     "tr": "ocak",
+     "en": "January"
+    },
+    {
+     "cs": "únor",
+     "tr": "şubat",
+     "en": "February"
+    },
+    {
+     "cs": "březen",
+     "tr": "mart",
+     "en": "March"
+    },
+    {
+     "cs": "duben",
+     "tr": "nisan",
+     "en": "April"
+    },
+    {
+     "cs": "květen",
+     "tr": "mayıs",
+     "en": "May"
+    },
+    {
+     "cs": "červen",
+     "tr": "haziran",
+     "en": "June"
+    },
+    {
+     "cs": "červenec",
+     "tr": "temmuz",
+     "en": "July"
+    },
+    {
+     "cs": "srpen",
+     "tr": "ağustos",
+     "en": "August"
+    },
+    {
+     "cs": "září",
+     "tr": "eylül",
+     "en": "September"
+    },
+    {
+     "cs": "říjen",
+     "tr": "ekim",
+     "en": "October"
+    },
+    {
+     "cs": "listopad",
+     "tr": "kasım",
+     "en": "November"
+    },
+    {
+     "cs": "prosinec",
+     "tr": "aralık",
+     "en": "December"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kdy má {A} narozeniny?",
+     "tr": "{A}'in doğum günü ne zaman?",
+     "en": "When is {A}'s birthday?",
+     "answers": [
+      "{A} má narozeniny v březnu.",
+      "Má narozeniny v březnu.",
+      "V březnu."
+     ]
+    },
+    {
+     "cs": "Kdy má Petr narozeniny?",
+     "tr": "Petr'in doğum günü ne zaman?",
+     "en": "When is Petr's birthday?",
+     "answers": [
+      "Petr má narozeniny v listopadu.",
+      "Má narozeniny v listopadu.",
+      "V listopadu."
+     ]
+    },
+    {
+     "cs": "Jaká je zima v Kanadě?",
+     "tr": "Kanada'da kış nasıl?",
+     "en": "What is winter like in Canada?",
+     "answers": [
+      "V zimě je v Kanadě minus dvacet stupňů.",
+      "Je minus dvacet stupňů.",
+      "Minus dvacet stupňů."
+     ]
+    },
+    {
+     "cs": "Co má Petr rád?",
+     "tr": "Petr neyi sever?",
+     "en": "What does Petr like?",
+     "answers": [
+      "Petr má rád jaro.",
+      "Má rád jaro.",
+      "Jaro."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Rok má dvanáct měsíců.",
+     "tr": "Bir yıl on iki ay.",
+     "en": "A year has twelve months.",
+     "answer": true
+    },
+    {
+     "cs": "Listopad je léto.",
+     "tr": "Kasım yaz.",
+     "en": "November is summer.",
+     "answer": false
+    },
+    {
+     "cs": "V Praze v zimě často sněží.",
+     "tr": "Prag'da kışın sık sık kar yağar.",
+     "en": "In Prague it often snows in winter.",
+     "answer": false
+    },
+    {
+     "cs": "Léto je červen, červenec a srpen.",
+     "tr": "Yaz haziran, temmuz ve ağustos.",
+     "en": "Summer is June, July and August.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "v březnu, v zimě, na jaře · Kdy máte narozeniny?",
+     "what": "Ayla \"-de\" için v + ay dersin; ay adı biraz değişir: březen → v březnu, listopad → v listopadu. Mevsimlerde: na jaře, v létě, na podzim, v zimě. Doğum günü: Kdy máte narozeniny?",
+     "rows": [
+      [
+       "v lednu · v únoru · v březnu",
+       "leden, únor, březen",
+       "ocakta · şubatta · martta"
+      ],
+      [
+       "v dubnu · v květnu · v červnu",
+       "duben, květen, červen",
+       "nisanda · mayısta · haziranda"
+      ],
+      [
+       "v červenci · v srpnu · v září",
+       "červenec, srpen, září",
+       "temmuzda · ağustosta · eylülde"
+      ],
+      [
+       "v říjnu · v listopadu · v prosinci",
+       "říjen, listopad, prosinec",
+       "ekimde · kasımda · aralıkta"
+      ],
+      [
+       "na jaře · v létě",
+       "jaro, léto",
+       "ilkbaharda · yazın"
+      ],
+      [
+       "na podzim · v zimě",
+       "podzim, zima",
+       "sonbaharda · kışın"
+      ]
+     ],
+     "cmp": "Çekçe ay adları doğadan gelir: listopad \"yaprak düşümü\", květen \"çiçek\" (květ) ayı. Ay adları küçük harfle yazılır.",
+     "tips": [
+      "Çoğu ay -u alır: v březnu, v listopadu. září değişmez: v září.",
+      "Mevsimlerde edat değişir: na jaře, na podzim ama v létě, v zimě.",
+      "narozeniny hep çoğul: Kdy máte narozeniny? – Narozeniny mám v březnu."
+     ],
+     "err": "\"v březen\" demek. Doğrusu: v březnu.",
+     "ex": [
+      [
+       "Kdy máte narozeniny? – Narozeniny mám v březnu.",
+       "Doğum gününüz ne zaman? – Doğum günüm martta."
+      ],
+      [
+       "V zimě je v Kanadě minus dvacet stupňů.",
+       "Kışın Kanada'da eksi yirmi derece olur."
+      ],
+      [
+       "Na jaře a na podzim je krásně.",
+       "İlkbaharda ve sonbaharda hava çok güzel."
+      ]
+     ],
+     "more": [
+      {
+       "h": "Jaká je zima? · Jaké je léto?",
+       "p": "Bir şeyin nasıl olduğunu jaký ile sorarsın; ismin cinsine göre değişir: jaká (zima, dişil), jaké (léto, počasí, nötr), jaký (podzim, eril).",
+       "ex": [
+        [
+         "Jaká je zima v Kanadě?",
+         "Kanada'da kış nasıl?"
+        ],
+        [
+         "Jaké je v Praze léto?",
+         "Prag'da yaz nasıl?"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Martta\" hangisi?",
+       [
+        "v březnu",
+        "v březen",
+        "na březnu"
+       ]
+      ],
+      [
+       "\"İlkbaharda\" hangisi?",
+       [
+        "na jaře",
+        "v jaře",
+        "na jaro"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "v březnu, v zimě, na jaře · Kdy máte narozeniny?",
+     "what": "In a month: v + month; the month changes a little: březen → v březnu, listopad → v listopadu. Seasons: na jaře, v létě, na podzim, v zimě. Birthday: Kdy máte narozeniny?",
+     "rows": [
+      [
+       "v lednu · v únoru · v březnu",
+       "leden, únor, březen",
+       "in January · February · March"
+      ],
+      [
+       "v dubnu · v květnu · v červnu",
+       "duben, květen, červen",
+       "in April · May · June"
+      ],
+      [
+       "v červenci · v srpnu · v září",
+       "červenec, srpen, září",
+       "in July · August · September"
+      ],
+      [
+       "v říjnu · v listopadu · v prosinci",
+       "říjen, listopad, prosinec",
+       "in October · November · December"
+      ],
+      [
+       "na jaře · v létě",
+       "jaro, léto",
+       "in spring · in summer"
+      ],
+      [
+       "na podzim · v zimě",
+       "podzim, zima",
+       "in autumn · in winter"
+      ]
+     ],
+     "cmp": "Czech month names come from nature, not Latin: listopad is \"leaf fall\", květen the month of flowers (květ). They are written in lower case.",
+     "tips": [
+      "Most months take -u: v březnu, v listopadu. září does not change: v září.",
+      "Seasons use different prepositions: na jaře, na podzim, but v létě, v zimě.",
+      "narozeniny is always plural: Kdy máte narozeniny? – Narozeniny mám v březnu."
+     ],
+     "err": "Saying \"v březen\". The right way: v březnu.",
+     "ex": [
+      [
+       "Kdy máte narozeniny? – Narozeniny mám v březnu.",
+       "When is your birthday? – My birthday is in March."
+      ],
+      [
+       "V zimě je v Kanadě minus dvacet stupňů.",
+       "In winter it's minus twenty degrees in Canada."
+      ],
+      [
+       "Na jaře a na podzim je krásně.",
+       "It's lovely in spring and in autumn."
+      ]
+     ],
+     "more": [
+      {
+       "h": "Jaká je zima? · Jaké je léto?",
+       "p": "Ask what something is like with jaký; it changes with the noun: jaká (zima, feminine), jaké (léto, počasí, neuter), jaký (podzim, masculine).",
+       "ex": [
+        [
+         "Jaká je zima v Kanadě?",
+         "What is winter like in Canada?"
+        ],
+        [
+         "Jaké je v Praze léto?",
+         "What is summer like in Prague?"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"in March\"?",
+       [
+        "v březnu",
+        "v březen",
+        "na březnu"
+       ]
+      ],
+      [
+       "Which one is \"in spring\"?",
+       [
+        "na jaře",
+        "v jaře",
+        "na jaro"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Doğum gününüz ne zaman?",
+     "en": "When is your birthday?",
+     "cs": "Kdy máte narozeniny?",
+     "answers": [
+      "Kdy máte narozeniny?"
+     ]
+    },
+    {
+     "tr": "Doğum günüm martta.",
+     "en": "My birthday is in March.",
+     "cs": "Narozeniny mám v březnu.",
+     "answers": [
+      "Narozeniny mám v březnu.",
+      "Mám narozeniny v březnu."
+     ]
+    },
+    {
+     "tr": "Bir yıl on iki ay.",
+     "en": "A year has twelve months.",
+     "cs": "Rok má dvanáct měsíců.",
+     "answers": [
+      "Rok má dvanáct měsíců."
+     ]
+    },
+    {
+     "tr": "Kışın kar yağar.",
+     "en": "It snows in winter.",
+     "cs": "V zimě sněží.",
+     "answers": [
+      "V zimě sněží."
+     ]
+    },
+    {
+     "tr": "İlkbaharda hava çok güzel.",
+     "en": "It's lovely in spring.",
+     "cs": "Na jaře je krásně.",
+     "answers": [
+      "Na jaře je krásně."
+     ]
+    },
+    {
+     "tr": "Yazın hava sıcak.",
+     "en": "It's warm in summer.",
+     "cs": "V létě je teplo.",
+     "answers": [
+      "V létě je teplo."
+     ]
+    },
+    {
+     "tr": "Sonbaharı severim.",
+     "en": "I like autumn.",
+     "cs": "Mám {ráda|rád} podzim.",
+     "answers": [
+      "Mám {ráda|rád} podzim."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Můj rok",
+     "tr": "Benim yılım",
+     "en": "My year"
+    },
+    "scene": {
+     "tr": "Petr doğum gününü ve mevsimleri anlatıyor.",
+     "en": "Petr talks about his birthday and the seasons."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "P",
+      "cs": "Jmenuji se Petr a jsem učitel češtiny.",
+      "tr": "Benim adım Petr, Çekçe öğretmeniyim.",
+      "en": "My name is Petr and I'm a Czech teacher."
+     },
+     {
+      "speaker": "P",
+      "cs": "Narozeniny mám v listopadu.",
+      "tr": "Doğum günüm kasımda.",
+      "en": "My birthday is in November."
+     },
+     {
+      "speaker": "P",
+      "cs": "V listopadu je v Praze často mlha.",
+      "tr": "Kasımda Prag'da sık sık sis olur.",
+      "en": "In November there is often fog in Prague."
+     },
+     {
+      "speaker": "P",
+      "cs": "Mám rád jaro, protože je krásně.",
+      "tr": "İlkbaharı severim, çünkü hava çok güzel.",
+      "en": "I like spring because it's lovely."
+     },
+     {
+      "speaker": "P",
+      "cs": "V srpnu nepracuji a čtu knihy.",
+      "tr": "Ağustosta çalışmam, kitap okurum.",
+      "en": "In August I don't work and I read books."
+     },
+     {
+      "speaker": "P",
+      "cs": "V zimě piji horký čaj a čtu.",
+      "tr": "Kışın sıcak çay içer, kitap okurum.",
+      "en": "In winter I drink hot tea and read."
+     }
+    ],
+    "words": [
+     {
+      "cs": "narozeniny",
+      "tr": "doğum günü",
+      "en": "birthday"
+     },
+     {
+      "cs": "listopad",
+      "tr": "kasım",
+      "en": "November"
+     },
+     {
+      "cs": "jaro",
+      "tr": "ilkbahar",
+      "en": "spring"
+     },
+     {
+      "cs": "srpen",
+      "tr": "ağustos",
+      "en": "August"
+     },
+     {
+      "cs": "zima",
+      "tr": "kış",
+      "en": "winter"
+     },
+     {
+      "cs": "měsíc",
+      "tr": "ay",
+      "en": "month"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Petr'in doğum günü ne zaman?",
+      "en": "When is Petr's birthday?",
+      "options": [
+       "V listopadu.",
+       "V březnu.",
+       "V srpnu."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Petr hangi mevsimi seviyor?",
+      "en": "Which season does Petr like?",
+      "options": [
+       "Jaro.",
+       "Zimu.",
+       "Léto."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Petr ağustosta ne yapıyor?",
+      "en": "What does Petr do in August?",
+      "options": [
+       "Čte knihy.",
+       "Pracuje.",
+       "Běhá v parku."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 15,
+   "title": {
+    "cs": "Kolik stojí kilo?",
+    "tr": "Náplavka pazarı",
+    "en": "The Náplavka market"
+   },
+   "topic": {
+    "tr": "Sayılar 40–100 · to je drahé, to je levné",
+    "en": "Numbers 40–100 · to je drahé, to je levné"
+   },
+   "place": {
+    "tr": "Náplavka, Vltava kıyısı · cumartesi sabahı",
+    "en": "Náplavka, on the Vltava · Saturday morning"
+   },
+   "scene": {
+    "tr": "Klára Brno'dan gelmiş. {A} ile cumartesi Náplavka'daki çiftçi pazarına gidiyorlar.",
+    "en": "Klára is visiting from Brno. On Saturday she and {A} go to the farmers' market at Náplavka."
+   },
+   "note": {
+    "tr": "5 ve üstü sayıdan sonra: padesát korun. Fiyat için: To je drahé. To je levné.",
+    "en": "After 5 and more: padesát korun. For a price: To je drahé. To je levné."
+   },
+   "speak": [
+    {
+     "cs": "trh",
+     "tr": "pazar (açık pazar)",
+     "en": "market"
+    },
+    {
+     "cs": "čtyřicet",
+     "tr": "kırk",
+     "en": "forty"
+    },
+    {
+     "cs": "padesát",
+     "tr": "elli",
+     "en": "fifty"
+    },
+    {
+     "cs": "šedesát",
+     "tr": "altmış",
+     "en": "sixty"
+    },
+    {
+     "cs": "sedmdesát",
+     "tr": "yetmiş",
+     "en": "seventy"
+    },
+    {
+     "cs": "osmdesát",
+     "tr": "seksen",
+     "en": "eighty"
+    },
+    {
+     "cs": "devadesát",
+     "tr": "doksan",
+     "en": "ninety"
+    },
+    {
+     "cs": "sto",
+     "tr": "yüz",
+     "en": "a hundred"
+    },
+    {
+     "cs": "kilo",
+     "tr": "kilo",
+     "en": "kilo"
+    },
+    {
+     "cs": "drahý, levný",
+     "tr": "pahalı, ucuz",
+     "en": "expensive, cheap"
+    },
+    {
+     "cs": "celý",
+     "tr": "bütün",
+     "en": "whole"
+    },
+    {
+     "cs": "perfektní",
+     "tr": "mükemmel",
+     "en": "perfect"
+    },
+    {
+     "cs": "řeka",
+     "tr": "nehir",
+     "en": "river"
+    },
+    {
+     "cs": "kolo",
+     "tr": "bisiklet",
+     "en": "bicycle"
+    },
+    {
+     "cs": "pozor!",
+     "tr": "dikkat!",
+     "en": "watch out!"
+    },
+    {
+     "cs": "{kamarádka|kamarád}",
+     "tr": "arkadaş",
+     "en": "friend"
+    },
+    {
+     "cs": "nápad",
+     "tr": "fikir",
+     "en": "idea"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "K",
+     "cs": "Ahoj, {A5}! Tady je trh na Náplavce.",
+     "tr": "Selam {A}! İşte Náplavka pazarı.",
+     "en": "Hi, {A}! Here's the market at Náplavka."
+    },
+    {
+     "speaker": "S",
+     "cs": "Ahoj, Kláro! To je hezký trh u řeky.",
+     "tr": "Selam Klára! Nehrin kenarında ne güzel bir pazar.",
+     "en": "Hi, Klára! It's a nice market by the river."
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, a v sobotu je tady vždycky trh.",
+     "tr": "Evet, cumartesileri burada hep pazar var.",
+     "en": "Yes, and there's always a market here on Saturday."
+    },
+    {
+     "speaker": "S",
+     "cs": "Pozor, Kláro, kolo!",
+     "tr": "Dikkat Klára, bisiklet!",
+     "en": "Watch out, Klára, a bike!"
+    },
+    {
+     "speaker": "K",
+     "cs": "Děkuji! Na Náplavce je hodně kol.",
+     "tr": "Teşekkürler! Náplavka'da çok bisiklet var.",
+     "en": "Thanks! There are a lot of bikes at Náplavka."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kolik stojí kilo jablek?",
+     "tr": "Bir kilo elma kaç para?",
+     "en": "How much is a kilo of apples?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Kilo jablek stojí padesát korun.",
+     "tr": "Bir kilo elma elli kron.",
+     "en": "A kilo of apples is fifty crowns."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je drahé, ne?",
+     "tr": "Pahalı, değil mi?",
+     "en": "That's expensive, isn't it?"
+    },
+    {
+     "speaker": "K",
+     "cs": "To není drahé, je to levné. V Brně stojí kilo šedesát.",
+     "tr": "Pahalı değil, ucuz. Brno'da kilosu altmış.",
+     "en": "It's not expensive, it's cheap. In Brno a kilo is sixty."
+    },
+    {
+     "speaker": "S",
+     "cs": "A kolik stojí ten sýr?",
+     "tr": "Peki o peynir kaç para?",
+     "en": "And how much is that cheese?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Kousek stojí čtyřicet korun a celý sýr sto.",
+     "tr": "Bir parçası kırk kron, bütün peynir yüz.",
+     "en": "A piece is forty crowns and the whole cheese a hundred."
+    },
+    {
+     "speaker": "S",
+     "cs": "Ten sýr je dobrý?",
+     "tr": "O peynir güzel mi?",
+     "en": "Is that cheese good?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ten sýr je perfektní! To je moje kamarádka.",
+     "tr": "O peynir mükemmel! Satıcı benim arkadaşım.",
+     "en": "That cheese is perfect! She's my friend."
+    },
+    {
+     "speaker": "S",
+     "cs": "Opravdu? Dám si celý sýr!",
+     "tr": "Gerçekten mi? Bütün peyniri alıyorum!",
+     "en": "Really? I'll take the whole cheese!"
+    },
+    {
+     "speaker": "K",
+     "cs": "To je hodně sýra! Mám dobrý nápad.",
+     "tr": "Bu çok peynir! Aklıma iyi bir fikir geldi.",
+     "en": "That's a lot of cheese! I have a good idea."
+    },
+    {
+     "speaker": "S",
+     "cs": "Jaký máš nápad?",
+     "tr": "Ne fikrin var?",
+     "en": "What's your idea?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Dáme si sýr a chleba u řeky!",
+     "tr": "Nehrin kenarında peynir ekmek yiyelim!",
+     "en": "Let's have cheese and bread by the river!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "trh",
+     "tr": "pazar (açık pazar)",
+     "en": "market"
+    },
+    {
+     "cs": "čtyřicet",
+     "tr": "kırk",
+     "en": "forty"
+    },
+    {
+     "cs": "padesát",
+     "tr": "elli",
+     "en": "fifty"
+    },
+    {
+     "cs": "šedesát",
+     "tr": "altmış",
+     "en": "sixty"
+    },
+    {
+     "cs": "sedmdesát",
+     "tr": "yetmiş",
+     "en": "seventy"
+    },
+    {
+     "cs": "osmdesát",
+     "tr": "seksen",
+     "en": "eighty"
+    },
+    {
+     "cs": "devadesát",
+     "tr": "doksan",
+     "en": "ninety"
+    },
+    {
+     "cs": "sto",
+     "tr": "yüz",
+     "en": "a hundred"
+    },
+    {
+     "cs": "kilo",
+     "tr": "kilo",
+     "en": "kilo"
+    },
+    {
+     "cs": "drahý, levný",
+     "tr": "pahalı, ucuz",
+     "en": "expensive, cheap"
+    },
+    {
+     "cs": "celý",
+     "tr": "bütün",
+     "en": "whole"
+    },
+    {
+     "cs": "perfektní",
+     "tr": "mükemmel",
+     "en": "perfect"
+    },
+    {
+     "cs": "řeka",
+     "tr": "nehir",
+     "en": "river"
+    },
+    {
+     "cs": "kolo",
+     "tr": "bisiklet",
+     "en": "bicycle"
+    },
+    {
+     "cs": "pozor!",
+     "tr": "dikkat!",
+     "en": "watch out!"
+    },
+    {
+     "cs": "kamarád / kamarádka",
+     "tr": "arkadaş",
+     "en": "friend"
+    },
+    {
+     "cs": "nápad",
+     "tr": "fikir",
+     "en": "idea"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kdy je na Náplavce trh?",
+     "tr": "Náplavka'da pazar ne zaman?",
+     "en": "When is the market at Náplavka?",
+     "answers": [
+      "Na Náplavce je trh v sobotu.",
+      "Trh je v sobotu.",
+      "V sobotu."
+     ]
+    },
+    {
+     "cs": "Kolik stojí kilo jablek?",
+     "tr": "Bir kilo elma kaç para?",
+     "en": "How much is a kilo of apples?",
+     "answers": [
+      "Kilo jablek stojí padesát korun.",
+      "Stojí padesát korun.",
+      "Padesát korun."
+     ]
+    },
+    {
+     "cs": "Kolik stojí celý sýr?",
+     "tr": "Bütün peynir kaç para?",
+     "en": "How much is the whole cheese?",
+     "answers": [
+      "Celý sýr stojí sto korun.",
+      "Stojí sto korun.",
+      "Sto korun."
+     ]
+    },
+    {
+     "cs": "Jaký je ten sýr?",
+     "tr": "O peynir nasıl?",
+     "en": "What is that cheese like?",
+     "answers": [
+      "Ten sýr je perfektní.",
+      "Je perfektní.",
+      "Perfektní."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Na Náplavce je trh vždycky v neděli.",
+     "tr": "Náplavka'da pazar hep pazar günü.",
+     "en": "The market at Náplavka is always on Sunday.",
+     "answer": false
+    },
+    {
+     "cs": "V Brně stojí kilo jablek šedesát korun.",
+     "tr": "Brno'da bir kilo elma altmış kron.",
+     "en": "In Brno a kilo of apples is sixty crowns.",
+     "answer": true
+    },
+    {
+     "cs": "{A} si dá celý sýr.",
+     "tr": "{A} bütün peyniri alıyor.",
+     "en": "{A} takes the whole cheese.",
+     "answer": true
+    },
+    {
+     "cs": "Kilo jablek stojí sto korun.",
+     "tr": "Bir kilo elma yüz kron.",
+     "en": "A kilo of apples is a hundred crowns.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Sayılar 40–100 · to je drahé, to je levné",
+     "what": "Onlukların çoğu -desát ile biter: padesát, šedesát, sedmdesát… 40 čtyřicet, 100 sto. Bir şeyin pahalı ya da ucuz olduğunu to je ile söylersin; sıfat nötr biçimde gelir: To je drahé. To je levné.",
+     "rows": [
+      [
+       "čtyřicet",
+       "40",
+       "kırk"
+      ],
+      [
+       "padesát · šedesát",
+       "50 · 60",
+       "elli · altmış"
+      ],
+      [
+       "sedmdesát · osmdesát",
+       "70 · 80",
+       "yetmiş · seksen"
+      ],
+      [
+       "devadesát · sto",
+       "90 · 100",
+       "doksan · yüz"
+      ],
+      [
+       "to je drahé",
+       "drahý → drahé",
+       "bu pahalı"
+      ],
+      [
+       "to je levné",
+       "levný → levné",
+       "bu ucuz"
+      ]
+     ],
+     "cmp": "Türkçedeki gibi önce onluk, sonra birlik gelir: padesát pět = elli beş.",
+     "tips": [
+      "5 ve üstü sayılardan sonra isim değişir: padesát korun, sto korun.",
+      "to je + nötr sıfat (-é): To je drahé, to je levné, to je hezké.",
+      "Bir şeyin kendisi için sıfat ismin cinsine göre: Sýr je drahý. Káva je drahá."
+     ],
+     "err": "Bir fiyat için \"To je drahý\" demek. Doğrusu: To je drahé.",
+     "ex": [
+      [
+       "Kolik stojí kilo jablek? – Kilo jablek stojí padesát korun.",
+       "Bir kilo elma kaç para? – Bir kilo elma elli kron."
+      ],
+      [
+       "To je drahé, ne? – To není drahé, je to levné.",
+       "Pahalı, değil mi? – Pahalı değil, ucuz."
+      ],
+      [
+       "Celý sýr stojí sto korun.",
+       "Bütün peynir yüz kron."
+      ]
+     ],
+     "more": [
+      {
+       "h": "Pozor!",
+       "p": "Pozor! \"Dikkat!\" demek. Sokakta, tramvayda ya da bir bisiklet gelince sık duyarsın.",
+       "ex": [
+        [
+         "Pozor, kolo!",
+         "Dikkat, bisiklet!"
+        ],
+        [
+         "Pozor, Kláro!",
+         "Dikkat, Klára!"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Yetmiş\" hangisi?",
+       [
+        "sedmdesát",
+        "sedmnáct",
+        "sedmset"
+       ]
+      ],
+      [
+       "\"Bu ucuz.\" hangisi?",
+       [
+        "To je levné.",
+        "To je levný.",
+        "To je levná."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Numbers 40–100 · to je drahé, to je levné",
+     "what": "Most tens end in -desát: padesát, šedesát, sedmdesát… 40 is čtyřicet, 100 is sto. To say something is expensive or cheap, use to je with the neuter form: To je drahé. To je levné.",
+     "rows": [
+      [
+       "čtyřicet",
+       "40",
+       "forty"
+      ],
+      [
+       "padesát · šedesát",
+       "50 · 60",
+       "fifty · sixty"
+      ],
+      [
+       "sedmdesát · osmdesát",
+       "70 · 80",
+       "seventy · eighty"
+      ],
+      [
+       "devadesát · sto",
+       "90 · 100",
+       "ninety · a hundred"
+      ],
+      [
+       "to je drahé",
+       "drahý → drahé",
+       "that's expensive"
+      ],
+      [
+       "to je levné",
+       "levný → levné",
+       "that's cheap"
+      ]
+     ],
+     "cmp": "As in English, the tens come first: padesát pět = fifty-five.",
+     "tips": [
+      "After 5 and more the noun changes: padesát korun, sto korun.",
+      "to je + neuter adjective (-é): To je drahé, to je levné, to je hezké.",
+      "For the thing itself, the adjective follows the noun: Sýr je drahý. Káva je drahá."
+     ],
+     "err": "Saying \"To je drahý\" about a price. The right way: To je drahé.",
+     "ex": [
+      [
+       "Kolik stojí kilo jablek? – Kilo jablek stojí padesát korun.",
+       "How much is a kilo of apples? – A kilo of apples is fifty crowns."
+      ],
+      [
+       "To je drahé, ne? – To není drahé, je to levné.",
+       "That's expensive, isn't it? – It's not expensive, it's cheap."
+      ],
+      [
+       "Celý sýr stojí sto korun.",
+       "The whole cheese is a hundred crowns."
+      ]
+     ],
+     "more": [
+      {
+       "h": "Pozor!",
+       "p": "Pozor! means \"Watch out!\" You hear it often in the street, on the tram or when a bike is coming.",
+       "ex": [
+        [
+         "Pozor, kolo!",
+         "Watch out, a bike!"
+        ],
+        [
+         "Pozor, Kláro!",
+         "Watch out, Klára!"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"seventy\"?",
+       [
+        "sedmdesát",
+        "sedmnáct",
+        "sedmset"
+       ]
+      ],
+      [
+       "Which one is \"That's cheap.\"?",
+       [
+        "To je levné.",
+        "To je levný.",
+        "To je levná."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Bir kilo kaç para?",
+     "en": "How much is a kilo?",
+     "cs": "Kolik stojí kilo?",
+     "answers": [
+      "Kolik stojí kilo?"
+     ]
+    },
+    {
+     "tr": "Bir kilo elli kron.",
+     "en": "A kilo is fifty crowns.",
+     "cs": "Kilo stojí padesát korun.",
+     "answers": [
+      "Kilo stojí padesát korun."
+     ]
+    },
+    {
+     "tr": "Bu pahalı!",
+     "en": "That's expensive!",
+     "cs": "To je drahé!",
+     "answers": [
+      "To je drahé!"
+     ]
+    },
+    {
+     "tr": "Bu ucuz.",
+     "en": "That's cheap.",
+     "cs": "To je levné.",
+     "answers": [
+      "To je levné."
+     ]
+    },
+    {
+     "tr": "Bütün peyniri alıyorum.",
+     "en": "I'll take the whole cheese.",
+     "cs": "Dám si celý sýr.",
+     "answers": [
+      "Dám si celý sýr."
+     ]
+    },
+    {
+     "tr": "Dikkat, bisiklet!",
+     "en": "Watch out, a bike!",
+     "cs": "Pozor, kolo!",
+     "answers": [
+      "Pozor, kolo!"
+     ]
+    },
+    {
+     "tr": "İyi bir fikrim var.",
+     "en": "I have a good idea.",
+     "cs": "Mám dobrý nápad.",
+     "answers": [
+      "Mám dobrý nápad."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Na trhu",
+     "tr": "Pazarda",
+     "en": "At the market"
+    },
+    "scene": {
+     "tr": "Věra cumartesi Náplavka pazarında yaptığı kupaları anlatıyor.",
+     "en": "Věra talks about the mugs she makes and sells at the Náplavka market on Saturday."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "V",
+      "cs": "Jmenuji se Věra a dělám hrnky.",
+      "tr": "Benim adım Věra, kupa yapıyorum.",
+      "en": "My name is Věra and I make mugs."
+     },
+     {
+      "speaker": "V",
+      "cs": "V sobotu jsem vždycky na trhu na Náplavce.",
+      "tr": "Cumartesileri hep Náplavka pazarındayım.",
+      "en": "On Saturday I'm always at the market at Náplavka."
+     },
+     {
+      "speaker": "V",
+      "cs": "Mám malé a velké hrnky.",
+      "tr": "Küçük ve büyük kupalarım var.",
+      "en": "I have small and big mugs."
+     },
+     {
+      "speaker": "V",
+      "cs": "Malý hrnek stojí sedmdesát korun, velký osmdesát.",
+      "tr": "Küçük kupa yetmiş kron, büyüğü seksen.",
+      "en": "A small mug is seventy crowns, a big one eighty."
+     },
+     {
+      "speaker": "V",
+      "cs": "Hrnek s kočkou stojí devadesát korun.",
+      "tr": "Kedili kupa doksan kron.",
+      "en": "The mug with a cat is ninety crowns."
+     },
+     {
+      "speaker": "V",
+      "cs": "Na trhu mám hodně kamarádů.",
+      "tr": "Pazarda çok arkadaşım var.",
+      "en": "I have a lot of friends at the market."
+     }
+    ],
+    "words": [
+     {
+      "cs": "trh",
+      "tr": "pazar",
+      "en": "market"
+     },
+     {
+      "cs": "sedmdesát",
+      "tr": "yetmiş",
+      "en": "seventy"
+     },
+     {
+      "cs": "osmdesát",
+      "tr": "seksen",
+      "en": "eighty"
+     },
+     {
+      "cs": "devadesát",
+      "tr": "doksan",
+      "en": "ninety"
+     },
+     {
+      "cs": "hrnek",
+      "tr": "kupa",
+      "en": "mug"
+     },
+     {
+      "cs": "kamarád / kamarádka",
+      "tr": "arkadaş",
+      "en": "friend"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Věra ne yapıyor?",
+      "en": "What does Věra make?",
+      "options": [
+       "Dělá hrnky.",
+       "Dělá sýr.",
+       "Dělá dorty."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Büyük kupa kaç kron?",
+      "en": "How much is a big mug?",
+      "options": [
+       "Osmdesát korun.",
+       "Sedmdesát korun.",
+       "Devadesát korun."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Kedili kupa kaç kron?",
+      "en": "How much is the mug with a cat?",
+      "options": [
+       "Devadesát korun.",
+       "Sto korun.",
+       "Padesát korun."
       ],
       "answer": 0
      }

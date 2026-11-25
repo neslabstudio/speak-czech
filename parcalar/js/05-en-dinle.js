@@ -180,6 +180,96 @@ g10:{
   ["What are weights good for?",["Pro ruce.","Pro záda.","Pro hlavu."]],
   ["What does Tomáš do in the evening?",["Má trénink s činkami.","Cvičí jógu.","Je doma."]]
  ]
+},
+g11:{
+ ttr:"I like cooking",
+ scene:"Jakub talks about his cooking, Klára and his cat Micka.",
+ lines:[
+  "I often cook in the evening. I like svíčková.",
+  "Svíčková is meat with cream sauce and dumplings.",
+  "My sister Klára doesn't eat meat.",
+  "Klára is a vegetarian, but she likes dumplings.",
+  "My cat Micka only eats meat.",
+  "I drink water and Klára drinks tea."
+ ],
+ words:["to cook","svíčková","meat","dumpling","vegetarian","cat"],
+ q:[
+  ["What does Jakub like?",["Svíčkovou.","Klobásy.","Mrkev."]],
+  ["What does Micka eat?",["Jenom maso.","Knedlíky.","Sýr."]],
+  ["What does Klára drink?",["Čaj.","Vodu.","Kávu."]]
+ ]
+},
+g12:{
+ ttr:"My week",
+ scene:"Mrs Nováková talks about her week.",
+ lines:[
+  "My name is Nováková and I live in Prague.",
+  "On Monday and Wednesday I draw.",
+  "On Tuesday and Thursday I'm in the park with Bobík.",
+  "On Friday I usually read books.",
+  "On Saturday and Sunday I'm always at home.",
+  "Sometimes I have coffee in a café."
+ ],
+ words:["Monday","Wednesday","Friday","Saturday","Sunday","sometimes"],
+ q:[
+  ["When does Mrs Nováková draw?",["V pondělí a ve středu.","V úterý a ve čtvrtek.","V sobotu a v neděli."]],
+  ["What does she do on Friday?",["Čte knihy.","Kreslí.","Je v parku."]],
+  ["Where is she at the weekend?",["Doma.","V parku.","V kavárně."]]
+ ]
+},
+g13:{
+ ttr:"I run in any weather",
+ scene:"Tomáš talks about running in the park in any weather.",
+ lines:[
+  "I'm Tomáš and I often run in the park.",
+  "Sometimes it's lovely and the sun is shining.",
+  "Sometimes it rains and the wind blows, but I run anyway.",
+  "Sometimes it snows and it's minus five degrees.",
+  "I like rain and I don't like fog.",
+  "At home I always have hot tea."
+ ],
+ words:["it's raining","it's snowing","the wind is blowing","the sun is shining","fog","hot"],
+ q:[
+  ["Where does Tomáš run?",["V parku.","V posilovně.","Doma."]],
+  ["What doesn't Tomáš like?",["Mlhu.","Déšť.","Sníh."]],
+  ["What does Tomáš drink at home?",["Horký čaj.","Kávu.","Vodu."]]
+ ]
+},
+g14:{
+ ttr:"My year",
+ scene:"Petr talks about his birthday and the seasons.",
+ lines:[
+  "My name is Petr and I'm a Czech teacher.",
+  "My birthday is in November.",
+  "In November there is often fog in Prague.",
+  "I like spring because it's lovely.",
+  "In August I don't work and I read books.",
+  "In winter I drink hot tea and read."
+ ],
+ words:["birthday","November","spring","August","winter","month"],
+ q:[
+  ["When is Petr's birthday?",["V listopadu.","V březnu.","V srpnu."]],
+  ["Which season does Petr like?",["Jaro.","Zimu.","Léto."]],
+  ["What does Petr do in August?",["Čte knihy.","Pracuje.","Běhá v parku."]]
+ ]
+},
+g15:{
+ ttr:"At the market",
+ scene:"Věra talks about the mugs she makes and sells at the Náplavka market on Saturday.",
+ lines:[
+  "My name is Věra and I make mugs.",
+  "On Saturday I'm always at the market at Náplavka.",
+  "I have small and big mugs.",
+  "A small mug is seventy crowns, a big one eighty.",
+  "The mug with a cat is ninety crowns.",
+  "I have a lot of friends at the market."
+ ],
+ words:["market","seventy","eighty","ninety","mug","friend"],
+ q:[
+  ["What does Věra make?",["Dělá hrnky.","Dělá sýr.","Dělá dorty."]],
+  ["How much is a big mug?",["Osmdesát korun.","Sedmdesát korun.","Devadesát korun."]],
+  ["How much is the mug with a cat?",["Devadesát korun.","Sto korun.","Padesát korun."]]
+ ]
 }
 };
 CEVIRI.en.KADRO={

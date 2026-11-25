@@ -460,6 +460,285 @@ const L = [
   ["Yoga saat yedide.",["Jóga je v sedm."]],
   ["Aylık üyeliğim var.",["Mám měsíční permanentku."]]
  ]
+},
+{
+ day:11,
+ t:"Olumsuzluk: nejím, není · mám rád, mám ráda",
+ lines:[
+  ["{A}: Ahoj, Jakube! Co to vaříš?","{A}: Selam Jakub! Ne pişiriyorsun?"],
+  ["Jakub: Vařím svíčkovou s knedlíkem. Máš hlad, {A5}?","Jakub: Knedlikli svíčková pişiriyorum. Aç mısın, {A}?"],
+  ["{A}: Ano, mám hlad. Co je svíčková?","{A}: Evet, açım. Svíčková ne?"],
+  ["Jakub: Je to maso se smetanou, mrkví a cibulí.","Jakub: Kremalı, havuçlu ve soğanlı et."],
+  ["{A}: Kláro, ty jíš maso?","{A}: Klára, sen et yer misin?"],
+  ["Klára: Ne, já nejím maso, jsem vegetariánka. A ty?","Klára: Hayır, et yemem, vejetaryenim. Ya sen?"],
+  ["{A}: Já jím maso. Mám {g:ráda|rád} klobásy.","{A}: Ben et yerim. Sucuk severim."],
+  ["Klára: Já mám ráda knedlíky. Knedlík není maso!","Klára: Ben knedlik severim. Knedlik et değil!"],
+  ["Jakub: Tady je knedlík se smetanou, Kláro.","Jakub: İşte kremalı knedlik, Klára."],
+  ["Klára: Děkuji! Jakub vaří hodně a dobře.","Klára: Teşekkürler! Jakub çok yemek yapar, hem de iyi yapar."],
+  ["Jakub: To není pravda! Vařím jenom svíčkovou.","Jakub: Bu doğru değil! Ben sadece svíčková pişiririm."],
+  ["{A}: A co piješ, Jakube?","{A}: Peki ne içiyorsun, Jakub?"],
+  ["Jakub: Já piji vodu. A ty?","Jakub: Ben su içiyorum. Ya sen?"],
+  ["{A}: Já piji čaj s mlékem.","{A}: Ben sütlü çay içiyorum."],
+  ["Klára: Micka má taky hlad!","Klára: Micka da aç!"],
+  ["Jakub: Micka je kočka, nejí knedlíky.","Jakub: Micka bir kedi, knedlik yemez."],
+  ["{A}: Svíčková je dobrá. Děkuji a dobrou noc!","{A}: Svíčková güzel. Teşekkürler, iyi geceler!"]
+ ],
+ cq:[
+  [
+   "Co vaří Jakub?",
+   "Jakub ne pişiriyor?",
+   ["Jakub vaří svíčkovou s knedlíkem.","Vaří svíčkovou s knedlíkem.","Vaří svíčkovou."]
+  ],
+  ["Jí Klára maso?","Klára et yer mi?",["Ne, Klára nejí maso.","Ne, nejí maso.","Klára nejí maso."]],
+  ["Co má Klára ráda?","Klára neyi sever?",["Klára má ráda knedlíky.","Má ráda knedlíky.","Knedlíky."]],
+  ["Co pije Jakub?","Jakub ne içiyor?",["Jakub pije vodu.","Pije vodu.","Vodu."]]
+ ],
+ tf:[
+  ["Svíčková je maso se smetanou.",true,"Svíčková kremalı et."],
+  ["Klára je vegetariánka.",true,"Klára vejetaryen."],
+  ["Jakub pije čaj s mlékem.",false,"Jakub sütlü çay içiyor."],
+  ["Micka jí knedlíky.",false,"Micka knedlik yiyor."]
+ ],
+ w:[
+  ["Açım.",["Mám hlad."]],
+  ["Et yemem.",["Nejím maso.","Já nejím maso."]],
+  ["Ne pişiriyorsun?",["Co vaříš?","Co to vaříš?"]],
+  ["Su içiyorum.",["Piji vodu.","Já piji vodu.","Piju vodu."]],
+  ["Knedlik severim.",["Mám {g:ráda|rád} knedlíky."]],
+  ["Bu doğru değil!",["To není pravda!"]],
+  ["İyi geceler!",["Dobrou noc!"]]
+ ]
+},
+{
+ day:12,
+ t:"v pondělí, ve středu, o víkendu · dnes, zítra, včera",
+ lines:[
+  ["Paní Nováková: Dobrý den! Je dnes pátek?","Nováková Hanım: Günaydın! Bugün cuma mı?"],
+  ["{A}: Dobrý den, paní Nováková! Ne, pátek byl včera.","{A}: Günaydın Nováková Hanım! Hayır, cuma dündü."],
+  ["Paní Nováková: Dnes je sobota? A zítra je neděle!","Nováková Hanım: Bugün cumartesi mi? Yarın da pazar!"],
+  ["{A}: Ano, dnes je sobota.","{A}: Evet, bugün cumartesi."],
+  ["Paní Nováková: Kdy jste obvykle doma?","Nováková Hanım: Genelde ne zaman evdesiniz?"],
+  ["{A}: Obvykle jsem doma o víkendu. A vy?","{A}: Genelde hafta sonu evdeyim. Ya siz?"],
+  [
+   "Paní Nováková: Já jsem obvykle doma. A kdy pracujete?",
+   "Nováková Hanım: Ben genelde evdeyim. Peki siz ne zaman çalışıyorsunuz?"
+  ],
+  ["{A}: Pracuji v pondělí, v úterý a ve středu.","{A}: Pazartesi, salı ve çarşamba çalışıyorum."],
+  ["Paní Nováková: A ve čtvrtek a v pátek nepracujete?","Nováková Hanım: Peki perşembe ve cuma çalışmıyor musunuz?"],
+  [
+   "{A}: Ve čtvrtek a v pátek pracuji doma. Někdy pracuji taky v sobotu.",
+   "{A}: Perşembe ve cuma evden çalışıyorum. Bazen cumartesi de çalışıyorum."
+  ],
+  ["Paní Nováková: A v neděli taky pracujete?","Nováková Hanım: Peki pazar günü de çalışıyor musunuz?"],
+  [
+   "{A}: Ne, v neděli nikdy nepracuji. A co děláte vy?",
+   "{A}: Hayır, pazar günü asla çalışmam. Peki siz ne yapıyorsunuz?"
+  ],
+  ["Paní Nováková: V pondělí a ve středu vždycky kreslím.","Nováková Hanım: Pazartesi ve çarşamba hep resim yaparım."],
+  ["{A}: Opravdu? Vy kreslíte obrazy?","{A}: Gerçekten mi? Resim mi yapıyorsunuz?"],
+  ["Paní Nováková: Ano. Příští týden kreslím Bobíka!","Nováková Hanım: Evet. Önümüzdeki hafta Bobík'i çiziyorum!"],
+  ["{A}: To je hezké! Na shledanou, paní Nováková!","{A}: Ne güzel! Hoşça kalın, Nováková Hanım!"]
+ ],
+ cq:[
+  ["Je dnes pátek?","Bugün cuma mı?",["Ne, dnes je sobota.","Dnes je sobota.","Ne, pátek byl včera."]],
+  [
+   "Kdy je {A} obvykle doma?",
+   "{A} genelde ne zaman evde?",
+   ["{A} je obvykle doma o víkendu.","Obvykle je doma o víkendu.","O víkendu."]
+  ],
+  [
+   "Kdy pracuje {A} doma?",
+   "{A} ne zaman evden çalışıyor?",
+   ["{A} pracuje doma ve čtvrtek a v pátek.","Pracuje doma ve čtvrtek a v pátek.","Ve čtvrtek a v pátek."]
+  ],
+  [
+   "Co dělá paní Nováková v pondělí a ve středu?",
+   "Nováková Hanım pazartesi ve çarşamba ne yapıyor?",
+   ["Paní Nováková v pondělí a ve středu kreslí.","V pondělí a ve středu kreslí.","Kreslí."]
+  ]
+ ],
+ tf:[
+  ["Dnes je pátek.",false,"Bugün cuma."],
+  ["{A} v neděli nikdy nepracuje.",true,"{A} pazar günü asla çalışmaz."],
+  ["Paní Nováková kreslí v pondělí a ve středu.",true,"Nováková Hanım pazartesi ve çarşamba resim yapıyor."],
+  ["Příští týden kreslí paní Nováková kočku.",false,"Nováková Hanım önümüzdeki hafta bir kedi çiziyor."]
+ ],
+ w:[
+  ["Bugün cumartesi.",["Dnes je sobota."]],
+  ["Yarın pazar.",["Zítra je neděle."]],
+  ["Pazartesi çalışıyorum.",["V pondělí pracuji.","Pracuji v pondělí."]],
+  ["Ne zaman evdesiniz?",["Kdy jste doma?"]],
+  ["Hafta sonu genelde evdeyim.",["O víkendu jsem obvykle doma.","Obvykle jsem doma o víkendu."]],
+  ["Pazar günü asla çalışmam.",["V neděli nikdy nepracuji."]],
+  ["Bazen cumartesi de çalışıyorum.",["Někdy pracuji taky v sobotu.","Někdy pracuji v sobotu."]]
+ ]
+},
+{
+ day:13,
+ t:"Hava: prší, je zima, je teplo · proč? protože",
+ lines:[
+  ["{A}: Dobré ráno, Jakube! Jaké je počasí?","{A}: Günaydın Jakub! Hava nasıl?"],
+  ["Jakub: Dobré ráno! Je mlha a prší.","Jakub: Günaydın! Sis var ve yağmur yağıyor."],
+  ["{A}: To zase prší? A je zima?","{A}: Yine mi yağmur yağıyor? Soğuk mu?"],
+  [
+   "Jakub: Ano, je zima, jenom pět stupňů. Dnes taky běháš?",
+   "Jakub: Evet, soğuk, sadece beş derece. Bugün de koşuyor musun?"
+  ],
+  ["{A}: Ne, dnes neběhám.","{A}: Hayır, bugün koşmuyorum."],
+  ["Jakub: A proč neběháš? Déšť je jenom voda!","Jakub: Peki neden koşmuyorsun? Yağmur sadece su!"],
+  ["{A}: Protože je zima a fouká vítr.","{A}: Çünkü hava soğuk ve rüzgâr esiyor."],
+  ["Jakub: Jaké je počasí v Torontu?","Jakub: Toronto'da hava nasıl?"],
+  ["{A}: V Torontu sněží. Je minus deset stupňů.","{A}: Toronto'da kar yağıyor. Eksi on derece."],
+  ["Jakub: Minus deset stupňů? Tady je teplo!","Jakub: Eksi on derece mi? Burası sıcak!"],
+  ["{A}: Ano, ale svítí slunce. Sníh je krásný!","{A}: Evet ama güneş parlıyor. Kar çok güzel!"],
+  ["Jakub: Dáš si horký čaj?","Jakub: Sıcak çay ister misin?"],
+  ["{A}: Děkuji, dám si! A kde je můj deštník?","{A}: Teşekkürler, isterim! Peki şemsiyem nerede?"],
+  ["Jakub: Nevím, kde je tvůj deštník.","Jakub: Şemsiyen nerede, bilmiyorum."],
+  ["{A}: Moment… Tady je, vedle bundy!","{A}: Dur bir dakika… İşte burada, montun yanında!"]
+ ],
+ cq:[
+  ["Jaké je počasí v Praze?","Prag'da hava nasıl?",["V Praze je mlha a prší.","Je mlha a prší.","Prší."]],
+  ["Kolik je stupňů v Praze?","Prag'da kaç derece?",["V Praze je pět stupňů.","Je pět stupňů.","Pět stupňů."]],
+  [
+   "Proč {A} dnes neběhá?",
+   "{A} bugün neden koşmuyor?",
+   ["{A} neběhá, protože je zima a fouká vítr.","Protože je zima a fouká vítr.","Protože je zima."]
+  ],
+  [
+   "Jaké je počasí v Torontu?",
+   "Toronto'da hava nasıl?",
+   ["V Torontu sněží.","Sněží a je minus deset stupňů.","Sněží."]
+  ]
+ ],
+ tf:[
+  ["V Praze svítí slunce.",false,"Prag'da güneş parlıyor."],
+  ["V Torontu je minus deset stupňů.",true,"Toronto'da eksi on derece."],
+  ["Jakub neví, kde je deštník.",true,"Jakub şemsiyenin nerede olduğunu bilmiyor."],
+  ["Deštník je u dveří.",false,"Şemsiye kapının yanında."]
+ ],
+ w:[
+  ["Hava nasıl?",["Jaké je počasí?"]],
+  ["Yağmur yağıyor ve hava soğuk.",["Prší a je zima.","Je zima a prší."]],
+  ["Toronto'da kar yağıyor.",["V Torontu sněží."]],
+  ["Neden koşmuyorsun?",["Proč neběháš?","Proč dnes neběháš?","A proč neběháš?"]],
+  ["Çünkü rüzgâr esiyor.",["Protože fouká vítr."]],
+  ["Eksi on derece.",["Je minus deset stupňů.","Minus deset stupňů."]],
+  ["Bilmiyorum.",["Nevím."]]
+ ]
+},
+{
+ day:14,
+ t:"v březnu, v zimě, na jaře · Kdy máte narozeniny?",
+ lines:[
+  ["Petr: Rok má dvanáct měsíců. Kdy máte narozeniny?","Petr: Bir yıl on iki ay. Doğum gününüz ne zaman?"],
+  ["{A}: Narozeniny mám v březnu. A vy?","{A}: Doğum günüm martta. Ya sizinki?"],
+  ["Petr: Já mám narozeniny v listopadu.","Petr: Benim doğum günüm kasımda."],
+  ["{A}: Listopad je podzim, nebo zima?","{A}: Kasım sonbahar mı, kış mı?"],
+  ["Petr: Listopad je ještě podzim.","Petr: Kasım hâlâ sonbahar."],
+  ["{A}: V Kanadě v listopadu často sněží.","{A}: Kanada'da kasımda sık sık kar yağar."],
+  ["Petr: Jaká je zima v Kanadě?","Petr: Kanada'da kış nasıl?"],
+  ["{A}: V zimě je v Kanadě minus dvacet stupňů.","{A}: Kışın Kanada'da eksi yirmi derece olur."],
+  ["Petr: Minus dvacet stupňů? To je hodně!","Petr: Eksi yirmi derece mi? Bu çok!"],
+  ["{A}: Sněží v prosinci, v lednu a v únoru.","{A}: Aralıkta, ocakta ve şubatta kar yağar."],
+  ["Petr: V Praze v zimě sněží jenom někdy.","Petr: Prag'da kışın sadece bazen kar yağar."],
+  ["{A}: A kdy je v Praze krásně?","{A}: Peki Prag'da hava ne zaman güzel?"],
+  ["Petr: Na jaře a na podzim je krásně.","Petr: İlkbaharda ve sonbaharda hava çok güzel."],
+  ["{A}: A jaké je v Praze léto?","{A}: Peki Prag'da yaz nasıl?"],
+  [
+   "Petr: Léto je červen, červenec a srpen. Máte {g:ráda|rád} léto?",
+   "Petr: Yaz haziran, temmuz ve ağustos. Yazı sever misiniz?"
+  ],
+  ["{A}: Ne, mám {g:ráda|rád} podzim, září a říjen. A vy?","{A}: Hayır, sonbaharı severim: eylül ve ekim. Ya siz?"],
+  ["Petr: Já mám rád jaro, duben a květen.","Petr: Ben ilkbaharı severim: nisan ve mayıs."]
+ ],
+ cq:[
+  [
+   "Kdy má {A} narozeniny?",
+   "{A}'in doğum günü ne zaman?",
+   ["{A} má narozeniny v březnu.","Má narozeniny v březnu.","V březnu."]
+  ],
+  [
+   "Kdy má Petr narozeniny?",
+   "Petr'in doğum günü ne zaman?",
+   ["Petr má narozeniny v listopadu.","Má narozeniny v listopadu.","V listopadu."]
+  ],
+  [
+   "Jaká je zima v Kanadě?",
+   "Kanada'da kış nasıl?",
+   ["V zimě je v Kanadě minus dvacet stupňů.","Je minus dvacet stupňů.","Minus dvacet stupňů."]
+  ],
+  ["Co má Petr rád?","Petr neyi sever?",["Petr má rád jaro.","Má rád jaro.","Jaro."]]
+ ],
+ tf:[
+  ["Rok má dvanáct měsíců.",true,"Bir yıl on iki ay."],
+  ["Listopad je léto.",false,"Kasım yaz."],
+  ["V Praze v zimě často sněží.",false,"Prag'da kışın sık sık kar yağar."],
+  ["Léto je červen, červenec a srpen.",true,"Yaz haziran, temmuz ve ağustos."]
+ ],
+ w:[
+  ["Doğum gününüz ne zaman?",["Kdy máte narozeniny?"]],
+  ["Doğum günüm martta.",["Narozeniny mám v březnu.","Mám narozeniny v březnu."]],
+  ["Bir yıl on iki ay.",["Rok má dvanáct měsíců."]],
+  ["Kışın kar yağar.",["V zimě sněží."]],
+  ["İlkbaharda hava çok güzel.",["Na jaře je krásně."]],
+  ["Yazın hava sıcak.",["V létě je teplo."]],
+  ["Sonbaharı severim.",["Mám {g:ráda|rád} podzim."]]
+ ]
+},
+{
+ day:15,
+ t:"Sayılar 40–100 · to je drahé, to je levné",
+ lines:[
+  ["Klára: Ahoj, {A5}! Tady je trh na Náplavce.","Klára: Selam {A}! İşte Náplavka pazarı."],
+  ["{A}: Ahoj, Kláro! To je hezký trh u řeky.","{A}: Selam Klára! Nehrin kenarında ne güzel bir pazar."],
+  ["Klára: Ano, a v sobotu je tady vždycky trh.","Klára: Evet, cumartesileri burada hep pazar var."],
+  ["{A}: Pozor, Kláro, kolo!","{A}: Dikkat Klára, bisiklet!"],
+  ["Klára: Děkuji! Na Náplavce je hodně kol.","Klára: Teşekkürler! Náplavka'da çok bisiklet var."],
+  ["{A}: Kolik stojí kilo jablek?","{A}: Bir kilo elma kaç para?"],
+  ["Klára: Kilo jablek stojí padesát korun.","Klára: Bir kilo elma elli kron."],
+  ["{A}: To je drahé, ne?","{A}: Pahalı, değil mi?"],
+  [
+   "Klára: To není drahé, je to levné. V Brně stojí kilo šedesát.",
+   "Klára: Pahalı değil, ucuz. Brno'da kilosu altmış."
+  ],
+  ["{A}: A kolik stojí ten sýr?","{A}: Peki o peynir kaç para?"],
+  ["Klára: Kousek stojí čtyřicet korun a celý sýr sto.","Klára: Bir parçası kırk kron, bütün peynir yüz."],
+  ["{A}: Ten sýr je dobrý?","{A}: O peynir güzel mi?"],
+  ["Klára: Ten sýr je perfektní! To je moje kamarádka.","Klára: O peynir mükemmel! Satıcı benim arkadaşım."],
+  ["{A}: Opravdu? Dám si celý sýr!","{A}: Gerçekten mi? Bütün peyniri alıyorum!"],
+  ["Klára: To je hodně sýra! Mám dobrý nápad.","Klára: Bu çok peynir! Aklıma iyi bir fikir geldi."],
+  ["{A}: Jaký máš nápad?","{A}: Ne fikrin var?"],
+  ["Klára: Dáme si sýr a chleba u řeky!","Klára: Nehrin kenarında peynir ekmek yiyelim!"]
+ ],
+ cq:[
+  [
+   "Kdy je na Náplavce trh?",
+   "Náplavka'da pazar ne zaman?",
+   ["Na Náplavce je trh v sobotu.","Trh je v sobotu.","V sobotu."]
+  ],
+  [
+   "Kolik stojí kilo jablek?",
+   "Bir kilo elma kaç para?",
+   ["Kilo jablek stojí padesát korun.","Stojí padesát korun.","Padesát korun."]
+  ],
+  ["Kolik stojí celý sýr?","Bütün peynir kaç para?",["Celý sýr stojí sto korun.","Stojí sto korun.","Sto korun."]],
+  ["Jaký je ten sýr?","O peynir nasıl?",["Ten sýr je perfektní.","Je perfektní.","Perfektní."]]
+ ],
+ tf:[
+  ["Na Náplavce je trh vždycky v neděli.",false,"Náplavka'da pazar hep pazar günü."],
+  ["V Brně stojí kilo jablek šedesát korun.",true,"Brno'da bir kilo elma altmış kron."],
+  ["{A} si dá celý sýr.",true,"{A} bütün peyniri alıyor."],
+  ["Kilo jablek stojí sto korun.",false,"Bir kilo elma yüz kron."]
+ ],
+ w:[
+  ["Bir kilo kaç para?",["Kolik stojí kilo?"]],
+  ["Bir kilo elli kron.",["Kilo stojí padesát korun."]],
+  ["Bu pahalı!",["To je drahé!"]],
+  ["Bu ucuz.",["To je levné."]],
+  ["Bütün peyniri alıyorum.",["Dám si celý sýr."]],
+  ["Dikkat, bisiklet!",["Pozor, kolo!"]],
+  ["İyi bir fikrim var.",["Mám dobrý nápad."]]
+ ]
 }
 ];
 /* ders adları (17-akis.js: KURS.dersAd); İngilizceleri 05-en-dersler.js'de UI_DIL.en'e eklenir */
@@ -473,5 +752,10 @@ const DERS_AD={
 7:"Metroda",
 8:"Garda: Klára",
 9:"Kutular",
-10:"Spor salonunda: yoga"
+10:"Spor salonunda: yoga",
+11:"Akşam yemeği",
+12:"Haftanın günleri",
+13:"Hava ve koşu",
+14:"Aylar ve mevsimler",
+15:"Náplavka pazarı"
 };

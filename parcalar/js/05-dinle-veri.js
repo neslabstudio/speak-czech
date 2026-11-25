@@ -458,5 +458,150 @@ const DINLE=[
   ["Dambıllar ne için iyi?",["Pro ruce.","Pro záda.","Pro hlavu."]],
   ["Tomáš akşam ne yapıyor?",["Má trénink s činkami.","Cvičí jógu.","Je doma."]]
  ]
+},
+{
+ id:"g11",
+ day:11,
+ sec:30,
+ title:"Rád vařím",
+ ttr:"Yemek yapmayı severim",
+ scene:"Jakub mutfağını, Klára'yı ve kedisi Micka'yı anlatıyor.",
+ lines:[
+  ["jakub","Večer často vařím. Mám rád svíčkovou.","Akşamları sık sık yemek yaparım. Svíčková severim."],
+  ["jakub","Svíčková je maso se smetanou a knedlíkem.","Svíčková kremalı ve knedlikli et."],
+  ["jakub","Moje sestra Klára nejí maso.","Kız kardeşim Klára et yemez."],
+  ["jakub","Klára je vegetariánka, ale má ráda knedlíky.","Klára vejetaryen ama knedlik sever."],
+  ["jakub","Moje kočka Micka jí jenom maso.","Kedim Micka sadece et yer."],
+  ["jakub","Já piji vodu a Klára pije čaj.","Ben su içerim, Klára çay içer."]
+ ],
+ words:[
+  ["vařit","yemek pişirmek"],
+  ["svíčková","svíčková"],
+  ["maso","et"],
+  ["knedlík","knedlik"],
+  ["vegetarián / vegetariánka","vejetaryen"],
+  ["kočka","kedi"]
+ ],
+ q:[
+  ["Jakub neyi sever?",["Svíčkovou.","Klobásy.","Mrkev."]],
+  ["Micka ne yer?",["Jenom maso.","Knedlíky.","Sýr."]],
+  ["Klára ne içer?",["Čaj.","Vodu.","Kávu."]]
+ ]
+},
+{
+ id:"g12",
+ day:12,
+ sec:30,
+ title:"Můj týden",
+ ttr:"Haftam",
+ scene:"Nováková Hanım haftasını anlatıyor.",
+ lines:[
+  ["novakova","Jmenuji se Nováková a bydlím v Praze.","Benim adım Nováková, Prag'da oturuyorum."],
+  ["novakova","V pondělí a ve středu kreslím.","Pazartesi ve çarşamba resim yaparım."],
+  ["novakova","V úterý a ve čtvrtek jsem s Bobíkem v parku.","Salı ve perşembe Bobík'le parktayım."],
+  ["novakova","V pátek obvykle čtu knihy.","Cuma günü genelde kitap okurum."],
+  ["novakova","V sobotu a v neděli jsem vždycky doma.","Cumartesi ve pazar hep evdeyim."],
+  ["novakova","Někdy piji kávu v kavárně.","Bazen kafede kahve içerim."]
+ ],
+ words:[
+  ["pondělí","pazartesi"],
+  ["středa","çarşamba"],
+  ["pátek","cuma"],
+  ["sobota","cumartesi"],
+  ["neděle","pazar"],
+  ["někdy","bazen"]
+ ],
+ q:[
+  ["Nováková Hanım ne zaman resim yapıyor?",["V pondělí a ve středu.","V úterý a ve čtvrtek.","V sobotu a v neděli."]],
+  ["Cuma günü ne yapıyor?",["Čte knihy.","Kreslí.","Je v parku."]],
+  ["Hafta sonu nerede?",["Doma.","V parku.","V kavárně."]]
+ ]
+},
+{
+ id:"g13",
+ day:13,
+ sec:30,
+ title:"Běhám v každém počasí",
+ ttr:"Her havada koşarım",
+ scene:"Tomáš her havada parkta koşmayı anlatıyor.",
+ lines:[
+  ["tomas","Jsem Tomáš a často běhám v parku.","Ben Tomáš, sık sık parkta koşarım."],
+  ["tomas","Někdy je krásně a svítí slunce.","Bazen hava çok güzel ve güneş parlıyor."],
+  ["tomas","Někdy prší a fouká vítr, ale běhám taky.","Bazen yağmur yağıyor ve rüzgâr esiyor ama yine koşarım."],
+  ["tomas","Někdy sněží a je minus pět stupňů.","Bazen kar yağıyor ve eksi beş derece oluyor."],
+  ["tomas","Mám rád déšť a nemám rád mlhu.","Yağmuru severim, sisi sevmem."],
+  ["tomas","Doma mám vždycky horký čaj.","Evde hep sıcak çay içerim."]
+ ],
+ words:[
+  ["prší","yağmur yağıyor"],
+  ["sněží","kar yağıyor"],
+  ["fouká vítr","rüzgâr esiyor"],
+  ["svítí slunce","güneş parlıyor"],
+  ["mlha","sis"],
+  ["horký","sıcak"]
+ ],
+ q:[
+  ["Tomáš nerede koşuyor?",["V parku.","V posilovně.","Doma."]],
+  ["Tomáš neyi sevmiyor?",["Mlhu.","Déšť.","Sníh."]],
+  ["Tomáš evde ne içiyor?",["Horký čaj.","Kávu.","Vodu."]]
+ ]
+},
+{
+ id:"g14",
+ day:14,
+ sec:30,
+ title:"Můj rok",
+ ttr:"Benim yılım",
+ scene:"Petr doğum gününü ve mevsimleri anlatıyor.",
+ lines:[
+  ["petr","Jmenuji se Petr a jsem učitel češtiny.","Benim adım Petr, Çekçe öğretmeniyim."],
+  ["petr","Narozeniny mám v listopadu.","Doğum günüm kasımda."],
+  ["petr","V listopadu je v Praze často mlha.","Kasımda Prag'da sık sık sis olur."],
+  ["petr","Mám rád jaro, protože je krásně.","İlkbaharı severim, çünkü hava çok güzel."],
+  ["petr","V srpnu nepracuji a čtu knihy.","Ağustosta çalışmam, kitap okurum."],
+  ["petr","V zimě piji horký čaj a čtu.","Kışın sıcak çay içer, kitap okurum."]
+ ],
+ words:[
+  ["narozeniny","doğum günü"],
+  ["listopad","kasım"],
+  ["jaro","ilkbahar"],
+  ["srpen","ağustos"],
+  ["zima","kış"],
+  ["měsíc","ay"]
+ ],
+ q:[
+  ["Petr'in doğum günü ne zaman?",["V listopadu.","V březnu.","V srpnu."]],
+  ["Petr hangi mevsimi seviyor?",["Jaro.","Zimu.","Léto."]],
+  ["Petr ağustosta ne yapıyor?",["Čte knihy.","Pracuje.","Běhá v parku."]]
+ ]
+},
+{
+ id:"g15",
+ day:15,
+ sec:30,
+ title:"Na trhu",
+ ttr:"Pazarda",
+ scene:"Věra cumartesi Náplavka pazarında yaptığı kupaları anlatıyor.",
+ lines:[
+  ["vera","Jmenuji se Věra a dělám hrnky.","Benim adım Věra, kupa yapıyorum."],
+  ["vera","V sobotu jsem vždycky na trhu na Náplavce.","Cumartesileri hep Náplavka pazarındayım."],
+  ["vera","Mám malé a velké hrnky.","Küçük ve büyük kupalarım var."],
+  ["vera","Malý hrnek stojí sedmdesát korun, velký osmdesát.","Küçük kupa yetmiş kron, büyüğü seksen."],
+  ["vera","Hrnek s kočkou stojí devadesát korun.","Kedili kupa doksan kron."],
+  ["vera","Na trhu mám hodně kamarádů.","Pazarda çok arkadaşım var."]
+ ],
+ words:[
+  ["trh","pazar"],
+  ["sedmdesát","yetmiş"],
+  ["osmdesát","seksen"],
+  ["devadesát","doksan"],
+  ["hrnek","kupa"],
+  ["kamarád / kamarádka","arkadaş"]
+ ],
+ q:[
+  ["Věra ne yapıyor?",["Dělá hrnky.","Dělá sýr.","Dělá dorty."]],
+  ["Büyük kupa kaç kron?",["Osmdesát korun.","Sedmdesát korun.","Devadesát korun."]],
+  ["Kedili kupa kaç kron?",["Devadesát korun.","Sto korun.","Padesát korun."]]
+ ]
 }
 ];

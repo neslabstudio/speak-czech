@@ -359,5 +359,188 @@ const KONU=[
   ["\"Her sabah\" hangisi?",["každé ráno","každý ráno","každá ráno"]],
   ["\"Saat yedide\" hangisi?",["v sedm","na sedm","sedm"]]
  ]
+},
+{
+ d:11,
+ t:"Olumsuzluk: nejím, není · mám rád, mám ráda",
+ what:"Olumsuz için fiilin başına ne- eklersin ve bitişik yazarsın: jím → nejím, piji → nepiji. být istisna: je → není. Bir şeyi sevdiğini mám rád (erkek) ya da mám ráda (kadın) ile söylersin.",
+ rows:[
+  ["jím → nejím","ne- + fiil","yiyorum → yemiyorum"],
+  ["piji → nepiji","ne- + fiil","içiyorum → içmiyorum"],
+  ["mám → nemám","ne- + fiil","var (bende) → yok"],
+  ["je → není","být: istisna","-dir → değil"],
+  ["mám rád · mám ráda","erkek · kadın","severim"],
+  ["máš rád? · má ráda","ty · ona","sever misin? · sever"]
+ ],
+ cmp:"Türkçede olumsuzluk fiilin içine girer (yemiyorum). Çekçede fiilin başına ne- gelir: nejím.",
+ tips:[
+  "ne- fiile bitişik yazılır: nejím, nevařím, nepiji.",
+  "být istisna: je → není, jsem → nejsem.",
+  "rád / ráda konuşanın cinsine göre: Klára má ráda knedlíky. Jakub má rád svíčkovou."
+ ],
+ err:"\"Já ne jím maso\" demek. ne- fiile bitişik: Já nejím maso.",
+ ex:[
+  ["Jíš maso? – Ne, nejím maso.","Et yer misin? – Hayır, et yemem."],
+  ["Mám ráda knedlíky.","Knedlik severim."],
+  ["Knedlík není maso.","Knedlik et değil."]
+ ],
+ more:[
+  {
+   h:"mám hlad",
+   p:"Türkçede \"açım\", Çekçede \"açlığım var\": mám hlad. Olumsuzu: nemám hlad.",
+   ex:[["Máš hlad? – Ano, mám hlad.","Aç mısın? – Evet, açım."],["Micka má taky hlad.","Micka da aç."]]
+  }
+ ],
+ q:[
+  ["\"Et yemem.\" hangisi?",["Nejím maso.","Ne jím maso.","Jím ne maso."]],
+  ["Bir kadın \"Knedlik severim.\" nasıl der?",["Mám ráda knedlíky.","Mám rád knedlíky.","Jsem ráda knedlíky."]]
+ ]
+},
+{
+ d:12,
+ t:"v pondělí, ve středu, o víkendu · dnes, zítra, včera",
+ what:"Günle \"-de\" için v + gün dersin: v pondělí, v úterý. Bazı günlerde v yerine ve gelir: ve středu, ve čtvrtek. -a ve -e ile biten günler değişir: středa → ve středu, sobota → v sobotu, neděle → v neděli. Hafta sonu: o víkendu.",
+ rows:[
+  ["v pondělí · v úterý","pondělí, úterý","pazartesi · salı günü"],
+  ["ve středu","středa → středu","çarşamba günü"],
+  ["ve čtvrtek · v pátek","čtvrtek, pátek","perşembe · cuma günü"],
+  ["v sobotu · v neděli","sobota → sobotu · neděle → neděli","cumartesi · pazar günü"],
+  ["o víkendu","víkend → víkendu","hafta sonu"],
+  ["vždycky · obvykle · někdy · nikdy","ne sıklıkla?","her zaman · genelde · bazen · asla"]
+ ],
+ cmp:"Türkçede \"pazartesi günü\" ya da \"pazartesileri\" dersin; Çekçede ikisi de v pondělí.",
+ tips:[
+  "Söylemesi zor olunca v yerine ve gelir: ve středu, ve čtvrtek.",
+  "-a ile biten günler değişir: středa → ve středu, sobota → v sobotu.",
+  "nikdy ile fiil olumsuz olur: V neděli nikdy nepracuji."
+ ],
+ err:"\"v středa\" demek. Doğrusu: ve středu.",
+ ex:[
+  ["Kdy pracujete? – Pracuji v pondělí.","Ne zaman çalışıyorsunuz? – Pazartesi çalışıyorum."],
+  ["Dnes je sobota a zítra je neděle.","Bugün cumartesi, yarın pazar."],
+  ["V neděli nikdy nepracuji.","Pazar günü asla çalışmam."]
+ ],
+ more:[
+  {
+   h:"Pátek byl včera.",
+   p:"Dün için geçmiş zaman gerekir: byl (eril), byla (dişil), bylo (nötr). Şimdilik kalıp olarak öğren; geçmiş zamanı ileride göreceksin.",
+   ex:[["Včera byl pátek.","Dün cumaydı."],["Pátek byl včera.","Cuma dündü."]]
+  }
+ ],
+ q:[
+  ["\"Çarşamba günü\" hangisi?",["ve středu","v středa","ve středa"]],
+  [
+   "\"Pazar günü asla çalışmam.\" hangisi?",
+   ["V neděli nikdy nepracuji.","V neděli nikdy pracuji.","V neděle nikdy nepracuji."]
+  ]
+ ]
+},
+{
+ d:13,
+ t:"Hava: prší, je zima, je teplo · proč? protože",
+ what:"Havayı Jaké je počasí? ile sorarsın. Cevapta çoğu zaman özne yok: prší (yağmur yağıyor), sněží (kar yağıyor), je zima (hava soğuk), je teplo (hava sıcak). Sebep sormak için proč?, cevap için protože.",
+ rows:[
+  ["prší","pršet","yağmur yağıyor"],
+  ["sněží","sněžit","kar yağıyor"],
+  ["fouká vítr · svítí slunce","foukat, svítit","rüzgâr esiyor · güneş parlıyor"],
+  ["je zima · je teplo","je + -o / -a","hava soğuk · hava sıcak"],
+  ["je pět stupňů","5+ → stupňů","beş derece"],
+  ["proč? · protože","soru · cevap","neden? · çünkü"]
+ ],
+ cmp:"Türkçede \"yağmur yağıyor\" iki kelime, Çekçede tek kelime: prší. \"Hava soğuk\" yerine je zima dersin.",
+ tips:[
+  "zima hem \"kış\" hem \"soğuk\" demek: je zima = hava soğuk.",
+  "Derece: jeden stupeň, dva stupně, pět stupňů.",
+  "proč? sorusunun cevabı protože ile başlar: Protože prší."
+ ],
+ err:"\"Počasí je zima\" demek. Doğrusu: Je zima.",
+ ex:[
+  ["Jaké je počasí? – Prší a je zima.","Hava nasıl? – Yağmur yağıyor ve soğuk."],
+  ["Proč neběháš? – Protože fouká vítr.","Neden koşmuyorsun? – Çünkü rüzgâr esiyor."],
+  ["V Torontu je minus deset stupňů.","Toronto'da eksi on derece."]
+ ],
+ more:[
+  {
+   h:"déšť, sníh · prší, sněží",
+   p:"déšť (yağmur) ve sníh (kar) isim, prší ve sněží fiil. Havayı anlatırken fiil daha yaygın: Prší. Sněží.",
+   ex:[["Déšť je jenom voda.","Yağmur sadece su."],["Sníh je krásný.","Kar çok güzel."]]
+  }
+ ],
+ q:[
+  ["\"Hava soğuk.\" hangisi?",["Je zima.","Počasí je zima.","Je zimu."]],
+  ["\"Neden?\" sorusunun cevabı neyle başlar?",["protože","proč","kdy"]]
+ ]
+},
+{
+ d:14,
+ t:"v březnu, v zimě, na jaře · Kdy máte narozeniny?",
+ what:"Ayla \"-de\" için v + ay dersin; ay adı biraz değişir: březen → v březnu, listopad → v listopadu. Mevsimlerde: na jaře, v létě, na podzim, v zimě. Doğum günü: Kdy máte narozeniny?",
+ rows:[
+  ["v lednu · v únoru · v březnu","leden, únor, březen","ocakta · şubatta · martta"],
+  ["v dubnu · v květnu · v červnu","duben, květen, červen","nisanda · mayısta · haziranda"],
+  ["v červenci · v srpnu · v září","červenec, srpen, září","temmuzda · ağustosta · eylülde"],
+  ["v říjnu · v listopadu · v prosinci","říjen, listopad, prosinec","ekimde · kasımda · aralıkta"],
+  ["na jaře · v létě","jaro, léto","ilkbaharda · yazın"],
+  ["na podzim · v zimě","podzim, zima","sonbaharda · kışın"]
+ ],
+ cmp:"Çekçe ay adları doğadan gelir: listopad \"yaprak düşümü\", květen \"çiçek\" (květ) ayı. Ay adları küçük harfle yazılır.",
+ tips:[
+  "Çoğu ay -u alır: v březnu, v listopadu. září değişmez: v září.",
+  "Mevsimlerde edat değişir: na jaře, na podzim ama v létě, v zimě.",
+  "narozeniny hep çoğul: Kdy máte narozeniny? – Narozeniny mám v březnu."
+ ],
+ err:"\"v březen\" demek. Doğrusu: v březnu.",
+ ex:[
+  ["Kdy máte narozeniny? – Narozeniny mám v březnu.","Doğum gününüz ne zaman? – Doğum günüm martta."],
+  ["V zimě je v Kanadě minus dvacet stupňů.","Kışın Kanada'da eksi yirmi derece olur."],
+  ["Na jaře a na podzim je krásně.","İlkbaharda ve sonbaharda hava çok güzel."]
+ ],
+ more:[
+  {
+   h:"Jaká je zima? · Jaké je léto?",
+   p:"Bir şeyin nasıl olduğunu jaký ile sorarsın; ismin cinsine göre değişir: jaká (zima, dişil), jaké (léto, počasí, nötr), jaký (podzim, eril).",
+   ex:[["Jaká je zima v Kanadě?","Kanada'da kış nasıl?"],["Jaké je v Praze léto?","Prag'da yaz nasıl?"]]
+  }
+ ],
+ q:[
+  ["\"Martta\" hangisi?",["v březnu","v březen","na březnu"]],
+  ["\"İlkbaharda\" hangisi?",["na jaře","v jaře","na jaro"]]
+ ]
+},
+{
+ d:15,
+ t:"Sayılar 40–100 · to je drahé, to je levné",
+ what:"Onlukların çoğu -desát ile biter: padesát, šedesát, sedmdesát… 40 čtyřicet, 100 sto. Bir şeyin pahalı ya da ucuz olduğunu to je ile söylersin; sıfat nötr biçimde gelir: To je drahé. To je levné.",
+ rows:[
+  ["čtyřicet","40","kırk"],
+  ["padesát · šedesát","50 · 60","elli · altmış"],
+  ["sedmdesát · osmdesát","70 · 80","yetmiş · seksen"],
+  ["devadesát · sto","90 · 100","doksan · yüz"],
+  ["to je drahé","drahý → drahé","bu pahalı"],
+  ["to je levné","levný → levné","bu ucuz"]
+ ],
+ cmp:"Türkçedeki gibi önce onluk, sonra birlik gelir: padesát pět = elli beş.",
+ tips:[
+  "5 ve üstü sayılardan sonra isim değişir: padesát korun, sto korun.",
+  "to je + nötr sıfat (-é): To je drahé, to je levné, to je hezké.",
+  "Bir şeyin kendisi için sıfat ismin cinsine göre: Sýr je drahý. Káva je drahá."
+ ],
+ err:"Bir fiyat için \"To je drahý\" demek. Doğrusu: To je drahé.",
+ ex:[
+  ["Kolik stojí kilo jablek? – Kilo jablek stojí padesát korun.","Bir kilo elma kaç para? – Bir kilo elma elli kron."],
+  ["To je drahé, ne? – To není drahé, je to levné.","Pahalı, değil mi? – Pahalı değil, ucuz."],
+  ["Celý sýr stojí sto korun.","Bütün peynir yüz kron."]
+ ],
+ more:[
+  {
+   h:"Pozor!",
+   p:"Pozor! \"Dikkat!\" demek. Sokakta, tramvayda ya da bir bisiklet gelince sık duyarsın.",
+   ex:[["Pozor, kolo!","Dikkat, bisiklet!"],["Pozor, Kláro!","Dikkat, Klára!"]]
+  }
+ ],
+ q:[
+  ["\"Yetmiş\" hangisi?",["sedmdesát","sedmnáct","sedmset"]],
+  ["\"Bu ucuz.\" hangisi?",["To je levné.","To je levný.","To je levná."]]
+ ]
 }
 ];

@@ -235,5 +235,120 @@ CEVIRI.en.P={
   "at seven",
   "relaxation"
  ]
+},
+11:{
+ t:"Negation: nejím, není · mám rád, mám ráda",
+ p:[
+  "to eat",
+  "to drink",
+  "I'm hungry",
+  "meat",
+  "sausage",
+  "vegetarian",
+  "to cook",
+  "dumpling",
+  "svíčková (beef in cream sauce)",
+  "cream",
+  "carrot",
+  "onion",
+  "a lot",
+  "I like",
+  "that's not true",
+  "cat",
+  "good night"
+ ]
+},
+12:{
+ t:"v pondělí, ve středu, o víkendu · dnes, zítra, včera",
+ p:[
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday",
+  "at the weekend",
+  "week",
+  "next",
+  "today, tomorrow",
+  "yesterday",
+  "when?",
+  "usually",
+  "always",
+  "sometimes",
+  "never"
+ ]
+},
+13:{
+ t:"Weather: prší, je zima, je teplo · proč? protože",
+ p:[
+  "what's the weather like?",
+  "it's raining",
+  "it's snowing",
+  "the wind is blowing",
+  "the sun is shining",
+  "fog",
+  "it's cold",
+  "it's warm",
+  "it's lovely",
+  "degree",
+  "minus",
+  "hot",
+  "rain",
+  "snow",
+  "umbrella",
+  "jacket",
+  "again",
+  "why?",
+  "because",
+  "I don't know"
+ ]
+},
+14:{
+ t:"v březnu, v zimě, na jaře · Kdy máte narozeniny?",
+ p:[
+  "birthday",
+  "month",
+  "year",
+  "spring",
+  "summer",
+  "autumn",
+  "winter",
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December"
+ ]
+},
+15:{
+ t:"Numbers 40–100 · to je drahé, to je levné",
+ p:[
+  "market",
+  "forty",
+  "fifty",
+  "sixty",
+  "seventy",
+  "eighty",
+  "ninety",
+  "a hundred",
+  "kilo",
+  "expensive, cheap",
+  "whole",
+  "perfect",
+  "river",
+  "bicycle",
+  "watch out!",
+  "friend",
+  "idea"
+ ]
 }
 };

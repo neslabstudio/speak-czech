@@ -244,5 +244,125 @@ const PSETS = [
   ["v sedm","","saat yedide"],
   ["relax","","rahatlama"]
  ]
+},
+{
+ day:11,
+ t:"Olumsuzluk: nejím, není · mám rád, mám ráda",
+ p:[
+  ["jíst","","yemek (fiil)"],
+  ["pít","","içmek"],
+  ["mám hlad","","açım"],
+  ["maso","","et"],
+  ["klobása","","sucuk, sosis"],
+  ["{g:vegetariánka|vegetarián}","","vejetaryen"],
+  ["vařit","","yemek pişirmek"],
+  ["knedlík","","knedlik (Çek ekmek köftesi)"],
+  ["svíčková","","svíčková (kremalı soslu dana eti)"],
+  ["smetana","","krema, kaymak"],
+  ["mrkev","","havuç"],
+  ["cibule","","soğan"],
+  ["hodně","","çok"],
+  ["{g:mám ráda|mám rád}","","severim, hoşlanırım"],
+  ["to není pravda","","bu doğru değil"],
+  ["kočka","","kedi"],
+  ["dobrou noc","","iyi geceler"]
+ ]
+},
+{
+ day:12,
+ t:"v pondělí, ve středu, o víkendu · dnes, zítra, včera",
+ p:[
+  ["pondělí","","pazartesi"],
+  ["úterý","","salı"],
+  ["středa","","çarşamba"],
+  ["čtvrtek","","perşembe"],
+  ["pátek","","cuma"],
+  ["sobota","","cumartesi"],
+  ["neděle","","pazar"],
+  ["o víkendu","","hafta sonu"],
+  ["týden","","hafta"],
+  ["příští","","gelecek, önümüzdeki"],
+  ["dnes, zítra","","bugün, yarın"],
+  ["včera","","dün"],
+  ["kdy?","","ne zaman?"],
+  ["obvykle","","genelde"],
+  ["vždycky","","her zaman"],
+  ["někdy","","bazen"],
+  ["nikdy","","asla, hiç"]
+ ]
+},
+{
+ day:13,
+ t:"Hava: prší, je zima, je teplo · proč? protože",
+ p:[
+  ["jaké je počasí?","","hava nasıl?"],
+  ["prší","","yağmur yağıyor"],
+  ["sněží","","kar yağıyor"],
+  ["fouká vítr","","rüzgâr esiyor"],
+  ["svítí slunce","","güneş parlıyor"],
+  ["mlha","","sis"],
+  ["je zima","","hava soğuk"],
+  ["je teplo","","hava sıcak"],
+  ["je krásně","","hava çok güzel"],
+  ["stupeň","","derece"],
+  ["minus","","eksi"],
+  ["horký","","sıcak, kızgın"],
+  ["déšť","","yağmur"],
+  ["sníh","","kar"],
+  ["deštník","","şemsiye"],
+  ["bunda","","mont"],
+  ["zase","","yine"],
+  ["proč?","","neden?"],
+  ["protože","","çünkü"],
+  ["nevím","","bilmiyorum"]
+ ]
+},
+{
+ day:14,
+ t:"v březnu, v zimě, na jaře · Kdy máte narozeniny?",
+ p:[
+  ["narozeniny","","doğum günü"],
+  ["měsíc","","ay"],
+  ["rok","","yıl"],
+  ["jaro","","ilkbahar"],
+  ["léto","","yaz"],
+  ["podzim","","sonbahar"],
+  ["zima","","kış"],
+  ["leden","","ocak"],
+  ["únor","","şubat"],
+  ["březen","","mart"],
+  ["duben","","nisan"],
+  ["květen","","mayıs"],
+  ["červen","","haziran"],
+  ["červenec","","temmuz"],
+  ["srpen","","ağustos"],
+  ["září","","eylül"],
+  ["říjen","","ekim"],
+  ["listopad","","kasım"],
+  ["prosinec","","aralık"]
+ ]
+},
+{
+ day:15,
+ t:"Sayılar 40–100 · to je drahé, to je levné",
+ p:[
+  ["trh","","pazar (açık pazar)"],
+  ["čtyřicet","","kırk"],
+  ["padesát","","elli"],
+  ["šedesát","","altmış"],
+  ["sedmdesát","","yetmiş"],
+  ["osmdesát","","seksen"],
+  ["devadesát","","doksan"],
+  ["sto","","yüz"],
+  ["kilo","","kilo"],
+  ["drahý, levný","","pahalı, ucuz"],
+  ["celý","","bütün"],
+  ["perfektní","","mükemmel"],
+  ["řeka","","nehir"],
+  ["kolo","","bisiklet"],
+  ["pozor!","","dikkat!"],
+  ["{g:kamarádka|kamarád}","","arkadaş"],
+  ["nápad","","fikir"]
+ ]
 }
 ];

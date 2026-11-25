@@ -313,6 +313,208 @@ CEVIRI.en.L={
   "Yoga is at seven.",
   "I have a monthly pass."
  ]
+},
+11:{
+ t:"Negation: nejím, není · mám rád, mám ráda",
+ lines:[
+  "{A}: Hi, Jakub! What are you cooking?",
+  "Jakub: I'm cooking svíčková with dumplings. Are you hungry, {A}?",
+  "{A}: Yes, I'm hungry. What is svíčková?",
+  "Jakub: It's meat with cream, carrot and onion.",
+  "{A}: Klára, do you eat meat?",
+  "Klára: No, I don't eat meat, I'm a vegetarian. And you?",
+  "{A}: I eat meat. I like sausages.",
+  "Klára: I like dumplings. A dumpling isn't meat!",
+  "Jakub: Here is a dumpling with cream sauce, Klára.",
+  "Klára: Thanks! Jakub cooks a lot, and he cooks well.",
+  "Jakub: That's not true! I only cook svíčková.",
+  "{A}: And what are you drinking, Jakub?",
+  "Jakub: I'm drinking water. And you?",
+  "{A}: I'm drinking tea with milk.",
+  "Klára: Micka is hungry too!",
+  "Jakub: Micka is a cat; she doesn't eat dumplings.",
+  "{A}: The svíčková is good. Thanks, and good night!"
+ ],
+ cq:["What is Jakub cooking?","Does Klára eat meat?","What does Klára like?","What is Jakub drinking?"],
+ tf:[
+  "Svíčková is meat with cream sauce.",
+  "Klára is a vegetarian.",
+  "Jakub is drinking tea with milk.",
+  "Micka eats dumplings."
+ ],
+ w:[
+  "I'm hungry.",
+  "I don't eat meat.",
+  "What are you cooking?",
+  "I'm drinking water.",
+  "I like dumplings.",
+  "That's not true!",
+  "Good night!"
+ ]
+},
+12:{
+ t:"v pondělí, ve středu, o víkendu · dnes, zítra, včera",
+ lines:[
+  "Mrs Nováková: Good morning! Is it Friday today?",
+  "{A}: Good morning, Mrs Nováková! No, Friday was yesterday.",
+  "Mrs Nováková: Today is Saturday? And tomorrow is Sunday!",
+  "{A}: Yes, today is Saturday.",
+  "Mrs Nováková: When are you usually at home?",
+  "{A}: I'm usually at home at the weekend. And you?",
+  "Mrs Nováková: I'm usually at home. And when do you work?",
+  "{A}: I work on Monday, Tuesday and Wednesday.",
+  "Mrs Nováková: And on Thursday and Friday you don't work?",
+  "{A}: On Thursday and Friday I work at home. Sometimes I work on Saturday too.",
+  "Mrs Nováková: And do you work on Sunday too?",
+  "{A}: No, I never work on Sunday. And what do you do?",
+  "Mrs Nováková: On Monday and Wednesday I always draw.",
+  "{A}: Really? You draw pictures?",
+  "Mrs Nováková: Yes. Next week I'm drawing Bobík!",
+  "{A}: That's nice! Goodbye, Mrs Nováková!"
+ ],
+ cq:[
+  "Is it Friday today?",
+  "When is {A} usually at home?",
+  "When does {A} work at home?",
+  "What does Mrs Nováková do on Monday and Wednesday?"
+ ],
+ tf:[
+  "Today is Friday.",
+  "{A} never works on Sunday.",
+  "Mrs Nováková draws on Monday and Wednesday.",
+  "Next week Mrs Nováková is drawing a cat."
+ ],
+ w:[
+  "Today is Saturday.",
+  "Tomorrow is Sunday.",
+  "I work on Monday.",
+  "When are you at home?",
+  "I'm usually at home at the weekend.",
+  "I never work on Sunday.",
+  "Sometimes I work on Saturday too."
+ ]
+},
+13:{
+ t:"Weather: prší, je zima, je teplo · proč? protože",
+ lines:[
+  "{A}: Good morning, Jakub! What's the weather like?",
+  "Jakub: Good morning! It's foggy and raining.",
+  "{A}: Is it raining again? And is it cold?",
+  "Jakub: Yes, it's cold, only five degrees. Are you running today too?",
+  "{A}: No, I'm not running today.",
+  "Jakub: And why aren't you running? Rain is just water!",
+  "{A}: Because it's cold and the wind is blowing.",
+  "Jakub: What's the weather like in Toronto?",
+  "{A}: It's snowing in Toronto. It's minus ten degrees.",
+  "Jakub: Minus ten degrees? It's warm here!",
+  "{A}: Yes, but the sun is shining. The snow is beautiful!",
+  "Jakub: Would you like a hot tea?",
+  "{A}: Thanks, I will! And where is my umbrella?",
+  "Jakub: I don't know where your umbrella is.",
+  "{A}: Just a moment… Here it is, next to the jacket!"
+ ],
+ cq:[
+  "What's the weather like in Prague?",
+  "How many degrees is it in Prague?",
+  "Why isn't {A} running today?",
+  "What's the weather like in Toronto?"
+ ],
+ tf:[
+  "The sun is shining in Prague.",
+  "It's minus ten degrees in Toronto.",
+  "Jakub doesn't know where the umbrella is.",
+  "The umbrella is by the door."
+ ],
+ w:[
+  "What's the weather like?",
+  "It's raining and it's cold.",
+  "It's snowing in Toronto.",
+  "Why aren't you running?",
+  "Because the wind is blowing.",
+  "It's minus ten degrees.",
+  "I don't know."
+ ]
+},
+14:{
+ t:"v březnu, v zimě, na jaře · Kdy máte narozeniny?",
+ lines:[
+  "Petr: A year has twelve months. When is your birthday?",
+  "{A}: My birthday is in March. And yours?",
+  "Petr: My birthday is in November.",
+  "{A}: Is November autumn or winter?",
+  "Petr: November is still autumn.",
+  "{A}: In Canada it often snows in November.",
+  "Petr: What is winter like in Canada?",
+  "{A}: In winter it's minus twenty degrees in Canada.",
+  "Petr: Minus twenty degrees? That's a lot!",
+  "{A}: It snows in December, January and February.",
+  "Petr: In Prague it only snows sometimes in winter.",
+  "{A}: And when is it lovely in Prague?",
+  "Petr: It's lovely in spring and in autumn.",
+  "{A}: And what is summer like in Prague?",
+  "Petr: Summer is June, July and August. Do you like summer?",
+  "{A}: No, I like autumn: September and October. And you?",
+  "Petr: I like spring: April and May."
+ ],
+ cq:["When is {A}'s birthday?","When is Petr's birthday?","What is winter like in Canada?","What does Petr like?"],
+ tf:[
+  "A year has twelve months.",
+  "November is summer.",
+  "In Prague it often snows in winter.",
+  "Summer is June, July and August."
+ ],
+ w:[
+  "When is your birthday?",
+  "My birthday is in March.",
+  "A year has twelve months.",
+  "It snows in winter.",
+  "It's lovely in spring.",
+  "It's warm in summer.",
+  "I like autumn."
+ ]
+},
+15:{
+ t:"Numbers 40–100 · to je drahé, to je levné",
+ lines:[
+  "Klára: Hi, {A}! Here's the market at Náplavka.",
+  "{A}: Hi, Klára! It's a nice market by the river.",
+  "Klára: Yes, and there's always a market here on Saturday.",
+  "{A}: Watch out, Klára, a bike!",
+  "Klára: Thanks! There are a lot of bikes at Náplavka.",
+  "{A}: How much is a kilo of apples?",
+  "Klára: A kilo of apples is fifty crowns.",
+  "{A}: That's expensive, isn't it?",
+  "Klára: It's not expensive, it's cheap. In Brno a kilo is sixty.",
+  "{A}: And how much is that cheese?",
+  "Klára: A piece is forty crowns and the whole cheese a hundred.",
+  "{A}: Is that cheese good?",
+  "Klára: That cheese is perfect! She's my friend.",
+  "{A}: Really? I'll take the whole cheese!",
+  "Klára: That's a lot of cheese! I have a good idea.",
+  "{A}: What's your idea?",
+  "Klára: Let's have cheese and bread by the river!"
+ ],
+ cq:[
+  "When is the market at Náplavka?",
+  "How much is a kilo of apples?",
+  "How much is the whole cheese?",
+  "What is that cheese like?"
+ ],
+ tf:[
+  "The market at Náplavka is always on Sunday.",
+  "In Brno a kilo of apples is sixty crowns.",
+  "{A} takes the whole cheese.",
+  "A kilo of apples is a hundred crowns."
+ ],
+ w:[
+  "How much is a kilo?",
+  "A kilo is fifty crowns.",
+  "That's expensive!",
+  "That's cheap.",
+  "I'll take the whole cheese.",
+  "Watch out, a bike!",
+  "I have a good idea."
+ ]
 }
 };
 Object.assign(UI_DIL.en,{
@@ -325,5 +527,10 @@ Kafede:"At the café",
 Metroda:"On the metro",
 "Garda: Klára":"At the station: Klára",
 Kutular:"The boxes",
-"Spor salonunda: yoga":"At the gym: yoga"
+"Spor salonunda: yoga":"At the gym: yoga",
+"Akşam yemeği":"Dinner",
+"Haftanın günleri":"Days of the week",
+"Hava ve koşu":"Weather and running",
+"Aylar ve mevsimler":"Months and seasons",
+"Náplavka pazarı":"The Náplavka market"
 });

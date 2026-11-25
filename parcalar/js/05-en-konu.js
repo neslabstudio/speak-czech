@@ -366,5 +366,197 @@ CEVIRI.en.K=[
   ["Which one is \"every morning\"?",["každé ráno","každý ráno","každá ráno"]],
   ["Which one is \"at seven\"?",["v sedm","na sedm","sedm"]]
  ]
+},
+{
+ d:11,
+ t:"Negation: nejím, není · mám rád, mám ráda",
+ what:"For the negative, put ne- in front of the verb and write it as one word: jím → nejím, piji → nepiji. být is the exception: je → není. To say you like something: mám rád (man) or mám ráda (woman).",
+ rows:[
+  ["jím → nejím","ne- + verb","I eat → I don't eat"],
+  ["piji → nepiji","ne- + verb","I drink → I don't drink"],
+  ["mám → nemám","ne- + verb","I have → I don't have"],
+  ["je → není","být: exception","is → isn't"],
+  ["mám rád · mám ráda","man · woman","I like"],
+  ["máš rád? · má ráda","ty · ona","do you like? · she likes"]
+ ],
+ cmp:"English adds \"don't\". Czech just puts ne- in front of the verb: nejím.",
+ tips:[
+  "ne- is written together with the verb: nejím, nevařím, nepiji.",
+  "být is the exception: je → není, jsem → nejsem.",
+  "rád / ráda follows the speaker: Klára má ráda knedlíky. Jakub má rád svíčkovou."
+ ],
+ err:"Saying \"Já ne jím maso\". ne- joins the verb: Já nejím maso.",
+ ex:[
+  ["Jíš maso? – Ne, nejím maso.","Do you eat meat? – No, I don't."],
+  ["Mám ráda knedlíky.","I like dumplings."],
+  ["Knedlík není maso.","A dumpling isn't meat."]
+ ],
+ more:[
+  {
+   h:"mám hlad",
+   p:"Czech says \"I have hunger\": mám hlad. The negative: nemám hlad.",
+   ex:[
+    ["Máš hlad? – Ano, mám hlad.","Are you hungry? – Yes, I'm hungry."],
+    ["Micka má taky hlad.","Micka is hungry too."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"I don't eat meat.\"?",["Nejím maso.","Ne jím maso.","Jím ne maso."]],
+  ["How does a woman say \"I like dumplings.\"?",["Mám ráda knedlíky.","Mám rád knedlíky.","Jsem ráda knedlíky."]]
+ ]
+},
+{
+ d:12,
+ t:"v pondělí, ve středu, o víkendu · dnes, zítra, včera",
+ what:"On a day: v + day: v pondělí, v úterý. Before some days v becomes ve: ve středu, ve čtvrtek. Days ending in -a and -e change: středa → ve středu, sobota → v sobotu, neděle → v neděli. At the weekend: o víkendu.",
+ rows:[
+  ["v pondělí · v úterý","pondělí, úterý","on Monday · on Tuesday"],
+  ["ve středu","středa → středu","on Wednesday"],
+  ["ve čtvrtek · v pátek","čtvrtek, pátek","on Thursday · on Friday"],
+  ["v sobotu · v neděli","sobota → sobotu · neděle → neděli","on Saturday · on Sunday"],
+  ["o víkendu","víkend → víkendu","at the weekend"],
+  ["vždycky · obvykle · někdy · nikdy","how often?","always · usually · sometimes · never"]
+ ],
+ cmp:"English says \"on Monday\" or \"on Mondays\"; Czech says v pondělí for both.",
+ tips:[
+  "When it is hard to say, v becomes ve: ve středu, ve čtvrtek.",
+  "Days ending in -a change: středa → ve středu, sobota → v sobotu.",
+  "With nikdy the verb is negative: V neděli nikdy nepracuji."
+ ],
+ err:"Saying \"v středa\". The right way: ve středu.",
+ ex:[
+  ["Kdy pracujete? – Pracuji v pondělí.","When do you work? – I work on Monday."],
+  ["Dnes je sobota a zítra je neděle.","Today is Saturday and tomorrow is Sunday."],
+  ["V neděli nikdy nepracuji.","I never work on Sunday."]
+ ],
+ more:[
+  {
+   h:"Pátek byl včera.",
+   p:"For yesterday you need the past tense: byl (masculine), byla (feminine), bylo (neuter). Learn it as a set phrase for now; the past tense comes later.",
+   ex:[["Včera byl pátek.","Yesterday was Friday."],["Pátek byl včera.","Friday was yesterday."]]
+  }
+ ],
+ q:[
+  ["Which one is \"on Wednesday\"?",["ve středu","v středa","ve středa"]],
+  [
+   "Which one is \"I never work on Sunday.\"?",
+   ["V neděli nikdy nepracuji.","V neděli nikdy pracuji.","V neděle nikdy nepracuji."]
+  ]
+ ]
+},
+{
+ d:13,
+ t:"Weather: prší, je zima, je teplo · proč? protože",
+ what:"Ask about the weather with Jaké je počasí? The answer usually has no subject: prší (it's raining), sněží (it's snowing), je zima (it's cold), je teplo (it's warm). Ask why with proč?, answer with protože.",
+ rows:[
+  ["prší","pršet","it's raining"],
+  ["sněží","sněžit","it's snowing"],
+  ["fouká vítr · svítí slunce","foukat, svítit","the wind blows · the sun shines"],
+  ["je zima · je teplo","je + -o / -a","it's cold · it's warm"],
+  ["je pět stupňů","5+ → stupňů","it's five degrees"],
+  ["proč? · protože","question · answer","why? · because"]
+ ],
+ cmp:"English needs \"it\": it's raining. Czech has no \"it\": prší, je zima.",
+ tips:[
+  "zima means both \"winter\" and \"cold\": je zima = it's cold.",
+  "Degrees: jeden stupeň, dva stupně, pět stupňů.",
+  "The answer to proč? starts with protože: Protože prší."
+ ],
+ err:"Saying \"Počasí je zima\". The right way: Je zima.",
+ ex:[
+  ["Jaké je počasí? – Prší a je zima.","What's the weather like? – It's raining and cold."],
+  ["Proč neběháš? – Protože fouká vítr.","Why aren't you running? – Because the wind is blowing."],
+  ["V Torontu je minus deset stupňů.","It's minus ten degrees in Toronto."]
+ ],
+ more:[
+  {
+   h:"déšť, sníh · prší, sněží",
+   p:"déšť (rain) and sníh (snow) are nouns; prší and sněží are verbs. For the weather the verb is more common: Prší. Sněží.",
+   ex:[["Déšť je jenom voda.","Rain is just water."],["Sníh je krásný.","The snow is beautiful."]]
+  }
+ ],
+ q:[
+  ["Which one is \"It's cold.\"?",["Je zima.","Počasí je zima.","Je zimu."]],
+  ["How does the answer to \"Why?\" start?",["protože","proč","kdy"]]
+ ]
+},
+{
+ d:14,
+ t:"v březnu, v zimě, na jaře · Kdy máte narozeniny?",
+ what:"In a month: v + month; the month changes a little: březen → v březnu, listopad → v listopadu. Seasons: na jaře, v létě, na podzim, v zimě. Birthday: Kdy máte narozeniny?",
+ rows:[
+  ["v lednu · v únoru · v březnu","leden, únor, březen","in January · February · March"],
+  ["v dubnu · v květnu · v červnu","duben, květen, červen","in April · May · June"],
+  ["v červenci · v srpnu · v září","červenec, srpen, září","in July · August · September"],
+  ["v říjnu · v listopadu · v prosinci","říjen, listopad, prosinec","in October · November · December"],
+  ["na jaře · v létě","jaro, léto","in spring · in summer"],
+  ["na podzim · v zimě","podzim, zima","in autumn · in winter"]
+ ],
+ cmp:"Czech month names come from nature, not Latin: listopad is \"leaf fall\", květen the month of flowers (květ). They are written in lower case.",
+ tips:[
+  "Most months take -u: v březnu, v listopadu. září does not change: v září.",
+  "Seasons use different prepositions: na jaře, na podzim, but v létě, v zimě.",
+  "narozeniny is always plural: Kdy máte narozeniny? – Narozeniny mám v březnu."
+ ],
+ err:"Saying \"v březen\". The right way: v březnu.",
+ ex:[
+  ["Kdy máte narozeniny? – Narozeniny mám v březnu.","When is your birthday? – My birthday is in March."],
+  ["V zimě je v Kanadě minus dvacet stupňů.","In winter it's minus twenty degrees in Canada."],
+  ["Na jaře a na podzim je krásně.","It's lovely in spring and in autumn."]
+ ],
+ more:[
+  {
+   h:"Jaká je zima? · Jaké je léto?",
+   p:"Ask what something is like with jaký; it changes with the noun: jaká (zima, feminine), jaké (léto, počasí, neuter), jaký (podzim, masculine).",
+   ex:[
+    ["Jaká je zima v Kanadě?","What is winter like in Canada?"],
+    ["Jaké je v Praze léto?","What is summer like in Prague?"]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"in March\"?",["v březnu","v březen","na březnu"]],
+  ["Which one is \"in spring\"?",["na jaře","v jaře","na jaro"]]
+ ]
+},
+{
+ d:15,
+ t:"Numbers 40–100 · to je drahé, to je levné",
+ what:"Most tens end in -desát: padesát, šedesát, sedmdesát… 40 is čtyřicet, 100 is sto. To say something is expensive or cheap, use to je with the neuter form: To je drahé. To je levné.",
+ rows:[
+  ["čtyřicet","40","forty"],
+  ["padesát · šedesát","50 · 60","fifty · sixty"],
+  ["sedmdesát · osmdesát","70 · 80","seventy · eighty"],
+  ["devadesát · sto","90 · 100","ninety · a hundred"],
+  ["to je drahé","drahý → drahé","that's expensive"],
+  ["to je levné","levný → levné","that's cheap"]
+ ],
+ cmp:"As in English, the tens come first: padesát pět = fifty-five.",
+ tips:[
+  "After 5 and more the noun changes: padesát korun, sto korun.",
+  "to je + neuter adjective (-é): To je drahé, to je levné, to je hezké.",
+  "For the thing itself, the adjective follows the noun: Sýr je drahý. Káva je drahá."
+ ],
+ err:"Saying \"To je drahý\" about a price. The right way: To je drahé.",
+ ex:[
+  [
+   "Kolik stojí kilo jablek? – Kilo jablek stojí padesát korun.",
+   "How much is a kilo of apples? – A kilo of apples is fifty crowns."
+  ],
+  ["To je drahé, ne? – To není drahé, je to levné.","That's expensive, isn't it? – It's not expensive, it's cheap."],
+  ["Celý sýr stojí sto korun.","The whole cheese is a hundred crowns."]
+ ],
+ more:[
+  {
+   h:"Pozor!",
+   p:"Pozor! means \"Watch out!\" You hear it often in the street, on the tram or when a bike is coming.",
+   ex:[["Pozor, kolo!","Watch out, a bike!"],["Pozor, Kláro!","Watch out, Klára!"]]
+  }
+ ],
+ q:[
+  ["Which one is \"seventy\"?",["sedmdesát","sedmnáct","sedmset"]],
+  ["Which one is \"That's cheap.\"?",["To je levné.","To je levný.","To je levná."]]
+ ]
 }
 ];

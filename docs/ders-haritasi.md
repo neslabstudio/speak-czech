@@ -118,13 +118,13 @@ Kelime listelerinde **(yeni)** yazan kelimeler ana uygulamada yok. **↔** zıt 
 - Sahne: merdivende kısa sohbet; Nováková'nın haftası ve kahramanın haftası.
 - Konu: v pondělí, ve středu, o víkendu · dnes, zítra, včera
 - Sohbet: Co děláte v pondělí? → V pondělí pracuji. A vy? · Kdy jste doma? → Jsem doma v sobotu.
-- Kelimeler (18): pondělí · úterý · středa · čtvrtek · pátek · sobota · neděle · víkend · týden · příští · dnes ↔ zítra · včera · kdy? · obvykle · vždycky · někdy (yeni) · nikdy
+- Kelimeler (18): pondělí · úterý · středa · čtvrtek · pátek · sobota · neděle · o víkendu · týden · příští · dnes ↔ zítra · včera · kdy? · obvykle · vždycky · někdy (yeni) · nikdy
 
 ### 13. Hava ve koşu · Jakub (ty)
 - Sahne: sabah pencereden hava; kahraman koşuya çıkacak mı?
 - Konu: Hava: prší, je zima, je teplo · *proč? protože*
 - Sohbet: Jaké je počasí? → Prší a je zima. · Proč neběháš? → Protože prší. · Kdy běháš? → Nevím.
-- Kelimeler (20): jaké je počasí? · prší · sněží · fouká vítr · svítí slunce · mlha · je zima ↔ je teplo · je krásně · stupeň · minus · horký · déšť · sníh · deštník · bunda · zase · proč? · protože · nevím
+- Kelimeler (20): jaké je počasí? · prší · sněží · fouká vítr · svítí slunce · mlha · je zima · je teplo · je krásně · stupeň · minus · horký · déšť · sníh · deštník · bunda · zase · proč? · protože · nevím
 
 ### 14. Aylar ve mevsimler · Petr (vy)
 - Sahne: kursta doğum günleri ve mevsimler; Kanada'da ve Prag'da kış.
@@ -142,7 +142,7 @@ Kelime listelerinde **(yeni)** yazan kelimeler ana uygulamada yok. **↔** zıt 
 - Sahne: ofiste haftanın toplantı planı.
 - Konu: Saat: Kolik je hodin? V kolik? · dopoledne, odpoledne
 - Sohbet: Kolik je hodin? → Je devět hodin. · V kolik je schůzka? → Schůzka je v deset. · Máte čas odpoledne?
-- Kelimeler (18): kolik je hodin? · je devět hodin · v kolik? · v deset · ve dvě · teď · dopoledne ↔ odpoledne · schůzka · přesně · mít čas · klient · projekt · důležitý · prezentace · zasedačka · rozpočet · minuta
+- Kelimeler (17): kolik je hodin? · je devět hodin · v kolik? · v deset · ve dvě · teď · dopoledne ↔ odpoledne · schůzka · přesně · mít čas · klient · projekt · důležitý · prezentace · zasedačka · rozpočet
 
 ### 17. Seramik atölyesi · Věra (vy)
 - Sahne: Věra'nın cumartesi seramik atölyesi.
