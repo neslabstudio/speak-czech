@@ -1,6 +1,6 @@
 {
  "name": "Çekçe Pratik – müfredat",
- "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–25. dersler)",
+ "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–30. dersler)",
  "format": [
   "Her ders: reading (iki kişilik okuma), words, listening (tek kişinin anlattığı dinleme), writing, questions. Metinler cs (Çekçe), tr (Türkçe), en (İngilizce).",
   "{A} = ana karakterin adı. {A5} = Çekçe seslenme hâli (Terezo / Martine). {A'in}, {A'i}, {A'e}, {A'le}, {A'den}, {A'lerin} = Türkçe ekli ad (Tereza'nın / Martin'in…).",
@@ -18263,6 +18263,3653 @@
        "Učí se anglicky.",
        "Uklízí.",
        "Spí."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 26,
+   "title": {
+    "cs": "Je vám teplo?",
+    "tr": "Müzede",
+    "en": "At the museum"
+   },
+   "topic": {
+    "tr": "mi, mě: je mi teplo · bolí mě nohy · mám žízeň",
+    "en": "mi, mě: je mi teplo · bolí mě nohy · mám žízeň"
+   },
+   "place": {
+    "tr": "Národní muzeum, Václavské náměstí · salı öğleden sonra",
+    "en": "The National Museum, Wenceslas Square · Tuesday afternoon"
+   },
+   "scene": {
+    "tr": "Nováková Hanım {A} ile müzeye geliyor. Büyük salonda bir balina iskeleti asılı; en üstte kubbe var.",
+    "en": "Paní Nováková takes {A} to the museum. A whale skeleton hangs in the great hall; the dome is at the very top."
+   },
+   "note": {
+    "tr": "je mi teplo, bolí mě nohy: \"bana sıcak\", \"beni ağrıtıyor\".",
+    "en": "je mi teplo, bolí mě nohy: \"to me it is warm\", \"it hurts me\"."
+   },
+   "speak": [
+    {
+     "cs": "muzeum",
+     "tr": "müze",
+     "en": "museum"
+    },
+    {
+     "cs": "senior",
+     "tr": "yaşlı, emekli",
+     "en": "senior"
+    },
+    {
+     "cs": "sleva",
+     "tr": "indirim",
+     "en": "discount"
+    },
+    {
+     "cs": "je mi teplo",
+     "tr": "sıcakladım",
+     "en": "I'm warm"
+    },
+    {
+     "cs": "bolí mě",
+     "tr": "ağrıyor (bana)",
+     "en": "it hurts (me)"
+    },
+    {
+     "cs": "mám žízeň",
+     "tr": "susadım",
+     "en": "I'm thirsty"
+    },
+    {
+     "cs": "velryba",
+     "tr": "balina",
+     "en": "whale"
+    },
+    {
+     "cs": "kostra",
+     "tr": "iskelet",
+     "en": "skeleton"
+    },
+    {
+     "cs": "metr",
+     "tr": "metre",
+     "en": "metre"
+    },
+    {
+     "cs": "kopule",
+     "tr": "kubbe",
+     "en": "dome"
+    },
+    {
+     "cs": "schody",
+     "tr": "merdiven",
+     "en": "stairs"
+    },
+    {
+     "cs": "výtah",
+     "tr": "asansör",
+     "en": "lift"
+    },
+    {
+     "cs": "pěšky",
+     "tr": "yürüyerek",
+     "en": "on foot"
+    },
+    {
+     "cs": "náměstí",
+     "tr": "meydan",
+     "en": "square"
+    },
+    {
+     "cs": "já zvu",
+     "tr": "benden, ben ısmarlıyorum",
+     "en": "it's on me"
+    },
+    {
+     "cs": "se mnou",
+     "tr": "benimle",
+     "en": "with me"
+    },
+    {
+     "cs": "že?",
+     "tr": "değil mi?",
+     "en": "isn't it?"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "N",
+     "cs": "Dobrý den, {A5}! Tady je Národní muzeum.",
+     "tr": "İyi günler {A}! Ulusal Müze burası.",
+     "en": "Hello, {A}! This is the National Museum."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobrý den, paní Nováková! Je to krásná budova.",
+     "tr": "İyi günler Nováková Hanım! Çok güzel bir bina.",
+     "en": "Hello, Paní Nováková! It's a beautiful building."
+    },
+    {
+     "speaker": "N",
+     "cs": "Vstupenky jsou tady, já zvu!",
+     "tr": "Biletler burada, benden!",
+     "en": "Here are the tickets, it's on me!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Děkuji, to je hezké! Máte taky slevu?",
+     "tr": "Teşekkürler, çok naziksiniz! İndiriminiz de var mı?",
+     "en": "Thank you, that's kind! Do you get a discount too?"
+    },
+    {
+     "speaker": "N",
+     "cs": "Ano, mám slevu pro seniory. Nahoře je velká kostra.",
+     "tr": "Evet, yaşlılara indirimim var. Yukarıda büyük bir iskelet var.",
+     "en": "Yes, I have a senior discount. There's a big skeleton upstairs."
+    },
+    {
+     "speaker": "S",
+     "cs": "Opravdu? Jak velká je ta kostra?",
+     "tr": "Gerçekten mi? İskelet ne kadar büyük?",
+     "en": "Really? How big is the skeleton?"
+    },
+    {
+     "speaker": "N",
+     "cs": "Je to velryba, má dvacet metrů.",
+     "tr": "Bir balina, yirmi metre.",
+     "en": "It's a whale, it's twenty metres long."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je velká velryba! Kde je kopule?",
+     "tr": "Ne büyük bir balina! Kubbe nerede?",
+     "en": "That's a big whale! Where's the dome?"
+    },
+    {
+     "speaker": "N",
+     "cs": "Kopule je nahoře. Jdeme pěšky, nebo výtahem?",
+     "tr": "Kubbe yukarıda. Yürüyerek mi gidiyoruz, asansörle mi?",
+     "en": "The dome is at the top. Shall we walk or take the lift?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Jdeme pěšky, schody jsou hezké.",
+     "tr": "Yürüyelim, merdivenler güzel.",
+     "en": "Let's walk, the stairs are lovely."
+    },
+    {
+     "speaker": "S",
+     "cs": "Je vám teplo, paní Nováková?",
+     "tr": "Sıcakladınız mı, Nováková Hanım?",
+     "en": "Are you warm, Paní Nováková?"
+    },
+    {
+     "speaker": "N",
+     "cs": "Ano, je mi teplo. A vám?",
+     "tr": "Evet, sıcakladım. Ya siz?",
+     "en": "Yes, I'm warm. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Je mi taky teplo. Bolí vás nohy?",
+     "tr": "Ben de sıcakladım. Ayaklarınız ağrıyor mu?",
+     "en": "I'm warm too. Do your legs hurt?"
+    },
+    {
+     "speaker": "N",
+     "cs": "Ano, bolí mě nohy. Schody jsou pro mě těžké.",
+     "tr": "Evet, ayaklarım ağrıyor. Merdivenler bana zor geliyor.",
+     "en": "Yes, my legs hurt. The stairs are hard for me."
+    },
+    {
+     "speaker": "S",
+     "cs": "Máte taky žízeň? Mám tady vodu.",
+     "tr": "Susadınız mı? Bende su var.",
+     "en": "Are you thirsty too? I have some water here."
+    },
+    {
+     "speaker": "N",
+     "cs": "Ano, mám žízeň, děkuji. Kopule je krásná, že?",
+     "tr": "Evet, susadım, teşekkürler. Kubbe çok güzel, değil mi?",
+     "en": "Yes, I'm thirsty, thank you. The dome is beautiful, isn't it?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, je krásná! Domů jdeme výtahem.",
+     "tr": "Evet, çok güzel! Eve asansörle iniyoruz.",
+     "en": "Yes, it's beautiful! We'll take the lift on the way home."
+    }
+   ],
+   "words": [
+    {
+     "cs": "muzeum",
+     "tr": "müze",
+     "en": "museum"
+    },
+    {
+     "cs": "senior",
+     "tr": "yaşlı, emekli",
+     "en": "senior"
+    },
+    {
+     "cs": "sleva",
+     "tr": "indirim",
+     "en": "discount"
+    },
+    {
+     "cs": "je mi teplo",
+     "tr": "sıcakladım",
+     "en": "I'm warm"
+    },
+    {
+     "cs": "bolí mě",
+     "tr": "ağrıyor (bana)",
+     "en": "it hurts (me)"
+    },
+    {
+     "cs": "mít žízeň",
+     "tr": "susamak",
+     "en": "to be thirsty"
+    },
+    {
+     "cs": "velryba",
+     "tr": "balina",
+     "en": "whale"
+    },
+    {
+     "cs": "kostra",
+     "tr": "iskelet",
+     "en": "skeleton"
+    },
+    {
+     "cs": "metr",
+     "tr": "metre",
+     "en": "metre"
+    },
+    {
+     "cs": "kopule",
+     "tr": "kubbe",
+     "en": "dome"
+    },
+    {
+     "cs": "schody",
+     "tr": "merdiven",
+     "en": "stairs"
+    },
+    {
+     "cs": "výtah",
+     "tr": "asansör",
+     "en": "lift"
+    },
+    {
+     "cs": "pěšky",
+     "tr": "yürüyerek",
+     "en": "on foot"
+    },
+    {
+     "cs": "náměstí",
+     "tr": "meydan",
+     "en": "square"
+    },
+    {
+     "cs": "já zvu",
+     "tr": "benden, ben ısmarlıyorum",
+     "en": "it's on me"
+    },
+    {
+     "cs": "se mnou",
+     "tr": "benimle",
+     "en": "with me"
+    },
+    {
+     "cs": "že?",
+     "tr": "değil mi?",
+     "en": "isn't it?"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kdo má slevu?",
+     "tr": "Kimin indirimi var?",
+     "en": "Who has a discount?",
+     "answers": [
+      "Paní Nováková má slevu.",
+      "Paní Nováková má slevu pro seniory.",
+      "Paní Nováková."
+     ]
+    },
+    {
+     "cs": "Jak velká je velryba?",
+     "tr": "Balina ne kadar büyük?",
+     "en": "How big is the whale?",
+     "answers": [
+      "Velryba má dvacet metrů.",
+      "Má dvacet metrů.",
+      "Dvacet metrů."
+     ]
+    },
+    {
+     "cs": "Kde je kopule?",
+     "tr": "Kubbe nerede?",
+     "en": "Where is the dome?",
+     "answers": [
+      "Kopule je nahoře.",
+      "Je nahoře.",
+      "Nahoře."
+     ]
+    },
+    {
+     "cs": "Co bolí paní Novákovou?",
+     "tr": "Nováková Hanım'ın neresi ağrıyor?",
+     "en": "What hurts Paní Nováková?",
+     "answers": [
+      "Paní Novákovou bolí nohy.",
+      "Nohy."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Paní Nováková má slevu pro seniory.",
+     "tr": "Nováková Hanım'ın yaşlı indirimi var.",
+     "en": "Paní Nováková has a senior discount.",
+     "answer": true
+    },
+    {
+     "cs": "Velryba má deset metrů.",
+     "tr": "Balina on metre.",
+     "en": "The whale is ten metres long.",
+     "answer": false
+    },
+    {
+     "cs": "Do kopule jdou výtahem.",
+     "tr": "Kubbeye asansörle çıkıyorlar.",
+     "en": "They take the lift up to the dome.",
+     "answer": false
+    },
+    {
+     "cs": "Paní Nováková má žízeň.",
+     "tr": "Nováková Hanım susamış.",
+     "en": "Paní Nováková is thirsty.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "mi, mě: je mi teplo · bolí mě nohy · mám žízeň",
+     "what": "Bazı durumları Çekçede \"bana\" (mi) ve \"beni\" (mě) ile söylersin. je mi teplo: bana sıcak, yani sıcakladım. bolí mě nohy: ayaklar beni ağrıtıyor, yani ayaklarım ağrıyor. mám žízeň: susuzluğum var, yani susadım.",
+     "rows": [
+      [
+       "je mi teplo",
+       "mi = bana",
+       "sıcakladım"
+      ],
+      [
+       "je vám teplo?",
+       "vám = size",
+       "sıcakladınız mı?"
+      ],
+      [
+       "bolí mě nohy",
+       "mě = beni",
+       "ayaklarım ağrıyor"
+      ],
+      [
+       "bolí vás nohy?",
+       "vás = sizi",
+       "ayaklarınız ağrıyor mu?"
+      ],
+      [
+       "mám žízeň",
+       "mít",
+       "susadım"
+      ],
+      [
+       "máte žízeň?",
+       "",
+       "susadınız mı?"
+      ]
+     ],
+     "cmp": "Türkçede \"ayaklarım ağrıyor\" dersin; Çekçede \"ayaklar beni ağrıtıyor\": bolí mě nohy.",
+     "tips": [
+      "je mi + durum: je mi teplo, je mi zima.",
+      "bolí mě + vücut: bolí mě hlava, bolí mě záda.",
+      "Kibar soru vy ile: Je vám teplo? Bolí vás nohy?"
+     ],
+     "err": "\"Jsem teplo\" demek. Doğrusu: Je mi teplo.",
+     "ex": [
+      [
+       "Je vám teplo? – Ano, je mi teplo.",
+       "Sıcakladınız mı? – Evet, sıcakladım."
+      ],
+      [
+       "Bolí vás nohy? – Ano, bolí mě nohy.",
+       "Ayaklarınız ağrıyor mu? – Evet, ayaklarım ağrıyor."
+      ],
+      [
+       "Máte žízeň? – Ano, mám žízeň.",
+       "Susadınız mı? – Evet, susadım."
+      ]
+     ],
+     "more": [
+      {
+       "h": "já zvu, se mnou",
+       "p": "Já zvu! = Benden! (ben ısmarlıyorum). se mnou = benimle.",
+       "ex": [
+        [
+         "Vstupenky jsou tady, já zvu!",
+         "Biletler burada, benden!"
+        ],
+        [
+         "Bobík chodí se mnou do parku.",
+         "Bobík benimle parka gelir."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Sıcakladım\" hangisi?",
+       [
+        "Je mi teplo.",
+        "Jsem teplo.",
+        "Je mě teplo."
+       ]
+      ],
+      [
+       "\"Ayaklarım ağrıyor\" hangisi?",
+       [
+        "Bolí mě nohy.",
+        "Bolí mi nohy.",
+        "Je mi nohy."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "mi, mě: je mi teplo · bolí mě nohy · mám žízeň",
+     "what": "Czech says some states with \"to me\" (mi) and \"me\" (mě). je mi teplo: it is warm to me, i.e. I'm warm. bolí mě nohy: the legs hurt me, i.e. my legs hurt. mám žízeň: I have thirst, i.e. I'm thirsty.",
+     "rows": [
+      [
+       "je mi teplo",
+       "mi = to me",
+       "I'm warm"
+      ],
+      [
+       "je vám teplo?",
+       "vám = to you",
+       "are you warm?"
+      ],
+      [
+       "bolí mě nohy",
+       "mě = me",
+       "my legs hurt"
+      ],
+      [
+       "bolí vás nohy?",
+       "vás = you",
+       "do your legs hurt?"
+      ],
+      [
+       "mám žízeň",
+       "mít",
+       "I'm thirsty"
+      ],
+      [
+       "máte žízeň?",
+       "",
+       "are you thirsty?"
+      ]
+     ],
+     "cmp": "English says \"my legs hurt\"; Czech says \"the legs hurt me\": bolí mě nohy.",
+     "tips": [
+      "je mi + state: je mi teplo, je mi zima.",
+      "bolí mě + body part: bolí mě hlava, bolí mě záda.",
+      "Polite questions with vy: Je vám teplo? Bolí vás nohy?"
+     ],
+     "err": "Saying \"Jsem teplo\". Correct: Je mi teplo.",
+     "ex": [
+      [
+       "Je vám teplo? – Ano, je mi teplo.",
+       "Are you warm? – Yes, I'm warm."
+      ],
+      [
+       "Bolí vás nohy? – Ano, bolí mě nohy.",
+       "Do your legs hurt? – Yes, my legs hurt."
+      ],
+      [
+       "Máte žízeň? – Ano, mám žízeň.",
+       "Are you thirsty? – Yes, I'm thirsty."
+      ]
+     ],
+     "more": [
+      {
+       "h": "já zvu, se mnou",
+       "p": "Já zvu! = It's on me! se mnou = with me.",
+       "ex": [
+        [
+         "Vstupenky jsou tady, já zvu!",
+         "Here are the tickets, it's on me!"
+        ],
+        [
+         "Bobík chodí se mnou do parku.",
+         "Bobík goes to the park with me."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"I'm warm\"?",
+       [
+        "Je mi teplo.",
+        "Jsem teplo.",
+        "Je mě teplo."
+       ]
+      ],
+      [
+       "Which one is \"My legs hurt\"?",
+       [
+        "Bolí mě nohy.",
+        "Bolí mi nohy.",
+        "Je mi nohy."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Sıcakladınız mı?",
+     "en": "Are you warm?",
+     "cs": "Je vám teplo?",
+     "answers": [
+      "Je vám teplo?"
+     ]
+    },
+    {
+     "tr": "Evet, sıcakladım.",
+     "en": "Yes, I'm warm.",
+     "cs": "Ano, je mi teplo.",
+     "answers": [
+      "Ano, je mi teplo."
+     ]
+    },
+    {
+     "tr": "Ayaklarım ağrıyor.",
+     "en": "My legs hurt.",
+     "cs": "Bolí mě nohy.",
+     "answers": [
+      "Bolí mě nohy."
+     ]
+    },
+    {
+     "tr": "Susadınız mı?",
+     "en": "Are you thirsty?",
+     "cs": "Máte žízeň?",
+     "answers": [
+      "Máte žízeň?"
+     ]
+    },
+    {
+     "tr": "Benden!",
+     "en": "It's on me!",
+     "cs": "Já zvu!",
+     "answers": [
+      "Já zvu!"
+     ]
+    },
+    {
+     "tr": "Yürüyerek gidiyoruz.",
+     "en": "We're going on foot.",
+     "cs": "Jdeme pěšky.",
+     "answers": [
+      "Jdeme pěšky."
+     ]
+    },
+    {
+     "tr": "Asansör nerede?",
+     "en": "Where is the lift?",
+     "cs": "Kde je výtah?",
+     "answers": [
+      "Kde je výtah?"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Chodím pěšky",
+     "tr": "Yürüyerek giderim",
+     "en": "I go on foot"
+    },
+    "scene": {
+     "tr": "Nováková Hanım günlerini anlatıyor.",
+     "en": "Paní Nováková talks about her days."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "N",
+      "cs": "Bydlím v Praze a chodím hodně pěšky.",
+      "tr": "Prag'da oturuyorum ve çok yürürüm.",
+      "en": "I live in Prague and I walk a lot."
+     },
+     {
+      "speaker": "N",
+      "cs": "Bobík chodí každý den se mnou do parku.",
+      "tr": "Bobík her gün benimle parka gelir.",
+      "en": "Bobík comes to the park with me every day."
+     },
+     {
+      "speaker": "N",
+      "cs": "V úterý chodím do muzea nebo do galerie.",
+      "tr": "Salı günleri müzeye ya da galeriye giderim.",
+      "en": "On Tuesdays I go to a museum or a gallery."
+     },
+     {
+      "speaker": "N",
+      "cs": "Mám slevu pro seniory, to je dobře.",
+      "tr": "Yaşlı indirimim var, bu iyi.",
+      "en": "I have a senior discount, which is good."
+     },
+     {
+      "speaker": "N",
+      "cs": "Výtah nemám ráda, jdu pěšky.",
+      "tr": "Asansörü sevmem, yürürüm.",
+      "en": "I don't like lifts; I walk."
+     },
+     {
+      "speaker": "N",
+      "cs": "Někdy mě potom bolí nohy.",
+      "tr": "Bazen sonra ayaklarım ağrır.",
+      "en": "Sometimes my legs hurt afterwards."
+     }
+    ],
+    "words": [
+     {
+      "cs": "pěšky",
+      "tr": "yürüyerek",
+      "en": "on foot"
+     },
+     {
+      "cs": "se mnou",
+      "tr": "benimle",
+      "en": "with me"
+     },
+     {
+      "cs": "muzeum",
+      "tr": "müze",
+      "en": "museum"
+     },
+     {
+      "cs": "sleva",
+      "tr": "indirim",
+      "en": "discount"
+     },
+     {
+      "cs": "senior",
+      "tr": "yaşlı",
+      "en": "senior"
+     },
+     {
+      "cs": "výtah",
+      "tr": "asansör",
+      "en": "lift"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Nováková Hanım her gün Bobík ile nereye gidiyor?",
+      "en": "Where does Paní Nováková go with Bobík every day?",
+      "options": [
+       "Do parku.",
+       "Do muzea.",
+       "Do obchodu."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Salı günleri nereye gidiyor?",
+      "en": "Where does she go on Tuesdays?",
+      "options": [
+       "Do muzea nebo do galerie.",
+       "Do kina.",
+       "Do divadla."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Asansörle mi çıkıyor?",
+      "en": "Does she take the lift?",
+      "options": [
+       "Ne, jde pěšky.",
+       "Ano, výtah má ráda.",
+       "Ne, jede metrem."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 27,
+   "title": {
+    "cs": "Je to daleko?",
+    "tr": "Bisikletle Troja'ya",
+    "en": "By bike to Troja"
+   },
+   "topic": {
+    "tr": "Yön: rovně, doleva, doprava · přes, podél",
+    "en": "Directions: rovně, doleva, doprava · přes, podél"
+   },
+   "place": {
+    "tr": "Vltava kıyısı · cumartesi sabahı",
+    "en": "Along the Vltava · Saturday morning"
+   },
+   "scene": {
+    "tr": "Petr kursla bisiklet gezisi yapıyor: kiralık bisikletlerle Vltava boyunca Troja şatosuna.",
+    "en": "Petr is taking the class on a bike ride: rented bikes along the Vltava to Troja château."
+   },
+   "note": {
+    "tr": "Yol tarifi: rovně, doleva, doprava · přes most, podél řeky.",
+    "en": "Directions: rovně, doleva, doprava · přes most, podél řeky."
+   },
+   "speak": [
+    {
+     "cs": "na kole",
+     "tr": "bisikletle",
+     "en": "by bike"
+    },
+    {
+     "cs": "půjčovna",
+     "tr": "kiralama yeri",
+     "en": "rental shop"
+    },
+    {
+     "cs": "helma",
+     "tr": "kask",
+     "en": "helmet"
+    },
+    {
+     "cs": "přes",
+     "tr": "…den geçerek, üzerinden",
+     "en": "across, over"
+    },
+    {
+     "cs": "podél",
+     "tr": "boyunca",
+     "en": "along"
+    },
+    {
+     "cs": "rovně",
+     "tr": "düz",
+     "en": "straight on"
+    },
+    {
+     "cs": "doleva, doprava",
+     "tr": "sola, sağa",
+     "en": "to the left, to the right"
+    },
+    {
+     "cs": "daleko, blízko",
+     "tr": "uzak, yakın",
+     "en": "far, near"
+    },
+    {
+     "cs": "most",
+     "tr": "köprü",
+     "en": "bridge"
+    },
+    {
+     "cs": "park",
+     "tr": "park",
+     "en": "park"
+    },
+    {
+     "cs": "kopec",
+     "tr": "tepe",
+     "en": "hill"
+    },
+    {
+     "cs": "cesta",
+     "tr": "yol",
+     "en": "way, path"
+    },
+    {
+     "cs": "zámek",
+     "tr": "şato",
+     "en": "château"
+    },
+    {
+     "cs": "zoo",
+     "tr": "hayvanat bahçesi",
+     "en": "zoo"
+    },
+    {
+     "cs": "limonáda",
+     "tr": "limonata",
+     "en": "lemonade"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "P",
+     "cs": "Dobrý den! Tady je půjčovna kol.",
+     "tr": "İyi günler! Bisiklet kiralama yeri burası.",
+     "en": "Hello! This is the bike rental shop."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobrý den! Potřebuji kolo a helmu.",
+     "tr": "İyi günler! Bir bisiklete ve kaska ihtiyacım var.",
+     "en": "Hello! I need a bike and a helmet."
+    },
+    {
+     "speaker": "P",
+     "cs": "Helma je tady. Dnes jedeme na kole do Troji.",
+     "tr": "Kask burada. Bugün bisikletle Troja'ya gidiyoruz.",
+     "en": "The helmet is here. Today we're cycling to Troja."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kam jedeme teď?",
+     "tr": "Şimdi nereye gidiyoruz?",
+     "en": "Where are we going now?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Jedeme rovně podél řeky a potom doleva.",
+     "tr": "Nehir boyunca düz gidip sonra sola dönüyoruz.",
+     "en": "We go straight along the river and then left."
+    },
+    {
+     "speaker": "S",
+     "cs": "Je to daleko?",
+     "tr": "Uzak mı?",
+     "en": "Is it far?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Ne, je to blízko, jenom třicet minut.",
+     "tr": "Hayır, yakın, sadece otuz dakika.",
+     "en": "No, it's close, only thirty minutes."
+    },
+    {
+     "speaker": "S",
+     "cs": "Jedeme přes most?",
+     "tr": "Köprüden geçiyor muyuz?",
+     "en": "Are we going over the bridge?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Ano, jedeme přes most a potom doprava.",
+     "tr": "Evet, köprüden geçip sonra sağa dönüyoruz.",
+     "en": "Yes, we go over the bridge and then right."
+    },
+    {
+     "speaker": "S",
+     "cs": "Co je v Troji?",
+     "tr": "Troja'da ne var?",
+     "en": "What's in Troja?"
+    },
+    {
+     "speaker": "P",
+     "cs": "V Troji je zámek a zoo.",
+     "tr": "Troja'da bir şato ve hayvanat bahçesi var.",
+     "en": "In Troja there's a château and a zoo."
+    },
+    {
+     "speaker": "S",
+     "cs": "Jdeme do zoo, nebo na zámek?",
+     "tr": "Hayvanat bahçesine mi gidiyoruz, şatoya mı?",
+     "en": "Are we going to the zoo or the château?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Nejdřív jdeme na zámek, potom do zoo. Ale cesta je do kopce.",
+     "tr": "Önce şatoya, sonra hayvanat bahçesine. Ama yol yokuş yukarı.",
+     "en": "First the château, then the zoo. But the way is uphill."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kopec je pro mě těžký.",
+     "tr": "Yokuş bana zor geliyor.",
+     "en": "Hills are hard for me."
+    },
+    {
+     "speaker": "P",
+     "cs": "Nahoře je park. Dáte si tam limonádu?",
+     "tr": "Yukarıda bir park var. Orada limonata içer misiniz?",
+     "en": "There's a park at the top. Will you have a lemonade there?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, dám si limonádu. A vy?",
+     "tr": "Evet, limonata içerim. Ya siz?",
+     "en": "Yes, I'll have a lemonade. And you?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Já si taky dám limonádu. To je perfektní!",
+     "tr": "Ben de limonata içerim. Mükemmel!",
+     "en": "I'll have a lemonade too. That's perfect!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "na kole",
+     "tr": "bisikletle",
+     "en": "by bike"
+    },
+    {
+     "cs": "půjčovna",
+     "tr": "kiralama yeri",
+     "en": "rental shop"
+    },
+    {
+     "cs": "helma",
+     "tr": "kask",
+     "en": "helmet"
+    },
+    {
+     "cs": "přes",
+     "tr": "…den geçerek, üzerinden",
+     "en": "across, over"
+    },
+    {
+     "cs": "podél",
+     "tr": "boyunca",
+     "en": "along"
+    },
+    {
+     "cs": "rovně",
+     "tr": "düz",
+     "en": "straight on"
+    },
+    {
+     "cs": "doleva, doprava",
+     "tr": "sola, sağa",
+     "en": "to the left, to the right"
+    },
+    {
+     "cs": "daleko, blízko",
+     "tr": "uzak, yakın",
+     "en": "far, near"
+    },
+    {
+     "cs": "most",
+     "tr": "köprü",
+     "en": "bridge"
+    },
+    {
+     "cs": "park",
+     "tr": "park",
+     "en": "park"
+    },
+    {
+     "cs": "kopec",
+     "tr": "tepe",
+     "en": "hill"
+    },
+    {
+     "cs": "cesta",
+     "tr": "yol",
+     "en": "way, path"
+    },
+    {
+     "cs": "zámek",
+     "tr": "şato",
+     "en": "château"
+    },
+    {
+     "cs": "zoo",
+     "tr": "hayvanat bahçesi",
+     "en": "zoo"
+    },
+    {
+     "cs": "limonáda",
+     "tr": "limonata",
+     "en": "lemonade"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kam jedou?",
+     "tr": "Nereye gidiyorlar?",
+     "en": "Where are they going?",
+     "answers": [
+      "Jedou do Troji.",
+      "Jedou na kole do Troji.",
+      "Do Troji."
+     ]
+    },
+    {
+     "cs": "Je to daleko?",
+     "tr": "Uzak mı?",
+     "en": "Is it far?",
+     "answers": [
+      "Ne, je to blízko.",
+      "Je to blízko.",
+      "Ne."
+     ]
+    },
+    {
+     "cs": "Co je v Troji?",
+     "tr": "Troja'da ne var?",
+     "en": "What's in Troja?",
+     "answers": [
+      "V Troji je zámek a zoo.",
+      "Zámek a zoo."
+     ]
+    },
+    {
+     "cs": "Co si dá Petr?",
+     "tr": "Petr ne içiyor?",
+     "en": "What does Petr have?",
+     "answers": [
+      "Petr si dá limonádu.",
+      "Dá si limonádu.",
+      "Limonádu."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Jedou přes most.",
+     "tr": "Köprüden geçiyorlar.",
+     "en": "They go over the bridge.",
+     "answer": true
+    },
+    {
+     "cs": "Do Troji je to daleko.",
+     "tr": "Troja'ya uzak.",
+     "en": "It's far to Troja.",
+     "answer": false
+    },
+    {
+     "cs": "Nejdřív jdou do zoo.",
+     "tr": "Önce hayvanat bahçesine gidiyorlar.",
+     "en": "First they go to the zoo.",
+     "answer": false
+    },
+    {
+     "cs": "Nahoře je park.",
+     "tr": "Yukarıda bir park var.",
+     "en": "There's a park at the top.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Yön: rovně, doleva, doprava · přes, podél",
+     "what": "Yol tarifinde: rovně (düz), doleva (sola), doprava (sağa). přes = …den geçerek: přes most. podél = boyunca: podél řeky. Uzak ve yakın: daleko, blízko.",
+     "rows": [
+      [
+       "rovně",
+       "",
+       "düz"
+      ],
+      [
+       "doleva",
+       "",
+       "sola"
+      ],
+      [
+       "doprava",
+       "",
+       "sağa"
+      ],
+      [
+       "přes most",
+       "přes + -i hâli",
+       "köprüden geçerek"
+      ],
+      [
+       "podél řeky",
+       "podél + -in hâli",
+       "nehir boyunca"
+      ],
+      [
+       "je to daleko · je to blízko",
+       "",
+       "uzak · yakın"
+      ]
+     ],
+     "cmp": "Türkçede \"köprüden geçerek\" dersin; Çekçede tek kelime yeter: přes most.",
+     "tips": [
+      "Yol tarifi: rovně, potom doleva, potom doprava.",
+      "přes most, přes park: …den geçerek.",
+      "Je to daleko? – Ne, je to blízko."
+     ],
+     "err": "\"Ne, daleko.\" demek. Uzak değilse: Ne, je to blízko.",
+     "ex": [
+      [
+       "Kam jedeme teď? – Jedeme rovně a potom doleva.",
+       "Şimdi nereye gidiyoruz? – Düz gidip sonra sola."
+      ],
+      [
+       "Je to daleko? – Ne, je to blízko.",
+       "Uzak mı? – Hayır, yakın."
+      ],
+      [
+       "Jedeme přes most a potom doprava.",
+       "Köprüden geçip sonra sağa gidiyoruz."
+      ]
+     ],
+     "more": [
+      {
+       "h": "na kole, do kopce",
+       "p": "Bisikletle: na kole. Yokuş yukarı: do kopce.",
+       "ex": [
+        [
+         "Jedeme na kole.",
+         "Bisikletle gidiyoruz."
+        ],
+        [
+         "Cesta je do kopce.",
+         "Yol yokuş yukarı."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Sola\" hangisi?",
+       [
+        "doleva",
+        "doprava",
+        "rovně"
+       ]
+      ],
+      [
+       "\"Köprüden geçerek\" hangisi?",
+       [
+        "přes most",
+        "na most",
+        "do most"
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Directions: rovně, doleva, doprava · přes, podél",
+     "what": "For directions: rovně (straight on), doleva (to the left), doprava (to the right). přes = across, over: přes most. podél = along: podél řeky. Far and near: daleko, blízko.",
+     "rows": [
+      [
+       "rovně",
+       "",
+       "straight on"
+      ],
+      [
+       "doleva",
+       "",
+       "to the left"
+      ],
+      [
+       "doprava",
+       "",
+       "to the right"
+      ],
+      [
+       "přes most",
+       "přes + object form",
+       "over the bridge"
+      ],
+      [
+       "podél řeky",
+       "podél + \"of\" form",
+       "along the river"
+      ],
+      [
+       "je to daleko · je to blízko",
+       "",
+       "it's far · it's near"
+      ]
+     ],
+     "cmp": "Like English: \"over the bridge\" → přes most, \"along the river\" → podél řeky.",
+     "tips": [
+      "Directions: rovně, potom doleva, potom doprava.",
+      "přes most, přes park: across.",
+      "Je to daleko? – Ne, je to blízko."
+     ],
+     "err": "Answering \"Ne, daleko.\" If it's not far: Ne, je to blízko.",
+     "ex": [
+      [
+       "Kam jedeme teď? – Jedeme rovně a potom doleva.",
+       "Where are we going now? – Straight on and then left."
+      ],
+      [
+       "Je to daleko? – Ne, je to blízko.",
+       "Is it far? – No, it's near."
+      ],
+      [
+       "Jedeme přes most a potom doprava.",
+       "We go over the bridge and then right."
+      ]
+     ],
+     "more": [
+      {
+       "h": "na kole, do kopce",
+       "p": "By bike: na kole. Uphill: do kopce.",
+       "ex": [
+        [
+         "Jedeme na kole.",
+         "We're going by bike."
+        ],
+        [
+         "Cesta je do kopce.",
+         "The way is uphill."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"to the left\"?",
+       [
+        "doleva",
+        "doprava",
+        "rovně"
+       ]
+      ],
+      [
+       "Which one is \"over the bridge\"?",
+       [
+        "přes most",
+        "na most",
+        "do most"
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Şimdi nereye gidiyoruz?",
+     "en": "Where are we going now?",
+     "cs": "Kam jedeme teď?",
+     "answers": [
+      "Kam jedeme teď?",
+      "Kam teď jedeme?"
+     ]
+    },
+    {
+     "tr": "Düz gidip sonra sola.",
+     "en": "Straight on and then left.",
+     "cs": "Jedeme rovně a potom doleva.",
+     "answers": [
+      "Jedeme rovně a potom doleva.",
+      "Rovně a potom doleva."
+     ]
+    },
+    {
+     "tr": "Uzak mı?",
+     "en": "Is it far?",
+     "cs": "Je to daleko?",
+     "answers": [
+      "Je to daleko?"
+     ]
+    },
+    {
+     "tr": "Hayır, yakın.",
+     "en": "No, it's near.",
+     "cs": "Ne, je to blízko.",
+     "answers": [
+      "Ne, je to blízko."
+     ]
+    },
+    {
+     "tr": "Köprüden geçiyoruz.",
+     "en": "We're going over the bridge.",
+     "cs": "Jedeme přes most.",
+     "answers": [
+      "Jedeme přes most."
+     ]
+    },
+    {
+     "tr": "Kask burada.",
+     "en": "The helmet is here.",
+     "cs": "Helma je tady.",
+     "answers": [
+      "Helma je tady.",
+      "Tady je helma."
+     ]
+    },
+    {
+     "tr": "Bisikletle gidiyoruz.",
+     "en": "We're going by bike.",
+     "cs": "Jedeme na kole.",
+     "answers": [
+      "Jedeme na kole."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Na kole do kurzu",
+     "tr": "Bisikletle kursa",
+     "en": "By bike to the course"
+    },
+    "scene": {
+     "tr": "Petr kursa bisikletle gidişini anlatıyor.",
+     "en": "Petr talks about cycling to the course."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "P",
+      "cs": "Já jedu na kole každý den.",
+      "tr": "Her gün bisiklete binerim.",
+      "en": "I ride my bike every day."
+     },
+     {
+      "speaker": "P",
+      "cs": "Do kurzu jedu podél řeky.",
+      "tr": "Kursa nehir boyunca giderim.",
+      "en": "I ride to the course along the river."
+     },
+     {
+      "speaker": "P",
+      "cs": "Já jedu nejdřív rovně a potom přes most.",
+      "tr": "Önce düz giderim, sonra köprüden geçerim.",
+      "en": "First I go straight on and then over the bridge."
+     },
+     {
+      "speaker": "P",
+      "cs": "Mám helmu, protože je to důležité.",
+      "tr": "Kaskım var, çünkü bu önemli.",
+      "en": "I have a helmet, because it's important."
+     },
+     {
+      "speaker": "P",
+      "cs": "V parku si dám limonádu.",
+      "tr": "Parkta bir limonata içerim.",
+      "en": "In the park I have a lemonade."
+     },
+     {
+      "speaker": "P",
+      "cs": "Kopec nemám rád, ale je to dobrý trénink.",
+      "tr": "Yokuşu sevmem, ama iyi bir antrenman.",
+      "en": "I don't like hills, but it's good training."
+     }
+    ],
+    "words": [
+     {
+      "cs": "na kole",
+      "tr": "bisikletle",
+      "en": "by bike"
+     },
+     {
+      "cs": "podél",
+      "tr": "boyunca",
+      "en": "along"
+     },
+     {
+      "cs": "rovně",
+      "tr": "düz",
+      "en": "straight on"
+     },
+     {
+      "cs": "přes",
+      "tr": "…den geçerek",
+      "en": "across"
+     },
+     {
+      "cs": "helma",
+      "tr": "kask",
+      "en": "helmet"
+     },
+     {
+      "cs": "kopec",
+      "tr": "tepe",
+      "en": "hill"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Petr nereye bisikletle gidiyor?",
+      "en": "Where does Petr cycle to?",
+      "options": [
+       "Do kurzu.",
+       "Do zoo.",
+       "Na zámek."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Neden kask takıyor?",
+      "en": "Why does he wear a helmet?",
+      "options": [
+       "Protože je to důležité.",
+       "Protože je zima.",
+       "Protože prší."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Neyi sevmiyor?",
+      "en": "What doesn't he like?",
+      "options": [
+       "Kopec.",
+       "Limonádu.",
+       "Řeku."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 28,
+   "title": {
+    "cs": "Co děláš ve volném čase?",
+    "tr": "Boş zaman",
+    "en": "Free time"
+   },
+   "topic": {
+    "tr": "hrát: hraju fotbal · hraju na kytaru · rád / ráda + fiil",
+    "en": "hrát: hraju fotbal · hraju na kytaru · rád / ráda + verb"
+   },
+   "place": {
+    "tr": "Evde · perşembe akşamı",
+    "en": "At home · Thursday evening"
+   },
+   "scene": {
+    "tr": "Akşam evdesiniz. Jakub televizyonda maçı açmak üzere; {A} piyano başında.",
+    "en": "You're at home in the evening. Jakub is about to put the match on TV; {A} is at the piano."
+   },
+   "note": {
+    "tr": "Spor: hraju fotbal. Çalgı: hraju na kytaru.",
+    "en": "Sport: hraju fotbal. Instrument: hraju na kytaru."
+   },
+   "speak": [
+    {
+     "cs": "volný čas",
+     "tr": "boş zaman",
+     "en": "free time"
+    },
+    {
+     "cs": "hrát",
+     "tr": "oynamak, çalmak",
+     "en": "to play"
+    },
+    {
+     "cs": "zpívat",
+     "tr": "şarkı söylemek",
+     "en": "to sing"
+    },
+    {
+     "cs": "kytara",
+     "tr": "gitar",
+     "en": "guitar"
+    },
+    {
+     "cs": "klavír",
+     "tr": "piyano",
+     "en": "piano"
+    },
+    {
+     "cs": "fotbal",
+     "tr": "futbol",
+     "en": "football"
+    },
+    {
+     "cs": "hokej",
+     "tr": "buz hokeyi",
+     "en": "ice hockey"
+    },
+    {
+     "cs": "sport",
+     "tr": "spor",
+     "en": "sport"
+    },
+    {
+     "cs": "zápas",
+     "tr": "maç",
+     "en": "match"
+    },
+    {
+     "cs": "tým",
+     "tr": "takım",
+     "en": "team"
+    },
+    {
+     "cs": "fandit",
+     "tr": "tutmak (takım)",
+     "en": "to support, to cheer"
+    },
+    {
+     "cs": "vyhrát",
+     "tr": "kazanmak",
+     "en": "to win"
+    },
+    {
+     "cs": "vidět",
+     "tr": "görmek",
+     "en": "to see"
+    },
+    {
+     "cs": "televize",
+     "tr": "televizyon",
+     "en": "television"
+    },
+    {
+     "cs": "když",
+     "tr": "…dığında, …ken",
+     "en": "when"
+    },
+    {
+     "cs": "{ráda|rád}",
+     "tr": "seve seve",
+     "en": "gladly"
+    },
+    {
+     "cs": "moc",
+     "tr": "çok",
+     "en": "very, a lot"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "J",
+     "cs": "{A5}, co děláš ve volném čase?",
+     "tr": "{A}, boş zamanında ne yaparsın?",
+     "en": "{A}, what do you do in your free time?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ve volném čase hraju na klavír. A ty?",
+     "tr": "Boş zamanımda piyano çalarım. Ya sen?",
+     "en": "In my free time I play the piano. And you?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Já rád hraju hokej, ale jenom v zimě.",
+     "tr": "Ben hokey oynamayı severim, ama sadece kışın.",
+     "en": "I like playing hockey, but only in winter."
+    },
+    {
+     "speaker": "S",
+     "cs": "Ty hraješ hokej? To je zajímavé!",
+     "tr": "Hokey mi oynuyorsun? İlginç!",
+     "en": "You play hockey? That's interesting!"
+    },
+    {
+     "speaker": "J",
+     "cs": "Ano, hraju v týmu každý čtvrtek.",
+     "tr": "Evet, her perşembe bir takımda oynuyorum.",
+     "en": "Yes, I play in a team every Thursday."
+    },
+    {
+     "speaker": "S",
+     "cs": "Díváš se taky na hokej v televizi?",
+     "tr": "Televizyonda hokey de izler misin?",
+     "en": "Do you watch hockey on TV too?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Ano, dnes večer je zápas. Já fandím Spartě!",
+     "tr": "Evet, bu akşam maç var. Ben Sparta'yı tutuyorum!",
+     "en": "Yes, there's a match tonight. I support Sparta!"
+    },
+    {
+     "speaker": "S",
+     "cs": "V kolik je zápas? Můžu se taky dívat?",
+     "tr": "Maç saat kaçta? Ben de izleyebilir miyim?",
+     "en": "What time is the match? Can I watch too?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Zápas je v sedm. Pojď, díváme se spolu!",
+     "tr": "Maç yedide. Gel, birlikte izleyelim!",
+     "en": "The match is at seven. Come on, let's watch together!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já sport moc nemám {ráda|rád}. Ale hokej je zajímavý.",
+     "tr": "Ben sporu pek sevmem. Ama hokey ilginç.",
+     "en": "I don't like sport much. But hockey is interesting."
+    },
+    {
+     "speaker": "J",
+     "cs": "Zpíváš, když hraješ na klavír?",
+     "tr": "Piyano çalarken şarkı söyler misin?",
+     "en": "Do you sing when you play the piano?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, když hraju na klavír, {ráda|rád} zpívám.",
+     "tr": "Evet, piyano çalarken şarkı söylemeyi severim.",
+     "en": "Yes, when I play the piano, I like to sing."
+    },
+    {
+     "speaker": "J",
+     "cs": "To chci někdy vidět!",
+     "tr": "Bunu bir gün görmek istiyorum!",
+     "en": "I want to see that some time!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Kdo dnes hraje?",
+     "tr": "Bugün kim oynuyor?",
+     "en": "Who's playing today?"
+    },
+    {
+     "speaker": "J",
+     "cs": "Hraje Sparta a Slavia. Sparta musí vyhrát!",
+     "tr": "Sparta ile Slavia oynuyor. Sparta kazanmalı!",
+     "en": "Sparta are playing Slavia. Sparta have to win!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobře, dnes taky fandím Spartě!",
+     "tr": "Tamam, bugün ben de Sparta'yı tutuyorum!",
+     "en": "OK, today I'm supporting Sparta too!"
+    },
+    {
+     "speaker": "J",
+     "cs": "To je perfektní! Ty jsi náš člověk.",
+     "tr": "Mükemmel! Sen bizdensin.",
+     "en": "That's perfect! You're one of us."
+    }
+   ],
+   "words": [
+    {
+     "cs": "volný čas",
+     "tr": "boş zaman",
+     "en": "free time"
+    },
+    {
+     "cs": "hrát",
+     "tr": "oynamak, çalmak",
+     "en": "to play"
+    },
+    {
+     "cs": "zpívat",
+     "tr": "şarkı söylemek",
+     "en": "to sing"
+    },
+    {
+     "cs": "kytara",
+     "tr": "gitar",
+     "en": "guitar"
+    },
+    {
+     "cs": "klavír",
+     "tr": "piyano",
+     "en": "piano"
+    },
+    {
+     "cs": "fotbal",
+     "tr": "futbol",
+     "en": "football"
+    },
+    {
+     "cs": "hokej",
+     "tr": "buz hokeyi",
+     "en": "ice hockey"
+    },
+    {
+     "cs": "sport",
+     "tr": "spor",
+     "en": "sport"
+    },
+    {
+     "cs": "zápas",
+     "tr": "maç",
+     "en": "match"
+    },
+    {
+     "cs": "tým",
+     "tr": "takım",
+     "en": "team"
+    },
+    {
+     "cs": "fandit",
+     "tr": "tutmak (takım)",
+     "en": "to support, to cheer"
+    },
+    {
+     "cs": "vyhrát",
+     "tr": "kazanmak",
+     "en": "to win"
+    },
+    {
+     "cs": "vidět",
+     "tr": "görmek",
+     "en": "to see"
+    },
+    {
+     "cs": "televize",
+     "tr": "televizyon",
+     "en": "television"
+    },
+    {
+     "cs": "když",
+     "tr": "…dığında, …ken",
+     "en": "when"
+    },
+    {
+     "cs": "rád / ráda",
+     "tr": "seve seve",
+     "en": "gladly, to like doing"
+    },
+    {
+     "cs": "moc",
+     "tr": "çok",
+     "en": "very, a lot"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Co hraje Jakub?",
+     "tr": "Jakub ne oynuyor?",
+     "en": "What does Jakub play?",
+     "answers": [
+      "Jakub hraje hokej.",
+      "Hraje hokej.",
+      "Hokej."
+     ]
+    },
+    {
+     "cs": "Kdy hraje Jakub hokej?",
+     "tr": "Jakub ne zaman hokey oynuyor?",
+     "en": "When does Jakub play hockey?",
+     "answers": [
+      "Jakub hraje hokej každý čtvrtek.",
+      "Každý čtvrtek.",
+      "Ve čtvrtek."
+     ]
+    },
+    {
+     "cs": "V kolik je zápas?",
+     "tr": "Maç saat kaçta?",
+     "en": "What time is the match?",
+     "answers": [
+      "Zápas je v sedm.",
+      "Je v sedm.",
+      "V sedm."
+     ]
+    },
+    {
+     "cs": "Kdo musí vyhrát?",
+     "tr": "Kim kazanmalı?",
+     "en": "Who has to win?",
+     "answers": [
+      "Sparta musí vyhrát.",
+      "Sparta."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Jakub hraje hokej jenom v zimě.",
+     "tr": "Jakub sadece kışın hokey oynuyor.",
+     "en": "Jakub plays hockey only in winter.",
+     "answer": true
+    },
+    {
+     "cs": "Zápas je v osm.",
+     "tr": "Maç sekizde.",
+     "en": "The match is at eight.",
+     "answer": false
+    },
+    {
+     "cs": "{A} hraje na kytaru.",
+     "tr": "{A} gitar çalıyor.",
+     "en": "{A} plays the guitar.",
+     "answer": false
+    },
+    {
+     "cs": "{A} zpívá, když hraje na klavír.",
+     "tr": "{A} piyano çalarken şarkı söylüyor.",
+     "en": "{A} sings when playing the piano.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "hrát: hraju fotbal · hraju na kytaru · rád / ráda + fiil",
+     "what": "hrát iki türlü kullanılır: spor -i hâliyle (hraju fotbal, hraju hokej), çalgı na ile (hraju na kytaru, hraju na klavír). Bir şeyi yapmayı sevdiğini rád / ráda + fiil ile söylersin: Rád hraju hokej. Ráda zpívám.",
+     "rows": [
+      [
+       "hraju fotbal",
+       "hrát + spor",
+       "futbol oynuyorum"
+      ],
+      [
+       "hraju hokej",
+       "",
+       "hokey oynuyorum"
+      ],
+      [
+       "hraju na kytaru",
+       "hrát na + çalgı",
+       "gitar çalıyorum"
+      ],
+      [
+       "hraju na klavír",
+       "",
+       "piyano çalıyorum"
+      ],
+      [
+       "rád hraju",
+       "erkek: rád",
+       "oynamayı severim"
+      ],
+      [
+       "ráda zpívám",
+       "kadın: ráda",
+       "şarkı söylemeyi severim"
+      ],
+      [
+       "hraju · hraješ · hraje",
+       "hrát",
+       "oynuyorum · oynuyorsun · oynuyor"
+      ]
+     ],
+     "cmp": "Türkçede \"oynamak\" ve \"çalmak\" ayrı fiiller; Çekçede ikisi de hrát: hraju fotbal, hraju na kytaru.",
+     "tips": [
+      "Spor: hrát + -i hâli: hraju fotbal.",
+      "Çalgı: hrát na + -i hâli: hraju na kytaru.",
+      "rád / ráda + fiil: Rád hraju. Ráda zpívám."
+     ],
+     "err": "\"Hraju kytaru\" demek. Çalgıyla na gerekir: Hraju na kytaru.",
+     "ex": [
+      [
+       "Co děláš ve volném čase? – Hraju na kytaru. A ty? – Rád hraju hokej.",
+       "Boş zamanında ne yaparsın? – Gitar çalarım. Ya sen? – Hokey oynamayı severim."
+      ],
+      [
+       "Díváš se na zápas?",
+       "Maçı izliyor musun?"
+      ],
+      [
+       "Když hraju na klavír, ráda zpívám.",
+       "Piyano çalarken şarkı söylemeyi severim."
+      ]
+     ],
+     "more": [
+      {
+       "h": "když",
+       "p": "když = …dığında, …ken: Když prší, jsem doma.",
+       "ex": [
+        [
+         "Když prší, jsem doma.",
+         "Yağmur yağınca evdeyim."
+        ],
+        [
+         "Když hraju, zpívám.",
+         "Çalarken şarkı söylerim."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Gitar çalıyorum\" hangisi?",
+       [
+        "Hraju na kytaru.",
+        "Hraju kytaru.",
+        "Hraju na kytara."
+       ]
+      ],
+      [
+       "\"Futbol oynuyorum\" hangisi?",
+       [
+        "Hraju fotbal.",
+        "Hraju na fotbal.",
+        "Hraju na kytaru."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "hrát: hraju fotbal · hraju na kytaru · rád / ráda + verb",
+     "what": "hrát works in two ways: sports take the object form (hraju fotbal, hraju hokej), instruments take na (hraju na kytaru, hraju na klavír). Say you like doing something with rád / ráda + verb: Rád hraju hokej. Ráda zpívám.",
+     "rows": [
+      [
+       "hraju fotbal",
+       "hrát + sport",
+       "I play football"
+      ],
+      [
+       "hraju hokej",
+       "",
+       "I play hockey"
+      ],
+      [
+       "hraju na kytaru",
+       "hrát na + instrument",
+       "I play the guitar"
+      ],
+      [
+       "hraju na klavír",
+       "",
+       "I play the piano"
+      ],
+      [
+       "rád hraju",
+       "man: rád",
+       "I like playing"
+      ],
+      [
+       "ráda zpívám",
+       "woman: ráda",
+       "I like singing"
+      ],
+      [
+       "hraju · hraješ · hraje",
+       "hrát",
+       "I play · you play · he/she plays"
+      ]
+     ],
+     "cmp": "English \"play the guitar\" has \"the\"; Czech has na: hraju na kytaru.",
+     "tips": [
+      "Sport: hrát + object form: hraju fotbal.",
+      "Instrument: hrát na + object form: hraju na kytaru.",
+      "rád / ráda + verb: Rád hraju. Ráda zpívám."
+     ],
+     "err": "Saying \"Hraju kytaru\". Instruments need na: Hraju na kytaru.",
+     "ex": [
+      [
+       "Co děláš ve volném čase? – Hraju na kytaru. A ty? – Rád hraju hokej.",
+       "What do you do in your free time? – I play the guitar. And you? – I like playing hockey."
+      ],
+      [
+       "Díváš se na zápas?",
+       "Are you watching the match?"
+      ],
+      [
+       "Když hraju na klavír, ráda zpívám.",
+       "When I play the piano, I like to sing."
+      ]
+     ],
+     "more": [
+      {
+       "h": "když",
+       "p": "když = when: Když prší, jsem doma.",
+       "ex": [
+        [
+         "Když prší, jsem doma.",
+         "When it rains, I'm at home."
+        ],
+        [
+         "Když hraju, zpívám.",
+         "When I play, I sing."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"I play the guitar\"?",
+       [
+        "Hraju na kytaru.",
+        "Hraju kytaru.",
+        "Hraju na kytara."
+       ]
+      ],
+      [
+       "Which one is \"I play football\"?",
+       [
+        "Hraju fotbal.",
+        "Hraju na fotbal.",
+        "Hraju na kytaru."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Boş zamanında ne yaparsın?",
+     "en": "What do you do in your free time?",
+     "cs": "Co děláš ve volném čase?",
+     "answers": [
+      "Co děláš ve volném čase?"
+     ]
+    },
+    {
+     "tr": "Gitar çalarım.",
+     "en": "I play the guitar.",
+     "cs": "Hraju na kytaru.",
+     "answers": [
+      "Hraju na kytaru.",
+      "Já hraju na kytaru."
+     ]
+    },
+    {
+     "tr": "Hokey oynamayı severim.",
+     "en": "I like playing hockey.",
+     "cs": "{Ráda|Rád} hraju hokej.",
+     "answers": [
+      "{Ráda|Rád} hraju hokej.",
+      "Hraju {ráda|rád} hokej.",
+      "Já {ráda|rád} hraju hokej."
+     ]
+    },
+    {
+     "tr": "Maçı izliyor musun?",
+     "en": "Are you watching the match?",
+     "cs": "Díváš se na zápas?",
+     "answers": [
+      "Díváš se na zápas?"
+     ]
+    },
+    {
+     "tr": "Sparta kazanmalı.",
+     "en": "Sparta have to win.",
+     "cs": "Sparta musí vyhrát.",
+     "answers": [
+      "Sparta musí vyhrát."
+     ]
+    },
+    {
+     "tr": "Şarkı söylemeyi severim.",
+     "en": "I like singing.",
+     "cs": "{Ráda|Rád} zpívám.",
+     "answers": [
+      "{Ráda|Rád} zpívám.",
+      "Já {ráda|rád} zpívám."
+     ]
+    },
+    {
+     "tr": "Bunu görmek istiyorum!",
+     "en": "I want to see that!",
+     "cs": "To chci vidět!",
+     "answers": [
+      "To chci vidět!"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Můj tým",
+     "tr": "Takımım",
+     "en": "My team"
+    },
+    "scene": {
+     "tr": "Tomáš tuttuğu takımı anlatıyor.",
+     "en": "Tomáš talks about the team he supports."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "T",
+      "cs": "Jsem z Ostravy a mám rád fotbal.",
+      "tr": "Ostrava'lıyım ve futbolu severim.",
+      "en": "I'm from Ostrava and I like football."
+     },
+     {
+      "speaker": "T",
+      "cs": "Můj tým je Baník Ostrava.",
+      "tr": "Takımım Baník Ostrava.",
+      "en": "My team is Baník Ostrava."
+     },
+     {
+      "speaker": "T",
+      "cs": "Když hraje Baník, dívám se v televizi.",
+      "tr": "Baník oynayınca televizyondan izlerim.",
+      "en": "When Baník play, I watch on TV."
+     },
+     {
+      "speaker": "T",
+      "cs": "Někdy jedu vlakem na zápas.",
+      "tr": "Bazen maça trenle giderim.",
+      "en": "Sometimes I go to the match by train."
+     },
+     {
+      "speaker": "T",
+      "cs": "Fandím, zpívám a tleskám.",
+      "tr": "Takımımı tutarım, şarkı söyler, alkışlarım.",
+      "en": "I cheer, sing and clap."
+     },
+     {
+      "speaker": "T",
+      "cs": "Baník často nevyhrává, ale je to můj tým.",
+      "tr": "Baník sık kazanmaz, ama benim takımım.",
+      "en": "Baník don't win often, but they're my team."
+     }
+    ],
+    "words": [
+     {
+      "cs": "fandit",
+      "tr": "tutmak (takım)",
+      "en": "to support"
+     },
+     {
+      "cs": "zápas",
+      "tr": "maç",
+      "en": "match"
+     },
+     {
+      "cs": "tým",
+      "tr": "takım",
+      "en": "team"
+     },
+     {
+      "cs": "televize",
+      "tr": "televizyon",
+      "en": "television"
+     },
+     {
+      "cs": "když",
+      "tr": "…dığında",
+      "en": "when"
+     },
+     {
+      "cs": "vyhrát",
+      "tr": "kazanmak",
+      "en": "to win"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Tomáš nereli?",
+      "en": "Where is Tomáš from?",
+      "options": [
+       "Z Ostravy.",
+       "Z Prahy.",
+       "Z Kanady."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Hangi sporu seviyor?",
+      "en": "Which sport does he like?",
+      "options": [
+       "Fotbal.",
+       "Hokej.",
+       "Balet."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Maçta ne yapıyor?",
+      "en": "What does he do at the match?",
+      "options": [
+       "Fandí, zpívá a tleská.",
+       "Spí.",
+       "Jí popcorn."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 29,
+   "title": {
+    "cs": "Co vás trápí?",
+    "tr": "Doktorda",
+    "en": "At the doctor's"
+   },
+   "topic": {
+    "tr": "Co vás trápí? · bolí mě… · emir kipi: posaďte se, pijte",
+    "en": "Co vás trápí? · bolí mě… · imperative: posaďte se, pijte"
+   },
+   "place": {
+    "tr": "Vinohrady'de bir muayenehane · pazartesi sabahı",
+    "en": "A doctor's surgery in Vinohrady · Monday morning"
+   },
+   "scene": {
+    "tr": "{A} pazardan beri hasta: boğazı ağrıyor, öksürüyor. Doktor hanımın muayenehanesinde.",
+    "en": "{A} has been ill since Sunday, with a sore throat and a cough. {A} is at the doctor's surgery."
+   },
+   "note": {
+    "tr": "Co vás trápí? – Bolí mě v krku. · Uzdravte se!",
+    "en": "Co vás trápí? – Bolí mě v krku. · Uzdravte se!"
+   },
+   "speak": [
+    {
+     "cs": "doktor, doktorka",
+     "tr": "doktor (erkek, kadın)",
+     "en": "doctor"
+    },
+    {
+     "cs": "ordinace",
+     "tr": "muayenehane",
+     "en": "doctor's surgery"
+    },
+    {
+     "cs": "posaďte se",
+     "tr": "oturun",
+     "en": "sit down"
+    },
+    {
+     "cs": "co vás trápí?",
+     "tr": "şikâyetiniz ne?",
+     "en": "what's the problem?"
+    },
+    {
+     "cs": "je mi špatně",
+     "tr": "kendimi kötü hissediyorum",
+     "en": "I feel ill"
+    },
+    {
+     "cs": "bolí mě hlava",
+     "tr": "başım ağrıyor",
+     "en": "I have a headache"
+    },
+    {
+     "cs": "bolí mě v krku",
+     "tr": "boğazım ağrıyor",
+     "en": "I have a sore throat"
+    },
+    {
+     "cs": "horečka",
+     "tr": "ateş",
+     "en": "fever"
+    },
+    {
+     "cs": "kašel",
+     "tr": "öksürük",
+     "en": "cough"
+    },
+    {
+     "cs": "od kdy?",
+     "tr": "ne zamandan beri?",
+     "en": "since when?"
+    },
+    {
+     "cs": "lék",
+     "tr": "ilaç",
+     "en": "medicine"
+    },
+    {
+     "cs": "tableta",
+     "tr": "tablet, hap",
+     "en": "tablet"
+    },
+    {
+     "cs": "recept",
+     "tr": "reçete",
+     "en": "prescription"
+    },
+    {
+     "cs": "hodně pít",
+     "tr": "bol sıvı içmek",
+     "en": "to drink a lot"
+    },
+    {
+     "cs": "tři dny doma",
+     "tr": "üç gün evde",
+     "en": "three days at home"
+    },
+    {
+     "cs": "uzdravte se!",
+     "tr": "geçmiş olsun!",
+     "en": "get well soon!"
+    },
+    {
+     "cs": "nemocný, zdravý",
+     "tr": "hasta, sağlıklı",
+     "en": "ill, healthy"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "DR",
+     "cs": "Dobrý den! Posaďte se, prosím.",
+     "tr": "İyi günler! Oturun lütfen.",
+     "en": "Hello! Please sit down."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobrý den, paní doktorko!",
+     "tr": "İyi günler doktor hanım!",
+     "en": "Hello, doctor!"
+    },
+    {
+     "speaker": "DR",
+     "cs": "Co vás trápí?",
+     "tr": "Şikâyetiniz ne?",
+     "en": "What's the problem?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Je mi špatně a bolí mě v krku.",
+     "tr": "Kendimi kötü hissediyorum ve boğazım ağrıyor.",
+     "en": "I feel ill and I have a sore throat."
+    },
+    {
+     "speaker": "DR",
+     "cs": "Od kdy vás bolí v krku?",
+     "tr": "Boğazınız ne zamandan beri ağrıyor?",
+     "en": "Since when has your throat been sore?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Bolí mě v krku od neděle. Mám taky kašel.",
+     "tr": "Pazardan beri boğazım ağrıyor. Öksürüğüm de var.",
+     "en": "My throat has been sore since Sunday. I've got a cough too."
+    },
+    {
+     "speaker": "DR",
+     "cs": "Máte taky horečku?",
+     "tr": "Ateşiniz de var mı?",
+     "en": "Do you have a fever too?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, mám horečku. Bolí mě taky hlava.",
+     "tr": "Evet, ateşim var. Başım da ağrıyor.",
+     "en": "Yes, I have a fever. I have a headache too."
+    },
+    {
+     "speaker": "DR",
+     "cs": "Kolik máte stupňů?",
+     "tr": "Ateşiniz kaç derece?",
+     "en": "What's your temperature?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Mám třicet osm stupňů.",
+     "tr": "Otuz sekiz derece.",
+     "en": "It's thirty-eight degrees."
+    },
+    {
+     "speaker": "DR",
+     "cs": "Jste {nemocná|nemocný}, musíte být tři dny doma.",
+     "tr": "Hastasınız, üç gün evde kalmanız lazım.",
+     "en": "You're ill. You have to stay at home for three days."
+    },
+    {
+     "speaker": "S",
+     "cs": "Tři dny doma? Ale mám hodně práce.",
+     "tr": "Üç gün evde mi? Ama çok işim var.",
+     "en": "Three days at home? But I have a lot of work."
+    },
+    {
+     "speaker": "DR",
+     "cs": "Teď je důležité být doma. Tady je recept.",
+     "tr": "Şimdi evde olmak önemli. Reçete burada.",
+     "en": "Now it's important to stay at home. Here's the prescription."
+    },
+    {
+     "speaker": "S",
+     "cs": "Děkuji. Je to lék na krk?",
+     "tr": "Teşekkürler. Boğaz için ilaç mı?",
+     "en": "Thank you. Is it medicine for the throat?"
+    },
+    {
+     "speaker": "DR",
+     "cs": "Ano, jedna tableta ráno a jedna večer.",
+     "tr": "Evet, sabah bir tablet, akşam bir tablet.",
+     "en": "Yes, one tablet in the morning and one in the evening."
+    },
+    {
+     "speaker": "S",
+     "cs": "Musím taky hodně pít?",
+     "tr": "Çok sıvı içmem de lazım mı?",
+     "en": "Do I have to drink a lot too?"
+    },
+    {
+     "speaker": "DR",
+     "cs": "Ano, pijte hodně čaje a vody. Uzdravte se!",
+     "tr": "Evet, bol çay ve su için. Geçmiş olsun!",
+     "en": "Yes, drink a lot of tea and water. Get well soon!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "doktor, doktorka",
+     "tr": "doktor (erkek, kadın)",
+     "en": "doctor"
+    },
+    {
+     "cs": "ordinace",
+     "tr": "muayenehane",
+     "en": "doctor's surgery"
+    },
+    {
+     "cs": "posaďte se",
+     "tr": "oturun",
+     "en": "sit down"
+    },
+    {
+     "cs": "co vás trápí?",
+     "tr": "şikâyetiniz ne?",
+     "en": "what's the problem?"
+    },
+    {
+     "cs": "je mi špatně",
+     "tr": "kendimi kötü hissediyorum",
+     "en": "I feel ill"
+    },
+    {
+     "cs": "bolí mě hlava",
+     "tr": "başım ağrıyor",
+     "en": "I have a headache"
+    },
+    {
+     "cs": "bolí mě v krku",
+     "tr": "boğazım ağrıyor",
+     "en": "I have a sore throat"
+    },
+    {
+     "cs": "horečka",
+     "tr": "ateş",
+     "en": "fever"
+    },
+    {
+     "cs": "kašel",
+     "tr": "öksürük",
+     "en": "cough"
+    },
+    {
+     "cs": "od kdy?",
+     "tr": "ne zamandan beri?",
+     "en": "since when?"
+    },
+    {
+     "cs": "lék",
+     "tr": "ilaç",
+     "en": "medicine"
+    },
+    {
+     "cs": "tableta",
+     "tr": "tablet, hap",
+     "en": "tablet"
+    },
+    {
+     "cs": "recept",
+     "tr": "reçete",
+     "en": "prescription"
+    },
+    {
+     "cs": "hodně pít",
+     "tr": "bol sıvı içmek",
+     "en": "to drink a lot"
+    },
+    {
+     "cs": "tři dny doma",
+     "tr": "üç gün evde",
+     "en": "three days at home"
+    },
+    {
+     "cs": "uzdravte se!",
+     "tr": "geçmiş olsun!",
+     "en": "get well soon!"
+    },
+    {
+     "cs": "nemocný, zdravý",
+     "tr": "hasta, sağlıklı",
+     "en": "ill, healthy"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Od kdy je {A} {nemocná|nemocný}?",
+     "tr": "{A} ne zamandan beri hasta?",
+     "en": "Since when has {A} been ill?",
+     "answers": [
+      "{A} je {nemocná|nemocný} od neděle.",
+      "Od neděle."
+     ]
+    },
+    {
+     "cs": "Kolik stupňů má {A}?",
+     "tr": "{A}'ın ateşi kaç derece?",
+     "en": "What's {A}'s temperature?",
+     "answers": [
+      "{A} má třicet osm stupňů.",
+      "Má třicet osm stupňů.",
+      "Třicet osm stupňů.",
+      "Třicet osm."
+     ]
+    },
+    {
+     "cs": "Kolik dní musí být {A} doma?",
+     "tr": "{A} kaç gün evde kalmalı?",
+     "en": "How many days does {A} have to stay at home?",
+     "answers": [
+      "{A} musí být doma tři dny.",
+      "Musí být doma tři dny.",
+      "Tři dny."
+     ]
+    },
+    {
+     "cs": "Kdy je tableta?",
+     "tr": "Tablet ne zaman?",
+     "en": "When is the tablet taken?",
+     "answers": [
+      "Ráno a večer.",
+      "Jedna ráno a jedna večer.",
+      "Tableta je ráno a večer."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "{A} má horečku.",
+     "tr": "{A}'ın ateşi var.",
+     "en": "{A} has a fever.",
+     "answer": true
+    },
+    {
+     "cs": "{A} nemá kašel.",
+     "tr": "{A}'ın öksürüğü yok.",
+     "en": "{A} doesn't have a cough.",
+     "answer": false
+    },
+    {
+     "cs": "{A} musí být doma tři dny.",
+     "tr": "{A} üç gün evde kalmalı.",
+     "en": "{A} has to stay at home for three days.",
+     "answer": true
+    },
+    {
+     "cs": "{A} může jít do práce.",
+     "tr": "{A} işe gidebilir.",
+     "en": "{A} can go to work.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Co vás trápí? · bolí mě… · emir kipi: posaďte se, pijte",
+     "what": "Doktor Co vás trápí? diye sorar. Cevap: bolí mě + yer (bolí mě hlava, bolí mě v krku) ya da je mi špatně. Doktorun önerileri emir kipiyle gelir: posaďte se (oturun), pijte (için), uzdravte se (geçmiş olsun).",
+     "rows": [
+      [
+       "co vás trápí?",
+       "",
+       "şikâyetiniz ne?"
+      ],
+      [
+       "bolí mě hlava",
+       "bolí mě + yer",
+       "başım ağrıyor"
+      ],
+      [
+       "bolí mě v krku",
+       "v krku",
+       "boğazım ağrıyor"
+      ],
+      [
+       "je mi špatně",
+       "je mi + durum",
+       "kendimi kötü hissediyorum"
+      ],
+      [
+       "mám horečku · mám kašel",
+       "mít",
+       "ateşim var · öksürüğüm var"
+      ],
+      [
+       "posaďte se · pijte",
+       "emir (vy)",
+       "oturun · için"
+      ],
+      [
+       "od kdy? · od neděle",
+       "od + -den beri",
+       "ne zamandan beri? · pazardan beri"
+      ]
+     ],
+     "cmp": "Türkçede \"geçmiş olsun\" dersin; Çekçede \"iyileşin\": Uzdravte se!",
+     "tips": [
+      "bolí mě + vücut: bolí mě záda, bolí mě ruka.",
+      "vy ile emir -te ile biter: pijte, posaďte se.",
+      "od + -den beri: od neděle, od pondělí."
+     ],
+     "err": "\"Mám bolí hlava\" demek. Doğrusu: Bolí mě hlava.",
+     "ex": [
+      [
+       "Co vás trápí? – Bolí mě v krku.",
+       "Şikâyetiniz ne? – Boğazım ağrıyor."
+      ],
+      [
+       "Od kdy? – Od neděle.",
+       "Ne zamandan beri? – Pazardan beri."
+      ],
+      [
+       "Máte horečku? – Ano, mám horečku.",
+       "Ateşiniz var mı? – Evet, ateşim var."
+      ]
+     ],
+     "more": [
+      {
+       "h": "nemocný, zdravý",
+       "p": "Hasta: nemocný / nemocná. Sağlıklı: zdravý / zdravá.",
+       "ex": [
+        [
+         "Jsem nemocná.",
+         "Hastayım. (kadın)"
+        ],
+        [
+         "Jsem zdravý.",
+         "Sağlıklıyım. (erkek)"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Başım ağrıyor\" hangisi?",
+       [
+        "Bolí mě hlava.",
+        "Bolí mi hlava.",
+        "Mám hlava."
+       ]
+      ],
+      [
+       "\"Oturun\" hangisi?",
+       [
+        "Posaďte se.",
+        "Posaďte.",
+        "Se posaďte."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Co vás trápí? · bolí mě… · imperative: posaďte se, pijte",
+     "what": "The doctor asks Co vás trápí? Answer with bolí mě + body part (bolí mě hlava, bolí mě v krku) or je mi špatně. The doctor's advice comes in the imperative: posaďte se (sit down), pijte (drink), uzdravte se (get well).",
+     "rows": [
+      [
+       "co vás trápí?",
+       "",
+       "what's the problem?"
+      ],
+      [
+       "bolí mě hlava",
+       "bolí mě + body part",
+       "I have a headache"
+      ],
+      [
+       "bolí mě v krku",
+       "v krku",
+       "I have a sore throat"
+      ],
+      [
+       "je mi špatně",
+       "je mi + state",
+       "I feel ill"
+      ],
+      [
+       "mám horečku · mám kašel",
+       "mít",
+       "I have a fever · a cough"
+      ],
+      [
+       "posaďte se · pijte",
+       "imperative (vy)",
+       "sit down · drink"
+      ],
+      [
+       "od kdy? · od neděle",
+       "od = since",
+       "since when? · since Sunday"
+      ]
+     ],
+     "cmp": "English says \"get well soon\"; Czech says \"heal yourself\": Uzdravte se!",
+     "tips": [
+      "bolí mě + body part: bolí mě záda, bolí mě ruka.",
+      "The vy imperative ends in -te: pijte, posaďte se.",
+      "od = since: od neděle, od pondělí."
+     ],
+     "err": "Saying \"Mám bolí hlava\". Correct: Bolí mě hlava.",
+     "ex": [
+      [
+       "Co vás trápí? – Bolí mě v krku.",
+       "What's the problem? – I have a sore throat."
+      ],
+      [
+       "Od kdy? – Od neděle.",
+       "Since when? – Since Sunday."
+      ],
+      [
+       "Máte horečku? – Ano, mám horečku.",
+       "Do you have a fever? – Yes, I have a fever."
+      ]
+     ],
+     "more": [
+      {
+       "h": "nemocný, zdravý",
+       "p": "Ill: nemocný / nemocná. Healthy: zdravý / zdravá.",
+       "ex": [
+        [
+         "Jsem nemocná.",
+         "I'm ill. (woman)"
+        ],
+        [
+         "Jsem zdravý.",
+         "I'm healthy. (man)"
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"I have a headache\"?",
+       [
+        "Bolí mě hlava.",
+        "Bolí mi hlava.",
+        "Mám hlava."
+       ]
+      ],
+      [
+       "Which one is \"Sit down\"?",
+       [
+        "Posaďte se.",
+        "Posaďte.",
+        "Se posaďte."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Şikâyetiniz ne?",
+     "en": "What's the problem?",
+     "cs": "Co vás trápí?",
+     "answers": [
+      "Co vás trápí?"
+     ]
+    },
+    {
+     "tr": "Boğazım ağrıyor.",
+     "en": "I have a sore throat.",
+     "cs": "Bolí mě v krku.",
+     "answers": [
+      "Bolí mě v krku."
+     ]
+    },
+    {
+     "tr": "Ne zamandan beri?",
+     "en": "Since when?",
+     "cs": "Od kdy?",
+     "answers": [
+      "Od kdy?"
+     ]
+    },
+    {
+     "tr": "Ateşiniz var mı?",
+     "en": "Do you have a fever?",
+     "cs": "Máte horečku?",
+     "answers": [
+      "Máte horečku?"
+     ]
+    },
+    {
+     "tr": "Evet, ateşim var.",
+     "en": "Yes, I have a fever.",
+     "cs": "Ano, mám horečku.",
+     "answers": [
+      "Ano, mám horečku."
+     ]
+    },
+    {
+     "tr": "Başım ağrıyor.",
+     "en": "I have a headache.",
+     "cs": "Bolí mě hlava.",
+     "answers": [
+      "Bolí mě hlava."
+     ]
+    },
+    {
+     "tr": "Geçmiş olsun!",
+     "en": "Get well soon!",
+     "cs": "Uzdravte se!",
+     "answers": [
+      "Uzdravte se!"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Moje ordinace",
+     "tr": "Muayenehanem",
+     "en": "My surgery"
+    },
+    "scene": {
+     "tr": "Doktor hanım muayenehanesini anlatıyor.",
+     "en": "The doctor talks about her surgery."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "DR",
+      "cs": "Jsem doktorka a mám ordinaci na Vinohradech.",
+      "tr": "Doktorum, Vinohrady'de muayenehanem var.",
+      "en": "I'm a doctor and I have a surgery in Vinohrady."
+     },
+     {
+      "speaker": "DR",
+      "cs": "V zimě je tady hodně lidí.",
+      "tr": "Kışın burada çok insan olur.",
+      "en": "In winter there are a lot of people here."
+     },
+     {
+      "speaker": "DR",
+      "cs": "Mají horečku a kašel.",
+      "tr": "Ateşleri ve öksürükleri olur.",
+      "en": "They have a fever and a cough."
+     },
+     {
+      "speaker": "DR",
+      "cs": "Ráno pracuji v ordinaci, odpoledne jsem doma.",
+      "tr": "Sabah muayenehanede çalışırım, öğleden sonra evdeyim.",
+      "en": "In the morning I work at the surgery; in the afternoon I'm at home."
+     },
+     {
+      "speaker": "DR",
+      "cs": "Když jsem nemocná, taky musím být doma.",
+      "tr": "Hasta olunca ben de evde kalmak zorundayım.",
+      "en": "When I am ill, I have to stay at home too."
+     },
+     {
+      "speaker": "DR",
+      "cs": "Ale já jsem obvykle zdravá!",
+      "tr": "Ama ben genelde sağlıklıyım!",
+      "en": "But I'm usually healthy!"
+     }
+    ],
+    "words": [
+     {
+      "cs": "doktor, doktorka",
+      "tr": "doktor",
+      "en": "doctor"
+     },
+     {
+      "cs": "ordinace",
+      "tr": "muayenehane",
+      "en": "surgery"
+     },
+     {
+      "cs": "horečka",
+      "tr": "ateş",
+      "en": "fever"
+     },
+     {
+      "cs": "kašel",
+      "tr": "öksürük",
+      "en": "cough"
+     },
+     {
+      "cs": "nemocný, zdravý",
+      "tr": "hasta, sağlıklı",
+      "en": "ill, healthy"
+     },
+     {
+      "cs": "když",
+      "tr": "…dığında",
+      "en": "when"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Doktorun muayenehanesi nerede?",
+      "en": "Where is the doctor's surgery?",
+      "options": [
+       "Na Vinohradech.",
+       "V Ostravě.",
+       "V Torontu."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Kışın muayenehanede ne oluyor?",
+      "en": "What happens at the surgery in winter?",
+      "options": [
+       "Je tam hodně lidí.",
+       "Je tam jenom doktorka.",
+       "Je tam pes."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Doktor genelde nasıl?",
+      "en": "How is the doctor usually?",
+      "options": [
+       "Zdravá.",
+       "Nemocná.",
+       "Unavená."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 30,
+   "title": {
+    "cs": "Jak jezdíte do práce?",
+    "tr": "Tramvayla Karlín'e",
+    "en": "By tram to Karlín"
+   },
+   "topic": {
+    "tr": "Araçla: jedu tramvají, metrem, autobusem · jezdit · nastupovat, vystupovat",
+    "en": "By transport: jedu tramvají, metrem, autobusem · jezdit · nastupovat, vystupovat"
+   },
+   "place": {
+    "tr": "Karlín'e giden tramvay · çarşamba sabahı",
+    "en": "A tram to Karlín · Wednesday morning"
+   },
+   "scene": {
+    "tr": "Sabah tramvayı tıklım tıklım. {A} tramvayda Tomáš'la karşılaşıyor; az sonra bilet kontrolü başlıyor.",
+    "en": "The morning tram is packed. {A} bumps into Tomáš on board; soon there's a ticket check."
+   },
+   "note": {
+    "tr": "jezdím tramvají (her gün) · dnes jedu metrem (bugün).",
+    "en": "jezdím tramvají (every day) · dnes jedu metrem (today)."
+   },
+   "speak": [
+    {
+     "cs": "jet tramvají",
+     "tr": "tramvayla gitmek",
+     "en": "to go by tram"
+    },
+    {
+     "cs": "jezdit",
+     "tr": "gidip gelmek (düzenli)",
+     "en": "to go, to travel (regularly)"
+    },
+    {
+     "cs": "autobus",
+     "tr": "otobüs",
+     "en": "bus"
+    },
+    {
+     "cs": "auto",
+     "tr": "araba",
+     "en": "car"
+    },
+    {
+     "cs": "nastupovat, vystupovat",
+     "tr": "binmek, inmek",
+     "en": "to get on, to get off"
+    },
+    {
+     "cs": "příští zastávka",
+     "tr": "sonraki durak",
+     "en": "next stop"
+    },
+    {
+     "cs": "plný",
+     "tr": "dolu",
+     "en": "full"
+    },
+    {
+     "cs": "dozadu",
+     "tr": "arkaya",
+     "en": "to the back"
+    },
+    {
+     "cs": "noční",
+     "tr": "gece (sıfat)",
+     "en": "night"
+    },
+    {
+     "cs": "nikdo",
+     "tr": "hiç kimse",
+     "en": "nobody"
+    },
+    {
+     "cs": "revizor",
+     "tr": "kontrolör",
+     "en": "ticket inspector"
+    },
+    {
+     "cs": "kontrola",
+     "tr": "kontrol",
+     "en": "check"
+    },
+    {
+     "cs": "aplikace",
+     "tr": "uygulama",
+     "en": "app"
+    },
+    {
+     "cs": "papírový",
+     "tr": "kâğıt",
+     "en": "paper"
+    },
+    {
+     "cs": "označit",
+     "tr": "damgalamak",
+     "en": "to validate, to stamp"
+    },
+    {
+     "cs": "pokuta",
+     "tr": "ceza",
+     "en": "fine"
+    },
+    {
+     "cs": "ach ne",
+     "tr": "eyvah",
+     "en": "oh no"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "T",
+     "cs": "Dobré ráno, {A5}! Tramvaj je dnes plná.",
+     "tr": "Günaydın {A}! Tramvay bugün dolu.",
+     "en": "Good morning, {A}! The tram is full today."
+    },
+    {
+     "speaker": "S",
+     "cs": "Dobré ráno, Tomáši! Pojďme dozadu, tam je místo.",
+     "tr": "Günaydın Tomáš! Arkaya gidelim, orada yer var.",
+     "en": "Good morning, Tomáš! Let's go to the back, there's room there."
+    },
+    {
+     "speaker": "T",
+     "cs": "To je dobrý nápad. Jak jezdíte do práce?",
+     "tr": "İyi fikir. İşe nasıl gidiyorsunuz?",
+     "en": "Good idea. How do you get to work?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Obvykle jezdím tramvají. A vy?",
+     "tr": "Genelde tramvayla. Ya siz?",
+     "en": "I usually go by tram. And you?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Já obvykle jezdím metrem. Já auto nemám.",
+     "tr": "Ben genelde metroyla giderim. Arabam yok.",
+     "en": "I usually go by metro. I don't have a car."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kde dnes vystupujete?",
+     "tr": "Bugün nerede iniyorsunuz?",
+     "en": "Where are you getting off today?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Vystupuji na příští zastávce. A vy?",
+     "tr": "Sonraki durakta iniyorum. Ya siz?",
+     "en": "I'm getting off at the next stop. And you?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Já vystupuji taky v Karlíně.",
+     "tr": "Ben de Karlín'de iniyorum.",
+     "en": "I'm getting off in Karlín too."
+    },
+    {
+     "speaker": "T",
+     "cs": "Pozor, je tady kontrola! Máte tady jízdenku?",
+     "tr": "Dikkat, kontrol var! Biletiniz var mı?",
+     "en": "Watch out, there's a ticket check! Do you have a ticket?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, mám jízdenku v aplikaci. A vy?",
+     "tr": "Evet, biletim uygulamada. Ya siz?",
+     "en": "Yes, I have a ticket in the app. And you?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Já mám papírovou jízdenku. Ach ne!",
+     "tr": "Benim kâğıt biletim var. Eyvah!",
+     "en": "I have a paper ticket. Oh no!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Co je, Tomáši?",
+     "tr": "Ne oldu, Tomáš?",
+     "en": "What's wrong, Tomáš?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Moje jízdenka není označená!",
+     "tr": "Biletim damgalı değil!",
+     "en": "My ticket isn't validated!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Můžete jízdenku označit teď?",
+     "tr": "Bileti şimdi damgalayabilir misiniz?",
+     "en": "Can you validate the ticket now?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Ne, revizor je tady. Teď mám pokutu.",
+     "tr": "Hayır, kontrolör burada. Şimdi ceza yedim.",
+     "en": "No, the inspector is here. Now I've got a fine."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kolik stojí ta pokuta?",
+     "tr": "Ceza ne kadar?",
+     "en": "How much is the fine?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Nevím, ale je to drahé. Ach jo!",
+     "tr": "Bilmiyorum, ama pahalı. Off!",
+     "en": "I don't know, but it's expensive. Oh well!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "jet tramvají",
+     "tr": "tramvayla gitmek",
+     "en": "to go by tram"
+    },
+    {
+     "cs": "jezdit",
+     "tr": "gidip gelmek (düzenli)",
+     "en": "to go, to travel (regularly)"
+    },
+    {
+     "cs": "autobus",
+     "tr": "otobüs",
+     "en": "bus"
+    },
+    {
+     "cs": "auto",
+     "tr": "araba",
+     "en": "car"
+    },
+    {
+     "cs": "nastupovat, vystupovat",
+     "tr": "binmek, inmek",
+     "en": "to get on, to get off"
+    },
+    {
+     "cs": "příští zastávka",
+     "tr": "sonraki durak",
+     "en": "next stop"
+    },
+    {
+     "cs": "plný",
+     "tr": "dolu",
+     "en": "full"
+    },
+    {
+     "cs": "dozadu",
+     "tr": "arkaya",
+     "en": "to the back"
+    },
+    {
+     "cs": "noční",
+     "tr": "gece (sıfat)",
+     "en": "night"
+    },
+    {
+     "cs": "nikdo",
+     "tr": "hiç kimse",
+     "en": "nobody"
+    },
+    {
+     "cs": "revizor",
+     "tr": "kontrolör",
+     "en": "ticket inspector"
+    },
+    {
+     "cs": "kontrola",
+     "tr": "kontrol",
+     "en": "check"
+    },
+    {
+     "cs": "aplikace",
+     "tr": "uygulama",
+     "en": "app"
+    },
+    {
+     "cs": "papírový",
+     "tr": "kâğıt",
+     "en": "paper"
+    },
+    {
+     "cs": "označit",
+     "tr": "damgalamak",
+     "en": "to validate, to stamp"
+    },
+    {
+     "cs": "pokuta",
+     "tr": "ceza",
+     "en": "fine"
+    },
+    {
+     "cs": "ach ne",
+     "tr": "eyvah",
+     "en": "oh no"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Jak jezdí Tomáš do práce?",
+     "tr": "Tomáš işe nasıl gidiyor?",
+     "en": "How does Tomáš get to work?",
+     "answers": [
+      "Tomáš jezdí do práce metrem.",
+      "Jezdí metrem.",
+      "Metrem."
+     ]
+    },
+    {
+     "cs": "Kde vystupuje Tomáš?",
+     "tr": "Tomáš nerede iniyor?",
+     "en": "Where does Tomáš get off?",
+     "answers": [
+      "Tomáš vystupuje na příští zastávce.",
+      "Na příští zastávce.",
+      "V Karlíně."
+     ]
+    },
+    {
+     "cs": "Kde má {A} jízdenku?",
+     "tr": "{A}'ın bileti nerede?",
+     "en": "Where is {A}'s ticket?",
+     "answers": [
+      "{A} má jízdenku v aplikaci.",
+      "Má jízdenku v aplikaci.",
+      "V aplikaci."
+     ]
+    },
+    {
+     "cs": "Jakou jízdenku má Tomáš?",
+     "tr": "Tomáš'ın bileti nasıl?",
+     "en": "What kind of ticket does Tomáš have?",
+     "answers": [
+      "Tomáš má papírovou jízdenku.",
+      "Papírovou jízdenku.",
+      "Papírovou."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Tramvaj je dnes plná.",
+     "tr": "Tramvay bugün dolu.",
+     "en": "The tram is full today.",
+     "answer": true
+    },
+    {
+     "cs": "Tomáš má auto.",
+     "tr": "Tomáš'ın arabası var.",
+     "en": "Tomáš has a car.",
+     "answer": false
+    },
+    {
+     "cs": "{A} má jízdenku v aplikaci.",
+     "tr": "{A}'ın bileti uygulamada.",
+     "en": "{A}'s ticket is in the app.",
+     "answer": true
+    },
+    {
+     "cs": "Tomášova jízdenka je označená.",
+     "tr": "Tomáš'ın bileti damgalı.",
+     "en": "Tomáš's ticket is validated.",
+     "answer": false
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Araçla: jedu tramvají, metrem, autobusem · jezdit · nastupovat, vystupovat",
+     "what": "Bir araçla gittiğini araç hâliyle söylersin: jedu tramvají, metrem, autobusem, autem, vlakem. jezdit alışkanlık içindir: Jezdím tramvají do práce (her gün). jet şimdiki ya da tek bir yolculuk için: Dnes jedu metrem.",
+     "rows": [
+      [
+       "tramvaj → tramvají",
+       "dişil",
+       "tramvayla"
+      ],
+      [
+       "metro → metrem",
+       "nötr",
+       "metroyla"
+      ],
+      [
+       "autobus → autobusem",
+       "eril",
+       "otobüsle"
+      ],
+      [
+       "auto → autem",
+       "nötr",
+       "arabayla"
+      ],
+      [
+       "vlak → vlakem",
+       "eril",
+       "trenle"
+      ],
+      [
+       "jezdím · jezdíte",
+       "jezdit (her zaman)",
+       "giderim · gidersiniz"
+      ],
+      [
+       "nastupuji · vystupuji",
+       "nastupovat, vystupovat",
+       "biniyorum · iniyorum"
+      ]
+     ],
+     "cmp": "Türkçede \"-la, -le\" eklersin: tramvayla. Çekçede ismin sonu değişir: tramvají, metrem.",
+     "tips": [
+      "Eril ve nötr isimler -em alır: metrem, autobusem.",
+      "Dişil: tramvaj → tramvají.",
+      "jezdit = düzenli; jet = şimdi, bir kez."
+     ],
+     "err": "\"Jedu s tramvají\" demek. s gerekmez: Jedu tramvají.",
+     "ex": [
+      [
+       "Jak jezdíte do práce? – Jezdím tramvají. A vy? – Já jezdím metrem.",
+       "İşe nasıl gidiyorsunuz? – Tramvayla. Ya siz? – Ben metroyla."
+      ],
+      [
+       "Vystupuji na příští zastávce.",
+       "Sonraki durakta iniyorum."
+      ],
+      [
+       "Máte jízdenku? – Ano, mám jízdenku v aplikaci.",
+       "Biletiniz var mı? – Evet, biletim uygulamada."
+      ]
+     ],
+     "more": [
+      {
+       "h": "označit",
+       "p": "Kâğıt bileti tramvayda damgalarsın: označit jízdenku. Damgasız bilet = pokuta (ceza).",
+       "ex": [
+        [
+         "Moje jízdenka není označená.",
+         "Biletim damgalı değil."
+        ],
+        [
+         "Mám papírovou jízdenku.",
+         "Kâğıt biletim var."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Tramvayla gidiyorum\" hangisi?",
+       [
+        "Jedu tramvají.",
+        "Jedu tramvaj.",
+        "Jedu s tramvají."
+       ]
+      ],
+      [
+       "\"Metroyla giderim (her gün)\" hangisi?",
+       [
+        "Jezdím metrem.",
+        "Jezdím metro.",
+        "Jedu metro."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "By transport: jedu tramvají, metrem, autobusem · jezdit · nastupovat, vystupovat",
+     "what": "Say how you travel with the instrumental form: jedu tramvají, metrem, autobusem, autem, vlakem. jezdit is for habits: Jezdím tramvají do práce (every day). jet is for now or one trip: Dnes jedu metrem.",
+     "rows": [
+      [
+       "tramvaj → tramvají",
+       "feminine",
+       "by tram"
+      ],
+      [
+       "metro → metrem",
+       "neuter",
+       "by metro"
+      ],
+      [
+       "autobus → autobusem",
+       "masculine",
+       "by bus"
+      ],
+      [
+       "auto → autem",
+       "neuter",
+       "by car"
+      ],
+      [
+       "vlak → vlakem",
+       "masculine",
+       "by train"
+      ],
+      [
+       "jezdím · jezdíte",
+       "jezdit (regularly)",
+       "I go · you go"
+      ],
+      [
+       "nastupuji · vystupuji",
+       "nastupovat, vystupovat",
+       "I'm getting on · I'm getting off"
+      ]
+     ],
+     "cmp": "English uses \"by\": by tram. Czech changes the ending instead: tramvají, metrem.",
+     "tips": [
+      "Masculine and neuter nouns take -em: metrem, autobusem.",
+      "Feminine: tramvaj → tramvají.",
+      "jezdit = regularly; jet = now, once."
+     ],
+     "err": "Saying \"Jedu s tramvají\". No s: Jedu tramvají.",
+     "ex": [
+      [
+       "Jak jezdíte do práce? – Jezdím tramvají. A vy? – Já jezdím metrem.",
+       "How do you get to work? – By tram. And you? – I go by metro."
+      ],
+      [
+       "Vystupuji na příští zastávce.",
+       "I'm getting off at the next stop."
+      ],
+      [
+       "Máte jízdenku? – Ano, mám jízdenku v aplikaci.",
+       "Do you have a ticket? – Yes, I have a ticket in the app."
+      ]
+     ],
+     "more": [
+      {
+       "h": "označit",
+       "p": "You validate a paper ticket on the tram: označit jízdenku. An unvalidated ticket = pokuta (a fine).",
+       "ex": [
+        [
+         "Moje jízdenka není označená.",
+         "My ticket isn't validated."
+        ],
+        [
+         "Mám papírovou jízdenku.",
+         "I have a paper ticket."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"I'm going by tram\"?",
+       [
+        "Jedu tramvají.",
+        "Jedu tramvaj.",
+        "Jedu s tramvají."
+       ]
+      ],
+      [
+       "Which one is \"I go by metro (every day)\"?",
+       [
+        "Jezdím metrem.",
+        "Jezdím metro.",
+        "Jedu metro."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "İşe nasıl gidiyorsunuz?",
+     "en": "How do you get to work?",
+     "cs": "Jak jezdíte do práce?",
+     "answers": [
+      "Jak jezdíte do práce?"
+     ]
+    },
+    {
+     "tr": "Tramvayla giderim.",
+     "en": "I go by tram.",
+     "cs": "Jezdím tramvají.",
+     "answers": [
+      "Jezdím tramvají.",
+      "Já jezdím tramvají."
+     ]
+    },
+    {
+     "tr": "Ben metroyla giderim.",
+     "en": "I go by metro.",
+     "cs": "Já jezdím metrem.",
+     "answers": [
+      "Já jezdím metrem.",
+      "Jezdím metrem."
+     ]
+    },
+    {
+     "tr": "Sonraki durakta iniyorum.",
+     "en": "I'm getting off at the next stop.",
+     "cs": "Vystupuji na příští zastávce.",
+     "answers": [
+      "Vystupuji na příští zastávce."
+     ]
+    },
+    {
+     "tr": "Biletiniz var mı?",
+     "en": "Do you have a ticket?",
+     "cs": "Máte jízdenku?",
+     "answers": [
+      "Máte jízdenku?"
+     ]
+    },
+    {
+     "tr": "Tramvay dolu.",
+     "en": "The tram is full.",
+     "cs": "Tramvaj je plná.",
+     "answers": [
+      "Tramvaj je plná."
+     ]
+    },
+    {
+     "tr": "Kontrol var!",
+     "en": "There's a ticket check!",
+     "cs": "Je tady kontrola!",
+     "answers": [
+      "Je tady kontrola!",
+      "Kontrola!"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Noční tramvaj",
+     "tr": "Gece tramvayı",
+     "en": "The night tram"
+    },
+    "scene": {
+     "tr": "Jakub cuma gecesi eve dönüşünü anlatıyor.",
+     "en": "Jakub talks about getting home on Friday night."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "J",
+      "cs": "V pátek večer jsem s kamarády v kavárně.",
+      "tr": "Cuma akşamı arkadaşlarımla kafedeyim.",
+      "en": "On Friday evening I'm at a café with friends."
+     },
+     {
+      "speaker": "J",
+      "cs": "Domů jezdím pozdě nočním autobusem nebo tramvají.",
+      "tr": "Eve geç saatte gece otobüsüyle ya da tramvayla dönerim.",
+      "en": "I go home late by night bus or tram."
+     },
+     {
+      "speaker": "J",
+      "cs": "V noční tramvaji nikdo nemluví.",
+      "tr": "Gece tramvayında kimse konuşmaz.",
+      "en": "Nobody talks on the night tram."
+     },
+     {
+      "speaker": "J",
+      "cs": "Nastupuji u divadla a vystupuji u parku.",
+      "tr": "Tiyatronun yanında binip parkın yanında inerim.",
+      "en": "I get on by the theatre and get off by the park."
+     },
+     {
+      "speaker": "J",
+      "cs": "Někdy nemám klíče a {A} spí!",
+      "tr": "Bazen anahtarım yanımda olmaz ve {A} uyuyordur!",
+      "en": "Sometimes I don't have my keys and {A} is asleep!"
+     },
+     {
+      "speaker": "J",
+      "cs": "Potom musím čekat.",
+      "tr": "O zaman beklemem lazım.",
+      "en": "Then I have to wait."
+     }
+    ],
+    "words": [
+     {
+      "cs": "noční",
+      "tr": "gece",
+      "en": "night"
+     },
+     {
+      "cs": "nikdo",
+      "tr": "hiç kimse",
+      "en": "nobody"
+     },
+     {
+      "cs": "nastupovat, vystupovat",
+      "tr": "binmek, inmek",
+      "en": "to get on, to get off"
+     },
+     {
+      "cs": "autobus",
+      "tr": "otobüs",
+      "en": "bus"
+     },
+     {
+      "cs": "jezdit",
+      "tr": "gidip gelmek",
+      "en": "to travel"
+     },
+     {
+      "cs": "pozdě",
+      "tr": "geç",
+      "en": "late"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Jakub cuma akşamı nerede?",
+      "en": "Where is Jakub on Friday evening?",
+      "options": [
+       "V kavárně s kamarády.",
+       "Doma.",
+       "V práci."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Eve neyle dönüyor?",
+      "en": "How does he get home?",
+      "options": [
+       "Nočním autobusem nebo tramvají.",
+       "Autem.",
+       "Na kole."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Bazen neyi yanında olmuyor?",
+      "en": "What does he sometimes not have?",
+      "options": [
+       "Klíče.",
+       "Jízdenku.",
+       "Telefon."
       ],
       "answer": 0
      }

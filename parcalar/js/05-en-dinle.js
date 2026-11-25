@@ -450,6 +450,96 @@ g25:{
   ["What does she do in the morning?",["Má keramiku.","Spí.","Běhá."]],
   ["What does she do in the afternoon?",["Učí se anglicky.","Uklízí.","Spí."]]
  ]
+},
+g26:{
+ ttr:"I go on foot",
+ scene:"Paní Nováková talks about her days.",
+ lines:[
+  "I live in Prague and I walk a lot.",
+  "Bobík comes to the park with me every day.",
+  "On Tuesdays I go to a museum or a gallery.",
+  "I have a senior discount, which is good.",
+  "I don't like lifts; I walk.",
+  "Sometimes my legs hurt afterwards."
+ ],
+ words:["on foot","with me","museum","discount","senior","lift"],
+ q:[
+  ["Where does Paní Nováková go with Bobík every day?",["Do parku.","Do muzea.","Do obchodu."]],
+  ["Where does she go on Tuesdays?",["Do muzea nebo do galerie.","Do kina.","Do divadla."]],
+  ["Does she take the lift?",["Ne, jde pěšky.","Ano, výtah má ráda.","Ne, jede metrem."]]
+ ]
+},
+g27:{
+ ttr:"By bike to the course",
+ scene:"Petr talks about cycling to the course.",
+ lines:[
+  "I ride my bike every day.",
+  "I ride to the course along the river.",
+  "First I go straight on and then over the bridge.",
+  "I have a helmet, because it's important.",
+  "In the park I have a lemonade.",
+  "I don't like hills, but it's good training."
+ ],
+ words:["by bike","along","straight on","across","helmet","hill"],
+ q:[
+  ["Where does Petr cycle to?",["Do kurzu.","Do zoo.","Na zámek."]],
+  ["Why does he wear a helmet?",["Protože je to důležité.","Protože je zima.","Protože prší."]],
+  ["What doesn't he like?",["Kopec.","Limonádu.","Řeku."]]
+ ]
+},
+g28:{
+ ttr:"My team",
+ scene:"Tomáš talks about the team he supports.",
+ lines:[
+  "I'm from Ostrava and I like football.",
+  "My team is Baník Ostrava.",
+  "When Baník play, I watch on TV.",
+  "Sometimes I go to the match by train.",
+  "I cheer, sing and clap.",
+  "Baník don't win often, but they're my team."
+ ],
+ words:["to support","match","team","television","when","to win"],
+ q:[
+  ["Where is Tomáš from?",["Z Ostravy.","Z Prahy.","Z Kanady."]],
+  ["Which sport does he like?",["Fotbal.","Hokej.","Balet."]],
+  ["What does he do at the match?",["Fandí, zpívá a tleská.","Spí.","Jí popcorn."]]
+ ]
+},
+g29:{
+ ttr:"My surgery",
+ scene:"The doctor talks about her surgery.",
+ lines:[
+  "I'm a doctor and I have a surgery in Vinohrady.",
+  "In winter there are a lot of people here.",
+  "They have a fever and a cough.",
+  "In the morning I work at the surgery; in the afternoon I'm at home.",
+  "When I am ill, I have to stay at home too.",
+  "But I'm usually healthy!"
+ ],
+ words:["doctor","surgery","fever","cough","ill, healthy","when"],
+ q:[
+  ["Where is the doctor's surgery?",["Na Vinohradech.","V Ostravě.","V Torontu."]],
+  ["What happens at the surgery in winter?",["Je tam hodně lidí.","Je tam jenom doktorka.","Je tam pes."]],
+  ["How is the doctor usually?",["Zdravá.","Nemocná.","Unavená."]]
+ ]
+},
+g30:{
+ ttr:"The night tram",
+ scene:"Jakub talks about getting home on Friday night.",
+ lines:[
+  "On Friday evening I'm at a café with friends.",
+  "I go home late by night bus or tram.",
+  "Nobody talks on the night tram.",
+  "I get on by the theatre and get off by the park.",
+  "Sometimes I don't have my keys and {A} is asleep!",
+  "Then I have to wait."
+ ],
+ words:["night","nobody","to get on, to get off","bus","to travel","late"],
+ q:[
+  ["Where is Jakub on Friday evening?",["V kavárně s kamarády.","Doma.","V práci."]],
+  ["How does he get home?",["Nočním autobusem nebo tramvají.","Autem.","Na kole."]],
+  ["What does he sometimes not have?",["Klíče.","Jízdenku.","Telefon."]]
+ ]
 }
 };
 CEVIRI.en.KADRO={

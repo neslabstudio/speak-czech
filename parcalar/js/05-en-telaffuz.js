@@ -573,5 +573,113 @@ CEVIRI.en.P={
   "oh well, sigh",
   "ten more minutes"
  ]
+},
+26:{
+ t:"mi, mě: je mi teplo · bolí mě nohy · mám žízeň",
+ p:[
+  "museum",
+  "senior",
+  "discount",
+  "I'm warm",
+  "it hurts (me)",
+  "I'm thirsty",
+  "whale",
+  "skeleton",
+  "metre",
+  "dome",
+  "stairs",
+  "lift",
+  "on foot",
+  "square",
+  "it's on me",
+  "with me",
+  "isn't it?"
+ ]
+},
+27:{
+ t:"Directions: rovně, doleva, doprava · přes, podél",
+ p:[
+  "by bike",
+  "rental shop",
+  "helmet",
+  "across, over",
+  "along",
+  "straight on",
+  "to the left, to the right",
+  "far, near",
+  "bridge",
+  "park",
+  "hill",
+  "way, path",
+  "château",
+  "zoo",
+  "lemonade"
+ ]
+},
+28:{
+ t:"hrát: hraju fotbal · hraju na kytaru · rád / ráda + verb",
+ p:[
+  "free time",
+  "to play",
+  "to sing",
+  "guitar",
+  "piano",
+  "football",
+  "ice hockey",
+  "sport",
+  "match",
+  "team",
+  "to support, to cheer",
+  "to win",
+  "to see",
+  "television",
+  "when",
+  "gladly",
+  "very, a lot"
+ ]
+},
+29:{
+ t:"Co vás trápí? · bolí mě… · imperative: posaďte se, pijte",
+ p:[
+  "doctor",
+  "doctor's surgery",
+  "sit down",
+  "what's the problem?",
+  "I feel ill",
+  "I have a headache",
+  "I have a sore throat",
+  "fever",
+  "cough",
+  "since when?",
+  "medicine",
+  "tablet",
+  "prescription",
+  "to drink a lot",
+  "three days at home",
+  "get well soon!",
+  "ill, healthy"
+ ]
+},
+30:{
+ t:"By transport: jedu tramvají, metrem, autobusem · jezdit · nastupovat, vystupovat",
+ p:[
+  "to go by tram",
+  "to go, to travel (regularly)",
+  "bus",
+  "car",
+  "to get on, to get off",
+  "next stop",
+  "full",
+  "to the back",
+  "night",
+  "nobody",
+  "ticket inspector",
+  "check",
+  "app",
+  "paper",
+  "to validate, to stamp",
+  "fine",
+  "oh no"
+ ]
 }
 };

@@ -886,5 +886,154 @@ const DINLE=[
   ["Öğleden önce ne yapıyor?",["Má keramiku.","Spí.","Běhá."]],
   ["Öğleden sonra ne yapıyor?",["Učí se anglicky.","Uklízí.","Spí."]]
  ]
+},
+{
+ id:"g26",
+ day:26,
+ sec:30,
+ title:"Chodím pěšky",
+ ttr:"Yürüyerek giderim",
+ scene:"Nováková Hanım günlerini anlatıyor.",
+ lines:[
+  ["novakova","Bydlím v Praze a chodím hodně pěšky.","Prag'da oturuyorum ve çok yürürüm."],
+  ["novakova","Bobík chodí každý den se mnou do parku.","Bobík her gün benimle parka gelir."],
+  ["novakova","V úterý chodím do muzea nebo do galerie.","Salı günleri müzeye ya da galeriye giderim."],
+  ["novakova","Mám slevu pro seniory, to je dobře.","Yaşlı indirimim var, bu iyi."],
+  ["novakova","Výtah nemám ráda, jdu pěšky.","Asansörü sevmem, yürürüm."],
+  ["novakova","Někdy mě potom bolí nohy.","Bazen sonra ayaklarım ağrır."]
+ ],
+ words:[
+  ["pěšky","yürüyerek"],
+  ["se mnou","benimle"],
+  ["muzeum","müze"],
+  ["sleva","indirim"],
+  ["senior","yaşlı"],
+  ["výtah","asansör"]
+ ],
+ q:[
+  ["Nováková Hanım her gün Bobík ile nereye gidiyor?",["Do parku.","Do muzea.","Do obchodu."]],
+  ["Salı günleri nereye gidiyor?",["Do muzea nebo do galerie.","Do kina.","Do divadla."]],
+  ["Asansörle mi çıkıyor?",["Ne, jde pěšky.","Ano, výtah má ráda.","Ne, jede metrem."]]
+ ]
+},
+{
+ id:"g27",
+ day:27,
+ sec:30,
+ title:"Na kole do kurzu",
+ ttr:"Bisikletle kursa",
+ scene:"Petr kursa bisikletle gidişini anlatıyor.",
+ lines:[
+  ["petr","Já jedu na kole každý den.","Her gün bisiklete binerim."],
+  ["petr","Do kurzu jedu podél řeky.","Kursa nehir boyunca giderim."],
+  ["petr","Já jedu nejdřív rovně a potom přes most.","Önce düz giderim, sonra köprüden geçerim."],
+  ["petr","Mám helmu, protože je to důležité.","Kaskım var, çünkü bu önemli."],
+  ["petr","V parku si dám limonádu.","Parkta bir limonata içerim."],
+  ["petr","Kopec nemám rád, ale je to dobrý trénink.","Yokuşu sevmem, ama iyi bir antrenman."]
+ ],
+ words:[
+  ["na kole","bisikletle"],
+  ["podél","boyunca"],
+  ["rovně","düz"],
+  ["přes","…den geçerek"],
+  ["helma","kask"],
+  ["kopec","tepe"]
+ ],
+ q:[
+  ["Petr nereye bisikletle gidiyor?",["Do kurzu.","Do zoo.","Na zámek."]],
+  ["Neden kask takıyor?",["Protože je to důležité.","Protože je zima.","Protože prší."]],
+  ["Neyi sevmiyor?",["Kopec.","Limonádu.","Řeku."]]
+ ]
+},
+{
+ id:"g28",
+ day:28,
+ sec:30,
+ title:"Můj tým",
+ ttr:"Takımım",
+ scene:"Tomáš tuttuğu takımı anlatıyor.",
+ lines:[
+  ["tomas","Jsem z Ostravy a mám rád fotbal.","Ostravalıyım ve futbolu severim."],
+  ["tomas","Můj tým je Baník Ostrava.","Takımım Baník Ostrava."],
+  ["tomas","Když hraje Baník, dívám se v televizi.","Baník oynayınca televizyondan izlerim."],
+  ["tomas","Někdy jedu vlakem na zápas.","Bazen maça trenle giderim."],
+  ["tomas","Fandím, zpívám a tleskám.","Takımımı tutarım, şarkı söyler, alkışlarım."],
+  ["tomas","Baník často nevyhrává, ale je to můj tým.","Baník sık kazanmaz, ama benim takımım."]
+ ],
+ words:[
+  ["fandit","tutmak (takım)"],
+  ["zápas","maç"],
+  ["tým","takım"],
+  ["televize","televizyon"],
+  ["když","…dığında"],
+  ["vyhrát","kazanmak"]
+ ],
+ q:[
+  ["Tomáš nereli?",["Z Ostravy.","Z Prahy.","Z Kanady."]],
+  ["Hangi sporu seviyor?",["Fotbal.","Hokej.","Balet."]],
+  ["Maçta ne yapıyor?",["Fandí, zpívá a tleská.","Spí.","Jí popcorn."]]
+ ]
+},
+{
+ id:"g29",
+ day:29,
+ sec:30,
+ title:"Moje ordinace",
+ ttr:"Muayenehanem",
+ scene:"Doktor hanım muayenehanesini anlatıyor.",
+ lines:[
+  ["doktorka","Jsem doktorka a mám ordinaci na Vinohradech.","Doktorum, Vinohrady'de muayenehanem var."],
+  ["doktorka","V zimě je tady hodně lidí.","Kışın burada çok insan olur."],
+  ["doktorka","Mají horečku a kašel.","Ateşleri ve öksürükleri olur."],
+  ["doktorka","Ráno pracuji v ordinaci, odpoledne jsem doma.","Sabah muayenehanede çalışırım, öğleden sonra evdeyim."],
+  ["doktorka","Když jsem nemocná, taky musím být doma.","Hasta olunca ben de evde kalmak zorundayım."],
+  ["doktorka","Ale já jsem obvykle zdravá!","Ama ben genelde sağlıklıyım!"]
+ ],
+ words:[
+  ["doktor, doktorka","doktor"],
+  ["ordinace","muayenehane"],
+  ["horečka","ateş"],
+  ["kašel","öksürük"],
+  ["nemocný, zdravý","hasta, sağlıklı"],
+  ["když","…dığında"]
+ ],
+ q:[
+  ["Doktorun muayenehanesi nerede?",["Na Vinohradech.","V Ostravě.","V Torontu."]],
+  ["Kışın muayenehanede ne oluyor?",["Je tam hodně lidí.","Je tam jenom doktorka.","Je tam pes."]],
+  ["Doktor genelde nasıl?",["Zdravá.","Nemocná.","Unavená."]]
+ ]
+},
+{
+ id:"g30",
+ day:30,
+ sec:30,
+ title:"Noční tramvaj",
+ ttr:"Gece tramvayı",
+ scene:"Jakub cuma gecesi eve dönüşünü anlatıyor.",
+ lines:[
+  ["jakub","V pátek večer jsem s kamarády v kavárně.","Cuma akşamı arkadaşlarımla kafedeyim."],
+  [
+   "jakub",
+   "Domů jezdím pozdě nočním autobusem nebo tramvají.",
+   "Eve geç saatte gece otobüsüyle ya da tramvayla dönerim."
+  ],
+  ["jakub","V noční tramvaji nikdo nemluví.","Gece tramvayında kimse konuşmaz."],
+  ["jakub","Nastupuji u divadla a vystupuji u parku.","Tiyatronun yanında binip parkın yanında inerim."],
+  ["jakub","Někdy nemám klíče a {A} spí!","Bazen anahtarım yanımda olmaz ve {A} uyuyordur!"],
+  ["jakub","Potom musím čekat.","O zaman beklemem lazım."]
+ ],
+ words:[
+  ["noční","gece"],
+  ["nikdo","hiç kimse"],
+  ["nastupovat, vystupovat","binmek, inmek"],
+  ["autobus","otobüs"],
+  ["jezdit","gidip gelmek"],
+  ["pozdě","geç"]
+ ],
+ q:[
+  ["Jakub cuma akşamı nerede?",["V kavárně s kamarády.","Doma.","V práci."]],
+  ["Eve neyle dönüyor?",["Nočním autobusem nebo tramvají.","Autem.","Na kole."]],
+  ["Bazen neyi yanında olmuyor?",["Klíče.","Jízdenku.","Telefon."]]
+ ]
 }
 ];

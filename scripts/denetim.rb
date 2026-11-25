@@ -241,7 +241,7 @@ end
 # kalıplaşmış ifadelerde ("Dobrý den!", "Děkuji!", "Těší mě.", "A vy?"); seslenilen ad (Jakube, Terezo) kalıba eklenebilir.
 KISA_SERBEST = ['děkuji', 'prosím', 'ahoj', 'promiňte', 'vítejte', 'pozor', 'pšt', 'pojď', 'moment', 'ano',
                 'dobrý den', 'dobré ráno', 'dobrý večer', 'dobrou noc', 'na shledanou', 'těší mě', 'a vy', 'a ty',
-                'děkuji moc', 'moc děkuji', 'promiňte nerozumím', 'a tobě', 'opravdu', 'platit prosím', 'hezký víkend', 'a vám', 'ach jo'].freeze
+                'děkuji moc', 'moc děkuji', 'promiňte nerozumím', 'a tobě', 'opravdu', 'platit prosím', 'hezký víkend', 'a vám', 'ach jo', 'já zvu', 'uzdravte se', 'ach ne'].freeze
 kisa_mi = lambda do |cu|
   ws = cu.scan(/\p{L}+/)
   next false if ws.size >= 3

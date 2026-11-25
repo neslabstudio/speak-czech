@@ -1310,6 +1310,273 @@ const L = [
   ["Bulaşıkları yıkamam lazım.",["Musím umýt nádobí."]],
   ["Anlaştık mı?",["Je to dohoda?"]]
  ]
+},
+{
+ day:26,
+ t:"mi, mě: je mi teplo · bolí mě nohy · mám žízeň",
+ lines:[
+  ["Paní Nováková: Dobrý den, {A5}! Tady je Národní muzeum.","Nováková Hanım: İyi günler {A}! Ulusal Müze burası."],
+  ["{A}: Dobrý den, paní Nováková! Je to krásná budova.","{A}: İyi günler Nováková Hanım! Çok güzel bir bina."],
+  ["Paní Nováková: Vstupenky jsou tady, já zvu!","Nováková Hanım: Biletler burada, benden!"],
+  ["{A}: Děkuji, to je hezké! Máte taky slevu?","{A}: Teşekkürler, çok naziksiniz! İndiriminiz de var mı?"],
+  [
+   "Paní Nováková: Ano, mám slevu pro seniory. Nahoře je velká kostra.",
+   "Nováková Hanım: Evet, yaşlılara indirimim var. Yukarıda büyük bir iskelet var."
+  ],
+  ["{A}: Opravdu? Jak velká je ta kostra?","{A}: Gerçekten mi? İskelet ne kadar büyük?"],
+  ["Paní Nováková: Je to velryba, má dvacet metrů.","Nováková Hanım: Bir balina, yirmi metre."],
+  ["{A}: To je velká velryba! Kde je kopule?","{A}: Ne büyük bir balina! Kubbe nerede?"],
+  [
+   "Paní Nováková: Kopule je nahoře. Jdeme pěšky, nebo výtahem?",
+   "Nováková Hanım: Kubbe yukarıda. Yürüyerek mi gidiyoruz, asansörle mi?"
+  ],
+  ["{A}: Jdeme pěšky, schody jsou hezké.","{A}: Yürüyelim, merdivenler güzel."],
+  ["{A}: Je vám teplo, paní Nováková?","{A}: Sıcakladınız mı, Nováková Hanım?"],
+  ["Paní Nováková: Ano, je mi teplo. A vám?","Nováková Hanım: Evet, sıcakladım. Ya siz?"],
+  ["{A}: Je mi taky teplo. Bolí vás nohy?","{A}: Ben de sıcakladım. Ayaklarınız ağrıyor mu?"],
+  [
+   "Paní Nováková: Ano, bolí mě nohy. Schody jsou pro mě těžké.",
+   "Nováková Hanım: Evet, ayaklarım ağrıyor. Merdivenler bana zor geliyor."
+  ],
+  ["{A}: Máte taky žízeň? Mám tady vodu.","{A}: Susadınız mı? Bende su var."],
+  [
+   "Paní Nováková: Ano, mám žízeň, děkuji. Kopule je krásná, že?",
+   "Nováková Hanım: Evet, susadım, teşekkürler. Kubbe çok güzel, değil mi?"
+  ],
+  ["{A}: Ano, je krásná! Domů jdeme výtahem.","{A}: Evet, çok güzel! Eve asansörle iniyoruz."]
+ ],
+ cq:[
+  [
+   "Kdo má slevu?",
+   "Kimin indirimi var?",
+   ["Paní Nováková má slevu.","Paní Nováková má slevu pro seniory.","Paní Nováková."]
+  ],
+  ["Jak velká je velryba?","Balina ne kadar büyük?",["Velryba má dvacet metrů.","Má dvacet metrů.","Dvacet metrů."]],
+  ["Kde je kopule?","Kubbe nerede?",["Kopule je nahoře.","Je nahoře.","Nahoře."]],
+  ["Co bolí paní Novákovou?","Nováková Hanım'ın neresi ağrıyor?",["Paní Novákovou bolí nohy.","Nohy."]]
+ ],
+ tf:[
+  ["Paní Nováková má slevu pro seniory.",true,"Nováková Hanım'ın yaşlı indirimi var."],
+  ["Velryba má deset metrů.",false,"Balina on metre."],
+  ["Do kopule jdou výtahem.",false,"Kubbeye asansörle çıkıyorlar."],
+  ["Paní Nováková má žízeň.",true,"Nováková Hanım susamış."]
+ ],
+ w:[
+  ["Sıcakladınız mı?",["Je vám teplo?"]],
+  ["Evet, sıcakladım.",["Ano, je mi teplo."]],
+  ["Ayaklarım ağrıyor.",["Bolí mě nohy."]],
+  ["Susadınız mı?",["Máte žízeň?"]],
+  ["Benden!",["Já zvu!"]],
+  ["Yürüyerek gidiyoruz.",["Jdeme pěšky."]],
+  ["Asansör nerede?",["Kde je výtah?"]]
+ ]
+},
+{
+ day:27,
+ t:"Yön: rovně, doleva, doprava · přes, podél",
+ lines:[
+  ["Petr: Dobrý den! Tady je půjčovna kol.","Petr: İyi günler! Bisiklet kiralama yeri burası."],
+  ["{A}: Dobrý den! Potřebuji kolo a helmu.","{A}: İyi günler! Bir bisiklete ve kaska ihtiyacım var."],
+  ["Petr: Helma je tady. Dnes jedeme na kole do Troji.","Petr: Kask burada. Bugün bisikletle Troja'ya gidiyoruz."],
+  ["{A}: Kam jedeme teď?","{A}: Şimdi nereye gidiyoruz?"],
+  ["Petr: Jedeme rovně podél řeky a potom doleva.","Petr: Nehir boyunca düz gidip sonra sola dönüyoruz."],
+  ["{A}: Je to daleko?","{A}: Uzak mı?"],
+  ["Petr: Ne, je to blízko, jenom třicet minut.","Petr: Hayır, yakın, sadece otuz dakika."],
+  ["{A}: Jedeme přes most?","{A}: Köprüden geçiyor muyuz?"],
+  ["Petr: Ano, jedeme přes most a potom doprava.","Petr: Evet, köprüden geçip sonra sağa dönüyoruz."],
+  ["{A}: Co je v Troji?","{A}: Troja'da ne var?"],
+  ["Petr: V Troji je zámek a zoo.","Petr: Troja'da bir şato ve hayvanat bahçesi var."],
+  ["{A}: Jdeme do zoo, nebo na zámek?","{A}: Hayvanat bahçesine mi gidiyoruz, şatoya mı?"],
+  [
+   "Petr: Nejdřív jdeme na zámek, potom do zoo. Ale cesta je do kopce.",
+   "Petr: Önce şatoya, sonra hayvanat bahçesine. Ama yol yokuş yukarı."
+  ],
+  ["{A}: Kopec je pro mě těžký.","{A}: Yokuş bana zor geliyor."],
+  ["Petr: Nahoře je park. Dáte si tam limonádu?","Petr: Yukarıda bir park var. Orada limonata içer misiniz?"],
+  ["{A}: Ano, dám si limonádu. A vy?","{A}: Evet, limonata içerim. Ya siz?"],
+  ["Petr: Já si taky dám limonádu. To je perfektní!","Petr: Ben de limonata içerim. Mükemmel!"]
+ ],
+ cq:[
+  ["Kam jedou?","Nereye gidiyorlar?",["Jedou do Troji.","Jedou na kole do Troji.","Do Troji."]],
+  ["Je to daleko?","Uzak mı?",["Ne, je to blízko.","Je to blízko.","Ne."]],
+  ["Co je v Troji?","Troja'da ne var?",["V Troji je zámek a zoo.","Zámek a zoo."]],
+  ["Co si dá Petr?","Petr ne içiyor?",["Petr si dá limonádu.","Dá si limonádu.","Limonádu."]]
+ ],
+ tf:[
+  ["Jedou přes most.",true,"Köprüden geçiyorlar."],
+  ["Do Troji je to daleko.",false,"Troja'ya uzak."],
+  ["Nejdřív jdou do zoo.",false,"Önce hayvanat bahçesine gidiyorlar."],
+  ["Nahoře je park.",true,"Yukarıda bir park var."]
+ ],
+ w:[
+  ["Şimdi nereye gidiyoruz?",["Kam jedeme teď?","Kam teď jedeme?"]],
+  ["Düz gidip sonra sola.",["Jedeme rovně a potom doleva.","Rovně a potom doleva."]],
+  ["Uzak mı?",["Je to daleko?"]],
+  ["Hayır, yakın.",["Ne, je to blízko."]],
+  ["Köprüden geçiyoruz.",["Jedeme přes most."]],
+  ["Kask burada.",["Helma je tady.","Tady je helma."]],
+  ["Bisikletle gidiyoruz.",["Jedeme na kole."]]
+ ]
+},
+{
+ day:28,
+ t:"hrát: hraju fotbal · hraju na kytaru · rád / ráda + fiil",
+ lines:[
+  ["Jakub: {A5}, co děláš ve volném čase?","Jakub: {A}, boş zamanında ne yaparsın?"],
+  ["{A}: Ve volném čase hraju na klavír. A ty?","{A}: Boş zamanımda piyano çalarım. Ya sen?"],
+  ["Jakub: Já rád hraju hokej, ale jenom v zimě.","Jakub: Ben hokey oynamayı severim, ama sadece kışın."],
+  ["{A}: Ty hraješ hokej? To je zajímavé!","{A}: Hokey mi oynuyorsun? İlginç!"],
+  ["Jakub: Ano, hraju v týmu každý čtvrtek.","Jakub: Evet, her perşembe bir takımda oynuyorum."],
+  ["{A}: Díváš se taky na hokej v televizi?","{A}: Televizyonda hokey de izler misin?"],
+  ["Jakub: Ano, dnes večer je zápas. Já fandím Spartě!","Jakub: Evet, bu akşam maç var. Ben Sparta'yı tutuyorum!"],
+  ["{A}: V kolik je zápas? Můžu se taky dívat?","{A}: Maç saat kaçta? Ben de izleyebilir miyim?"],
+  ["Jakub: Zápas je v sedm. Pojď, díváme se spolu!","Jakub: Maç yedide. Gel, birlikte izleyelim!"],
+  ["{A}: Já sport moc nemám {g:ráda|rád}. Ale hokej je zajímavý.","{A}: Ben sporu pek sevmem. Ama hokey ilginç."],
+  ["Jakub: Zpíváš, když hraješ na klavír?","Jakub: Piyano çalarken şarkı söyler misin?"],
+  ["{A}: Ano, když hraju na klavír, {g:ráda|rád} zpívám.","{A}: Evet, piyano çalarken şarkı söylemeyi severim."],
+  ["Jakub: To chci někdy vidět!","Jakub: Bunu bir gün görmek istiyorum!"],
+  ["{A}: Kdo dnes hraje?","{A}: Bugün kim oynuyor?"],
+  ["Jakub: Hraje Sparta a Slavia. Sparta musí vyhrát!","Jakub: Sparta ile Slavia oynuyor. Sparta kazanmalı!"],
+  ["{A}: Dobře, dnes taky fandím Spartě!","{A}: Tamam, bugün ben de Sparta'yı tutuyorum!"],
+  ["Jakub: To je perfektní! Ty jsi náš člověk.","Jakub: Mükemmel! Sen bizdensin."]
+ ],
+ cq:[
+  ["Co hraje Jakub?","Jakub ne oynuyor?",["Jakub hraje hokej.","Hraje hokej.","Hokej."]],
+  [
+   "Kdy hraje Jakub hokej?",
+   "Jakub ne zaman hokey oynuyor?",
+   ["Jakub hraje hokej každý čtvrtek.","Každý čtvrtek.","Ve čtvrtek."]
+  ],
+  ["V kolik je zápas?","Maç saat kaçta?",["Zápas je v sedm.","Je v sedm.","V sedm."]],
+  ["Kdo musí vyhrát?","Kim kazanmalı?",["Sparta musí vyhrát.","Sparta."]]
+ ],
+ tf:[
+  ["Jakub hraje hokej jenom v zimě.",true,"Jakub sadece kışın hokey oynuyor."],
+  ["Zápas je v osm.",false,"Maç sekizde."],
+  ["{A} hraje na kytaru.",false,"{A} gitar çalıyor."],
+  ["{A} zpívá, když hraje na klavír.",true,"{A} piyano çalarken şarkı söylüyor."]
+ ],
+ w:[
+  ["Boş zamanında ne yaparsın?",["Co děláš ve volném čase?"]],
+  ["Gitar çalarım.",["Hraju na kytaru.","Já hraju na kytaru."]],
+  ["Hokey oynamayı severim.",["{g:Ráda|Rád} hraju hokej.","Hraju {g:ráda|rád} hokej.","Já {g:ráda|rád} hraju hokej."]],
+  ["Maçı izliyor musun?",["Díváš se na zápas?"]],
+  ["Sparta kazanmalı.",["Sparta musí vyhrát."]],
+  ["Şarkı söylemeyi severim.",["{g:Ráda|Rád} zpívám.","Já {g:ráda|rád} zpívám."]],
+  ["Bunu görmek istiyorum!",["To chci vidět!"]]
+ ]
+},
+{
+ day:29,
+ t:"Co vás trápí? · bolí mě… · emir kipi: posaďte se, pijte",
+ lines:[
+  ["Doktorka: Dobrý den! Posaďte se, prosím.","Doktor: İyi günler! Oturun lütfen."],
+  ["{A}: Dobrý den, paní doktorko!","{A}: İyi günler doktor hanım!"],
+  ["Doktorka: Co vás trápí?","Doktor: Şikâyetiniz ne?"],
+  ["{A}: Je mi špatně a bolí mě v krku.","{A}: Kendimi kötü hissediyorum ve boğazım ağrıyor."],
+  ["Doktorka: Od kdy vás bolí v krku?","Doktor: Boğazınız ne zamandan beri ağrıyor?"],
+  ["{A}: Bolí mě v krku od neděle. Mám taky kašel.","{A}: Pazardan beri boğazım ağrıyor. Öksürüğüm de var."],
+  ["Doktorka: Máte taky horečku?","Doktor: Ateşiniz de var mı?"],
+  ["{A}: Ano, mám horečku. Bolí mě taky hlava.","{A}: Evet, ateşim var. Başım da ağrıyor."],
+  ["Doktorka: Kolik máte stupňů?","Doktor: Ateşiniz kaç derece?"],
+  ["{A}: Mám třicet osm stupňů.","{A}: Otuz sekiz derece."],
+  ["Doktorka: Jste {g:nemocná|nemocný}, musíte být tři dny doma.","Doktor: Hastasınız, üç gün evde kalmanız lazım."],
+  ["{A}: Tři dny doma? Ale mám hodně práce.","{A}: Üç gün evde mi? Ama çok işim var."],
+  ["Doktorka: Teď je důležité být doma. Tady je recept.","Doktor: Şimdi evde olmak önemli. Reçete burada."],
+  ["{A}: Děkuji. Je to lék na krk?","{A}: Teşekkürler. Boğaz için ilaç mı?"],
+  ["Doktorka: Ano, jedna tableta ráno a jedna večer.","Doktor: Evet, sabah bir tablet, akşam bir tablet."],
+  ["{A}: Musím taky hodně pít?","{A}: Çok sıvı içmem de lazım mı?"],
+  ["Doktorka: Ano, pijte hodně čaje a vody. Uzdravte se!","Doktor: Evet, bol çay ve su için. Geçmiş olsun!"]
+ ],
+ cq:[
+  [
+   "Od kdy je {A} {g:nemocná|nemocný}?",
+   "{A} ne zamandan beri hasta?",
+   ["{A} je {g:nemocná|nemocný} od neděle.","Od neděle."]
+  ],
+  [
+   "Kolik stupňů má {A}?",
+   "{A}'ın ateşi kaç derece?",
+   ["{A} má třicet osm stupňů.","Má třicet osm stupňů.","Třicet osm stupňů.","Třicet osm."]
+  ],
+  [
+   "Kolik dní musí být {A} doma?",
+   "{A} kaç gün evde kalmalı?",
+   ["{A} musí být doma tři dny.","Musí být doma tři dny.","Tři dny."]
+  ],
+  ["Kdy je tableta?","Tablet ne zaman?",["Ráno a večer.","Jedna ráno a jedna večer.","Tableta je ráno a večer."]]
+ ],
+ tf:[
+  ["{A} má horečku.",true,"{A}'ın ateşi var."],
+  ["{A} nemá kašel.",false,"{A}'ın öksürüğü yok."],
+  ["{A} musí být doma tři dny.",true,"{A} üç gün evde kalmalı."],
+  ["{A} může jít do práce.",false,"{A} işe gidebilir."]
+ ],
+ w:[
+  ["Şikâyetiniz ne?",["Co vás trápí?"]],
+  ["Boğazım ağrıyor.",["Bolí mě v krku."]],
+  ["Ne zamandan beri?",["Od kdy?"]],
+  ["Ateşiniz var mı?",["Máte horečku?"]],
+  ["Evet, ateşim var.",["Ano, mám horečku."]],
+  ["Başım ağrıyor.",["Bolí mě hlava."]],
+  ["Geçmiş olsun!",["Uzdravte se!"]]
+ ]
+},
+{
+ day:30,
+ t:"Araçla: jedu tramvají, metrem, autobusem · jezdit · nastupovat, vystupovat",
+ lines:[
+  ["Tomáš: Dobré ráno, {A5}! Tramvaj je dnes plná.","Tomáš: Günaydın {A}! Tramvay bugün dolu."],
+  ["{A}: Dobré ráno, Tomáši! Pojďme dozadu, tam je místo.","{A}: Günaydın Tomáš! Arkaya gidelim, orada yer var."],
+  ["Tomáš: To je dobrý nápad. Jak jezdíte do práce?","Tomáš: İyi fikir. İşe nasıl gidiyorsunuz?"],
+  ["{A}: Obvykle jezdím tramvají. A vy?","{A}: Genelde tramvayla. Ya siz?"],
+  ["Tomáš: Já obvykle jezdím metrem. Já auto nemám.","Tomáš: Ben genelde metroyla giderim. Arabam yok."],
+  ["{A}: Kde dnes vystupujete?","{A}: Bugün nerede iniyorsunuz?"],
+  ["Tomáš: Vystupuji na příští zastávce. A vy?","Tomáš: Sonraki durakta iniyorum. Ya siz?"],
+  ["{A}: Já vystupuji taky v Karlíně.","{A}: Ben de Karlín'de iniyorum."],
+  ["Tomáš: Pozor, je tady kontrola! Máte tady jízdenku?","Tomáš: Dikkat, kontrol var! Biletiniz var mı?"],
+  ["{A}: Ano, mám jízdenku v aplikaci. A vy?","{A}: Evet, biletim uygulamada. Ya siz?"],
+  ["Tomáš: Já mám papírovou jízdenku. Ach ne!","Tomáš: Benim kâğıt biletim var. Eyvah!"],
+  ["{A}: Co je, Tomáši?","{A}: Ne oldu, Tomáš?"],
+  ["Tomáš: Moje jízdenka není označená!","Tomáš: Biletim damgalı değil!"],
+  ["{A}: Můžete jízdenku označit teď?","{A}: Bileti şimdi damgalayabilir misiniz?"],
+  ["Tomáš: Ne, revizor je tady. Teď mám pokutu.","Tomáš: Hayır, kontrolör burada. Şimdi ceza yedim."],
+  ["{A}: Kolik stojí ta pokuta?","{A}: Ceza ne kadar?"],
+  ["Tomáš: Nevím, ale je to drahé. Ach jo!","Tomáš: Bilmiyorum, ama pahalı. Off!"]
+ ],
+ cq:[
+  ["Jak jezdí Tomáš do práce?","Tomáš işe nasıl gidiyor?",["Tomáš jezdí do práce metrem.","Jezdí metrem.","Metrem."]],
+  [
+   "Kde vystupuje Tomáš?",
+   "Tomáš nerede iniyor?",
+   ["Tomáš vystupuje na příští zastávce.","Na příští zastávce.","V Karlíně."]
+  ],
+  [
+   "Kde má {A} jízdenku?",
+   "{A}'ın bileti nerede?",
+   ["{A} má jízdenku v aplikaci.","Má jízdenku v aplikaci.","V aplikaci."]
+  ],
+  [
+   "Jakou jízdenku má Tomáš?",
+   "Tomáš'ın bileti nasıl?",
+   ["Tomáš má papírovou jízdenku.","Papírovou jízdenku.","Papírovou."]
+  ]
+ ],
+ tf:[
+  ["Tramvaj je dnes plná.",true,"Tramvay bugün dolu."],
+  ["Tomáš má auto.",false,"Tomáš'ın arabası var."],
+  ["{A} má jízdenku v aplikaci.",true,"{A}'ın bileti uygulamada."],
+  ["Tomášova jízdenka je označená.",false,"Tomáš'ın bileti damgalı."]
+ ],
+ w:[
+  ["İşe nasıl gidiyorsunuz?",["Jak jezdíte do práce?"]],
+  ["Tramvayla giderim.",["Jezdím tramvají.","Já jezdím tramvají."]],
+  ["Ben metroyla giderim.",["Já jezdím metrem.","Jezdím metrem."]],
+  ["Sonraki durakta iniyorum.",["Vystupuji na příští zastávce."]],
+  ["Biletiniz var mı?",["Máte jízdenku?"]],
+  ["Tramvay dolu.",["Tramvaj je plná."]],
+  ["Kontrol var!",["Je tady kontrola!","Kontrola!"]]
+ ]
 }
 ];
 /* ders adları (17-akis.js: KURS.dersAd); İngilizceleri 05-en-dersler.js'de UI_DIL.en'e eklenir */
@@ -1338,5 +1605,10 @@ const DERS_AD={
 22:"Alışveriş listesi",
 23:"Rudolfinum'da konser",
 24:"Sinemada",
-25:"Cumartesi sabahı"
+25:"Cumartesi sabahı",
+26:"Müzede",
+27:"Bisikletle Troja'ya",
+28:"Boş zaman",
+29:"Doktorda",
+30:"Tramvayla Karlín'e"
 };

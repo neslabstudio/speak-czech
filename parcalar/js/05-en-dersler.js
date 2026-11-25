@@ -907,6 +907,191 @@ CEVIRI.en.L={
   "I have to wash the dishes.",
   "Is it a deal?"
  ]
+},
+26:{
+ t:"mi, mě: je mi teplo · bolí mě nohy · mám žízeň",
+ lines:[
+  "Mrs Nováková: Hello, {A}! This is the National Museum.",
+  "{A}: Hello, Paní Nováková! It's a beautiful building.",
+  "Mrs Nováková: Here are the tickets, it's on me!",
+  "{A}: Thank you, that's kind! Do you get a discount too?",
+  "Mrs Nováková: Yes, I have a senior discount. There's a big skeleton upstairs.",
+  "{A}: Really? How big is the skeleton?",
+  "Mrs Nováková: It's a whale, it's twenty metres long.",
+  "{A}: That's a big whale! Where's the dome?",
+  "Mrs Nováková: The dome is at the top. Shall we walk or take the lift?",
+  "{A}: Let's walk, the stairs are lovely.",
+  "{A}: Are you warm, Paní Nováková?",
+  "Mrs Nováková: Yes, I'm warm. And you?",
+  "{A}: I'm warm too. Do your legs hurt?",
+  "Mrs Nováková: Yes, my legs hurt. The stairs are hard for me.",
+  "{A}: Are you thirsty too? I have some water here.",
+  "Mrs Nováková: Yes, I'm thirsty, thank you. The dome is beautiful, isn't it?",
+  "{A}: Yes, it's beautiful! We'll take the lift on the way home."
+ ],
+ cq:["Who has a discount?","How big is the whale?","Where is the dome?","What hurts Paní Nováková?"],
+ tf:[
+  "Paní Nováková has a senior discount.",
+  "The whale is ten metres long.",
+  "They take the lift up to the dome.",
+  "Paní Nováková is thirsty."
+ ],
+ w:[
+  "Are you warm?",
+  "Yes, I'm warm.",
+  "My legs hurt.",
+  "Are you thirsty?",
+  "It's on me!",
+  "We're going on foot.",
+  "Where is the lift?"
+ ]
+},
+27:{
+ t:"Directions: rovně, doleva, doprava · přes, podél",
+ lines:[
+  "Petr: Hello! This is the bike rental shop.",
+  "{A}: Hello! I need a bike and a helmet.",
+  "Petr: The helmet is here. Today we're cycling to Troja.",
+  "{A}: Where are we going now?",
+  "Petr: We go straight along the river and then left.",
+  "{A}: Is it far?",
+  "Petr: No, it's close, only thirty minutes.",
+  "{A}: Are we going over the bridge?",
+  "Petr: Yes, we go over the bridge and then right.",
+  "{A}: What's in Troja?",
+  "Petr: In Troja there's a château and a zoo.",
+  "{A}: Are we going to the zoo or the château?",
+  "Petr: First the château, then the zoo. But the way is uphill.",
+  "{A}: Hills are hard for me.",
+  "Petr: There's a park at the top. Will you have a lemonade there?",
+  "{A}: Yes, I'll have a lemonade. And you?",
+  "Petr: I'll have a lemonade too. That's perfect!"
+ ],
+ cq:["Where are they going?","Is it far?","What's in Troja?","What does Petr have?"],
+ tf:["They go over the bridge.","It's far to Troja.","First they go to the zoo.","There's a park at the top."],
+ w:[
+  "Where are we going now?",
+  "Straight on and then left.",
+  "Is it far?",
+  "No, it's near.",
+  "We're going over the bridge.",
+  "The helmet is here.",
+  "We're going by bike."
+ ]
+},
+28:{
+ t:"hrát: hraju fotbal · hraju na kytaru · rád / ráda + verb",
+ lines:[
+  "Jakub: {A}, what do you do in your free time?",
+  "{A}: In my free time I play the piano. And you?",
+  "Jakub: I like playing hockey, but only in winter.",
+  "{A}: You play hockey? That's interesting!",
+  "Jakub: Yes, I play in a team every Thursday.",
+  "{A}: Do you watch hockey on TV too?",
+  "Jakub: Yes, there's a match tonight. I support Sparta!",
+  "{A}: What time is the match? Can I watch too?",
+  "Jakub: The match is at seven. Come on, let's watch together!",
+  "{A}: I don't like sport much. But hockey is interesting.",
+  "Jakub: Do you sing when you play the piano?",
+  "{A}: Yes, when I play the piano, I like to sing.",
+  "Jakub: I want to see that some time!",
+  "{A}: Who's playing today?",
+  "Jakub: Sparta are playing Slavia. Sparta have to win!",
+  "{A}: OK, today I'm supporting Sparta too!",
+  "Jakub: That's perfect! You're one of us."
+ ],
+ cq:["What does Jakub play?","When does Jakub play hockey?","What time is the match?","Who has to win?"],
+ tf:[
+  "Jakub plays hockey only in winter.",
+  "The match is at eight.",
+  "{A} plays the guitar.",
+  "{A} sings when playing the piano."
+ ],
+ w:[
+  "What do you do in your free time?",
+  "I play the guitar.",
+  "I like playing hockey.",
+  "Are you watching the match?",
+  "Sparta have to win.",
+  "I like singing.",
+  "I want to see that!"
+ ]
+},
+29:{
+ t:"Co vás trápí? · bolí mě… · imperative: posaďte se, pijte",
+ lines:[
+  "Doctor: Hello! Please sit down.",
+  "{A}: Hello, doctor!",
+  "Doctor: What's the problem?",
+  "{A}: I feel ill and I have a sore throat.",
+  "Doctor: Since when has your throat been sore?",
+  "{A}: My throat has been sore since Sunday. I've got a cough too.",
+  "Doctor: Do you have a fever too?",
+  "{A}: Yes, I have a fever. I have a headache too.",
+  "Doctor: What's your temperature?",
+  "{A}: It's thirty-eight degrees.",
+  "Doctor: You're ill. You have to stay at home for three days.",
+  "{A}: Three days at home? But I have a lot of work.",
+  "Doctor: Now it's important to stay at home. Here's the prescription.",
+  "{A}: Thank you. Is it medicine for the throat?",
+  "Doctor: Yes, one tablet in the morning and one in the evening.",
+  "{A}: Do I have to drink a lot too?",
+  "Doctor: Yes, drink a lot of tea and water. Get well soon!"
+ ],
+ cq:[
+  "Since when has {A} been ill?",
+  "What's {A}'s temperature?",
+  "How many days does {A} have to stay at home?",
+  "When is the tablet taken?"
+ ],
+ tf:["{A} has a fever.","{A} doesn't have a cough.","{A} has to stay at home for three days.","{A} can go to work."],
+ w:[
+  "What's the problem?",
+  "I have a sore throat.",
+  "Since when?",
+  "Do you have a fever?",
+  "Yes, I have a fever.",
+  "I have a headache.",
+  "Get well soon!"
+ ]
+},
+30:{
+ t:"By transport: jedu tramvají, metrem, autobusem · jezdit · nastupovat, vystupovat",
+ lines:[
+  "Tomáš: Good morning, {A}! The tram is full today.",
+  "{A}: Good morning, Tomáš! Let's go to the back, there's room there.",
+  "Tomáš: Good idea. How do you get to work?",
+  "{A}: I usually go by tram. And you?",
+  "Tomáš: I usually go by metro. I don't have a car.",
+  "{A}: Where are you getting off today?",
+  "Tomáš: I'm getting off at the next stop. And you?",
+  "{A}: I'm getting off in Karlín too.",
+  "Tomáš: Watch out, there's a ticket check! Do you have a ticket?",
+  "{A}: Yes, I have a ticket in the app. And you?",
+  "Tomáš: I have a paper ticket. Oh no!",
+  "{A}: What's wrong, Tomáš?",
+  "Tomáš: My ticket isn't validated!",
+  "{A}: Can you validate the ticket now?",
+  "Tomáš: No, the inspector is here. Now I've got a fine.",
+  "{A}: How much is the fine?",
+  "Tomáš: I don't know, but it's expensive. Oh well!"
+ ],
+ cq:[
+  "How does Tomáš get to work?",
+  "Where does Tomáš get off?",
+  "Where is {A}'s ticket?",
+  "What kind of ticket does Tomáš have?"
+ ],
+ tf:["The tram is full today.","Tomáš has a car.","{A}'s ticket is in the app.","Tomáš's ticket is validated."],
+ w:[
+  "How do you get to work?",
+  "I go by tram.",
+  "I go by metro.",
+  "I'm getting off at the next stop.",
+  "Do you have a ticket?",
+  "The tram is full.",
+  "There's a ticket check!"
+ ]
 }
 };
 Object.assign(UI_DIL.en,{
@@ -934,5 +1119,10 @@ Galeride:"At the gallery",
 "Alışveriş listesi":"The shopping list",
 "Rudolfinum'da konser":"A concert at the Rudolfinum",
 Sinemada:"At the cinema",
-"Cumartesi sabahı":"Saturday morning"
+"Cumartesi sabahı":"Saturday morning",
+"Müzede":"At the museum",
+"Bisikletle Troja'ya":"By bike to Troja",
+"Boş zaman":"Free time",
+Doktorda:"At the doctor's",
+"Tramvayla Karlín'e":"By tram to Karlín"
 });

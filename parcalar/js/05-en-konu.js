@@ -953,5 +953,200 @@ CEVIRI.en.K=[
   ["Which one is \"I have to do the shopping\"?",["Musím nakoupit.","Musíš nakoupit.","Musí nakoupit."]],
   ["Which one is \"What time do you get up?\"",["V kolik vstáváš?","V kolik vstávám?","Kolik vstáváš?"]]
  ]
+},
+{
+ d:26,
+ t:"mi, mě: je mi teplo · bolí mě nohy · mám žízeň",
+ what:"Czech says some states with \"to me\" (mi) and \"me\" (mě). je mi teplo: it is warm to me, i.e. I'm warm. bolí mě nohy: the legs hurt me, i.e. my legs hurt. mám žízeň: I have thirst, i.e. I'm thirsty.",
+ rows:[
+  ["je mi teplo","mi = to me","I'm warm"],
+  ["je vám teplo?","vám = to you","are you warm?"],
+  ["bolí mě nohy","mě = me","my legs hurt"],
+  ["bolí vás nohy?","vás = you","do your legs hurt?"],
+  ["mám žízeň","mít","I'm thirsty"],
+  ["máte žízeň?","","are you thirsty?"]
+ ],
+ cmp:"English says \"my legs hurt\"; Czech says \"the legs hurt me\": bolí mě nohy.",
+ tips:[
+  "je mi + state: je mi teplo, je mi zima.",
+  "bolí mě + body part: bolí mě hlava, bolí mě záda.",
+  "Polite questions with vy: Je vám teplo? Bolí vás nohy?"
+ ],
+ err:"Saying \"Jsem teplo\". Correct: Je mi teplo.",
+ ex:[
+  ["Je vám teplo? – Ano, je mi teplo.","Are you warm? – Yes, I'm warm."],
+  ["Bolí vás nohy? – Ano, bolí mě nohy.","Do your legs hurt? – Yes, my legs hurt."],
+  ["Máte žízeň? – Ano, mám žízeň.","Are you thirsty? – Yes, I'm thirsty."]
+ ],
+ more:[
+  {
+   h:"já zvu, se mnou",
+   p:"Já zvu! = It's on me! se mnou = with me.",
+   ex:[
+    ["Vstupenky jsou tady, já zvu!","Here are the tickets, it's on me!"],
+    ["Bobík chodí se mnou do parku.","Bobík goes to the park with me."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"I'm warm\"?",["Je mi teplo.","Jsem teplo.","Je mě teplo."]],
+  ["Which one is \"My legs hurt\"?",["Bolí mě nohy.","Bolí mi nohy.","Je mi nohy."]]
+ ]
+},
+{
+ d:27,
+ t:"Directions: rovně, doleva, doprava · přes, podél",
+ what:"For directions: rovně (straight on), doleva (to the left), doprava (to the right). přes = across, over: přes most. podél = along: podél řeky. Far and near: daleko, blízko.",
+ rows:[
+  ["rovně","","straight on"],
+  ["doleva","","to the left"],
+  ["doprava","","to the right"],
+  ["přes most","přes + object form","over the bridge"],
+  ["podél řeky","podél + \"of\" form","along the river"],
+  ["je to daleko · je to blízko","","it's far · it's near"]
+ ],
+ cmp:"Like English: \"over the bridge\" → přes most, \"along the river\" → podél řeky.",
+ tips:[
+  "Directions: rovně, potom doleva, potom doprava.",
+  "přes most, přes park: across.",
+  "Je to daleko? – Ne, je to blízko."
+ ],
+ err:"Answering \"Ne, daleko.\" If it's not far: Ne, je to blízko.",
+ ex:[
+  ["Kam jedeme teď? – Jedeme rovně a potom doleva.","Where are we going now? – Straight on and then left."],
+  ["Je to daleko? – Ne, je to blízko.","Is it far? – No, it's near."],
+  ["Jedeme přes most a potom doprava.","We go over the bridge and then right."]
+ ],
+ more:[
+  {
+   h:"na kole, do kopce",
+   p:"By bike: na kole. Uphill: do kopce.",
+   ex:[["Jedeme na kole.","We're going by bike."],["Cesta je do kopce.","The way is uphill."]]
+  }
+ ],
+ q:[
+  ["Which one is \"to the left\"?",["doleva","doprava","rovně"]],
+  ["Which one is \"over the bridge\"?",["přes most","na most","do most"]]
+ ]
+},
+{
+ d:28,
+ t:"hrát: hraju fotbal · hraju na kytaru · rád / ráda + verb",
+ what:"hrát works in two ways: sports take the object form (hraju fotbal, hraju hokej), instruments take na (hraju na kytaru, hraju na klavír). Say you like doing something with rád / ráda + verb: Rád hraju hokej. Ráda zpívám.",
+ rows:[
+  ["hraju fotbal","hrát + sport","I play football"],
+  ["hraju hokej","","I play hockey"],
+  ["hraju na kytaru","hrát na + instrument","I play the guitar"],
+  ["hraju na klavír","","I play the piano"],
+  ["rád hraju","man: rád","I like playing"],
+  ["ráda zpívám","woman: ráda","I like singing"],
+  ["hraju · hraješ · hraje","hrát","I play · you play · he/she plays"]
+ ],
+ cmp:"English \"play the guitar\" has \"the\"; Czech has na: hraju na kytaru.",
+ tips:[
+  "Sport: hrát + object form: hraju fotbal.",
+  "Instrument: hrát na + object form: hraju na kytaru.",
+  "rád / ráda + verb: Rád hraju. Ráda zpívám."
+ ],
+ err:"Saying \"Hraju kytaru\". Instruments need na: Hraju na kytaru.",
+ ex:[
+  [
+   "Co děláš ve volném čase? – Hraju na kytaru. A ty? – Rád hraju hokej.",
+   "What do you do in your free time? – I play the guitar. And you? – I like playing hockey."
+  ],
+  ["Díváš se na zápas?","Are you watching the match?"],
+  ["Když hraju na klavír, ráda zpívám.","When I play the piano, I like to sing."]
+ ],
+ more:[
+  {
+   h:"když",
+   p:"když = when: Když prší, jsem doma.",
+   ex:[["Když prší, jsem doma.","When it rains, I'm at home."],["Když hraju, zpívám.","When I play, I sing."]]
+  }
+ ],
+ q:[
+  ["Which one is \"I play the guitar\"?",["Hraju na kytaru.","Hraju kytaru.","Hraju na kytara."]],
+  ["Which one is \"I play football\"?",["Hraju fotbal.","Hraju na fotbal.","Hraju na kytaru."]]
+ ]
+},
+{
+ d:29,
+ t:"Co vás trápí? · bolí mě… · imperative: posaďte se, pijte",
+ what:"The doctor asks Co vás trápí? Answer with bolí mě + body part (bolí mě hlava, bolí mě v krku) or je mi špatně. The doctor's advice comes in the imperative: posaďte se (sit down), pijte (drink), uzdravte se (get well).",
+ rows:[
+  ["co vás trápí?","","what's the problem?"],
+  ["bolí mě hlava","bolí mě + body part","I have a headache"],
+  ["bolí mě v krku","v krku","I have a sore throat"],
+  ["je mi špatně","je mi + state","I feel ill"],
+  ["mám horečku · mám kašel","mít","I have a fever · a cough"],
+  ["posaďte se · pijte","imperative (vy)","sit down · drink"],
+  ["od kdy? · od neděle","od = since","since when? · since Sunday"]
+ ],
+ cmp:"English says \"get well soon\"; Czech says \"heal yourself\": Uzdravte se!",
+ tips:[
+  "bolí mě + body part: bolí mě záda, bolí mě ruka.",
+  "The vy imperative ends in -te: pijte, posaďte se.",
+  "od = since: od neděle, od pondělí."
+ ],
+ err:"Saying \"Mám bolí hlava\". Correct: Bolí mě hlava.",
+ ex:[
+  ["Co vás trápí? – Bolí mě v krku.","What's the problem? – I have a sore throat."],
+  ["Od kdy? – Od neděle.","Since when? – Since Sunday."],
+  ["Máte horečku? – Ano, mám horečku.","Do you have a fever? – Yes, I have a fever."]
+ ],
+ more:[
+  {
+   h:"nemocný, zdravý",
+   p:"Ill: nemocný / nemocná. Healthy: zdravý / zdravá.",
+   ex:[["Jsem nemocná.","I'm ill. (woman)"],["Jsem zdravý.","I'm healthy. (man)"]]
+  }
+ ],
+ q:[
+  ["Which one is \"I have a headache\"?",["Bolí mě hlava.","Bolí mi hlava.","Mám hlava."]],
+  ["Which one is \"Sit down\"?",["Posaďte se.","Posaďte.","Se posaďte."]]
+ ]
+},
+{
+ d:30,
+ t:"By transport: jedu tramvají, metrem, autobusem · jezdit · nastupovat, vystupovat",
+ what:"Say how you travel with the instrumental form: jedu tramvají, metrem, autobusem, autem, vlakem. jezdit is for habits: Jezdím tramvají do práce (every day). jet is for now or one trip: Dnes jedu metrem.",
+ rows:[
+  ["tramvaj → tramvají","feminine","by tram"],
+  ["metro → metrem","neuter","by metro"],
+  ["autobus → autobusem","masculine","by bus"],
+  ["auto → autem","neuter","by car"],
+  ["vlak → vlakem","masculine","by train"],
+  ["jezdím · jezdíte","jezdit (regularly)","I go · you go"],
+  ["nastupuji · vystupuji","nastupovat, vystupovat","I'm getting on · I'm getting off"]
+ ],
+ cmp:"English uses \"by\": by tram. Czech changes the ending instead: tramvají, metrem.",
+ tips:[
+  "Masculine and neuter nouns take -em: metrem, autobusem.",
+  "Feminine: tramvaj → tramvají.",
+  "jezdit = regularly; jet = now, once."
+ ],
+ err:"Saying \"Jedu s tramvají\". No s: Jedu tramvají.",
+ ex:[
+  [
+   "Jak jezdíte do práce? – Jezdím tramvají. A vy? – Já jezdím metrem.",
+   "How do you get to work? – By tram. And you? – I go by metro."
+  ],
+  ["Vystupuji na příští zastávce.","I'm getting off at the next stop."],
+  ["Máte jízdenku? – Ano, mám jízdenku v aplikaci.","Do you have a ticket? – Yes, I have a ticket in the app."]
+ ],
+ more:[
+  {
+   h:"označit",
+   p:"You validate a paper ticket on the tram: označit jízdenku. An unvalidated ticket = pokuta (a fine).",
+   ex:[
+    ["Moje jízdenka není označená.","My ticket isn't validated."],
+    ["Mám papírovou jízdenku.","I have a paper ticket."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"I'm going by tram\"?",["Jedu tramvají.","Jedu tramvaj.","Jedu s tramvají."]],
+  ["Which one is \"I go by metro (every day)\"?",["Jezdím metrem.","Jezdím metro.","Jedu metro."]]
+ ]
 }
 ];

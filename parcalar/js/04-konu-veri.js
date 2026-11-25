@@ -924,5 +924,197 @@ const KONU=[
   ["\"Alışveriş yapmam lazım\" hangisi?",["Musím nakoupit.","Musíš nakoupit.","Musí nakoupit."]],
   ["\"Kaçta kalkıyorsun?\" hangisi?",["V kolik vstáváš?","V kolik vstávám?","Kolik vstáváš?"]]
  ]
+},
+{
+ d:26,
+ t:"mi, mě: je mi teplo · bolí mě nohy · mám žízeň",
+ what:"Bazı durumları Çekçede \"bana\" (mi) ve \"beni\" (mě) ile söylersin. je mi teplo: bana sıcak, yani sıcakladım. bolí mě nohy: ayaklar beni ağrıtıyor, yani ayaklarım ağrıyor. mám žízeň: susuzluğum var, yani susadım.",
+ rows:[
+  ["je mi teplo","mi = bana","sıcakladım"],
+  ["je vám teplo?","vám = size","sıcakladınız mı?"],
+  ["bolí mě nohy","mě = beni","ayaklarım ağrıyor"],
+  ["bolí vás nohy?","vás = sizi","ayaklarınız ağrıyor mu?"],
+  ["mám žízeň","mít","susadım"],
+  ["máte žízeň?","","susadınız mı?"]
+ ],
+ cmp:"Türkçede \"ayaklarım ağrıyor\" dersin; Çekçede \"ayaklar beni ağrıtıyor\": bolí mě nohy.",
+ tips:[
+  "je mi + durum: je mi teplo, je mi zima.",
+  "bolí mě + vücut: bolí mě hlava, bolí mě záda.",
+  "Kibar soru vy ile: Je vám teplo? Bolí vás nohy?"
+ ],
+ err:"\"Jsem teplo\" demek. Doğrusu: Je mi teplo.",
+ ex:[
+  ["Je vám teplo? – Ano, je mi teplo.","Sıcakladınız mı? – Evet, sıcakladım."],
+  ["Bolí vás nohy? – Ano, bolí mě nohy.","Ayaklarınız ağrıyor mu? – Evet, ayaklarım ağrıyor."],
+  ["Máte žízeň? – Ano, mám žízeň.","Susadınız mı? – Evet, susadım."]
+ ],
+ more:[
+  {
+   h:"já zvu, se mnou",
+   p:"Já zvu! = Benden! (ben ısmarlıyorum). se mnou = benimle.",
+   ex:[
+    ["Vstupenky jsou tady, já zvu!","Biletler burada, benden!"],
+    ["Bobík chodí se mnou do parku.","Bobík benimle parka gelir."]
+   ]
+  }
+ ],
+ q:[
+  ["\"Sıcakladım\" hangisi?",["Je mi teplo.","Jsem teplo.","Je mě teplo."]],
+  ["\"Ayaklarım ağrıyor\" hangisi?",["Bolí mě nohy.","Bolí mi nohy.","Je mi nohy."]]
+ ]
+},
+{
+ d:27,
+ t:"Yön: rovně, doleva, doprava · přes, podél",
+ what:"Yol tarifinde: rovně (düz), doleva (sola), doprava (sağa). přes = …den geçerek: přes most. podél = boyunca: podél řeky. Uzak ve yakın: daleko, blízko.",
+ rows:[
+  ["rovně","","düz"],
+  ["doleva","","sola"],
+  ["doprava","","sağa"],
+  ["přes most","přes + -i hâli","köprüden geçerek"],
+  ["podél řeky","podél + -in hâli","nehir boyunca"],
+  ["je to daleko · je to blízko","","uzak · yakın"]
+ ],
+ cmp:"Türkçede \"köprüden geçerek\" dersin; Çekçede tek kelime yeter: přes most.",
+ tips:[
+  "Yol tarifi: rovně, potom doleva, potom doprava.",
+  "přes most, přes park: …den geçerek.",
+  "Je to daleko? – Ne, je to blízko."
+ ],
+ err:"\"Ne, daleko.\" demek. Uzak değilse: Ne, je to blízko.",
+ ex:[
+  ["Kam jedeme teď? – Jedeme rovně a potom doleva.","Şimdi nereye gidiyoruz? – Düz gidip sonra sola."],
+  ["Je to daleko? – Ne, je to blízko.","Uzak mı? – Hayır, yakın."],
+  ["Jedeme přes most a potom doprava.","Köprüden geçip sonra sağa gidiyoruz."]
+ ],
+ more:[
+  {
+   h:"na kole, do kopce",
+   p:"Bisikletle: na kole. Yokuş yukarı: do kopce.",
+   ex:[["Jedeme na kole.","Bisikletle gidiyoruz."],["Cesta je do kopce.","Yol yokuş yukarı."]]
+  }
+ ],
+ q:[
+  ["\"Sola\" hangisi?",["doleva","doprava","rovně"]],
+  ["\"Köprüden geçerek\" hangisi?",["přes most","na most","do most"]]
+ ]
+},
+{
+ d:28,
+ t:"hrát: hraju fotbal · hraju na kytaru · rád / ráda + fiil",
+ what:"hrát iki türlü kullanılır: spor -i hâliyle (hraju fotbal, hraju hokej), çalgı na ile (hraju na kytaru, hraju na klavír). Bir şeyi yapmayı sevdiğini rád / ráda + fiil ile söylersin: Rád hraju hokej. Ráda zpívám.",
+ rows:[
+  ["hraju fotbal","hrát + spor","futbol oynuyorum"],
+  ["hraju hokej","","hokey oynuyorum"],
+  ["hraju na kytaru","hrát na + çalgı","gitar çalıyorum"],
+  ["hraju na klavír","","piyano çalıyorum"],
+  ["rád hraju","erkek: rád","oynamayı severim"],
+  ["ráda zpívám","kadın: ráda","şarkı söylemeyi severim"],
+  ["hraju · hraješ · hraje","hrát","oynuyorum · oynuyorsun · oynuyor"]
+ ],
+ cmp:"Türkçede \"oynamak\" ve \"çalmak\" ayrı fiiller; Çekçede ikisi de hrát: hraju fotbal, hraju na kytaru.",
+ tips:[
+  "Spor: hrát + -i hâli: hraju fotbal.",
+  "Çalgı: hrát na + -i hâli: hraju na kytaru.",
+  "rád / ráda + fiil: Rád hraju. Ráda zpívám."
+ ],
+ err:"\"Hraju kytaru\" demek. Çalgıyla na gerekir: Hraju na kytaru.",
+ ex:[
+  [
+   "Co děláš ve volném čase? – Hraju na kytaru. A ty? – Rád hraju hokej.",
+   "Boş zamanında ne yaparsın? – Gitar çalarım. Ya sen? – Hokey oynamayı severim."
+  ],
+  ["Díváš se na zápas?","Maçı izliyor musun?"],
+  ["Když hraju na klavír, ráda zpívám.","Piyano çalarken şarkı söylemeyi severim."]
+ ],
+ more:[
+  {
+   h:"když",
+   p:"když = …dığında, …ken: Když prší, jsem doma.",
+   ex:[["Když prší, jsem doma.","Yağmur yağınca evdeyim."],["Když hraju, zpívám.","Çalarken şarkı söylerim."]]
+  }
+ ],
+ q:[
+  ["\"Gitar çalıyorum\" hangisi?",["Hraju na kytaru.","Hraju kytaru.","Hraju na kytara."]],
+  ["\"Futbol oynuyorum\" hangisi?",["Hraju fotbal.","Hraju na fotbal.","Hraju na kytaru."]]
+ ]
+},
+{
+ d:29,
+ t:"Co vás trápí? · bolí mě… · emir kipi: posaďte se, pijte",
+ what:"Doktor Co vás trápí? diye sorar. Cevap: bolí mě + yer (bolí mě hlava, bolí mě v krku) ya da je mi špatně. Doktorun önerileri emir kipiyle gelir: posaďte se (oturun), pijte (için), uzdravte se (geçmiş olsun).",
+ rows:[
+  ["co vás trápí?","","şikâyetiniz ne?"],
+  ["bolí mě hlava","bolí mě + yer","başım ağrıyor"],
+  ["bolí mě v krku","v krku","boğazım ağrıyor"],
+  ["je mi špatně","je mi + durum","kendimi kötü hissediyorum"],
+  ["mám horečku · mám kašel","mít","ateşim var · öksürüğüm var"],
+  ["posaďte se · pijte","emir (vy)","oturun · için"],
+  ["od kdy? · od neděle","od + -den beri","ne zamandan beri? · pazardan beri"]
+ ],
+ cmp:"Türkçede \"geçmiş olsun\" dersin; Çekçede \"iyileşin\": Uzdravte se!",
+ tips:[
+  "bolí mě + vücut: bolí mě záda, bolí mě ruka.",
+  "vy ile emir -te ile biter: pijte, posaďte se.",
+  "od + -den beri: od neděle, od pondělí."
+ ],
+ err:"\"Mám bolí hlava\" demek. Doğrusu: Bolí mě hlava.",
+ ex:[
+  ["Co vás trápí? – Bolí mě v krku.","Şikâyetiniz ne? – Boğazım ağrıyor."],
+  ["Od kdy? – Od neděle.","Ne zamandan beri? – Pazardan beri."],
+  ["Máte horečku? – Ano, mám horečku.","Ateşiniz var mı? – Evet, ateşim var."]
+ ],
+ more:[
+  {
+   h:"nemocný, zdravý",
+   p:"Hasta: nemocný / nemocná. Sağlıklı: zdravý / zdravá.",
+   ex:[["Jsem nemocná.","Hastayım. (kadın)"],["Jsem zdravý.","Sağlıklıyım. (erkek)"]]
+  }
+ ],
+ q:[
+  ["\"Başım ağrıyor\" hangisi?",["Bolí mě hlava.","Bolí mi hlava.","Mám hlava."]],
+  ["\"Oturun\" hangisi?",["Posaďte se.","Posaďte.","Se posaďte."]]
+ ]
+},
+{
+ d:30,
+ t:"Araçla: jedu tramvají, metrem, autobusem · jezdit · nastupovat, vystupovat",
+ what:"Bir araçla gittiğini araç hâliyle söylersin: jedu tramvají, metrem, autobusem, autem, vlakem. jezdit alışkanlık içindir: Jezdím tramvají do práce (her gün). jet şimdiki ya da tek bir yolculuk için: Dnes jedu metrem.",
+ rows:[
+  ["tramvaj → tramvají","dişil","tramvayla"],
+  ["metro → metrem","nötr","metroyla"],
+  ["autobus → autobusem","eril","otobüsle"],
+  ["auto → autem","nötr","arabayla"],
+  ["vlak → vlakem","eril","trenle"],
+  ["jezdím · jezdíte","jezdit (her zaman)","giderim · gidersiniz"],
+  ["nastupuji · vystupuji","nastupovat, vystupovat","biniyorum · iniyorum"]
+ ],
+ cmp:"Türkçede \"-la, -le\" eklersin: tramvayla. Çekçede ismin sonu değişir: tramvají, metrem.",
+ tips:[
+  "Eril ve nötr isimler -em alır: metrem, autobusem.",
+  "Dişil: tramvaj → tramvají.",
+  "jezdit = düzenli; jet = şimdi, bir kez."
+ ],
+ err:"\"Jedu s tramvají\" demek. s gerekmez: Jedu tramvají.",
+ ex:[
+  [
+   "Jak jezdíte do práce? – Jezdím tramvají. A vy? – Já jezdím metrem.",
+   "İşe nasıl gidiyorsunuz? – Tramvayla. Ya siz? – Ben metroyla."
+  ],
+  ["Vystupuji na příští zastávce.","Sonraki durakta iniyorum."],
+  ["Máte jízdenku? – Ano, mám jízdenku v aplikaci.","Biletiniz var mı? – Evet, biletim uygulamada."]
+ ],
+ more:[
+  {
+   h:"označit",
+   p:"Kâğıt bileti tramvayda damgalarsın: označit jízdenku. Damgasız bilet = pokuta (ceza).",
+   ex:[["Moje jízdenka není označená.","Biletim damgalı değil."],["Mám papírovou jízdenku.","Kâğıt biletim var."]]
+  }
+ ],
+ q:[
+  ["\"Tramvayla gidiyorum\" hangisi?",["Jedu tramvají.","Jedu tramvaj.","Jedu s tramvají."]],
+  ["\"Metroyla giderim (her gün)\" hangisi?",["Jezdím metrem.","Jezdím metro.","Jedu metro."]]
+ ]
 }
 ];

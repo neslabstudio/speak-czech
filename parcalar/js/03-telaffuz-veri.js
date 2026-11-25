@@ -597,5 +597,118 @@ const PSETS = [
   ["ach jo","","off, eh"],
   ["ještě deset minut","","on dakika daha"]
  ]
+},
+{
+ day:26,
+ t:"mi, mě: je mi teplo · bolí mě nohy · mám žízeň",
+ p:[
+  ["muzeum","","müze"],
+  ["senior","","yaşlı, emekli"],
+  ["sleva","","indirim"],
+  ["je mi teplo","","sıcakladım"],
+  ["bolí mě","","ağrıyor (bana)"],
+  ["mám žízeň","","susadım"],
+  ["velryba","","balina"],
+  ["kostra","","iskelet"],
+  ["metr","","metre"],
+  ["kopule","","kubbe"],
+  ["schody","","merdiven"],
+  ["výtah","","asansör"],
+  ["pěšky","","yürüyerek"],
+  ["náměstí","","meydan"],
+  ["já zvu","","benden, ben ısmarlıyorum"],
+  ["se mnou","","benimle"],
+  ["že?","","değil mi?"]
+ ]
+},
+{
+ day:27,
+ t:"Yön: rovně, doleva, doprava · přes, podél",
+ p:[
+  ["na kole","","bisikletle"],
+  ["půjčovna","","kiralama yeri"],
+  ["helma","","kask"],
+  ["přes","","…den geçerek, üzerinden"],
+  ["podél","","boyunca"],
+  ["rovně","","düz"],
+  ["doleva, doprava","","sola, sağa"],
+  ["daleko, blízko","","uzak, yakın"],
+  ["most","","köprü"],
+  ["park","","park"],
+  ["kopec","","tepe"],
+  ["cesta","","yol"],
+  ["zámek","","şato"],
+  ["zoo","","hayvanat bahçesi"],
+  ["limonáda","","limonata"]
+ ]
+},
+{
+ day:28,
+ t:"hrát: hraju fotbal · hraju na kytaru · rád / ráda + fiil",
+ p:[
+  ["volný čas","","boş zaman"],
+  ["hrát","","oynamak, çalmak"],
+  ["zpívat","","şarkı söylemek"],
+  ["kytara","","gitar"],
+  ["klavír","","piyano"],
+  ["fotbal","","futbol"],
+  ["hokej","","buz hokeyi"],
+  ["sport","","spor"],
+  ["zápas","","maç"],
+  ["tým","","takım"],
+  ["fandit","","tutmak (takım)"],
+  ["vyhrát","","kazanmak"],
+  ["vidět","","görmek"],
+  ["televize","","televizyon"],
+  ["když","","…dığında, …ken"],
+  ["{g:ráda|rád}","","seve seve"],
+  ["moc","","çok"]
+ ]
+},
+{
+ day:29,
+ t:"Co vás trápí? · bolí mě… · emir kipi: posaďte se, pijte",
+ p:[
+  ["doktor, doktorka","","doktor (erkek, kadın)"],
+  ["ordinace","","muayenehane"],
+  ["posaďte se","","oturun"],
+  ["co vás trápí?","","şikâyetiniz ne?"],
+  ["je mi špatně","","kendimi kötü hissediyorum"],
+  ["bolí mě hlava","","başım ağrıyor"],
+  ["bolí mě v krku","","boğazım ağrıyor"],
+  ["horečka","","ateş"],
+  ["kašel","","öksürük"],
+  ["od kdy?","","ne zamandan beri?"],
+  ["lék","","ilaç"],
+  ["tableta","","tablet, hap"],
+  ["recept","","reçete"],
+  ["hodně pít","","bol sıvı içmek"],
+  ["tři dny doma","","üç gün evde"],
+  ["uzdravte se!","","geçmiş olsun!"],
+  ["nemocný, zdravý","","hasta, sağlıklı"]
+ ]
+},
+{
+ day:30,
+ t:"Araçla: jedu tramvají, metrem, autobusem · jezdit · nastupovat, vystupovat",
+ p:[
+  ["jet tramvají","","tramvayla gitmek"],
+  ["jezdit","","gidip gelmek (düzenli)"],
+  ["autobus","","otobüs"],
+  ["auto","","araba"],
+  ["nastupovat, vystupovat","","binmek, inmek"],
+  ["příští zastávka","","sonraki durak"],
+  ["plný","","dolu"],
+  ["dozadu","","arkaya"],
+  ["noční","","gece (sıfat)"],
+  ["nikdo","","hiç kimse"],
+  ["revizor","","kontrolör"],
+  ["kontrola","","kontrol"],
+  ["aplikace","","uygulama"],
+  ["papírový","","kâğıt"],
+  ["označit","","damgalamak"],
+  ["pokuta","","ceza"],
+  ["ach ne","","eyvah"]
+ ]
 }
 ];
