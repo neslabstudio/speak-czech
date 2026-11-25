@@ -308,13 +308,13 @@ ls.each do |l|
   hata("ders #{l['no']}: dinleme süresi #{s.inspect} (1–65 sn olmalı)") unless s.is_a?(Integer) && s.between?(1, 65)
 end
 # Dinle (2026-11-25): tek kişi, birinci tekil şahısla kendini, gününü, bir yeri ya da biriyle yaşadığını anlatır.
-# Konuşan ana karakter değil; satırların en az yarısında birinci şahıs (já, jsem, můj, bydlím, čtu, máme…) geçer.
+# Konuşan herhangi bir karakter olabilir (yan karakterler öncelikli, gerekirse ana karakter); satırların en az yarısında
+# birinci şahıs (já, jsem, můj, bydlím, čtu, máme…) geçer.
 BIRINCI = /(?<!\p{L})(já|jsem|jsme|můj|moje|mám|máme|nemáme|jmenuji|pracuji|čtu|mě|mi)(?!\p{L})|\p{L}{2,}(ám|ím|áme|íme)(?!\p{L})/i
 ls.each do |l|
   ln = l['listening']['lines']
   kim = ln.map { |x| x['speaker'] }.uniq
   hata("ders #{l['no']} Dinle: tek kişi konuşmalı (#{kim.join(', ')})") if kim.size != 1
-  hata("ders #{l['no']} Dinle: anlatan ana karakter değil, kadrodan biri olmalı") if kim == ['S']
   bs = ln.count { |x| x['cs'].gsub(/\{[^{}]*\}/, 'X') =~ BIRINCI }
   hata("ders #{l['no']} Dinle: birinci şahıs az (#{bs}/#{ln.size} satır; en az yarısı)") if bs * 2 < ln.size
 end
