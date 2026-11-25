@@ -1348,5 +1348,125 @@ CEVIRI.en.K=[
   ["Which one is \"We'll buy flowers\"?",["Koupíme kytky.","Budeme koupit kytky.","Koupím kytky."]],
   ["Which one is \"We'll go by train\"?",["Pojedeme vlakem.","Jedeme vlak.","Pojedu vlakem."]]
  ]
+},
+{
+ d:36,
+ t:"Future 2: budu + infinitive · stavíme, budeme stavět, začali jsme",
+ what:"For ongoing or repeated actions the future is budu + infinitive: budeme stavět (we will build), budu prezentovat (I will present). Verbs for a completed action do not take budu; their present form means the future: začneme (we will start). Three tenses of one verb: stavíme, stavěli jsme, budeme stavět.",
+ rows:[
+  ["budu stavět","I","I will build"],
+  ["budeš stavět","you","you will build"],
+  ["bude stavět","he · she","he / she will build"],
+  ["budeme stavět","we","we will build"],
+  ["budete stavět","you (polite)","you will build"],
+  ["budou stavět","they","they will build"],
+  ["začneme · začali jsme","začít","we will start · we started"]
+ ],
+ cmp:"English always uses \"will\". Czech has two ways: budu + infinitive (budu stavět) or the verb's own form (začnu, koupím).",
+ tips:[
+  "budu + infinitive: budeme stavět, budu prezentovat.",
+  "No budu with začít, koupit, upéct: začneme, koupím, upeču.",
+  "Three tenses: stavíme (now) · stavěli jsme (past) · budeme stavět (future)."
+ ],
+ err:"Saying \"Budu začít\". Correct: Začnu.",
+ ex:[
+  [
+   "Co budeme stavět? – Budeme stavět bytový dům.",
+   "What are we going to build? – We're going to build an apartment building."
+  ],
+  ["Kdy začneme? – Začneme na jaře.","When will we start? – We'll start in spring."],
+  ["Projekt jsme začali už v zimě.","We started the project back in winter."]
+ ],
+ more:[
+  {
+   h:"na jaře, za dva roky",
+   p:"When? na jaře (in spring), v zimě (in winter), za dva roky (in two years).",
+   ex:[
+    ["Začneme na jaře.","We'll start in spring."],
+    ["Za dva roky tam budou bydlet lidé.","In two years people will live there."]
+   ]
+  }
+ ],
+ q:[
+  ["Which one is \"We will build\"?",["Budeme stavět.","Budeme stavíme.","Stavěli jsme."]],
+  ["Which one is \"We'll start in spring\"?",["Začneme na jaře.","Budeme začít na jaře.","Začali jsme na jaře."]]
+ ]
+},
+{
+ d:37,
+ t:"Three tenses together: byla jsem tu · bydlím · budu bydlet",
+ what:"The three tenses from the course: bydlím (I live), bydlela jsem (I lived), budu bydlet (I will live). The past uses -l, the future budu + infinitive. For a completed action the future is the verb's own form: podepíšu (I will sign).",
+ rows:[
+  ["bydlím","now","I live"],
+  ["bydlela jsem · bydlel jsem","past","I lived"],
+  ["budu bydlet","future","I will live"],
+  ["byla jsem tu","být, past","I was here"],
+  ["budu tu","být, future","I will be here"],
+  ["podepíšu · zůstanu","completed action","I will sign · I will stay"]
+ ],
+ cmp:"Like English live / lived / will live: bydlím / bydlela jsem / budu bydlet.",
+ tips:["Past: Byla jsem tu minulý měsíc.","Future: Budu tady bydlet.","Price: Nájem stojí dvacet tisíc měsíčně."],
+ err:"Saying \"Budu podepsat\". Correct: Podepíšu.",
+ ex:[
+  ["Kolik stojí nájem? – Nájem stojí dvacet tisíc měsíčně.","How much is the rent? – It's twenty thousand a month."],
+  ["Líbí se ti výhled? – Ano, moc se mi líbí.","Do you like the view? – Yes, I like it a lot."],
+  ["Byla jsem tu minulý měsíc.","I was here last month."]
+ ],
+ more:[
+  {
+   h:"tichý, hlučný",
+   p:"Opposites: tichý (quiet), hlučný (noisy). With a feminine noun: tichá, hlučná.",
+   ex:[["Byt je tichý.","The flat is quiet."],["Tramvaj je hlučná.","The tram is noisy."]]
+  }
+ ],
+ q:[
+  [
+   "Which one is \"I was here last month\" (woman)?",
+   ["Byla jsem tu minulý měsíc.","Budu tu minulý měsíc.","Jsem tu minulý měsíc."]
+  ],
+  ["Which one is \"I will live here\"?",["Budu tady bydlet.","Budu tady bydlím.","Bydlela jsem tady."]]
+ ]
+},
+{
+ d:38,
+ t:"Co se vám líbí? · review",
+ what:"líbit se means \"to like\", but the thing you like is the subject and the person who likes it takes mi / ti / vám (to me, to you). Co se vám líbí? (What do you like?) – Líbí se mi Vltava. nejvíc = the most. This lesson also reviews the big patterns of the course.",
+ rows:[
+  ["líbí se mi","to me","I like"],
+  ["líbí se ti","to you","you like"],
+  ["líbí se vám","to you (polite)","you like"],
+  ["líbí se mu · líbí se jí","to him · to her","he likes · she likes"],
+  ["nejvíc se mi líbí","the most","I like … most"],
+  ["mně se líbí","stressed","I (for my part) like"]
+ ],
+ cmp:"English says \"I like the Vltava\". Czech says \"the Vltava is pleasing to me\": Líbí se mi Vltava.",
+ tips:[
+  "Question and answer: Co se vám líbí? – Líbí se mi…",
+  "nejvíc: Nejvíc se mi líbí Vltava.",
+  "For stress use mně: Mně se nejvíc líbí Petřín."
+ ],
+ err:"Saying \"Já líbím Vltavu\". Correct: Líbí se mi Vltava.",
+ ex:[
+  [
+   "Co se vám v Praze líbí nejvíc? – Nejvíc se mi líbí Vltava. A vám?",
+   "What do you like most in Prague? – I like the Vltava most. And you?"
+  ],
+  ["Mně se nejvíc líbí Petřín.","I like Petřín most."],
+  ["Přesně tak!","Exactly!"]
+ ],
+ more:[
+  {
+   h:"Review: three tenses",
+   p:"The course in a nutshell: bydlím (now), byla jsem (past), budu se učit (future).",
+   ex:[["Před měsícem jsem byla na Petříně.","A month ago I was on Petřín."],["Budu se učit dál.","I'll keep learning."]]
+  }
+ ],
+ q:[
+  ["Which one is \"What do you like?\"",["Co se vám líbí?","Co vám líbí?","Co se vy líbí?"]],
+  [
+   "Which one is \"I like the Vltava most\"?",
+   ["Nejvíc se mi líbí Vltava.","Nejvíc líbím Vltavu.","Nejvíc se mě líbí Vltava."]
+  ]
+ ]
 }
 ];

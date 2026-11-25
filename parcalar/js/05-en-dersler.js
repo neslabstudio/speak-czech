@@ -1277,6 +1277,125 @@ CEVIRI.en.L={
   "That's not possible.",
   "I'll send you a message."
  ]
+},
+36:{
+ t:"Future 2: budu + infinitive · stavíme, budeme stavět, začali jsme",
+ lines:[
+  "Tomáš: Tomorrow we're presenting the new project. Do you have the pictures yet?",
+  "{A}: Yes, the pictures are on my computer.",
+  "Tomáš: Good. What are we going to build?",
+  "{A}: We're going to build an apartment building in Smíchov.",
+  "Tomáš: How many floors will the building have?",
+  "{A}: The building will have six floors.",
+  "Tomáš: And what kind of flats will there be?",
+  "{A}: There will be flats for families. And flats for one person too.",
+  "Tomáš: What will be on the roof?",
+  "{A}: There will be a garden on the roof. There'll be lots of greenery.",
+  "Tomáš: That's a good idea. Will there be lots of light?",
+  "{A}: Yes, all the flats have big windows.",
+  "Tomáš: When will we start building?",
+  "{A}: We'll start in spring. In two years people will live there.",
+  "Tomáš: We started the project back in winter. Are you happy with it now?",
+  "{A}: Yes, I'm very happy with it. And you?",
+  "Tomáš: I'm happy too. Smile, it'll go well!"
+ ],
+ cq:[
+  "What are they going to build?",
+  "How many floors will the building have?",
+  "What will be on the roof?",
+  "When will they start building?"
+ ],
+ tf:[
+  "The building will have six floors.",
+  "There will be a café on the roof.",
+  "The flats have small windows.",
+  "Tomáš is happy with it."
+ ],
+ w:[
+  "What are we going to build?",
+  "We're going to build an apartment building.",
+  "When will we start?",
+  "We'll start in spring.",
+  "The building will have six floors.",
+  "Tomorrow I'll present the project.",
+  "Are you happy with it? (to Tomáš)"
+ ]
+},
+37:{
+ t:"Three tenses together: byla jsem tu · bydlím · budu bydlet",
+ lines:[
+  "Klára: Hi, {A}! Here's the flat.",
+  "{A}: Hi, Klára! Is this an old factory?",
+  "Klára: Yes, it's a historic brick factory.",
+  "{A}: You want to move?",
+  "Klára: Yes, I'm going to live near the centre.",
+  "{A}: How much is the rent?",
+  "Klára: The rent is twenty thousand a month.",
+  "{A}: That's expensive! Do you like the view?",
+  "Klára: Yes, I like it a lot. I can see the river from the window.",
+  "{A}: Is it quiet or noisy here?",
+  "Klára: The flat is quiet, but the tram is noisy.",
+  "{A}: Is there a garage or parking here?",
+  "Klára: There's no garage, but there's a cellar.",
+  "{A}: Have you been here before?",
+  "Klára: Yes, I was here last month with the landlord.",
+  "{A}: Will you sign the contract?",
+  "Klára: I'll sign the contract tomorrow. I want to stay here!"
+ ],
+ cq:["How much is the rent?","What does Klára see from the window?","Is the flat quiet or noisy?","When was Klára here?"],
+ tf:[
+  "The flat is in an old brick factory.",
+  "The tram is quiet.",
+  "There's a garage in the building.",
+  "Klára will sign the contract tomorrow."
+ ],
+ w:[
+  "How much is the rent?",
+  "The rent is twenty thousand a month.",
+  "Do you like the view? (to Klára)",
+  "Yes, I like it a lot.",
+  "I was here last month.",
+  "I'll live here.",
+  "The flat is quiet, but the tram is noisy."
+ ]
+},
+38:{
+ t:"Co se vám líbí? · review",
+ lines:[
+  "Petr: Good evening! Today everyone speaks Czech for five minutes.",
+  "{A}: I'm a little nervous. I've got bad stage fright.",
+  "Petr: Never mind, everybody gets stage fright. Please begin.",
+  "{A}: I'm from Toronto. My grandmother was from Prague.",
+  "Petr: That's really lovely.",
+  "{A}: At home we always had svíčková and bábovka.",
+  "Petr: I love bábovka too!",
+  "{A}: Now I live in Prague. Prague is my home.",
+  "Petr: What do you like most in Prague?",
+  "{A}: I like the Vltava most. And you?",
+  "Petr: I like Petřín most. I go there by bike.",
+  "{A}: A month ago I went there for the first time. The view is beautiful!",
+  "Petr: That was perfect! Congratulations, it's a success.",
+  "{A}: Thank you! Did I make any mistakes?",
+  "Petr: Just one mistake. But never mind!",
+  "{A}: I'll keep learning. I always have a dictionary in my bag.",
+  "Petr: Exactly! And here's your diploma."
+ ],
+ cq:["Where is {A} from?","What does Petr like most?","How does Petr get to Petřín?","What does {A} get?"],
+ tf:[
+  "{A} is a little nervous.",
+  "Petr doesn't like bábovka.",
+  "Petr drives to Petřín.",
+  "{A} always has a dictionary in the bag."
+ ],
+ w:[
+  "What do you like most in Prague?",
+  "I like the Vltava most.",
+  "I'm a little nervous.",
+  "Never mind!",
+  "Can you correct my mistakes?",
+  "I'll keep learning.",
+  "Exactly!"
+ ]
 }
 };
 Object.assign(UI_DIL.en,{
@@ -1314,5 +1433,8 @@ Form:"The form",
 "Hafta sonu ne yaptınız?":"What did you do at the weekend?",
 "Koşu yarışı":"The race",
 Birahanede:"At the pub",
-"Doğum günü planı":"Planning a birthday"
+"Doğum günü planı":"Planning a birthday",
+"Sunuma hazırlık":"Getting ready to present",
+"Klára'ya ev":"A flat for Klára",
+"Benim Prag'ım":"My Prague"
 });

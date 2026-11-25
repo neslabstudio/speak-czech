@@ -1180,5 +1180,96 @@ const DINLE=[
   ["Klára ne yapacak?",["Upeče dort.","Koupí kytky.","Pošle zprávu."]],
   ["Jakub ne alacak?",["Kytky.","Dort.","Čokoládu."]]
  ]
+},
+{
+ id:"g36",
+ day:36,
+ sec:30,
+ title:"Náš nový projekt",
+ ttr:"Yeni projemiz",
+ scene:"Dvořák Bey işini ve yeni projeyi anlatıyor.",
+ lines:[
+  ["dvorak","Já jsem architekt už třicet let.","Otuz yıldır mimarım."],
+  ["dvorak","Stavěl jsem byty a kanceláře.","Daireler ve bürolar inşa ettim."],
+  ["dvorak","Teď máme nový projekt na Smíchově.","Şimdi Smíchov'da yeni bir projemiz var."],
+  ["dvorak","Na střeše bude zahrada a hodně zeleně.","Çatıda bir bahçe ve bol yeşillik olacak."],
+  ["dvorak","Začneme stavět na jaře.","İlkbaharda inşaata başlayacağız."],
+  ["dvorak","Jsem moc spokojený.","Çok memnunum."]
+ ],
+ words:[
+  ["architekt","mimar"],
+  ["stavět","inşa etmek"],
+  ["kancelář","büro"],
+  ["střecha","çatı"],
+  ["zeleň","yeşillik"],
+  ["spokojený","memnun"]
+ ],
+ q:[
+  ["Dvořák Bey kaç yıldır mimar?",["Třicet let.","Deset let.","Dvacet let."]],
+  ["Yeni proje nerede?",["Na Smíchově.","Na Andělu.","Na Vinohradech."]],
+  ["Çatıda ne olacak?",["Zahrada.","Kavárna.","Kino."]]
+ ]
+},
+{
+ id:"g37",
+ day:37,
+ sec:30,
+ title:"Tady zůstanu",
+ ttr:"Burada kalacağım",
+ scene:"Nováková Hanım dairesini anlatıyor.",
+ lines:[
+  ["novakova","Já bydlím na Vinohradech už padesát let.","Elli yıldır Vinohrady'de oturuyorum."],
+  ["novakova","Můj byt je malý, ale tichý.","Dairem küçük, ama sessiz."],
+  ["novakova","Mám krásný výhled na park.","Parka güzel bir manzaram var."],
+  ["novakova","Nájem stojí osm tisíc měsíčně.","Kira aylık sekiz bin."],
+  ["novakova","Nechci se stěhovat.","Taşınmak istemiyorum."],
+  ["novakova","Tady jsem doma a tady zůstanu!","Burası benim evim, burada kalacağım!"]
+ ],
+ words:[
+  ["výhled","manzara"],
+  ["nájem","kira"],
+  ["měsíčně","aylık"],
+  ["tichý, hlučný","sessiz, gürültülü"],
+  ["stěhovat se","taşınmak"],
+  ["zůstat","kalmak"]
+ ],
+ q:[
+  ["Nováková Hanım kaç yıldır Vinohrady'de oturuyor?",["Padesát let.","Dvacet let.","Deset let."]],
+  ["Dairesi nasıl?",["Malý a tichý.","Velký a hlučný.","Malý a hlučný."]],
+  ["Kira ne kadar?",["Osm tisíc měsíčně.","Dvacet tisíc měsíčně.","Pět tisíc měsíčně."]]
+ ]
+},
+{
+ id:"g38",
+ day:38,
+ sec:30,
+ title:"Můj kurz",
+ ttr:"Kursum",
+ scene:"Petr öğrencilerini anlatıyor.",
+ lines:[
+  ["petr","Jsem učitel češtiny už deset let.","On yıldır Çekçe öğretmeniyim."],
+  ["petr","Mám studenty z Kanady, z Turecka a z Anglie.","Kanada'dan, Türkiye'den ve İngiltere'den öğrencilerim var."],
+  ["petr","Všichni studenti mají trochu trému.","Bütün öğrencilerin biraz heyecanı var."],
+  ["petr","Dělají chyby, ale to nic.","Hata yapıyorlar, ama önemli değil."],
+  [
+   "petr",
+   "Já chyby opravím a všichni se učíme dál.",
+   "Ben hataları düzeltirim ve hep birlikte öğrenmeye devam ederiz."
+  ],
+  ["petr","Na konci kurzu mám velkou radost.","Kursun sonunda çok sevinirim."]
+ ],
+ words:[
+  ["student","öğrenci"],
+  ["kurz","kurs"],
+  ["tréma","sahne heyecanı"],
+  ["chyba","hata"],
+  ["opravit","düzeltmek"],
+  ["mít radost","sevinmek"]
+ ],
+ q:[
+  ["Petr kaç yıldır öğretmen?",["Deset let.","Dvacet let.","Pět let."]],
+  ["Öğrencilerinin hepsinde ne var?",["Trému.","Diplom.","Slovník."]],
+  ["Kursun sonunda Petr nasıl?",["Má velkou radost.","Je nervózní.","Je nemocný."]]
+ ]
 }
 ];

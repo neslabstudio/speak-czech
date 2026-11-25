@@ -1859,6 +1859,193 @@ const L = [
   ["Olmaz.",["To nejde."]],
   ["Sana mesaj atarım.",["Pošlu ti zprávu."]]
  ]
+},
+{
+ day:36,
+ t:"Gelecek zaman 2: budu + mastar · stavíme, budeme stavět, začali jsme",
+ lines:[
+  [
+   "Tomáš: Zítra budeme prezentovat nový projekt. Máte už obrázky?",
+   "Tomáš: Yarın yeni projeyi sunacağız. Resimler hazır mı?"
+  ],
+  ["{A}: Ano, obrázky mám v počítači.","{A}: Evet, resimler bilgisayarımda."],
+  ["Tomáš: To je dobře. Co budeme stavět?","Tomáš: Güzel. Ne inşa edeceğiz?"],
+  ["{A}: Budeme stavět bytový dům na Smíchově.","{A}: Smíchov'da bir apartman binası inşa edeceğiz."],
+  ["Tomáš: Kolik pater bude mít ten dům?","Tomáš: Binanın kaç katı olacak?"],
+  ["{A}: Dům bude mít šest pater.","{A}: Binanın altı katı olacak."],
+  ["Tomáš: A jaké byty tam budou?","Tomáš: Peki orada nasıl daireler olacak?"],
+  [
+   "{A}: Budou tam byty pro rodiny. A taky byty pro jednoho.",
+   "{A}: Aileler için daireler olacak. Bir de tek kişilik daireler."
+  ],
+  ["Tomáš: Co bude na střeše?","Tomáš: Çatıda ne olacak?"],
+  ["{A}: Na střeše bude zahrada. Bude tam hodně zeleně.","{A}: Çatıda bir bahçe olacak. Bol yeşillik olacak."],
+  ["Tomáš: To je dobrý nápad. Bude tam hodně světla?","Tomáš: İyi fikir. Bol ışık olacak mı?"],
+  ["{A}: Ano, všechny byty mají velká okna.","{A}: Evet, bütün dairelerin büyük pencereleri var."],
+  ["Tomáš: Kdy začneme stavět?","Tomáš: İnşaata ne zaman başlayacağız?"],
+  [
+   "{A}: Začneme na jaře. Za dva roky tam budou bydlet lidé.",
+   "{A}: İlkbaharda başlayacağız. İki yıl sonra orada insanlar oturacak."
+  ],
+  [
+   "Tomáš: Projekt jsme začali už v zimě. Jste teď {g:spokojená|spokojený}?",
+   "Tomáš: Projeye kışın başladık. Şimdi memnun musunuz?"
+  ],
+  ["{A}: Ano, jsem moc {g:spokojená|spokojený}. A vy?","{A}: Evet, çok memnunum. Ya siz?"],
+  ["Tomáš: Já jsem taky spokojený. Usmějte se, bude to dobré!","Tomáš: Ben de memnunum. Gülümseyin, iyi geçecek!"]
+ ],
+ cq:[
+  [
+   "Co budou stavět?",
+   "Ne inşa edecekler?",
+   ["Budou stavět bytový dům.","Bytový dům.","Budou stavět bytový dům na Smíchově."]
+  ],
+  [
+   "Kolik pater bude mít dům?",
+   "Binanın kaç katı olacak?",
+   ["Dům bude mít šest pater.","Bude mít šest pater.","Šest pater."]
+  ],
+  ["Co bude na střeše?","Çatıda ne olacak?",["Na střeše bude zahrada.","Bude tam zahrada.","Zahrada."]],
+  ["Kdy začnou stavět?","İnşaata ne zaman başlayacaklar?",["Začnou stavět na jaře.","Začnou na jaře.","Na jaře."]]
+ ],
+ tf:[
+  ["Dům bude mít šest pater.",true,"Binanın altı katı olacak."],
+  ["Na střeše bude kavárna.",false,"Çatıda bir kafe olacak."],
+  ["Byty mají malá okna.",false,"Dairelerin pencereleri küçük."],
+  ["Tomáš je spokojený.",true,"Tomáš memnun."]
+ ],
+ w:[
+  ["Ne inşa edeceğiz?",["Co budeme stavět?"]],
+  ["Bir apartman binası inşa edeceğiz.",["Budeme stavět bytový dům."]],
+  ["Ne zaman başlayacağız?",["Kdy začneme?"]],
+  ["İlkbaharda başlayacağız.",["Začneme na jaře."]],
+  ["Binanın altı katı olacak.",["Dům bude mít šest pater."]],
+  ["Yarın projeyi sunacağım.",["Zítra budu prezentovat projekt.","Budu zítra prezentovat projekt."]],
+  ["Memnun musunuz? (Tomáš'a)",["Jste spokojený?"]]
+ ]
+},
+{
+ day:37,
+ t:"Üç zaman bir arada: byla jsem tu · bydlím · budu bydlet",
+ lines:[
+  ["Klára: Ahoj, {A5}! Tady je ten byt.","Klára: Selam {A}! İşte o daire."],
+  ["{A}: Ahoj, Kláro! To je stará továrna?","{A}: Selam Klára! Bu eski bir fabrika mı?"],
+  ["Klára: Ano, je to historická cihlová továrna.","Klára: Evet, tarihî bir tuğla fabrikası."],
+  ["{A}: Ty se chceš stěhovat?","{A}: Taşınmak mı istiyorsun?"],
+  ["Klára: Ano, budu bydlet blízko centra.","Klára: Evet, merkeze yakın oturacağım."],
+  ["{A}: Kolik stojí nájem?","{A}: Kira ne kadar?"],
+  ["Klára: Nájem stojí dvacet tisíc měsíčně.","Klára: Kira aylık yirmi bin."],
+  ["{A}: To je drahé! Líbí se ti výhled?","{A}: Pahalıymış! Manzarayı beğendin mi?"],
+  ["Klára: Ano, moc se mi líbí. Z okna vidím řeku.","Klára: Evet, çok beğendim. Pencereden nehri görüyorum."],
+  ["{A}: Je to tady tiché, nebo hlučné?","{A}: Burası sessiz mi, gürültülü mü?"],
+  ["Klára: Byt je tichý, ale tramvaj je hlučná.","Klára: Daire sessiz, ama tramvay gürültülü."],
+  ["{A}: Je tady garáž, nebo parkování?","{A}: Burada garaj ya da park yeri var mı?"],
+  ["Klára: Garáž tu není, ale je tu sklep.","Klára: Garaj yok, ama bodrum var."],
+  ["{A}: Už jsi tu byla?","{A}: Daha önce burada bulundun mu?"],
+  ["Klára: Ano, byla jsem tu minulý měsíc s majitelem.","Klára: Evet, geçen ay ev sahibiyle buradaydım."],
+  ["{A}: Podepíšeš tu smlouvu?","{A}: Sözleşmeyi imzalayacak mısın?"],
+  [
+   "Klára: Zítra podepíšu smlouvu. Tady chci zůstat!",
+   "Klára: Yarın sözleşmeyi imzalayacağım. Burada kalmak istiyorum!"
+  ]
+ ],
+ cq:[
+  [
+   "Kolik stojí nájem?",
+   "Kira ne kadar?",
+   ["Nájem stojí dvacet tisíc měsíčně.","Stojí dvacet tisíc měsíčně.","Dvacet tisíc měsíčně."]
+  ],
+  ["Co vidí Klára z okna?","Klára pencereden ne görüyor?",["Klára vidí z okna řeku.","Vidí řeku.","Řeku."]],
+  ["Je byt tichý, nebo hlučný?","Daire sessiz mi, gürültülü mü?",["Byt je tichý.","Je tichý.","Tichý."]],
+  [
+   "Kdy tu byla Klára?",
+   "Klára burada ne zaman bulundu?",
+   ["Klára tu byla minulý měsíc.","Byla tu minulý měsíc.","Minulý měsíc."]
+  ]
+ ],
+ tf:[
+  ["Byt je ve staré cihlové továrně.",true,"Daire eski bir tuğla fabrikasında."],
+  ["Tramvaj je tichá.",false,"Tramvay sessiz."],
+  ["V domě je garáž.",false,"Binada garaj var."],
+  ["Klára podepíše smlouvu zítra.",true,"Klára sözleşmeyi yarın imzalayacak."]
+ ],
+ w:[
+  ["Kira ne kadar?",["Kolik stojí nájem?"]],
+  ["Kira aylık yirmi bin.",["Nájem stojí dvacet tisíc měsíčně."]],
+  ["Manzarayı beğendin mi? (Klára'ya)",["Líbí se ti výhled?"]],
+  ["Evet, çok beğendim.",["Ano, moc se mi líbí."]],
+  [
+   "Geçen ay buradaydım.",
+   [
+    "{g:Byla|Byl} jsem tu minulý měsíc.",
+    "{g:Byla|Byl} jsem tady minulý měsíc.",
+    "Minulý měsíc jsem tu {g:byla|byl}.",
+    "Minulý měsíc jsem tady {g:byla|byl}."
+   ]
+  ],
+  ["Burada oturacağım.",["Budu tady bydlet.","Budu tu bydlet."]],
+  ["Daire sessiz, ama tramvay gürültülü.",["Byt je tichý, ale tramvaj je hlučná."]]
+ ]
+},
+{
+ day:38,
+ t:"Co se vám líbí? · tekrar",
+ lines:[
+  [
+   "Petr: Dobrý večer! Dnes mluví každý pět minut česky.",
+   "Petr: İyi akşamlar! Bugün herkes beş dakika Çekçe konuşuyor."
+  ],
+  ["{A}: Já jsem trochu nervózní. Mám velkou trému.","{A}: Biraz heyecanlıyım. Çok sahne heyecanım var."],
+  [
+   "Petr: To nic, trému má každý. Teď začněte, prosím.",
+   "Petr: Önemli değil, herkesin heyecanı olur. Başlayın lütfen."
+  ],
+  ["{A}: Jsem z Toronta. Moje babička byla z Prahy.","{A}: Torontoluyum. Büyükannem Praglıydı."],
+  ["Petr: To je opravdu hezké.","Petr: Bu gerçekten çok güzel."],
+  ["{A}: Doma jsme měli vždycky svíčkovou a bábovku.","{A}: Evde hep svíčková ve bábovka olurdu."],
+  ["Petr: Já mám bábovku taky moc rád!","Petr: Ben de bábovkayı çok severim!"],
+  ["{A}: Teď bydlím v Praze. Praha je můj domov.","{A}: Şimdi Prag'da oturuyorum. Prag benim yuvam."],
+  ["Petr: Co se vám v Praze líbí nejvíc?","Petr: Prag'da en çok neyi beğeniyorsunuz?"],
+  ["{A}: Nejvíc se mi líbí Vltava. A vám?","{A}: En çok Vltava'yı beğeniyorum. Ya siz?"],
+  [
+   "Petr: Mně se nejvíc líbí Petřín. Jezdím tam na kole.",
+   "Petr: Ben en çok Petřín'i beğeniyorum. Oraya bisikletle giderim."
+  ],
+  [
+   "{A}: Před měsícem jsem tam {g:byla|byl} poprvé. Je tam krásný výhled!",
+   "{A}: Bir ay önce oraya ilk kez gittim. Manzarası çok güzel!"
+  ],
+  ["Petr: To bylo perfektní! Gratuluji, je to úspěch.","Petr: Mükemmeldi! Tebrikler, bu bir başarı."],
+  ["{A}: Děkuji! {g:Měla|Měl} jsem nějaké chyby?","{A}: Teşekkürler! Hiç hatam var mıydı?"],
+  ["Petr: Jenom jednu chybu. Ale to nic!","Petr: Sadece bir tane. Ama önemli değil!"],
+  ["{A}: Budu se učit dál. Slovník mám vždycky v tašce.","{A}: Öğrenmeye devam edeceğim. Sözlüğüm hep çantamda."],
+  ["Petr: Přesně tak! A tady je váš diplom.","Petr: Aynen öyle! İşte diplomanız."]
+ ],
+ cq:[
+  ["Odkud je {A}?","{A} nereli?",["{A} je z Toronta.","Je z Toronta.","Z Toronta."]],
+  ["Co se líbí Petrovi nejvíc?","Petr en çok neyi beğeniyor?",["Petrovi se nejvíc líbí Petřín.","Petřín."]],
+  [
+   "Jak jezdí Petr na Petřín?",
+   "Petr Petřín'e nasıl gidiyor?",
+   ["Petr jezdí na Petřín na kole.","Jezdí na kole.","Na kole."]
+  ],
+  ["Co dostane {A}?","{A} ne alıyor?",["{A} dostane diplom.","Dostane diplom.","Diplom."]]
+ ],
+ tf:[
+  ["{A} je trochu nervózní.",true,"{A} biraz heyecanlı."],
+  ["Petr nemá rád bábovku.",false,"Petr bábovkayı sevmiyor."],
+  ["Petr jezdí na Petřín autem.",false,"Petr Petřín'e arabayla gidiyor."],
+  ["Slovník má {A} vždycky v tašce.",true,"{A} sözlüğü hep çantasında taşıyor."]
+ ],
+ w:[
+  ["Prag'da en çok neyi beğeniyorsunuz?",["Co se vám v Praze líbí nejvíc?","Co se vám nejvíc líbí v Praze?"]],
+  ["En çok Vltava'yı beğeniyorum.",["Nejvíc se mi líbí Vltava.","Vltava se mi líbí nejvíc."]],
+  ["Biraz heyecanlıyım.",["Jsem trochu nervózní."]],
+  ["Önemli değil!",["To nic!"]],
+  ["Hatalarımı düzeltebilir misiniz?",["Můžete mi opravit chyby?"]],
+  ["Öğrenmeye devam edeceğim.",["Budu se učit dál."]],
+  ["Aynen öyle!",["Přesně tak!"]]
+ ]
 }
 ];
 /* ders adları (17-akis.js: KURS.dersAd); İngilizceleri 05-en-dersler.js'de UI_DIL.en'e eklenir */
@@ -1897,5 +2084,8 @@ const DERS_AD={
 32:"Hafta sonu ne yaptınız?",
 33:"Koşu yarışı",
 34:"Birahanede",
-35:"Doğum günü planı"
+35:"Doğum günü planı",
+36:"Sunuma hazırlık",
+37:"Klára'ya ev",
+38:"Benim Prag'ım"
 };

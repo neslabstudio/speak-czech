@@ -790,5 +790,71 @@ CEVIRI.en.P={
   "do you have a moment?",
   "at half past twelve"
  ]
+},
+36:{
+ t:"Future 2: budu + infinitive · stavíme, budeme stavět, začali jsme",
+ p:[
+  "to present",
+  "computer",
+  "office",
+  "picture",
+  "to build",
+  "apartment building",
+  "floor, storey",
+  "for one person",
+  "greenery",
+  "roof",
+  "light",
+  "to start",
+  "in spring",
+  "in two years",
+  "already",
+  "satisfied",
+  "to smile"
+ ]
+},
+37:{
+ t:"Three tenses together: byla jsem tu · bydlím · budu bydlet",
+ p:[
+  "to move (house)",
+  "rent",
+  "a month",
+  "owner, landlord",
+  "contract",
+  "centre",
+  "view",
+  "cellar",
+  "factory",
+  "brick",
+  "historic",
+  "to stay",
+  "last month",
+  "entrance",
+  "garage",
+  "parking",
+  "quiet, noisy"
+ ]
+},
+38:{
+ t:"Co se vám líbí? · review",
+ p:[
+  "what do you like?",
+  "the most",
+  "nervous",
+  "stage fright",
+  "bundt cake",
+  "to correct",
+  "some",
+  "mistake",
+  "success",
+  "never mind",
+  "a month ago",
+  "to congratulate",
+  "diploma",
+  "dictionary",
+  "on, further",
+  "exactly",
+  "home"
+ ]
 }
 };

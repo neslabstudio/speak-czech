@@ -1,6 +1,6 @@
 {
  "name": "Çekçe Pratik – müfredat",
- "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–35. dersler)",
+ "version": "2026-11-25 yeni müfredat (öğrenci yolu; 1–38. dersler)",
  "format": [
   "Her ders: reading (iki kişilik okuma), words, listening (tek kişinin anlattığı dinleme), writing, questions. Metinler cs (Çekçe), tr (Türkçe), en (İngilizce).",
   "{A} = ana karakterin adı. {A5} = Çekçe seslenme hâli (Terezo / Martine). {A'in}, {A'i}, {A'e}, {A'le}, {A'den}, {A'lerin} = Türkçe ekli ad (Tereza'nın / Martin'in…).",
@@ -25553,6 +25553,2200 @@
        "Kytky.",
        "Dort.",
        "Čokoládu."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 36,
+   "title": {
+    "cs": "Co budeme stavět?",
+    "tr": "Sunuma hazırlık",
+    "en": "Getting ready to present"
+   },
+   "topic": {
+    "tr": "Gelecek zaman 2: budu + mastar · stavíme, budeme stavět, začali jsme",
+    "en": "Future 2: budu + infinitive · stavíme, budeme stavět, začali jsme"
+   },
+   "place": {
+    "tr": "Anděl'deki ofis · salı öğleden sonra",
+    "en": "The studio at Anděl · Tuesday afternoon"
+   },
+   "scene": {
+    "tr": "Tomáš ile {A} yarınki sunumu hazırlıyor: yeni bir apartman binası projesi.",
+    "en": "Tomáš and {A} are getting tomorrow's presentation ready: a new apartment building."
+   },
+   "note": {
+    "tr": "budu, budeš, bude, budeme + mastar: …acağım, …acağız.",
+    "en": "budu, budeš, bude, budeme + infinitive: I will, we will."
+   },
+   "speak": [
+    {
+     "cs": "prezentovat",
+     "tr": "sunmak, sunum yapmak",
+     "en": "to present"
+    },
+    {
+     "cs": "počítač",
+     "tr": "bilgisayar",
+     "en": "computer"
+    },
+    {
+     "cs": "kancelář",
+     "tr": "büro, çalışma odası",
+     "en": "office"
+    },
+    {
+     "cs": "obrázek",
+     "tr": "resim",
+     "en": "picture"
+    },
+    {
+     "cs": "stavět",
+     "tr": "inşa etmek",
+     "en": "to build"
+    },
+    {
+     "cs": "bytový dům",
+     "tr": "apartman binası",
+     "en": "apartment building"
+    },
+    {
+     "cs": "patro",
+     "tr": "kat",
+     "en": "floor, storey"
+    },
+    {
+     "cs": "pro jednoho",
+     "tr": "bir kişilik",
+     "en": "for one person"
+    },
+    {
+     "cs": "zeleň",
+     "tr": "yeşillik",
+     "en": "greenery"
+    },
+    {
+     "cs": "střecha",
+     "tr": "çatı",
+     "en": "roof"
+    },
+    {
+     "cs": "světlo",
+     "tr": "ışık",
+     "en": "light"
+    },
+    {
+     "cs": "začít",
+     "tr": "başlamak",
+     "en": "to start"
+    },
+    {
+     "cs": "na jaře",
+     "tr": "ilkbaharda",
+     "en": "in spring"
+    },
+    {
+     "cs": "za dva roky",
+     "tr": "iki yıl sonra",
+     "en": "in two years"
+    },
+    {
+     "cs": "už",
+     "tr": "artık, zaten, bile",
+     "en": "already"
+    },
+    {
+     "cs": "{spokojená|spokojený}",
+     "tr": "memnun",
+     "en": "satisfied"
+    },
+    {
+     "cs": "usmát se",
+     "tr": "gülümsemek",
+     "en": "to smile"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "T",
+     "cs": "Zítra budeme prezentovat nový projekt. Máte už obrázky?",
+     "tr": "Yarın yeni projeyi sunacağız. Resimler hazır mı?",
+     "en": "Tomorrow we're presenting the new project. Do you have the pictures yet?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, obrázky mám v počítači.",
+     "tr": "Evet, resimler bilgisayarımda.",
+     "en": "Yes, the pictures are on my computer."
+    },
+    {
+     "speaker": "T",
+     "cs": "To je dobře. Co budeme stavět?",
+     "tr": "Güzel. Ne inşa edeceğiz?",
+     "en": "Good. What are we going to build?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Budeme stavět bytový dům na Smíchově.",
+     "tr": "Smíchov'da bir apartman binası inşa edeceğiz.",
+     "en": "We're going to build an apartment building in Smíchov."
+    },
+    {
+     "speaker": "T",
+     "cs": "Kolik pater bude mít ten dům?",
+     "tr": "Binanın kaç katı olacak?",
+     "en": "How many floors will the building have?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Dům bude mít šest pater.",
+     "tr": "Binanın altı katı olacak.",
+     "en": "The building will have six floors."
+    },
+    {
+     "speaker": "T",
+     "cs": "A jaké byty tam budou?",
+     "tr": "Peki orada nasıl daireler olacak?",
+     "en": "And what kind of flats will there be?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Budou tam byty pro rodiny. A taky byty pro jednoho.",
+     "tr": "Aileler için daireler olacak. Bir de tek kişilik daireler.",
+     "en": "There will be flats for families. And flats for one person too."
+    },
+    {
+     "speaker": "T",
+     "cs": "Co bude na střeše?",
+     "tr": "Çatıda ne olacak?",
+     "en": "What will be on the roof?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Na střeše bude zahrada. Bude tam hodně zeleně.",
+     "tr": "Çatıda bir bahçe olacak. Bol yeşillik olacak.",
+     "en": "There will be a garden on the roof. There'll be lots of greenery."
+    },
+    {
+     "speaker": "T",
+     "cs": "To je dobrý nápad. Bude tam hodně světla?",
+     "tr": "İyi fikir. Bol ışık olacak mı?",
+     "en": "That's a good idea. Will there be lots of light?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, všechny byty mají velká okna.",
+     "tr": "Evet, bütün dairelerin büyük pencereleri var.",
+     "en": "Yes, all the flats have big windows."
+    },
+    {
+     "speaker": "T",
+     "cs": "Kdy začneme stavět?",
+     "tr": "İnşaata ne zaman başlayacağız?",
+     "en": "When will we start building?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Začneme na jaře. Za dva roky tam budou bydlet lidé.",
+     "tr": "İlkbaharda başlayacağız. İki yıl sonra orada insanlar oturacak.",
+     "en": "We'll start in spring. In two years people will live there."
+    },
+    {
+     "speaker": "T",
+     "cs": "Projekt jsme začali už v zimě. Jste teď {spokojená|spokojený}?",
+     "tr": "Projeye kışın başladık. Şimdi memnun musunuz?",
+     "en": "We started the project back in winter. Are you happy with it now?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Ano, jsem moc {spokojená|spokojený}. A vy?",
+     "tr": "Evet, çok memnunum. Ya siz?",
+     "en": "Yes, I'm very happy with it. And you?"
+    },
+    {
+     "speaker": "T",
+     "cs": "Já jsem taky spokojený. Usmějte se, bude to dobré!",
+     "tr": "Ben de memnunum. Gülümseyin, iyi geçecek!",
+     "en": "I'm happy too. Smile, it'll go well!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "prezentovat",
+     "tr": "sunmak, sunum yapmak",
+     "en": "to present"
+    },
+    {
+     "cs": "počítač",
+     "tr": "bilgisayar",
+     "en": "computer"
+    },
+    {
+     "cs": "kancelář",
+     "tr": "büro, çalışma odası",
+     "en": "office"
+    },
+    {
+     "cs": "obrázek",
+     "tr": "resim",
+     "en": "picture"
+    },
+    {
+     "cs": "stavět",
+     "tr": "inşa etmek",
+     "en": "to build"
+    },
+    {
+     "cs": "bytový dům",
+     "tr": "apartman binası",
+     "en": "apartment building"
+    },
+    {
+     "cs": "patro",
+     "tr": "kat",
+     "en": "floor, storey"
+    },
+    {
+     "cs": "pro jednoho",
+     "tr": "bir kişilik",
+     "en": "for one person"
+    },
+    {
+     "cs": "zeleň",
+     "tr": "yeşillik",
+     "en": "greenery"
+    },
+    {
+     "cs": "střecha",
+     "tr": "çatı",
+     "en": "roof"
+    },
+    {
+     "cs": "světlo",
+     "tr": "ışık",
+     "en": "light"
+    },
+    {
+     "cs": "začít",
+     "tr": "başlamak",
+     "en": "to start"
+    },
+    {
+     "cs": "na jaře",
+     "tr": "ilkbaharda",
+     "en": "in spring"
+    },
+    {
+     "cs": "za dva roky",
+     "tr": "iki yıl sonra",
+     "en": "in two years"
+    },
+    {
+     "cs": "už",
+     "tr": "artık, zaten, bile",
+     "en": "already"
+    },
+    {
+     "cs": "spokojený",
+     "tr": "memnun",
+     "en": "satisfied"
+    },
+    {
+     "cs": "usmát se",
+     "tr": "gülümsemek",
+     "en": "to smile"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Co budou stavět?",
+     "tr": "Ne inşa edecekler?",
+     "en": "What are they going to build?",
+     "answers": [
+      "Budou stavět bytový dům.",
+      "Bytový dům.",
+      "Budou stavět bytový dům na Smíchově."
+     ]
+    },
+    {
+     "cs": "Kolik pater bude mít dům?",
+     "tr": "Binanın kaç katı olacak?",
+     "en": "How many floors will the building have?",
+     "answers": [
+      "Dům bude mít šest pater.",
+      "Bude mít šest pater.",
+      "Šest pater."
+     ]
+    },
+    {
+     "cs": "Co bude na střeše?",
+     "tr": "Çatıda ne olacak?",
+     "en": "What will be on the roof?",
+     "answers": [
+      "Na střeše bude zahrada.",
+      "Bude tam zahrada.",
+      "Zahrada."
+     ]
+    },
+    {
+     "cs": "Kdy začnou stavět?",
+     "tr": "İnşaata ne zaman başlayacaklar?",
+     "en": "When will they start building?",
+     "answers": [
+      "Začnou stavět na jaře.",
+      "Začnou na jaře.",
+      "Na jaře."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Dům bude mít šest pater.",
+     "tr": "Binanın altı katı olacak.",
+     "en": "The building will have six floors.",
+     "answer": true
+    },
+    {
+     "cs": "Na střeše bude kavárna.",
+     "tr": "Çatıda bir kafe olacak.",
+     "en": "There will be a café on the roof.",
+     "answer": false
+    },
+    {
+     "cs": "Byty mají malá okna.",
+     "tr": "Dairelerin pencereleri küçük.",
+     "en": "The flats have small windows.",
+     "answer": false
+    },
+    {
+     "cs": "Tomáš je spokojený.",
+     "tr": "Tomáš memnun.",
+     "en": "Tomáš is happy with it.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Gelecek zaman 2: budu + mastar · stavíme, budeme stavět, začali jsme",
+     "what": "Süren ya da tekrarlanan eylemlerde gelecek zaman budu + mastar ile yapılır: budeme stavět (inşa edeceğiz), budu prezentovat (sunacağım). Bitmiş bir eylemi anlatan fiillerde budu kullanılmaz, şimdiki biçim geleceği anlatır: začneme (başlayacağız). Aynı fiilin üç zamanı: stavíme, stavěli jsme, budeme stavět.",
+     "rows": [
+      [
+       "budu stavět",
+       "ben",
+       "inşa edeceğim"
+      ],
+      [
+       "budeš stavět",
+       "sen",
+       "inşa edeceksin"
+      ],
+      [
+       "bude stavět",
+       "o",
+       "inşa edecek"
+      ],
+      [
+       "budeme stavět",
+       "biz",
+       "inşa edeceğiz"
+      ],
+      [
+       "budete stavět",
+       "siz",
+       "inşa edeceksiniz"
+      ],
+      [
+       "budou stavět",
+       "onlar",
+       "inşa edecekler"
+      ],
+      [
+       "začneme · začali jsme",
+       "začít",
+       "başlayacağız · başladık"
+      ]
+     ],
+     "cmp": "Türkçede hep \"-ecek\" eki var. Çekçede iki yol var: budu + mastar (budu stavět) ya da fiilin kendi biçimi (začnu, koupím).",
+     "tips": [
+      "budu + mastar: budeme stavět, budu prezentovat.",
+      "začít, koupit, upéct ile budu yok: začneme, koupím, upeču.",
+      "Üç zaman: stavíme (şimdi) · stavěli jsme (geçmiş) · budeme stavět (gelecek)."
+     ],
+     "err": "\"Budu začít\" demek. Doğrusu: Začnu.",
+     "ex": [
+      [
+       "Co budeme stavět? – Budeme stavět bytový dům.",
+       "Ne inşa edeceğiz? – Bir apartman binası inşa edeceğiz."
+      ],
+      [
+       "Kdy začneme? – Začneme na jaře.",
+       "Ne zaman başlayacağız? – İlkbaharda başlayacağız."
+      ],
+      [
+       "Projekt jsme začali už v zimě.",
+       "Projeye kışın başladık."
+      ]
+     ],
+     "more": [
+      {
+       "h": "na jaře, za dva roky",
+       "p": "Ne zaman? na jaře (ilkbaharda), v zimě (kışın), za dva roky (iki yıl sonra).",
+       "ex": [
+        [
+         "Začneme na jaře.",
+         "İlkbaharda başlayacağız."
+        ],
+        [
+         "Za dva roky tam budou bydlet lidé.",
+         "İki yıl sonra orada insanlar oturacak."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"İnşa edeceğiz\" hangisi?",
+       [
+        "Budeme stavět.",
+        "Budeme stavíme.",
+        "Stavěli jsme."
+       ]
+      ],
+      [
+       "\"İlkbaharda başlayacağız\" hangisi?",
+       [
+        "Začneme na jaře.",
+        "Budeme začít na jaře.",
+        "Začali jsme na jaře."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Future 2: budu + infinitive · stavíme, budeme stavět, začali jsme",
+     "what": "For ongoing or repeated actions the future is budu + infinitive: budeme stavět (we will build), budu prezentovat (I will present). Verbs for a completed action do not take budu; their present form means the future: začneme (we will start). Three tenses of one verb: stavíme, stavěli jsme, budeme stavět.",
+     "rows": [
+      [
+       "budu stavět",
+       "I",
+       "I will build"
+      ],
+      [
+       "budeš stavět",
+       "you",
+       "you will build"
+      ],
+      [
+       "bude stavět",
+       "he · she",
+       "he / she will build"
+      ],
+      [
+       "budeme stavět",
+       "we",
+       "we will build"
+      ],
+      [
+       "budete stavět",
+       "you (polite)",
+       "you will build"
+      ],
+      [
+       "budou stavět",
+       "they",
+       "they will build"
+      ],
+      [
+       "začneme · začali jsme",
+       "začít",
+       "we will start · we started"
+      ]
+     ],
+     "cmp": "English always uses \"will\". Czech has two ways: budu + infinitive (budu stavět) or the verb's own form (začnu, koupím).",
+     "tips": [
+      "budu + infinitive: budeme stavět, budu prezentovat.",
+      "No budu with začít, koupit, upéct: začneme, koupím, upeču.",
+      "Three tenses: stavíme (now) · stavěli jsme (past) · budeme stavět (future)."
+     ],
+     "err": "Saying \"Budu začít\". Correct: Začnu.",
+     "ex": [
+      [
+       "Co budeme stavět? – Budeme stavět bytový dům.",
+       "What are we going to build? – We're going to build an apartment building."
+      ],
+      [
+       "Kdy začneme? – Začneme na jaře.",
+       "When will we start? – We'll start in spring."
+      ],
+      [
+       "Projekt jsme začali už v zimě.",
+       "We started the project back in winter."
+      ]
+     ],
+     "more": [
+      {
+       "h": "na jaře, za dva roky",
+       "p": "When? na jaře (in spring), v zimě (in winter), za dva roky (in two years).",
+       "ex": [
+        [
+         "Začneme na jaře.",
+         "We'll start in spring."
+        ],
+        [
+         "Za dva roky tam budou bydlet lidé.",
+         "In two years people will live there."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"We will build\"?",
+       [
+        "Budeme stavět.",
+        "Budeme stavíme.",
+        "Stavěli jsme."
+       ]
+      ],
+      [
+       "Which one is \"We'll start in spring\"?",
+       [
+        "Začneme na jaře.",
+        "Budeme začít na jaře.",
+        "Začali jsme na jaře."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Ne inşa edeceğiz?",
+     "en": "What are we going to build?",
+     "cs": "Co budeme stavět?",
+     "answers": [
+      "Co budeme stavět?"
+     ]
+    },
+    {
+     "tr": "Bir apartman binası inşa edeceğiz.",
+     "en": "We're going to build an apartment building.",
+     "cs": "Budeme stavět bytový dům.",
+     "answers": [
+      "Budeme stavět bytový dům."
+     ]
+    },
+    {
+     "tr": "Ne zaman başlayacağız?",
+     "en": "When will we start?",
+     "cs": "Kdy začneme?",
+     "answers": [
+      "Kdy začneme?"
+     ]
+    },
+    {
+     "tr": "İlkbaharda başlayacağız.",
+     "en": "We'll start in spring.",
+     "cs": "Začneme na jaře.",
+     "answers": [
+      "Začneme na jaře."
+     ]
+    },
+    {
+     "tr": "Binanın altı katı olacak.",
+     "en": "The building will have six floors.",
+     "cs": "Dům bude mít šest pater.",
+     "answers": [
+      "Dům bude mít šest pater."
+     ]
+    },
+    {
+     "tr": "Yarın projeyi sunacağım.",
+     "en": "Tomorrow I'll present the project.",
+     "cs": "Zítra budu prezentovat projekt.",
+     "answers": [
+      "Zítra budu prezentovat projekt.",
+      "Budu zítra prezentovat projekt."
+     ]
+    },
+    {
+     "tr": "Memnun musunuz? (Tomáš'a)",
+     "en": "Are you happy with it? (to Tomáš)",
+     "cs": "Jste spokojený?",
+     "answers": [
+      "Jste spokojený?"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Náš nový projekt",
+     "tr": "Yeni projemiz",
+     "en": "Our new project"
+    },
+    "scene": {
+     "tr": "Dvořák Bey işini ve yeni projeyi anlatıyor.",
+     "en": "Mr Dvořák talks about his work and the new project."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "D",
+      "cs": "Já jsem architekt už třicet let.",
+      "tr": "Otuz yıldır mimarım.",
+      "en": "I've been an architect for thirty years."
+     },
+     {
+      "speaker": "D",
+      "cs": "Stavěl jsem byty a kanceláře.",
+      "tr": "Daireler ve bürolar inşa ettim.",
+      "en": "I built flats and offices."
+     },
+     {
+      "speaker": "D",
+      "cs": "Teď máme nový projekt na Smíchově.",
+      "tr": "Şimdi Smíchov'da yeni bir projemiz var.",
+      "en": "Now we have a new project in Smíchov."
+     },
+     {
+      "speaker": "D",
+      "cs": "Na střeše bude zahrada a hodně zeleně.",
+      "tr": "Çatıda bir bahçe ve bol yeşillik olacak.",
+      "en": "There'll be a garden and lots of greenery on the roof."
+     },
+     {
+      "speaker": "D",
+      "cs": "Začneme stavět na jaře.",
+      "tr": "İlkbaharda inşaata başlayacağız.",
+      "en": "We'll start building in spring."
+     },
+     {
+      "speaker": "D",
+      "cs": "Jsem moc spokojený.",
+      "tr": "Çok memnunum.",
+      "en": "I'm very happy with it."
+     }
+    ],
+    "words": [
+     {
+      "cs": "architekt",
+      "tr": "mimar",
+      "en": "architect"
+     },
+     {
+      "cs": "stavět",
+      "tr": "inşa etmek",
+      "en": "to build"
+     },
+     {
+      "cs": "kancelář",
+      "tr": "büro",
+      "en": "office"
+     },
+     {
+      "cs": "střecha",
+      "tr": "çatı",
+      "en": "roof"
+     },
+     {
+      "cs": "zeleň",
+      "tr": "yeşillik",
+      "en": "greenery"
+     },
+     {
+      "cs": "spokojený",
+      "tr": "memnun",
+      "en": "satisfied"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Dvořák Bey kaç yıldır mimar?",
+      "en": "How long has Mr Dvořák been an architect?",
+      "options": [
+       "Třicet let.",
+       "Deset let.",
+       "Dvacet let."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Yeni proje nerede?",
+      "en": "Where is the new project?",
+      "options": [
+       "Na Smíchově.",
+       "Na Andělu.",
+       "Na Vinohradech."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Çatıda ne olacak?",
+      "en": "What will be on the roof?",
+      "options": [
+       "Zahrada.",
+       "Kavárna.",
+       "Kino."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 37,
+   "title": {
+    "cs": "Kolik stojí nájem?",
+    "tr": "Klára'ya ev",
+    "en": "A flat for Klára"
+   },
+   "topic": {
+    "tr": "Üç zaman bir arada: byla jsem tu · bydlím · budu bydlet",
+    "en": "Three tenses together: byla jsem tu · bydlím · budu bydlet"
+   },
+   "place": {
+    "tr": "Karlín, eski bir tuğla fabrikası · cumartesi öğleden sonra",
+    "en": "Karlín, an old brick factory · Saturday afternoon"
+   },
+   "scene": {
+    "tr": "Klára taşınmak istiyor. {A} ile Karlín'de eski bir tuğla fabrikasındaki kiralık daireye bakıyorlar.",
+    "en": "Klára wants to move. She and {A} look at a flat to rent in an old brick factory in Karlín."
+   },
+   "note": {
+    "tr": "byla jsem tu (buradaydım) · budu tu bydlet (burada oturacağım).",
+    "en": "byla jsem tu (I was here) · budu tu bydlet (I'll live here)."
+   },
+   "speak": [
+    {
+     "cs": "stěhovat se",
+     "tr": "taşınmak",
+     "en": "to move (house)"
+    },
+    {
+     "cs": "nájem",
+     "tr": "kira",
+     "en": "rent"
+    },
+    {
+     "cs": "měsíčně",
+     "tr": "aylık, ayda",
+     "en": "a month"
+    },
+    {
+     "cs": "majitel",
+     "tr": "ev sahibi",
+     "en": "owner, landlord"
+    },
+    {
+     "cs": "smlouva",
+     "tr": "sözleşme",
+     "en": "contract"
+    },
+    {
+     "cs": "centrum",
+     "tr": "merkez",
+     "en": "centre"
+    },
+    {
+     "cs": "výhled",
+     "tr": "manzara",
+     "en": "view"
+    },
+    {
+     "cs": "sklep",
+     "tr": "bodrum, kiler",
+     "en": "cellar"
+    },
+    {
+     "cs": "továrna",
+     "tr": "fabrika",
+     "en": "factory"
+    },
+    {
+     "cs": "cihlový",
+     "tr": "tuğla",
+     "en": "brick"
+    },
+    {
+     "cs": "historický",
+     "tr": "tarihî",
+     "en": "historic"
+    },
+    {
+     "cs": "zůstat",
+     "tr": "kalmak",
+     "en": "to stay"
+    },
+    {
+     "cs": "minulý měsíc",
+     "tr": "geçen ay",
+     "en": "last month"
+    },
+    {
+     "cs": "vchod",
+     "tr": "giriş",
+     "en": "entrance"
+    },
+    {
+     "cs": "garáž",
+     "tr": "garaj",
+     "en": "garage"
+    },
+    {
+     "cs": "parkování",
+     "tr": "park yeri",
+     "en": "parking"
+    },
+    {
+     "cs": "tichý, hlučný",
+     "tr": "sessiz, gürültülü",
+     "en": "quiet, noisy"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "K",
+     "cs": "Ahoj, {A5}! Tady je ten byt.",
+     "tr": "Selam {A}! İşte o daire.",
+     "en": "Hi, {A}! Here's the flat."
+    },
+    {
+     "speaker": "S",
+     "cs": "Ahoj, Kláro! To je stará továrna?",
+     "tr": "Selam Klára! Bu eski bir fabrika mı?",
+     "en": "Hi, Klára! Is this an old factory?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, je to historická cihlová továrna.",
+     "tr": "Evet, tarihî bir tuğla fabrikası.",
+     "en": "Yes, it's a historic brick factory."
+    },
+    {
+     "speaker": "S",
+     "cs": "Ty se chceš stěhovat?",
+     "tr": "Taşınmak mı istiyorsun?",
+     "en": "You want to move?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, budu bydlet blízko centra.",
+     "tr": "Evet, merkeze yakın oturacağım.",
+     "en": "Yes, I'm going to live near the centre."
+    },
+    {
+     "speaker": "S",
+     "cs": "Kolik stojí nájem?",
+     "tr": "Kira ne kadar?",
+     "en": "How much is the rent?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Nájem stojí dvacet tisíc měsíčně.",
+     "tr": "Kira aylık yirmi bin.",
+     "en": "The rent is twenty thousand a month."
+    },
+    {
+     "speaker": "S",
+     "cs": "To je drahé! Líbí se ti výhled?",
+     "tr": "Pahalıymış! Manzarayı beğendin mi?",
+     "en": "That's expensive! Do you like the view?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, moc se mi líbí. Z okna vidím řeku.",
+     "tr": "Evet, çok beğendim. Pencereden nehri görüyorum.",
+     "en": "Yes, I like it a lot. I can see the river from the window."
+    },
+    {
+     "speaker": "S",
+     "cs": "Je to tady tiché, nebo hlučné?",
+     "tr": "Burası sessiz mi, gürültülü mü?",
+     "en": "Is it quiet or noisy here?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Byt je tichý, ale tramvaj je hlučná.",
+     "tr": "Daire sessiz, ama tramvay gürültülü.",
+     "en": "The flat is quiet, but the tram is noisy."
+    },
+    {
+     "speaker": "S",
+     "cs": "Je tady garáž, nebo parkování?",
+     "tr": "Burada garaj ya da park yeri var mı?",
+     "en": "Is there a garage or parking here?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Garáž tu není, ale je tu sklep.",
+     "tr": "Garaj yok, ama bodrum var.",
+     "en": "There's no garage, but there's a cellar."
+    },
+    {
+     "speaker": "S",
+     "cs": "Už jsi tu byla?",
+     "tr": "Daha önce burada bulundun mu?",
+     "en": "Have you been here before?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Ano, byla jsem tu minulý měsíc s majitelem.",
+     "tr": "Evet, geçen ay ev sahibiyle buradaydım.",
+     "en": "Yes, I was here last month with the landlord."
+    },
+    {
+     "speaker": "S",
+     "cs": "Podepíšeš tu smlouvu?",
+     "tr": "Sözleşmeyi imzalayacak mısın?",
+     "en": "Will you sign the contract?"
+    },
+    {
+     "speaker": "K",
+     "cs": "Zítra podepíšu smlouvu. Tady chci zůstat!",
+     "tr": "Yarın sözleşmeyi imzalayacağım. Burada kalmak istiyorum!",
+     "en": "I'll sign the contract tomorrow. I want to stay here!"
+    }
+   ],
+   "words": [
+    {
+     "cs": "stěhovat se",
+     "tr": "taşınmak",
+     "en": "to move (house)"
+    },
+    {
+     "cs": "nájem",
+     "tr": "kira",
+     "en": "rent"
+    },
+    {
+     "cs": "měsíčně",
+     "tr": "aylık, ayda",
+     "en": "a month"
+    },
+    {
+     "cs": "majitel",
+     "tr": "ev sahibi",
+     "en": "owner, landlord"
+    },
+    {
+     "cs": "smlouva",
+     "tr": "sözleşme",
+     "en": "contract"
+    },
+    {
+     "cs": "centrum",
+     "tr": "merkez",
+     "en": "centre"
+    },
+    {
+     "cs": "výhled",
+     "tr": "manzara",
+     "en": "view"
+    },
+    {
+     "cs": "sklep",
+     "tr": "bodrum, kiler",
+     "en": "cellar"
+    },
+    {
+     "cs": "továrna",
+     "tr": "fabrika",
+     "en": "factory"
+    },
+    {
+     "cs": "cihlový",
+     "tr": "tuğla",
+     "en": "brick"
+    },
+    {
+     "cs": "historický",
+     "tr": "tarihî",
+     "en": "historic"
+    },
+    {
+     "cs": "zůstat",
+     "tr": "kalmak",
+     "en": "to stay"
+    },
+    {
+     "cs": "minulý měsíc",
+     "tr": "geçen ay",
+     "en": "last month"
+    },
+    {
+     "cs": "vchod",
+     "tr": "giriş",
+     "en": "entrance"
+    },
+    {
+     "cs": "garáž",
+     "tr": "garaj",
+     "en": "garage"
+    },
+    {
+     "cs": "parkování",
+     "tr": "park yeri",
+     "en": "parking"
+    },
+    {
+     "cs": "tichý, hlučný",
+     "tr": "sessiz, gürültülü",
+     "en": "quiet, noisy"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Kolik stojí nájem?",
+     "tr": "Kira ne kadar?",
+     "en": "How much is the rent?",
+     "answers": [
+      "Nájem stojí dvacet tisíc měsíčně.",
+      "Stojí dvacet tisíc měsíčně.",
+      "Dvacet tisíc měsíčně."
+     ]
+    },
+    {
+     "cs": "Co vidí Klára z okna?",
+     "tr": "Klára pencereden ne görüyor?",
+     "en": "What does Klára see from the window?",
+     "answers": [
+      "Klára vidí z okna řeku.",
+      "Vidí řeku.",
+      "Řeku."
+     ]
+    },
+    {
+     "cs": "Je byt tichý, nebo hlučný?",
+     "tr": "Daire sessiz mi, gürültülü mü?",
+     "en": "Is the flat quiet or noisy?",
+     "answers": [
+      "Byt je tichý.",
+      "Je tichý.",
+      "Tichý."
+     ]
+    },
+    {
+     "cs": "Kdy tu byla Klára?",
+     "tr": "Klára burada ne zaman bulundu?",
+     "en": "When was Klára here?",
+     "answers": [
+      "Klára tu byla minulý měsíc.",
+      "Byla tu minulý měsíc.",
+      "Minulý měsíc."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "Byt je ve staré cihlové továrně.",
+     "tr": "Daire eski bir tuğla fabrikasında.",
+     "en": "The flat is in an old brick factory.",
+     "answer": true
+    },
+    {
+     "cs": "Tramvaj je tichá.",
+     "tr": "Tramvay sessiz.",
+     "en": "The tram is quiet.",
+     "answer": false
+    },
+    {
+     "cs": "V domě je garáž.",
+     "tr": "Binada garaj var.",
+     "en": "There's a garage in the building.",
+     "answer": false
+    },
+    {
+     "cs": "Klára podepíše smlouvu zítra.",
+     "tr": "Klára sözleşmeyi yarın imzalayacak.",
+     "en": "Klára will sign the contract tomorrow.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Üç zaman bir arada: byla jsem tu · bydlím · budu bydlet",
+     "what": "Kursta öğrendiğimiz üç zaman: bydlím (oturuyorum), bydlela jsem (oturdum), budu bydlet (oturacağım). Geçmiş -l ile, gelecek budu + mastar ile. Bitmiş eylemde gelecek fiilin kendi biçimiyle: podepíšu (imzalayacağım).",
+     "rows": [
+      [
+       "bydlím",
+       "şimdi",
+       "oturuyorum"
+      ],
+      [
+       "bydlela jsem · bydlel jsem",
+       "geçmiş",
+       "oturdum"
+      ],
+      [
+       "budu bydlet",
+       "gelecek",
+       "oturacağım"
+      ],
+      [
+       "byla jsem tu",
+       "být, geçmiş",
+       "buradaydım"
+      ],
+      [
+       "budu tu",
+       "být, gelecek",
+       "burada olacağım"
+      ],
+      [
+       "podepíšu · zůstanu",
+       "bitmiş eylem",
+       "imzalayacağım · kalacağım"
+      ]
+     ],
+     "cmp": "Türkçedeki -yor / -dı / -ecek gibi: bydlím / bydlela jsem / budu bydlet.",
+     "tips": [
+      "Geçmiş: Byla jsem tu minulý měsíc.",
+      "Gelecek: Budu tady bydlet.",
+      "Fiyat: Nájem stojí dvacet tisíc měsíčně."
+     ],
+     "err": "\"Budu podepsat\" demek. Doğrusu: Podepíšu.",
+     "ex": [
+      [
+       "Kolik stojí nájem? – Nájem stojí dvacet tisíc měsíčně.",
+       "Kira ne kadar? – Kira aylık yirmi bin."
+      ],
+      [
+       "Líbí se ti výhled? – Ano, moc se mi líbí.",
+       "Manzarayı beğendin mi? – Evet, çok beğendim."
+      ],
+      [
+       "Byla jsem tu minulý měsíc.",
+       "Geçen ay buradaydım."
+      ]
+     ],
+     "more": [
+      {
+       "h": "tichý, hlučný",
+       "p": "Zıt sıfatlar: tichý (sessiz), hlučný (gürültülü). Kadın isimle: tichá, hlučná.",
+       "ex": [
+        [
+         "Byt je tichý.",
+         "Daire sessiz."
+        ],
+        [
+         "Tramvaj je hlučná.",
+         "Tramvay gürültülü."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Geçen ay buradaydım\" (kadın) hangisi?",
+       [
+        "Byla jsem tu minulý měsíc.",
+        "Budu tu minulý měsíc.",
+        "Jsem tu minulý měsíc."
+       ]
+      ],
+      [
+       "\"Burada oturacağım\" hangisi?",
+       [
+        "Budu tady bydlet.",
+        "Budu tady bydlím.",
+        "Bydlela jsem tady."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Three tenses together: byla jsem tu · bydlím · budu bydlet",
+     "what": "The three tenses from the course: bydlím (I live), bydlela jsem (I lived), budu bydlet (I will live). The past uses -l, the future budu + infinitive. For a completed action the future is the verb's own form: podepíšu (I will sign).",
+     "rows": [
+      [
+       "bydlím",
+       "now",
+       "I live"
+      ],
+      [
+       "bydlela jsem · bydlel jsem",
+       "past",
+       "I lived"
+      ],
+      [
+       "budu bydlet",
+       "future",
+       "I will live"
+      ],
+      [
+       "byla jsem tu",
+       "být, past",
+       "I was here"
+      ],
+      [
+       "budu tu",
+       "být, future",
+       "I will be here"
+      ],
+      [
+       "podepíšu · zůstanu",
+       "completed action",
+       "I will sign · I will stay"
+      ]
+     ],
+     "cmp": "Like English live / lived / will live: bydlím / bydlela jsem / budu bydlet.",
+     "tips": [
+      "Past: Byla jsem tu minulý měsíc.",
+      "Future: Budu tady bydlet.",
+      "Price: Nájem stojí dvacet tisíc měsíčně."
+     ],
+     "err": "Saying \"Budu podepsat\". Correct: Podepíšu.",
+     "ex": [
+      [
+       "Kolik stojí nájem? – Nájem stojí dvacet tisíc měsíčně.",
+       "How much is the rent? – It's twenty thousand a month."
+      ],
+      [
+       "Líbí se ti výhled? – Ano, moc se mi líbí.",
+       "Do you like the view? – Yes, I like it a lot."
+      ],
+      [
+       "Byla jsem tu minulý měsíc.",
+       "I was here last month."
+      ]
+     ],
+     "more": [
+      {
+       "h": "tichý, hlučný",
+       "p": "Opposites: tichý (quiet), hlučný (noisy). With a feminine noun: tichá, hlučná.",
+       "ex": [
+        [
+         "Byt je tichý.",
+         "The flat is quiet."
+        ],
+        [
+         "Tramvaj je hlučná.",
+         "The tram is noisy."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"I was here last month\" (woman)?",
+       [
+        "Byla jsem tu minulý měsíc.",
+        "Budu tu minulý měsíc.",
+        "Jsem tu minulý měsíc."
+       ]
+      ],
+      [
+       "Which one is \"I will live here\"?",
+       [
+        "Budu tady bydlet.",
+        "Budu tady bydlím.",
+        "Bydlela jsem tady."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Kira ne kadar?",
+     "en": "How much is the rent?",
+     "cs": "Kolik stojí nájem?",
+     "answers": [
+      "Kolik stojí nájem?"
+     ]
+    },
+    {
+     "tr": "Kira aylık yirmi bin.",
+     "en": "The rent is twenty thousand a month.",
+     "cs": "Nájem stojí dvacet tisíc měsíčně.",
+     "answers": [
+      "Nájem stojí dvacet tisíc měsíčně."
+     ]
+    },
+    {
+     "tr": "Manzarayı beğendin mi? (Klára'ya)",
+     "en": "Do you like the view? (to Klára)",
+     "cs": "Líbí se ti výhled?",
+     "answers": [
+      "Líbí se ti výhled?"
+     ]
+    },
+    {
+     "tr": "Evet, çok beğendim.",
+     "en": "Yes, I like it a lot.",
+     "cs": "Ano, moc se mi líbí.",
+     "answers": [
+      "Ano, moc se mi líbí."
+     ]
+    },
+    {
+     "tr": "Geçen ay buradaydım.",
+     "en": "I was here last month.",
+     "cs": "{Byla|Byl} jsem tu minulý měsíc.",
+     "answers": [
+      "{Byla|Byl} jsem tu minulý měsíc.",
+      "{Byla|Byl} jsem tady minulý měsíc.",
+      "Minulý měsíc jsem tu {byla|byl}.",
+      "Minulý měsíc jsem tady {byla|byl}."
+     ]
+    },
+    {
+     "tr": "Burada oturacağım.",
+     "en": "I'll live here.",
+     "cs": "Budu tady bydlet.",
+     "answers": [
+      "Budu tady bydlet.",
+      "Budu tu bydlet."
+     ]
+    },
+    {
+     "tr": "Daire sessiz, ama tramvay gürültülü.",
+     "en": "The flat is quiet, but the tram is noisy.",
+     "cs": "Byt je tichý, ale tramvaj je hlučná.",
+     "answers": [
+      "Byt je tichý, ale tramvaj je hlučná."
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Tady zůstanu",
+     "tr": "Burada kalacağım",
+     "en": "I'm staying here"
+    },
+    "scene": {
+     "tr": "Nováková Hanım dairesini anlatıyor.",
+     "en": "Paní Nováková talks about her flat."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "N",
+      "cs": "Já bydlím na Vinohradech už padesát let.",
+      "tr": "Elli yıldır Vinohrady'de oturuyorum.",
+      "en": "I've lived in Vinohrady for fifty years."
+     },
+     {
+      "speaker": "N",
+      "cs": "Můj byt je malý, ale tichý.",
+      "tr": "Dairem küçük, ama sessiz.",
+      "en": "My flat is small, but quiet."
+     },
+     {
+      "speaker": "N",
+      "cs": "Mám krásný výhled na park.",
+      "tr": "Parka güzel bir manzaram var.",
+      "en": "I have a lovely view of the park."
+     },
+     {
+      "speaker": "N",
+      "cs": "Nájem stojí osm tisíc měsíčně.",
+      "tr": "Kira aylık sekiz bin.",
+      "en": "The rent is eight thousand a month."
+     },
+     {
+      "speaker": "N",
+      "cs": "Nechci se stěhovat.",
+      "tr": "Taşınmak istemiyorum.",
+      "en": "I don't want to move."
+     },
+     {
+      "speaker": "N",
+      "cs": "Tady jsem doma a tady zůstanu!",
+      "tr": "Burası benim evim, burada kalacağım!",
+      "en": "This is my home and I'm staying here!"
+     }
+    ],
+    "words": [
+     {
+      "cs": "výhled",
+      "tr": "manzara",
+      "en": "view"
+     },
+     {
+      "cs": "nájem",
+      "tr": "kira",
+      "en": "rent"
+     },
+     {
+      "cs": "měsíčně",
+      "tr": "aylık",
+      "en": "a month"
+     },
+     {
+      "cs": "tichý, hlučný",
+      "tr": "sessiz, gürültülü",
+      "en": "quiet, noisy"
+     },
+     {
+      "cs": "stěhovat se",
+      "tr": "taşınmak",
+      "en": "to move (house)"
+     },
+     {
+      "cs": "zůstat",
+      "tr": "kalmak",
+      "en": "to stay"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Nováková Hanım kaç yıldır Vinohrady'de oturuyor?",
+      "en": "How long has Paní Nováková lived in Vinohrady?",
+      "options": [
+       "Padesát let.",
+       "Dvacet let.",
+       "Deset let."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Dairesi nasıl?",
+      "en": "What is her flat like?",
+      "options": [
+       "Malý a tichý.",
+       "Velký a hlučný.",
+       "Malý a hlučný."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Kira ne kadar?",
+      "en": "How much is the rent?",
+      "options": [
+       "Osm tisíc měsíčně.",
+       "Dvacet tisíc měsíčně.",
+       "Pět tisíc měsíčně."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  },
+  {
+   "no": 38,
+   "title": {
+    "cs": "Co se vám v Praze líbí nejvíc?",
+    "tr": "Benim Prag'ım",
+    "en": "My Prague"
+   },
+   "topic": {
+    "tr": "Co se vám líbí? · tekrar",
+    "en": "Co se vám líbí? · review"
+   },
+   "place": {
+    "tr": "Çekçe kursu, son gün · cuma akşamı",
+    "en": "Czech class, the last day · Friday evening"
+   },
+   "scene": {
+    "tr": "Kursun son günü. Herkes beş dakika Çekçe konuşuyor, sonra diplomalar veriliyor. {A} biraz heyecanlı.",
+    "en": "The last day of the course. Everyone speaks Czech for five minutes, then the diplomas are handed out. {A} is a little nervous."
+   },
+   "note": {
+    "tr": "Co se vám líbí? – Líbí se mi… (…ı beğeniyorum).",
+    "en": "Co se vám líbí? – Líbí se mi… (I like…)."
+   },
+   "speak": [
+    {
+     "cs": "co se vám líbí?",
+     "tr": "neyi beğeniyorsunuz?",
+     "en": "what do you like?"
+    },
+    {
+     "cs": "nejvíc",
+     "tr": "en çok",
+     "en": "the most"
+    },
+    {
+     "cs": "nervózní",
+     "tr": "heyecanlı, gergin",
+     "en": "nervous"
+    },
+    {
+     "cs": "tréma",
+     "tr": "sahne heyecanı",
+     "en": "stage fright"
+    },
+    {
+     "cs": "bábovka",
+     "tr": "bábovka (kek)",
+     "en": "bundt cake"
+    },
+    {
+     "cs": "opravit",
+     "tr": "düzeltmek",
+     "en": "to correct"
+    },
+    {
+     "cs": "nějaký",
+     "tr": "bir, birkaç",
+     "en": "some"
+    },
+    {
+     "cs": "chyba",
+     "tr": "hata",
+     "en": "mistake"
+    },
+    {
+     "cs": "úspěch",
+     "tr": "başarı",
+     "en": "success"
+    },
+    {
+     "cs": "to nic",
+     "tr": "önemli değil",
+     "en": "never mind"
+    },
+    {
+     "cs": "před měsícem",
+     "tr": "bir ay önce",
+     "en": "a month ago"
+    },
+    {
+     "cs": "gratulovat",
+     "tr": "tebrik etmek",
+     "en": "to congratulate"
+    },
+    {
+     "cs": "diplom",
+     "tr": "diploma",
+     "en": "diploma"
+    },
+    {
+     "cs": "slovník",
+     "tr": "sözlük",
+     "en": "dictionary"
+    },
+    {
+     "cs": "dál",
+     "tr": "devam, ileri",
+     "en": "on, further"
+    },
+    {
+     "cs": "přesně tak",
+     "tr": "aynen öyle",
+     "en": "exactly"
+    },
+    {
+     "cs": "domov",
+     "tr": "yuva, ev",
+     "en": "home"
+    }
+   ],
+   "reading": [
+    {
+     "speaker": "P",
+     "cs": "Dobrý večer! Dnes mluví každý pět minut česky.",
+     "tr": "İyi akşamlar! Bugün herkes beş dakika Çekçe konuşuyor.",
+     "en": "Good evening! Today everyone speaks Czech for five minutes."
+    },
+    {
+     "speaker": "S",
+     "cs": "Já jsem trochu nervózní. Mám velkou trému.",
+     "tr": "Biraz heyecanlıyım. Çok sahne heyecanım var.",
+     "en": "I'm a little nervous. I've got bad stage fright."
+    },
+    {
+     "speaker": "P",
+     "cs": "To nic, trému má každý. Teď začněte, prosím.",
+     "tr": "Önemli değil, herkesin heyecanı olur. Başlayın lütfen.",
+     "en": "Never mind, everybody gets stage fright. Please begin."
+    },
+    {
+     "speaker": "S",
+     "cs": "Jsem z Toronta. Moje babička byla z Prahy.",
+     "tr": "Toronto'luyum. Büyükannem Praglıydı.",
+     "en": "I'm from Toronto. My grandmother was from Prague."
+    },
+    {
+     "speaker": "P",
+     "cs": "To je opravdu hezké.",
+     "tr": "Bu gerçekten çok güzel.",
+     "en": "That's really lovely."
+    },
+    {
+     "speaker": "S",
+     "cs": "Doma jsme měli vždycky svíčkovou a bábovku.",
+     "tr": "Evde hep svíčková ve bábovka olurdu.",
+     "en": "At home we always had svíčková and bábovka."
+    },
+    {
+     "speaker": "P",
+     "cs": "Já mám bábovku taky moc rád!",
+     "tr": "Ben de bábovkayı çok severim!",
+     "en": "I love bábovka too!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Teď bydlím v Praze. Praha je můj domov.",
+     "tr": "Şimdi Prag'da oturuyorum. Prag benim yuvam.",
+     "en": "Now I live in Prague. Prague is my home."
+    },
+    {
+     "speaker": "P",
+     "cs": "Co se vám v Praze líbí nejvíc?",
+     "tr": "Prag'da en çok neyi beğeniyorsunuz?",
+     "en": "What do you like most in Prague?"
+    },
+    {
+     "speaker": "S",
+     "cs": "Nejvíc se mi líbí Vltava. A vám?",
+     "tr": "En çok Vltava'yı beğeniyorum. Ya siz?",
+     "en": "I like the Vltava most. And you?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Mně se nejvíc líbí Petřín. Jezdím tam na kole.",
+     "tr": "Ben en çok Petřín'i beğeniyorum. Oraya bisikletle giderim.",
+     "en": "I like Petřín most. I go there by bike."
+    },
+    {
+     "speaker": "S",
+     "cs": "Před měsícem jsem tam {byla|byl} poprvé. Je tam krásný výhled!",
+     "tr": "Bir ay önce oraya ilk kez gittim. Manzarası çok güzel!",
+     "en": "A month ago I went there for the first time. The view is beautiful!"
+    },
+    {
+     "speaker": "P",
+     "cs": "To bylo perfektní! Gratuluji, je to úspěch.",
+     "tr": "Mükemmeldi! Tebrikler, bu bir başarı.",
+     "en": "That was perfect! Congratulations, it's a success."
+    },
+    {
+     "speaker": "S",
+     "cs": "Děkuji! {Měla|Měl} jsem nějaké chyby?",
+     "tr": "Teşekkürler! Hiç hatam var mıydı?",
+     "en": "Thank you! Did I make any mistakes?"
+    },
+    {
+     "speaker": "P",
+     "cs": "Jenom jednu chybu. Ale to nic!",
+     "tr": "Sadece bir tane. Ama önemli değil!",
+     "en": "Just one mistake. But never mind!"
+    },
+    {
+     "speaker": "S",
+     "cs": "Budu se učit dál. Slovník mám vždycky v tašce.",
+     "tr": "Öğrenmeye devam edeceğim. Sözlüğüm hep çantamda.",
+     "en": "I'll keep learning. I always have a dictionary in my bag."
+    },
+    {
+     "speaker": "P",
+     "cs": "Přesně tak! A tady je váš diplom.",
+     "tr": "Aynen öyle! İşte diplomanız.",
+     "en": "Exactly! And here's your diploma."
+    }
+   ],
+   "words": [
+    {
+     "cs": "co se vám líbí?",
+     "tr": "neyi beğeniyorsunuz?",
+     "en": "what do you like?"
+    },
+    {
+     "cs": "nejvíc",
+     "tr": "en çok",
+     "en": "the most"
+    },
+    {
+     "cs": "nervózní",
+     "tr": "heyecanlı, gergin",
+     "en": "nervous"
+    },
+    {
+     "cs": "tréma",
+     "tr": "sahne heyecanı",
+     "en": "stage fright"
+    },
+    {
+     "cs": "bábovka",
+     "tr": "bábovka (kek)",
+     "en": "bundt cake"
+    },
+    {
+     "cs": "opravit",
+     "tr": "düzeltmek",
+     "en": "to correct"
+    },
+    {
+     "cs": "nějaký",
+     "tr": "bir, birkaç",
+     "en": "some"
+    },
+    {
+     "cs": "chyba",
+     "tr": "hata",
+     "en": "mistake"
+    },
+    {
+     "cs": "úspěch",
+     "tr": "başarı",
+     "en": "success"
+    },
+    {
+     "cs": "to nic",
+     "tr": "önemli değil",
+     "en": "never mind"
+    },
+    {
+     "cs": "před měsícem",
+     "tr": "bir ay önce",
+     "en": "a month ago"
+    },
+    {
+     "cs": "gratulovat",
+     "tr": "tebrik etmek",
+     "en": "to congratulate"
+    },
+    {
+     "cs": "diplom",
+     "tr": "diploma",
+     "en": "diploma"
+    },
+    {
+     "cs": "slovník",
+     "tr": "sözlük",
+     "en": "dictionary"
+    },
+    {
+     "cs": "dál",
+     "tr": "devam, ileri",
+     "en": "on, further"
+    },
+    {
+     "cs": "přesně tak",
+     "tr": "aynen öyle",
+     "en": "exactly"
+    },
+    {
+     "cs": "domov",
+     "tr": "yuva, ev",
+     "en": "home"
+    }
+   ],
+   "readingQuestions": [
+    {
+     "cs": "Odkud je {A}?",
+     "tr": "{A} nereli?",
+     "en": "Where is {A} from?",
+     "answers": [
+      "{A} je z Toronta.",
+      "Je z Toronta.",
+      "Z Toronta."
+     ]
+    },
+    {
+     "cs": "Co se líbí Petrovi nejvíc?",
+     "tr": "Petr en çok neyi beğeniyor?",
+     "en": "What does Petr like most?",
+     "answers": [
+      "Petrovi se nejvíc líbí Petřín.",
+      "Petřín."
+     ]
+    },
+    {
+     "cs": "Jak jezdí Petr na Petřín?",
+     "tr": "Petr Petřín'e nasıl gidiyor?",
+     "en": "How does Petr get to Petřín?",
+     "answers": [
+      "Petr jezdí na Petřín na kole.",
+      "Jezdí na kole.",
+      "Na kole."
+     ]
+    },
+    {
+     "cs": "Co dostane {A}?",
+     "tr": "{A} ne alıyor?",
+     "en": "What does {A} get?",
+     "answers": [
+      "{A} dostane diplom.",
+      "Dostane diplom.",
+      "Diplom."
+     ]
+    }
+   ],
+   "trueFalse": [
+    {
+     "cs": "{A} je trochu nervózní.",
+     "tr": "{A} biraz heyecanlı.",
+     "en": "{A} is a little nervous.",
+     "answer": true
+    },
+    {
+     "cs": "Petr nemá rád bábovku.",
+     "tr": "Petr bábovkayı sevmiyor.",
+     "en": "Petr doesn't like bábovka.",
+     "answer": false
+    },
+    {
+     "cs": "Petr jezdí na Petřín autem.",
+     "tr": "Petr Petřín'e arabayla gidiyor.",
+     "en": "Petr drives to Petřín.",
+     "answer": false
+    },
+    {
+     "cs": "Slovník má {A} vždycky v tašce.",
+     "tr": "{A} sözlüğü hep çantasında taşıyor.",
+     "en": "{A} always has a dictionary in the bag.",
+     "answer": true
+    }
+   ],
+   "grammar": {
+    "tr": {
+     "t": "Co se vám líbí? · tekrar",
+     "what": "líbit se ile \"beğenmek\": beğenilen şey öznedir, beğenen kişi mi / ti / vám biçimindedir (bana, sana, size). Co se vám líbí? (Neyi beğeniyorsunuz?) – Líbí se mi Vltava. nejvíc = en çok. Bu derste kursun büyük kalıplarını da tekrar ediyoruz.",
+     "rows": [
+      [
+       "líbí se mi",
+       "bana",
+       "beğeniyorum"
+      ],
+      [
+       "líbí se ti",
+       "sana",
+       "beğeniyorsun"
+      ],
+      [
+       "líbí se vám",
+       "size",
+       "beğeniyorsunuz"
+      ],
+      [
+       "líbí se mu · líbí se jí",
+       "ona (erkek · kadın)",
+       "beğeniyor"
+      ],
+      [
+       "nejvíc se mi líbí",
+       "en çok",
+       "en çok beğeniyorum"
+      ],
+      [
+       "mně se líbí",
+       "vurgulu",
+       "ben … beğeniyorum"
+      ]
+     ],
+     "cmp": "Türkçede \"Vltava'yı beğeniyorum\" deriz. Çekçede \"Vltava bana hoş geliyor\" gibi: Líbí se mi Vltava.",
+     "tips": [
+      "Soru ve cevap: Co se vám líbí? – Líbí se mi…",
+      "nejvíc: Nejvíc se mi líbí Vltava.",
+      "Vurgu için mně: Mně se nejvíc líbí Petřín."
+     ],
+     "err": "\"Já líbím Vltavu\" demek. Doğrusu: Líbí se mi Vltava.",
+     "ex": [
+      [
+       "Co se vám v Praze líbí nejvíc? – Nejvíc se mi líbí Vltava. A vám?",
+       "Prag'da en çok neyi beğeniyorsunuz? – En çok Vltava'yı beğeniyorum. Ya siz?"
+      ],
+      [
+       "Mně se nejvíc líbí Petřín.",
+       "Ben en çok Petřín'i beğeniyorum."
+      ],
+      [
+       "Přesně tak!",
+       "Aynen öyle!"
+      ]
+     ],
+     "more": [
+      {
+       "h": "Tekrar: üç zaman",
+       "p": "Kursun özeti: bydlím (şimdi), byla jsem (geçmiş), budu se učit (gelecek).",
+       "ex": [
+        [
+         "Před měsícem jsem byla na Petříně.",
+         "Bir ay önce Petřín'deydim."
+        ],
+        [
+         "Budu se učit dál.",
+         "Öğrenmeye devam edeceğim."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "\"Neyi beğeniyorsunuz?\" hangisi?",
+       [
+        "Co se vám líbí?",
+        "Co vám líbí?",
+        "Co se vy líbí?"
+       ]
+      ],
+      [
+       "\"En çok Vltava'yı beğeniyorum\" hangisi?",
+       [
+        "Nejvíc se mi líbí Vltava.",
+        "Nejvíc líbím Vltavu.",
+        "Nejvíc se mě líbí Vltava."
+       ]
+      ]
+     ]
+    },
+    "en": {
+     "t": "Co se vám líbí? · review",
+     "what": "líbit se means \"to like\", but the thing you like is the subject and the person who likes it takes mi / ti / vám (to me, to you). Co se vám líbí? (What do you like?) – Líbí se mi Vltava. nejvíc = the most. This lesson also reviews the big patterns of the course.",
+     "rows": [
+      [
+       "líbí se mi",
+       "to me",
+       "I like"
+      ],
+      [
+       "líbí se ti",
+       "to you",
+       "you like"
+      ],
+      [
+       "líbí se vám",
+       "to you (polite)",
+       "you like"
+      ],
+      [
+       "líbí se mu · líbí se jí",
+       "to him · to her",
+       "he likes · she likes"
+      ],
+      [
+       "nejvíc se mi líbí",
+       "the most",
+       "I like … most"
+      ],
+      [
+       "mně se líbí",
+       "stressed",
+       "I (for my part) like"
+      ]
+     ],
+     "cmp": "English says \"I like the Vltava\". Czech says \"the Vltava is pleasing to me\": Líbí se mi Vltava.",
+     "tips": [
+      "Question and answer: Co se vám líbí? – Líbí se mi…",
+      "nejvíc: Nejvíc se mi líbí Vltava.",
+      "For stress use mně: Mně se nejvíc líbí Petřín."
+     ],
+     "err": "Saying \"Já líbím Vltavu\". Correct: Líbí se mi Vltava.",
+     "ex": [
+      [
+       "Co se vám v Praze líbí nejvíc? – Nejvíc se mi líbí Vltava. A vám?",
+       "What do you like most in Prague? – I like the Vltava most. And you?"
+      ],
+      [
+       "Mně se nejvíc líbí Petřín.",
+       "I like Petřín most."
+      ],
+      [
+       "Přesně tak!",
+       "Exactly!"
+      ]
+     ],
+     "more": [
+      {
+       "h": "Review: three tenses",
+       "p": "The course in a nutshell: bydlím (now), byla jsem (past), budu se učit (future).",
+       "ex": [
+        [
+         "Před měsícem jsem byla na Petříně.",
+         "A month ago I was on Petřín."
+        ],
+        [
+         "Budu se učit dál.",
+         "I'll keep learning."
+        ]
+       ]
+      }
+     ],
+     "q": [
+      [
+       "Which one is \"What do you like?\"",
+       [
+        "Co se vám líbí?",
+        "Co vám líbí?",
+        "Co se vy líbí?"
+       ]
+      ],
+      [
+       "Which one is \"I like the Vltava most\"?",
+       [
+        "Nejvíc se mi líbí Vltava.",
+        "Nejvíc líbím Vltavu.",
+        "Nejvíc se mě líbí Vltava."
+       ]
+      ]
+     ]
+    }
+   },
+   "writing": [
+    {
+     "tr": "Prag'da en çok neyi beğeniyorsunuz?",
+     "en": "What do you like most in Prague?",
+     "cs": "Co se vám v Praze líbí nejvíc?",
+     "answers": [
+      "Co se vám v Praze líbí nejvíc?",
+      "Co se vám nejvíc líbí v Praze?"
+     ]
+    },
+    {
+     "tr": "En çok Vltava'yı beğeniyorum.",
+     "en": "I like the Vltava most.",
+     "cs": "Nejvíc se mi líbí Vltava.",
+     "answers": [
+      "Nejvíc se mi líbí Vltava.",
+      "Vltava se mi líbí nejvíc."
+     ]
+    },
+    {
+     "tr": "Biraz heyecanlıyım.",
+     "en": "I'm a little nervous.",
+     "cs": "Jsem trochu nervózní.",
+     "answers": [
+      "Jsem trochu nervózní."
+     ]
+    },
+    {
+     "tr": "Önemli değil!",
+     "en": "Never mind!",
+     "cs": "To nic!",
+     "answers": [
+      "To nic!"
+     ]
+    },
+    {
+     "tr": "Hatalarımı düzeltebilir misiniz?",
+     "en": "Can you correct my mistakes?",
+     "cs": "Můžete mi opravit chyby?",
+     "answers": [
+      "Můžete mi opravit chyby?"
+     ]
+    },
+    {
+     "tr": "Öğrenmeye devam edeceğim.",
+     "en": "I'll keep learning.",
+     "cs": "Budu se učit dál.",
+     "answers": [
+      "Budu se učit dál."
+     ]
+    },
+    {
+     "tr": "Aynen öyle!",
+     "en": "Exactly!",
+     "cs": "Přesně tak!",
+     "answers": [
+      "Přesně tak!"
+     ]
+    }
+   ],
+   "listening": {
+    "title": {
+     "cs": "Můj kurz",
+     "tr": "Kursum",
+     "en": "My course"
+    },
+    "scene": {
+     "tr": "Petr öğrencilerini anlatıyor.",
+     "en": "Petr talks about his students."
+    },
+    "seconds": 30,
+    "lines": [
+     {
+      "speaker": "P",
+      "cs": "Jsem učitel češtiny už deset let.",
+      "tr": "On yıldır Çekçe öğretmeniyim.",
+      "en": "I've been a Czech teacher for ten years."
+     },
+     {
+      "speaker": "P",
+      "cs": "Mám studenty z Kanady, z Turecka a z Anglie.",
+      "tr": "Kanada'dan, Türkiye'den ve İngiltere'den öğrencilerim var.",
+      "en": "I have students from Canada, Turkey and England."
+     },
+     {
+      "speaker": "P",
+      "cs": "Všichni studenti mají trochu trému.",
+      "tr": "Bütün öğrencilerin biraz heyecanı var.",
+      "en": "All the students have a bit of stage fright."
+     },
+     {
+      "speaker": "P",
+      "cs": "Dělají chyby, ale to nic.",
+      "tr": "Hata yapıyorlar, ama önemli değil.",
+      "en": "They make mistakes, but never mind."
+     },
+     {
+      "speaker": "P",
+      "cs": "Já chyby opravím a všichni se učíme dál.",
+      "tr": "Ben hataları düzeltirim ve hep birlikte öğrenmeye devam ederiz.",
+      "en": "I correct the mistakes and we all keep learning."
+     },
+     {
+      "speaker": "P",
+      "cs": "Na konci kurzu mám velkou radost.",
+      "tr": "Kursun sonunda çok sevinirim.",
+      "en": "At the end of the course I'm really glad."
+     }
+    ],
+    "words": [
+     {
+      "cs": "student",
+      "tr": "öğrenci",
+      "en": "student"
+     },
+     {
+      "cs": "kurz",
+      "tr": "kurs",
+      "en": "course"
+     },
+     {
+      "cs": "tréma",
+      "tr": "sahne heyecanı",
+      "en": "stage fright"
+     },
+     {
+      "cs": "chyba",
+      "tr": "hata",
+      "en": "mistake"
+     },
+     {
+      "cs": "opravit",
+      "tr": "düzeltmek",
+      "en": "to correct"
+     },
+     {
+      "cs": "mít radost",
+      "tr": "sevinmek",
+      "en": "to be glad"
+     }
+    ],
+    "questions": [
+     {
+      "tr": "Petr kaç yıldır öğretmen?",
+      "en": "How long has Petr been a teacher?",
+      "options": [
+       "Deset let.",
+       "Dvacet let.",
+       "Pět let."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Öğrencilerinin hepsinde ne var?",
+      "en": "What do all his students have?",
+      "options": [
+       "Trému.",
+       "Diplom.",
+       "Slovník."
+      ],
+      "answer": 0
+     },
+     {
+      "tr": "Kursun sonunda Petr nasıl?",
+      "en": "How does Petr feel at the end of the course?",
+      "options": [
+       "Má velkou radost.",
+       "Je nervózní.",
+       "Je nemocný."
       ],
       "answer": 0
      }

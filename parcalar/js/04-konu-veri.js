@@ -1310,5 +1310,125 @@ const KONU=[
   ["\"Çiçek alacağız\" hangisi?",["Koupíme kytky.","Budeme koupit kytky.","Koupím kytky."]],
   ["\"Trenle gideceğiz\" hangisi?",["Pojedeme vlakem.","Jedeme vlak.","Pojedu vlakem."]]
  ]
+},
+{
+ d:36,
+ t:"Gelecek zaman 2: budu + mastar · stavíme, budeme stavět, začali jsme",
+ what:"Süren ya da tekrarlanan eylemlerde gelecek zaman budu + mastar ile yapılır: budeme stavět (inşa edeceğiz), budu prezentovat (sunacağım). Bitmiş bir eylemi anlatan fiillerde budu kullanılmaz, şimdiki biçim geleceği anlatır: začneme (başlayacağız). Aynı fiilin üç zamanı: stavíme, stavěli jsme, budeme stavět.",
+ rows:[
+  ["budu stavět","ben","inşa edeceğim"],
+  ["budeš stavět","sen","inşa edeceksin"],
+  ["bude stavět","o","inşa edecek"],
+  ["budeme stavět","biz","inşa edeceğiz"],
+  ["budete stavět","siz","inşa edeceksiniz"],
+  ["budou stavět","onlar","inşa edecekler"],
+  ["začneme · začali jsme","začít","başlayacağız · başladık"]
+ ],
+ cmp:"Türkçede hep \"-ecek\" eki var. Çekçede iki yol var: budu + mastar (budu stavět) ya da fiilin kendi biçimi (začnu, koupím).",
+ tips:[
+  "budu + mastar: budeme stavět, budu prezentovat.",
+  "začít, koupit, upéct ile budu yok: začneme, koupím, upeču.",
+  "Üç zaman: stavíme (şimdi) · stavěli jsme (geçmiş) · budeme stavět (gelecek)."
+ ],
+ err:"\"Budu začít\" demek. Doğrusu: Začnu.",
+ ex:[
+  ["Co budeme stavět? – Budeme stavět bytový dům.","Ne inşa edeceğiz? – Bir apartman binası inşa edeceğiz."],
+  ["Kdy začneme? – Začneme na jaře.","Ne zaman başlayacağız? – İlkbaharda başlayacağız."],
+  ["Projekt jsme začali už v zimě.","Projeye kışın başladık."]
+ ],
+ more:[
+  {
+   h:"na jaře, za dva roky",
+   p:"Ne zaman? na jaře (ilkbaharda), v zimě (kışın), za dva roky (iki yıl sonra).",
+   ex:[
+    ["Začneme na jaře.","İlkbaharda başlayacağız."],
+    ["Za dva roky tam budou bydlet lidé.","İki yıl sonra orada insanlar oturacak."]
+   ]
+  }
+ ],
+ q:[
+  ["\"İnşa edeceğiz\" hangisi?",["Budeme stavět.","Budeme stavíme.","Stavěli jsme."]],
+  ["\"İlkbaharda başlayacağız\" hangisi?",["Začneme na jaře.","Budeme začít na jaře.","Začali jsme na jaře."]]
+ ]
+},
+{
+ d:37,
+ t:"Üç zaman bir arada: byla jsem tu · bydlím · budu bydlet",
+ what:"Kursta öğrendiğimiz üç zaman: bydlím (oturuyorum), bydlela jsem (oturdum), budu bydlet (oturacağım). Geçmiş -l ile, gelecek budu + mastar ile. Bitmiş eylemde gelecek fiilin kendi biçimiyle: podepíšu (imzalayacağım).",
+ rows:[
+  ["bydlím","şimdi","oturuyorum"],
+  ["bydlela jsem · bydlel jsem","geçmiş","oturdum"],
+  ["budu bydlet","gelecek","oturacağım"],
+  ["byla jsem tu","být, geçmiş","buradaydım"],
+  ["budu tu","být, gelecek","burada olacağım"],
+  ["podepíšu · zůstanu","bitmiş eylem","imzalayacağım · kalacağım"]
+ ],
+ cmp:"Türkçedeki -yor / -dı / -ecek gibi: bydlím / bydlela jsem / budu bydlet.",
+ tips:["Geçmiş: Byla jsem tu minulý měsíc.","Gelecek: Budu tady bydlet.","Fiyat: Nájem stojí dvacet tisíc měsíčně."],
+ err:"\"Budu podepsat\" demek. Doğrusu: Podepíšu.",
+ ex:[
+  ["Kolik stojí nájem? – Nájem stojí dvacet tisíc měsíčně.","Kira ne kadar? – Kira aylık yirmi bin."],
+  ["Líbí se ti výhled? – Ano, moc se mi líbí.","Manzarayı beğendin mi? – Evet, çok beğendim."],
+  ["Byla jsem tu minulý měsíc.","Geçen ay buradaydım."]
+ ],
+ more:[
+  {
+   h:"tichý, hlučný",
+   p:"Zıt sıfatlar: tichý (sessiz), hlučný (gürültülü). Kadın isimle: tichá, hlučná.",
+   ex:[["Byt je tichý.","Daire sessiz."],["Tramvaj je hlučná.","Tramvay gürültülü."]]
+  }
+ ],
+ q:[
+  [
+   "\"Geçen ay buradaydım\" (kadın) hangisi?",
+   ["Byla jsem tu minulý měsíc.","Budu tu minulý měsíc.","Jsem tu minulý měsíc."]
+  ],
+  ["\"Burada oturacağım\" hangisi?",["Budu tady bydlet.","Budu tady bydlím.","Bydlela jsem tady."]]
+ ]
+},
+{
+ d:38,
+ t:"Co se vám líbí? · tekrar",
+ what:"líbit se ile \"beğenmek\": beğenilen şey öznedir, beğenen kişi mi / ti / vám biçimindedir (bana, sana, size). Co se vám líbí? (Neyi beğeniyorsunuz?) – Líbí se mi Vltava. nejvíc = en çok. Bu derste kursun büyük kalıplarını da tekrar ediyoruz.",
+ rows:[
+  ["líbí se mi","bana","beğeniyorum"],
+  ["líbí se ti","sana","beğeniyorsun"],
+  ["líbí se vám","size","beğeniyorsunuz"],
+  ["líbí se mu · líbí se jí","ona (erkek · kadın)","beğeniyor"],
+  ["nejvíc se mi líbí","en çok","en çok beğeniyorum"],
+  ["mně se líbí","vurgulu","ben … beğeniyorum"]
+ ],
+ cmp:"Türkçede \"Vltava'yı beğeniyorum\" deriz. Çekçede \"Vltava bana hoş geliyor\" gibi: Líbí se mi Vltava.",
+ tips:[
+  "Soru ve cevap: Co se vám líbí? – Líbí se mi…",
+  "nejvíc: Nejvíc se mi líbí Vltava.",
+  "Vurgu için mně: Mně se nejvíc líbí Petřín."
+ ],
+ err:"\"Já líbím Vltavu\" demek. Doğrusu: Líbí se mi Vltava.",
+ ex:[
+  [
+   "Co se vám v Praze líbí nejvíc? – Nejvíc se mi líbí Vltava. A vám?",
+   "Prag'da en çok neyi beğeniyorsunuz? – En çok Vltava'yı beğeniyorum. Ya siz?"
+  ],
+  ["Mně se nejvíc líbí Petřín.","Ben en çok Petřín'i beğeniyorum."],
+  ["Přesně tak!","Aynen öyle!"]
+ ],
+ more:[
+  {
+   h:"Tekrar: üç zaman",
+   p:"Kursun özeti: bydlím (şimdi), byla jsem (geçmiş), budu se učit (gelecek).",
+   ex:[
+    ["Před měsícem jsem byla na Petříně.","Bir ay önce Petřín'deydim."],
+    ["Budu se učit dál.","Öğrenmeye devam edeceğim."]
+   ]
+  }
+ ],
+ q:[
+  ["\"Neyi beğeniyorsunuz?\" hangisi?",["Co se vám líbí?","Co vám líbí?","Co se vy líbí?"]],
+  [
+   "\"En çok Vltava'yı beğeniyorum\" hangisi?",
+   ["Nejvíc se mi líbí Vltava.","Nejvíc líbím Vltavu.","Nejvíc se mě líbí Vltava."]
+  ]
+ ]
 }
 ];

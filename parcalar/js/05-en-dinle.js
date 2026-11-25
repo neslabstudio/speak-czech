@@ -630,6 +630,60 @@ g35:{
   ["What will Klára do?",["Upeče dort.","Koupí kytky.","Pošle zprávu."]],
   ["What will Jakub buy?",["Kytky.","Dort.","Čokoládu."]]
  ]
+},
+g36:{
+ ttr:"Our new project",
+ scene:"Mr Dvořák talks about his work and the new project.",
+ lines:[
+  "I've been an architect for thirty years.",
+  "I built flats and offices.",
+  "Now we have a new project in Smíchov.",
+  "There'll be a garden and lots of greenery on the roof.",
+  "We'll start building in spring.",
+  "I'm very happy with it."
+ ],
+ words:["architect","to build","office","roof","greenery","satisfied"],
+ q:[
+  ["How long has Mr Dvořák been an architect?",["Třicet let.","Deset let.","Dvacet let."]],
+  ["Where is the new project?",["Na Smíchově.","Na Andělu.","Na Vinohradech."]],
+  ["What will be on the roof?",["Zahrada.","Kavárna.","Kino."]]
+ ]
+},
+g37:{
+ ttr:"I'm staying here",
+ scene:"Paní Nováková talks about her flat.",
+ lines:[
+  "I've lived in Vinohrady for fifty years.",
+  "My flat is small, but quiet.",
+  "I have a lovely view of the park.",
+  "The rent is eight thousand a month.",
+  "I don't want to move.",
+  "This is my home and I'm staying here!"
+ ],
+ words:["view","rent","a month","quiet, noisy","to move (house)","to stay"],
+ q:[
+  ["How long has Paní Nováková lived in Vinohrady?",["Padesát let.","Dvacet let.","Deset let."]],
+  ["What is her flat like?",["Malý a tichý.","Velký a hlučný.","Malý a hlučný."]],
+  ["How much is the rent?",["Osm tisíc měsíčně.","Dvacet tisíc měsíčně.","Pět tisíc měsíčně."]]
+ ]
+},
+g38:{
+ ttr:"My course",
+ scene:"Petr talks about his students.",
+ lines:[
+  "I've been a Czech teacher for ten years.",
+  "I have students from Canada, Turkey and England.",
+  "All the students have a bit of stage fright.",
+  "They make mistakes, but never mind.",
+  "I correct the mistakes and we all keep learning.",
+  "At the end of the course I'm really glad."
+ ],
+ words:["student","course","stage fright","mistake","to correct","to be glad"],
+ q:[
+  ["How long has Petr been a teacher?",["Deset let.","Dvacet let.","Pět let."]],
+  ["What do all his students have?",["Trému.","Diplom.","Slovník."]],
+  ["How does Petr feel at the end of the course?",["Má velkou radost.","Je nervózní.","Je nemocný."]]
+ ]
 }
 };
 CEVIRI.en.KADRO={

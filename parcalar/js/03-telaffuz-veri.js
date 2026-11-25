@@ -824,5 +824,74 @@ const PSETS = [
   ["máš chvilku?","","bir dakikan var mı?"],
   ["v půl jedné","","on iki buçukta"]
  ]
+},
+{
+ day:36,
+ t:"Gelecek zaman 2: budu + mastar · stavíme, budeme stavět, začali jsme",
+ p:[
+  ["prezentovat","","sunmak, sunum yapmak"],
+  ["počítač","","bilgisayar"],
+  ["kancelář","","büro, çalışma odası"],
+  ["obrázek","","resim"],
+  ["stavět","","inşa etmek"],
+  ["bytový dům","","apartman binası"],
+  ["patro","","kat"],
+  ["pro jednoho","","bir kişilik"],
+  ["zeleň","","yeşillik"],
+  ["střecha","","çatı"],
+  ["světlo","","ışık"],
+  ["začít","","başlamak"],
+  ["na jaře","","ilkbaharda"],
+  ["za dva roky","","iki yıl sonra"],
+  ["už","","artık, zaten, bile"],
+  ["{g:spokojená|spokojený}","","memnun"],
+  ["usmát se","","gülümsemek"]
+ ]
+},
+{
+ day:37,
+ t:"Üç zaman bir arada: byla jsem tu · bydlím · budu bydlet",
+ p:[
+  ["stěhovat se","","taşınmak"],
+  ["nájem","","kira"],
+  ["měsíčně","","aylık, ayda"],
+  ["majitel","","ev sahibi"],
+  ["smlouva","","sözleşme"],
+  ["centrum","","merkez"],
+  ["výhled","","manzara"],
+  ["sklep","","bodrum, kiler"],
+  ["továrna","","fabrika"],
+  ["cihlový","","tuğla"],
+  ["historický","","tarihî"],
+  ["zůstat","","kalmak"],
+  ["minulý měsíc","","geçen ay"],
+  ["vchod","","giriş"],
+  ["garáž","","garaj"],
+  ["parkování","","park yeri"],
+  ["tichý, hlučný","","sessiz, gürültülü"]
+ ]
+},
+{
+ day:38,
+ t:"Co se vám líbí? · tekrar",
+ p:[
+  ["co se vám líbí?","","neyi beğeniyorsunuz?"],
+  ["nejvíc","","en çok"],
+  ["nervózní","","heyecanlı, gergin"],
+  ["tréma","","sahne heyecanı"],
+  ["bábovka","","bábovka (kek)"],
+  ["opravit","","düzeltmek"],
+  ["nějaký","","bir, birkaç"],
+  ["chyba","","hata"],
+  ["úspěch","","başarı"],
+  ["to nic","","önemli değil"],
+  ["před měsícem","","bir ay önce"],
+  ["gratulovat","","tebrik etmek"],
+  ["diplom","","diploma"],
+  ["slovník","","sözlük"],
+  ["dál","","devam, ileri"],
+  ["přesně tak","","aynen öyle"],
+  ["domov","","yuva, ev"]
+ ]
 }
 ];
